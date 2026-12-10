@@ -1,9 +1,8 @@
-apc-menu-title = ЗКЖ
-apc-menu-breaker-label = Головний вимикач
-apc-menu-breaker-button = Toggle
-apc-menu-power-label = Електроживлення
-apc-menu-external-label = Зовнішнє живлення
-apc-menu-charge-label = Заряд {$percent}
+apc-menu-title = APC
+apc-menu-breaker-label = Main Breaker
+apc-menu-power-label = Load
+apc-menu-external-label = External Power
+apc-menu-charge-label = {$percent} Charged
 
 # For the power state label
 

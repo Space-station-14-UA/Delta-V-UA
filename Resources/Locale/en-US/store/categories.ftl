@@ -1,18 +1,19 @@
 # Uplink
 store-category-debug = debug category
 store-category-debug2 = debug category 2
-store-category-weapons = Зброя
-store-category-ammo = Набої
-store-category-explosives = Вибухівка
-store-category-chemicals = Хімікати
-store-category-deception = Омана
-store-category-disruption = Втручання
-store-category-implants = Імпланти
-store-category-allies = Помічники
-store-category-job = Робота
-store-category-wearables = Одяг
-store-category-pointless = Пустощі
-store-discounted-items = Знижки
+store-category-weapons = Weaponry
+store-category-ammo = Ammo
+store-category-explosives = Explosives
+store-category-chemicals = Chemicals
+store-category-deception = Deception
+store-category-disruption = Disruption
+store-category-implants = Implants
+store-category-allies = Allies
+store-category-job = Job
+store-category-wearables = Wearables
+store-category-pointless = Pointless
+store-category-objective = Objective
+store-discounted-items = Discounts
 
 # Revenant
 store-category-abilities = Здібності

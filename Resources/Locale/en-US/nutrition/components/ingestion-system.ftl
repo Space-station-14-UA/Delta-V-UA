@@ -25,11 +25,17 @@ ingestion-verb-drink = Пити
 
 # Edible Component
 
-edible-nom = Nom. {$flavors}
+-edible-satiated = { $satiated ->
+    [true] {" "}You don't feel like you could { $verb } any more.
+  *[false] {""}
+}
+
+edible-nom = Nom. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "eat") }
 edible-nom-other = Nom.
-edible-slurp = Slurp. {$flavors}
+edible-slurp = Slurp. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "drink") }
 edible-slurp-other = Slurp.
-edible-swallow = You swallow { THE($food) }
+# DeltaV - Fix pills not having a taste (#5063)
+edible-swallow = You swallow { THE($food) }. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "swallow") }
 edible-gulp = Gulp. {$flavors}
 edible-gulp-other = Gulp.
 
@@ -51,6 +57,6 @@ edible-verb-pill = проковтнути
 
 ## Force feeding
 
-edible-force-feed = {CAPITALIZE($user)} намагається змусити вас {$verb} щось!
-edible-force-feed-success = {CAPITALIZE($user)} змусив вас {$verb} щось! {$flavors}{ -edible-satiated(satiated: $satiated, verb: $verb) }
-edible-force-feed-success-user = Ви успішно нагодували {$target}
+edible-force-feed = {CAPITALIZE(THE($user))} is trying to make you {$verb} something!
+edible-force-feed-success = {CAPITALIZE(THE($user))} forced you to {$verb} something! {$flavors}{ -edible-satiated(satiated: $satiated, verb: $verb) }
+edible-force-feed-success-user = You successfully feed {THE($target)}

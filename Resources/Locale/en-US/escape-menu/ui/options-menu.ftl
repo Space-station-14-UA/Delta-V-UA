@@ -49,26 +49,26 @@ ui-options-misc-label = Різне
 ui-options-interface-label = Інтерфейс
 
 
-ui-options-auto-fill-highlights = Автоматично встановити список підсвічувань на основі імені та професії вашого персонажа
-ui-options-highlights-color = Колір підсвічування:
-ui-options-highlights-color-example = Це підсвічений текст!
-ui-options-show-held-item = Показувати утримуваний елемент поруч з курсором
-ui-options-show-combat-mode-indicators = Показувати індикатори бойового режиму при наведенні курсору
-ui-options-opaque-storage-window = Увімкнути непрозоре вікно зберігання
-ui-options-show-ooc-patron-color = Показувати колір OOC Patreon
-ui-options-show-looc-on-head = Показувати чат LOOC над головою персонажа
-ui-options-fancy-speech = Показувати імена у мовних бульбашках
-ui-options-fancy-name-background = Додати фон до імен у мовних бульбашках
-ui-options-chat-follow-button = Як привид, показувати кнопку "Підписатися" поруч із повідомленнями чату
-ui-options-vsync = Вертикальна синхронізація
-ui-options-fullscreen = Повноекранний
-ui-options-lighting-label = Якість освітлення:
-ui-options-lighting-very-low = Дуже низька
-ui-options-lighting-low = Низька
-ui-options-lighting-medium = Середня
-ui-options-lighting-high = Висока
-ui-options-scale-label = Масштаб UI:
-ui-options-scale-auto = Автоматичний ({ TOSTRING($scale, "P0") })
+ui-options-auto-fill-highlights = Automatically set the highlights list based on your character's name and job
+ui-options-highlights-color = Highlights color:
+ui-options-highlights-color-example = This is highlighted text.
+ui-options-show-held-item = Show held item next to cursor
+ui-options-show-combat-mode-indicators = Show combat mode indicators with cursor
+ui-options-opaque-storage-window = Opaque storage window
+ui-options-show-ooc-patron-color = Show OOC Patreon color
+ui-options-show-looc-on-head = Show LOOC chat above characters head
+ui-options-fancy-speech = Show names in speech bubbles
+ui-options-fancy-name-background = Add background to speech bubble names
+ui-options-chat-follow-button = As ghost, show a follow button next to chat messages
+ui-options-vsync = VSync
+ui-options-fullscreen = Fullscreen
+ui-options-lighting-label = Lighting Quality:
+ui-options-lighting-very-low = Very Low
+ui-options-lighting-low = Low
+ui-options-lighting-medium = Medium
+ui-options-lighting-high = High
+ui-options-scale-label = UI Scale:
+ui-options-scale-auto = Automatic ({ TOSTRING($scale, "P0") })
 ui-options-scale-75 = 75%
 ui-options-scale-100 = 100%
 ui-options-scale-125 = 125%
@@ -110,11 +110,14 @@ ui-options-hud-layout = Макет HUD:
 
 ## Controls menu
 
-ui-options-binds-reset-all = Скинути всі сполучення клавіш
-ui-options-binds-explanation = Нажміть, щоб змінити кнопку, ПКМ - щоб очистити
-ui-options-unbound = Вільний
-ui-options-bind-reset = Скинути
-ui-options-key-prompt = Натисніть клавішу...
+ui-options-hold-to-attack-melee = Hold to attack (melee)
+ui-options-hold-to-attack-ranged = Hold to attack (ranged)
+
+ui-options-binds-reset-all = Reset ALL keybinds
+ui-options-binds-explanation = Click to change binding, right-click to clear
+ui-options-unbound = Unbound
+ui-options-bind-reset = Reset
+ui-options-key-prompt = Press a key...
 
 ui-options-header-movement = Переміщення
 ui-options-header-camera = Камера

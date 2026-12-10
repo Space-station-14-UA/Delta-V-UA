@@ -1,10 +1,7 @@
 ﻿comp-gas-thermomachine-ui-title-freezer = Холодильник
 comp-gas-thermomachine-ui-title-heater = Нагрівач
 
-comp-gas-thermomachine-ui-temperature = Температура (Кельвіни):
-comp-gas-thermomachine-ui-toggle =  Toggle
-comp-gas-thermomachine-ui-status-disabled = Off
-comp-gas-thermomachine-ui-status-enabled = On
+comp-gas-thermomachine-ui-temperature = Temperature (K):
 
 gas-thermo-component-upgrade-heating = макс. температура
 gas-thermo-component-upgrade-cooling = мін. температура

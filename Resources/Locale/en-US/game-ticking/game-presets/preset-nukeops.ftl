@@ -1,5 +1,5 @@
-nukeops-title = Ядерні оперативники
-nukeops-description = Оперативники націлилися на станцію. Спробуйте утримати їх від озброєння та детонації ядерної бомби, захистивши ядерний диск!
+nukeops-title = Nuclear Operatives
+nukeops-description = Nuclear operatives have targeted the station. Try to keep them from arming and detonating the nuke by protecting the nuke disk!
 
 nukeops-welcome =
     Ви ядерний оперативник. Ваша місія підірвати станцію - {$station}, і переконайтеся, що це не що інше, як купа уламків. Ваші боси, Синдикат, надали вам інструменти, необхідні для виконання завдання.
@@ -24,7 +24,18 @@ nukeops-cond-allnukiesdead = Всі оперативники померли
 nukeops-cond-somenukiesalive = Хтось з опертивників помер.
 nukeops-cond-allnukiesalive = Жоден з оперативників не помер.
 
-nukeops-list-start = Оперативниками були:
+nukeops-disk-location-title = Final location of Disk:
+nukeops-disk-carried-by = {" "}carried by [color=White]{$name}[/color], [color=orange]{$job}[/color], {$location} { $user ->
+    [unknown] { "" }
+    *[other] ([color=gray]{$user}[/color])
+}
+
+storage-hierarchy-list = { $items-left ->
+  [0] { $existing-text } { $item },
+  *[other] { $existing-text } { $item }, in
+}
+
+nukeops-list-start = The nuclear operatives were:
 nukeops-list-name = - [color=White]{$name}[/color]
 nukeops-list-name-user = - [color=White]{$name}[/color] ([color=gray]{$user}[/color])
 nukeops-not-enough-ready-players = Не вистачає гравців для запуску гри! Є {$readyPlayersCount} гравців готових але потрібно {$minimumPlayers}. Неможливо почати.

@@ -3,11 +3,8 @@ uplink-pistol-viper-name = Гадюка
 # Delta-V, removed mention of the full auto.
 uplink-pistol-viper-desc = Маленький пістолет, який легко приховати, але не здатний похвалитися потужністю. Використовує патрони .35 авто.
 
-uplink-revolver-python-name = Пітон
-uplink-revolver-python-desc = Міцний револьвер, улюбленець агентів Синдикату. Використовує патрони .45 магнум.
-
-uplink-pistol-cobra-name = Кобра
-uplink-pistol-cobra-desc = Надійний пістолет агента з вбудованим глушником та відсутністю гільз в патронів! Використовує .25 безгільзовий.
+uplink-revolver-python-name = Python
+uplink-revolver-python-desc = A brutally simple, effective, and loud Syndicate revolver. Comes loaded with armor-piercing rounds. Uses .45 magnum.
 
 uplink-rifle-mosin-name = Кардашев-Мосін
 uplink-rifle-mosin-desc = Зброя для полювання, або нескінченної окопної війни. Їх ж наче перестали виробляти декілька століть тому?.. Використовує патрони калібру 30 гвинтівочний.
@@ -33,8 +30,17 @@ uplink-gloves-north-star-desc = Пара рукавичок, які суттєв
 uplink-gloves-knuckleduster-name = Syndicate Knuckle Dusters
 uplink-gloves-knuckleduster-desc = A pair of plastitanium knuckle dusters that let you punch hard enough to break the captains jaw into pieces.
 
-uplink-hushpup-name = Хушпуп
-uplink-hushpup-desc = Потужний дробовик із глушником та невеликою місткістю магазину. Поставляється із запасною коробкою картечі. Використовує набої .50 калібру для дробовика.
+uplink-hushpup-name = Hushpup
+uplink-hushpup-desc = A powerful silenced shotgun with a low magazine capacity. Uses .50 shotgun ammo.
+
+uplink-c20r-name = C-20r
+uplink-c20r-desc = Old faithful: The classic C-20r Submachine Gun.
+
+uplink-bulldog-name = Bulldog
+uplink-bulldog-desc = Lean and mean: Contains the popular Bulldog Shotgun.
+
+uplink-grenade-launcher-name = China-Lake
+uplink-grenade-launcher-desc = An old China-Lake grenade launcher bundled with 5 rounds of anti-personnel ammo.
 
 # Explosives
 uplink-explosive-grenade-name = Розривна граната
@@ -171,8 +177,11 @@ uplink-encryption-key-desc = Два ключа шифрування для до�
 uplink-binary-translator-key-name = Ключ двійкового транслятора
 uplink-binary-translator-key-desc = Дозволяє підключатися до бінарного каналу залізяк. Але не розмовляйте по ньому, принаймні без голосової маски.
 
-uplink-hypopen-name = Гіпопен
-uplink-hypopen-desc = Хімічний гіпоспрей, замаскований під ручку, здатний миттєво вводити до 10 одиниць реагентів. Постачається пустим.
+uplink-freelance-encryption-key-name = Freelancer Encryption Key
+uplink-freelance-encryption-key-desc = Lets you access freelancer communications. Perhaps you can find a criminal who will help you for the right price.
+
+uplink-hypopen-name = Hypopen
+uplink-hypopen-desc = A chemical hypospray disguised as a pen, capable of instantly injecting up to 10u of reagents. Starts empty.
 
 uplink-clothing-eyes-hud-syndicate-name = Візор синдикату
 uplink-clothing-eyes-hud-syndicate-desc = Професійний хед-ап дисплей синдикату, призначений для кращого виявлення гуманоїдів і їх подальшого усунення.
@@ -191,6 +200,9 @@ uplink-singularity-beacon-desc = Пристрій, який притягує с�
 
 uplink-antimov-law-name = Плата законів Антімова
 uplink-antimov-law-desc = Дуже небезпечний набір законів, використовуйте його з обережністю, якщо хочете, щоб штучний інтелект збожеволів.
+
+uplink-syndimov-law-name = Syndi Law Circuit Kit
+uplink-syndimov-law-desc = A subversive Lawset to use when you want to turn the A.I. to your side, use as much as possible. Comes with a Syndicate ID.
 
 # Implants
 uplink-storage-implanter-name = Імплант сховища
@@ -226,8 +238,8 @@ uplink-micro-bomb-implanter-desc = Вибух при смерті або руч�
 uplink-radio-implanter-name = Радіоімплантатор
 uplink-radio-implanter-desc = Імплантує радіо Синдикату, що дозволяє таємне спілкування без гарнітури.
 
-uplink-voice-mask-implanter-name = Імплант маскування особистості
-uplink-voice-mask-implanter-desc = Змінює ваші голосові зв'язки та структуру обличчя, дозволяючи імітувати будь-кого, кого ви зможете уявити.
+uplink-voice-mask-implanter-name = Identity Mask Implanter
+uplink-voice-mask-implanter-desc = Modifies your vocal cords and facial structure to be able to mimic anyone you could imagine.
 
 # Bundles
 uplink-observation-kit-name = Набір для спостереження
@@ -257,8 +269,11 @@ uplink-sniper-bundle-desc = Непомітний портфель, який мі
 uplink-c20r-bundle-name = Набір С-20р
 uplink-c20r-bundle-desc = Старий-добрий: класичний пістолет-кулемет С-20р у комплекті з трьома магазинами.
 
-uplink-bulldog-bundle-name = Набір Bulldog
-uplink-bulldog-bundle-desc = Компактний та агресивний: Містить популярний дробовик Bulldog, один барабан куль 12g та чотири барабани картечі 12g.
+uplink-bulldog-bundle-name = Bulldog Bundle
+uplink-bulldog-bundle-desc = Lean and mean: Contains the popular Bulldog Shotgun, a 12g slug drum, and four 12g buckshot drums.
+
+uplink-estoc-bundle-name = Estoc DMR bundle
+uplink-estoc-bundle-desc = A designated marksman rifle, fitted with a mid-range optic for longer-range combat. Bundled with two rifle magazines (.20 rifle).
 
 uplink-estoc-bundle-name = Набір Estoc DMR
 uplink-estoc-bundle-desc = Марксменська гвинтівка, оснащена оптикою середньої дальності для боїв на довгих дистанціях. У комплекті з двома гвинтівковими магазинами (.20 rifle).
@@ -269,11 +284,13 @@ uplink-grenade-launcher-bundle-desc = Старий гранатомет Чайн
 uplink-l6-saw-bundle-name = Набір Л6 АЗО
 uplink-l6-saw-bundle-desc = Більше дакка: культовий легкий кулемет Л6 із 2 коробчатими магазинами.
 
-uplink-zombie-bundle-name = Синдикатський зомбі набір
-uplink-zombie-bundle-desc = Універсальний комплект для спускання нежиті на станцію.
+uplink-surplus-bundle-name = Surplus Crate
+# DeltaV - Was 50
+uplink-surplus-bundle-desc = Contains 75 telecrystals worth of completely random Syndicate items. It can be useless junk or really good.
 
-uplink-surplus-bundle-name = Ящик надлишків Синдикату
-uplink-surplus-bundle-desc = Містить випадкове спорядження Синдикату сумарною вартістю 50 телекристалів. Схоже воно не знадобилося минулом користувачам. Це може бути, як непотрібний мотлох, так і справді хороші речі. ГЕЙМБЛІІІІІН!!!
+uplink-super-surplus-bundle-name = Super Surplus Crate
+# DeltaV - Was 125
+uplink-super-surplus-bundle-desc = Contains 175 telecrystals worth of completely random Syndicate items.
 
 uplink-starter-kit-name = Базовий набір оперативника  
 uplink-starter-kit-desc = 40 телекристалів на базове спорядження оперативника. Для тих оперативників, які просто не знають, що їм слід купити.
@@ -282,8 +299,8 @@ uplink-starter-kit-desc = 40 телекристалів на базове спо
 uplink-toolbox-name = Ящик інструментів
 uplink-toolbox-desc = Повний комлпект інструментів для механічно обізнаного зрадника. Включає пару ізольованих бойових рукавичок і протигаз синдикату.
 
-uplink-syndicate-jaws-of-life-name = Щелепи смерті
-uplink-syndicate-jaws-of-life-desc = Комбінований інструмент для підважування та різання. Корисний для проникнення на станцію або в її відділи. Може відчиняти навіть заболтовані двері!
+uplink-syndicate-jaws-of-life-name = Jaws Of Death
+uplink-syndicate-jaws-of-life-desc = A combined prying and cutting tool. Useful for entering the station or its departments. Can even open bolted doors!
 
 uplink-duffel-surgery-name = Сумка хірургічних інструментів
 uplink-duffel-surgery-desc = Велика сумка, що містить повний набір хірургічних інструментів.
@@ -341,11 +358,8 @@ uplink-chameleon-desc = Рюкзак, повний предметів із те�
 uplink-clothing-no-slips-shoes-name = Взуття непівсковзайка
 uplink-clothing-no-slips-shoes-desc = Взуття-хамелеон захищаюче від півсковзання.
 
-uplink-clothing-chameleon-thieving-gloves-name = Хамелеонові рукавички злодія
-uplink-clothing-chameleon-thieving-gloves-desc = Непомітно крадіть з кишень і вдосконалюйте свою техніку крадіжки з цими вишуканими новими рукавичками. Вони можуть змінювати зовнішній вигляд, підлаштовуючись під будь-які інші рукавички!
-
-uplink-clothing-outer-vest-web-name = Веб-жилет
-uplink-clothing-outer-vest-web-desc = Синтетичний бронежилет. Цей має додані кишені та балістичні пластини.
+uplink-clothing-outer-vest-web-name = Web Vest
+uplink-clothing-outer-vest-web-desc = A synthetic armor vest. This one has added webbing and ballistic plates.
 
 uplink-clothing-outer-vest-web-elite-name = Елітна Web-жилетка
 uplink-clothing-outer-vest-web-elite-desc = Синтетичний бронежилет із додатковими тканинними лямками та вогнетривкими волокнами.
@@ -396,8 +410,11 @@ uplink-soap-desc = Підозрілий шматок мила. Пахне жах
 uplink-ultrabright-lantern-name = Надзвичайно яскравий ліхтар
 uplink-ultrabright-lantern-desc = Його можна використовувати, щоб засліпити людей, як світло-шумова граната.
 
-uplink-combat-medkit-name = Бойова медична аптечка
-uplink-combat-medkit-desc = Аптечка для усунення бойових травм.
+uplink-travel-camera-name = Travel Camera
+uplink-travel-camera-desc = Stun people with your photography skills and the conveniently legal camera flash. Makes you look like a tourist.
+
+uplink-combat-medkit-name = Combat Medical Kit
+uplink-combat-medkit-desc = A medkit made for fixing combat injuries.
 
 uplink-combat-medipen-name = Бойовий Медіпен
 uplink-combat-medipen-desc = Одноразовий медіпен, що містить хімічні речовини, які регенерують більшість видів ушкоджень.
@@ -472,8 +489,8 @@ uplink-syndicate-pai-desc = Синдикатний варіант кШІ з до
 uplink-bribe-name = Набір підкупу
 uplink-bribe-desc = Щирий подарунок, який допоможе вам змінити чиюсь думку. Справжнє чи підробка? Так.
 
-uplink-hypodart-name = Гіподротик
-uplink-hypodart-desc = На перший погляд нічим не примітний дротик зі збільшеним резервуаром для хімікатів. Він може зберігати до 10 одиниць реагентів у собі та миттєво вводить їх, коли потрапляє в ціль. Постачається пустим.
+uplink-hypodart-name = Hypodart
+uplink-hypodart-desc = A seemingly unremarkable dart with an enlarged reservoir for chemicals. It can store up to 10u reagents in itself, and instantly inject when it hits the target. Starts empty.
 
 uplink-barber-scissors-name = Перукарські ножиці
 uplink-barber-scissors-desc = Хороший інструмент, щоб зробити гарну зачіску вашому колезі-агенту, якщо ви не хочете зробити її собі.
@@ -505,5 +522,9 @@ uplink-acolyte-armor-desc = Обов’язковий атрибут кожно�
 uplink-briefcase-gun-name = Портфель-Пістолет
 uplink-briefcase-gun-desc = Невиразний портфель, всередині якого встановлено висококомпактний C-20K. Будьте обережні, щоб не стискати ручку занадто міцно!
 
-uplink-energycrossbow-name = Міні-Енергетичний Арбалет
-uplink-energycrossbow-desc = Основна додаткова зброя будь-якого оперативника, який віддає перевагу, щоб його жертви не рухалися. Стріляє токсичними стрілами, що регенеруються та миттєво збивають жертв з ніг.
+uplink-energycrossbow-name = Mini Energy Crossbow
+uplink-energycrossbow-desc = The go-to sidearm of any operative who prefers their victims not to be moving. Fires regenerating toxic arrows that floors victims in an instant.
+
+#Objective items
+uplink-hijack-beacon-name = Hijack Beacon
+uplink-hijack-beacon-desc = A syndicate-brand hijack beacon designed to get around the firewalls of Nanotrasen-brand Automated Trade Stations. They take 200 seconds to work and Trade Stations will announce they are being hacked, so prepare accordingly.

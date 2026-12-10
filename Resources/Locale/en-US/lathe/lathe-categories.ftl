@@ -23,20 +23,20 @@ lathe-category-service = Сервіс
 lathe-category-supply = Постачання
 
 # Cutter
-lathe-category-tiles = Плитка
-lathe-category-circuit-tile = Схема
-lathe-category-concrete-tile = Бетон
-lathe-category-dark-tile = Темна
-lathe-category-faux-tile = Імітація
-lathe-category-maints-tile = Обслуговування
-lathe-category-marble = Мармур
-lathe-category-steel-tile = Сталь
-lathe-category-shuttle-tile = Шатли
-lathe-category-white-tile = Світлі
-lathe-category-wood-tile = Дерево
-lathe-category-plastic-tile = Пластик
-lathe-category-precious-tile = Коштовні
-lathe-category-industrial-tile = Промислові
+lathe-category-tiles = Tiles
+lathe-category-circuit-tile = Circuit
+lathe-category-concrete-tile = Concrete
+lathe-category-dark-tile = Dark
+lathe-category-faux-tile = Faux
+lathe-category-maints-tile = Maints
+lathe-category-marble = Marble
+lathe-category-steel-tile = Steel
+lathe-category-shuttle-tile = Shuttle
+lathe-category-white-tile = White
+lathe-category-wood-tile = Wood
+lathe-category-plastic-tile = Plastic
+lathe-category-precious-tile = Precious
+lathe-category-industrial-tile = Industrial
 
 # Science
 lathe-category-mechs = Мехи
