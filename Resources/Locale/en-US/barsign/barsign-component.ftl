@@ -105,8 +105,8 @@ barsign-prototype-name-whiskeyechoes = Віскі Ехо
 barsign-prototype-description-whiskeyechoes = Елітний бар для елітних опера... чекайте, це ж станція Nanotrasen. Чому ця вивіска взагалі в базі даних?
 
 ## EmpBarSign
-barsign-prototype-name-empbarsign = глючна барна вивіска
-barsign-prototype-description-empbarsign = Щось пішло зовсім не так.
+barsign-prototype-name-empbarsign = glitchy bar sign 
+barsign-prototype-description-empbarsign = Something has gone very wrong.
 
 ## SignOff
 barsign-prototype-description-sign-off = Ця вивіска, схоже, вимкнена.

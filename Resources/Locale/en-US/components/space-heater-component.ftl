@@ -1,6 +1,6 @@
-comp-space-heater-ui-title = Блок контролю температури
-comp-space-heater-ui-thermostat = Термостат:
-comp-space-heater-ui-mode = Режим
+﻿comp-space-heater-ui-title = Temperature Control Unit
+comp-space-heater-ui-thermostat = Thermostat:
+comp-space-heater-ui-mode = Mode
 comp-space-heater-ui-increase-temperature-range = +
 comp-space-heater-ui-decrease-temperature-range = -
 

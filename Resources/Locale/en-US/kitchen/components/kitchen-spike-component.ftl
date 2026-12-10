@@ -34,4 +34,6 @@ comp-kitchen-spike-hooked = [color=red]{ CAPITALIZE(THE($victim)) } на цьо�
 
 comp-kitchen-spike-meat-name = { $name } ({ $victim })
 
-comp-kitchen-spike-victim-examine = [color=orange]{ CAPITALIZE(SUBJECT($target)) } виглядає досить худим.[/color]
+comp-kitchen-spike-victim-examine = [color=orange]{ CAPITALIZE(SUBJECT($target)) } looks quite lean.[/color]
+
+comp-kitchen-spike-deconstruct-occupied = Next, [color=red]unhook the body[/color].

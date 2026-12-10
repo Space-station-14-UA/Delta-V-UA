@@ -2,12 +2,13 @@
 ai-wire-snipped = Один з проводів ваших систем було перерізано на {$source}.
 wire-name-ai-vision-light = AIV
 wire-name-ai-act-light = AIA
-station-ai-takeover = Поглинання ШІ
-station-ai-eye-name = Око ШІ - {$name}
-station-ai-has-no-power-for-upload = Завантаження не вдалося — ядро ШІ знеструмлене.
-station-ai-is-too-damaged-for-upload = Завантаження не вдалося — ядро ШІ потребує ремонту.
-station-ai-core-losing-power = Ядро ШІ працює на резервному живленні.
-station-ai-core-critical-power = Критично низький рівень живлення ядра ШІ. Необхідно відновити зовнішнє живлення, інакше може статися серйозне пошкодження даних!
+station-ai-takeover = AI takeover
+station-ai-eye-name = AI eye - {$name}
+station-ai-has-no-power-for-upload = Upload failed - the AI core is unpowered.
+station-ai-is-too-damaged-for-upload = Upload failed - the AI core must be repaired.
+station-ai-core-losing-power = Your AI core is now running on reserve battery power.
+station-ai-core-critical-power = Your AI core is critically low on power. External power must be re-established or severe data corruption may occur!
+station-ai-core-taking-damage = Your AI core is sustaining physical damage.
 
 # Ghost role
 station-ai-ghost-role-name = Station AI

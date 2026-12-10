@@ -53,9 +53,7 @@ id-card-access-level-external = Зовнішній
 id-card-access-level-nuclear-operative = Ядерний Оперативник
 id-card-access-level-syndicate-agent = Агент Синдикату
 
-id-card-access-level-unused = You shouldn't see this
-
-id-card-access-level-central-command = Центральне Командування
+id-card-access-level-central-command = Central Command
 
 id-card-access-level-wizard = Чарівник
 
