@@ -1,7 +1,7 @@
-﻿ensnare-component-try-free = You struggle to remove {$ensnare} that's ensnaring you!
-ensnare-component-try-free-complete = You successfully free yourself from the {$ensnare}!
-ensnare-component-try-free-fail = You fail to free yourself from the {$ensnare}!
+﻿ensnare-component-try-free = Ви вибираєтеся з {$ensnare}, що вас сплутало!
+ensnare-component-try-free-complete = Вам вдалося звільнитися від {$ensnare}!
+ensnare-component-try-free-fail = Вам не вдалося звільнитися від {$ensnare}!
 
-ensnare-component-try-free-complete-other = You successfully free {$user} from the {$ensnare}!
-ensnare-component-try-free-fail-other = You fail to free {$user} from the {$ensnare}!
-ensnare-component-try-free-other = You start removing the {$ensnare} caught on {$user}!
+ensnare-component-try-free-complete-other = Вам вдалося звільнити {$user} від {$ensnare}!
+ensnare-component-try-free-fail-other = Вам не вдалося звільнити {$user} від {$ensnare}!
+ensnare-component-try-free-other = Ви починаєте знімати {$ensnare}, що сплутало {$user}!

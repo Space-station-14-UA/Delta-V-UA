@@ -1,47 +1,47 @@
 ### Popups
-reactor-smoke-start = The {$owner} begins to smoke!
-reactor-smoke-stop = The {$owner} stops smoking.
-reactor-fire-start = The {$owner} begins to burn!
-reactor-fire-stop = The {$owner} stops burning.
+reactor-smoke-start = {$owner} починає димити!
+reactor-smoke-stop = {$owner} перестає диміти.
+reactor-fire-start = {$owner} починає горіти!
+reactor-fire-stop = {$owner} перестає горіти.
 
-reactor-unanchor-melted = You cannot unanchor the nuclear reactor, it's melted into the hull!
-reactor-unanchor-warning = You cannot unanchor the nuclear reactor while it's not empty or hotter than 80C!
-reactor-anchor-warning = Invalid anchor position.
+reactor-unanchor-melted = Ви не можете відкріпити ядерний реактор, він розплавився в обшивку!
+reactor-unanchor-warning = Не можна відкріплювати ядерний реактор, поки він не порожній або гарячіший за 80 °C!
+reactor-anchor-warning = Недійсна позиція кріплення.
 
 ### Messages
-reactor-smoke-start-message = ALERT: The {$owner} has reached a dangerous temperature: {$temperature}K. Intervene immediately to prevent meltdown.
-reactor-smoke-stop-message = The {$owner} has cooled below dangerous temperature. Have a nice day.
-reactor-fire-start-message = ALERT: The {$owner} has reached CRITICAL temperature: {$temperature}K. MELTDOWN IMMINENT.
-reactor-fire-stop-message = The {$owner} has cooled below critical temperature. Meltdown averted.
+reactor-smoke-start-message = ТРИВОГА: {$owner} досяг небезпечної температури: {$temperature}K. Негайно втрутитеся, щоб запобігти розплавленню.
+reactor-smoke-stop-message = {$owner} охолов нижче небезпечної температури. Гарного дня.
+reactor-fire-start-message = ТРИВОГА: {$owner} досяг КРИТИЧНОЇ температури: {$temperature}K. РОЗПЛАВЛЕННЯ НЕМИНУЧЕ.
+reactor-fire-stop-message = {$owner} охолов нижче критичної температури. Розплавлення відвернено.
 
-reactor-temperature-dangerous-message = The {$owner} is at dangerous temperature: {$temperature}K.
-reactor-temperature-critical-message = The {$owner} is at critical temperature: {$temperature}K.
-reactor-temperature-cooling-message = The {$owner} is cooling: {$temperature}K.
+reactor-temperature-dangerous-message = {$owner} за небезпечної температури: {$temperature}K.
+reactor-temperature-critical-message = {$owner} за критичної температури: {$temperature}K.
+reactor-temperature-cooling-message = {$owner} охолоджується: {$temperature}K.
 
-reactor-melting-announcement = A nuclear reactor aboard the station is beginning to meltdown. Evacuation of the surrounding area is advised.
-reactor-melting-announcement-sender = Nuclear Emergency
+reactor-melting-announcement = Ядерний реактор на борту станції починає розплавлятися. Рекомендовано евакуювати навколишню зону.
+reactor-melting-announcement-sender = Ядерна надзвичайна ситуація
 
-reactor-meltdown-announcement = A nuclear reactor aboard the station has catastrophically overloaded. Radioactive debris, nuclear fallout, and coolant fires are likely. Immediate evacuation of the surrounding area is strongly advised.
-reactor-meltdown-announcement-sender = Nuclear Meltdown
+reactor-meltdown-announcement = Ядерний реактор на борту станції катастрофічно перевантажився. Ймовірні радіоактивні уламки, радіоактивні опади та пожежі теплоносія. Негайно евакуюйтеся з навколишньої зони.
+reactor-meltdown-announcement-sender = Ядерне розплавлення
 
 ### UI
-comp-nuclear-reactor-ui-locked = Locked
-comp-nuclear-reactor-ui-insert-button = Insert
-comp-nuclear-reactor-ui-remove-button = Remove
-comp-nuclear-reactor-ui-eject-button = Eject
+comp-nuclear-reactor-ui-locked = Заблоковано
+comp-nuclear-reactor-ui-insert-button = Вставити
+comp-nuclear-reactor-ui-remove-button = Вийняти
+comp-nuclear-reactor-ui-eject-button = Викинути
 
-comp-nuclear-reactor-ui-view-change = Change View
-comp-nuclear-reactor-ui-view-temp = Temperature View
-comp-nuclear-reactor-ui-view-neutron = Neutron View
-comp-nuclear-reactor-ui-view-target = Target View
-comp-nuclear-reactor-ui-view-fuel = Fuel View
+comp-nuclear-reactor-ui-view-change = Змінити перегляд
+comp-nuclear-reactor-ui-view-temp = Перегляд температури
+comp-nuclear-reactor-ui-view-neutron = Перегляд нейтронів
+comp-nuclear-reactor-ui-view-target = Перегляд цілі
+comp-nuclear-reactor-ui-view-fuel = Перегляд пального
 
-comp-nuclear-reactor-ui-status-panel = Reactor Status
-comp-nuclear-reactor-ui-reactor-temp = Temperature
-comp-nuclear-reactor-ui-reactor-rads = Radiation
-comp-nuclear-reactor-ui-reactor-therm = Thermal Power
-comp-nuclear-reactor-ui-reactor-control = Control Rods
-comp-nuclear-reactor-ui-therm-format = { POWERWATTS($power) }t
+comp-nuclear-reactor-ui-status-panel = Стан реактора
+comp-nuclear-reactor-ui-reactor-temp = Температура
+comp-nuclear-reactor-ui-reactor-rads = Радіація
+comp-nuclear-reactor-ui-reactor-therm = Теплова потужність
+comp-nuclear-reactor-ui-reactor-control = Керувальні стрижні
+comp-nuclear-reactor-ui-therm-format = { POWERWATTS($power) }т
 
-comp-nuclear-reactor-ui-footer-left = Danger: high radiation.
+comp-nuclear-reactor-ui-footer-left = Небезпека: високе випромінювання.
 comp-nuclear-reactor-ui-footer-right = 0.8 REV 3

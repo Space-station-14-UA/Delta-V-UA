@@ -1,19 +1,19 @@
-uplink-bionic-syrinx-implanter-name = Bionic Larynx Implanter
-uplink-bionic-syrinx-implanter-desc = A laryngeal implant that lets you adjust your voice to whoever you can think of.
+uplink-bionic-syrinx-implanter-name = Інжектор біонічної гортані
+uplink-bionic-syrinx-implanter-desc = Горловий імплант, що дозволяє налаштувати свій голос на будь-кого, кого тільки забажаєте.
 
-uplink-syndicate-radio-implanter-name = Syndicate Radio Implanter
-uplink-syndicate-radio-implanter-desc = A cranial implant that lets you talk on the Syndicate radio channel (use :t).
+uplink-syndicate-radio-implanter-name = Інжектор радіо Синдикату
+uplink-syndicate-radio-implanter-desc = Черепний імплант, що дозволяє говорити по радіоканалу Синдикату (використовуйте :t).
 
-uplink-syndicate-radio-implanter-bundle-name = Syndicate Radio Implanter Bundle
-uplink-syndicate-radio-implanter-bundle-desc = Two implanters for the price of one and a half! Share one with your Syndicate friend.
+uplink-syndicate-radio-implanter-bundle-name = Набір інжекторів радіо Синдикату
+uplink-syndicate-radio-implanter-bundle-desc = Два інжектори за ціною півтора! Поділіться одним із другом по Синдикату.
 
-uplink-storage-implanter-delta-desc = Hide goodies inside of yourself with new bluespace technology! Budget cuts have resulted in it NOT STORING High Value or storage items.
+uplink-storage-implanter-delta-desc = Ховайте добриво в собі за допомогою новітньої блупросторової технології! Через скорочення бюджету він НЕ ЗБЕРІГАЄ високоцінні предмети чи предмети сховища.
 
 # DAGD Implanters - Choose your own death
-uplink-dagd-syndicate-unrevivable-implanter-name = True Death Implanter
-uplink-dagd-syndicate-unrevivable-implanter-desc = [CHOOSE ONE] An implanter containing syndicate nanites that are designed to rapidly decompose your organs and DNA post-mortem. Once you inject this, there will be absolutely no way to revive you or bring you back once you die.
-uplink-dagd-death-acidifier-implant-desc = [CHOOSE ONE] An implanter that will completely melt the user and their equipment when triggered manually or upon death.
-uplink-dagd-micro-bomb-implanter-desc = [CHOOSE ONE] An implanter that causes the user to explode after 5 seconds when triggered manually or upon death. Also destroys the body with all equipment.
+uplink-dagd-syndicate-unrevivable-implanter-name = Інжектор істинної смерті
+uplink-dagd-syndicate-unrevivable-implanter-desc = [ВИБЕРІТЬ ОДНЕ] Інжектор із синдикатськими нанітами, що швидко розкладають ваші органи та ДНК після смерті. Щойно ви зробите ін'єкцію, відродити чи повернути вас після смерті буде абсолютно неможливо.
+uplink-dagd-death-acidifier-implant-desc = [ВИБЕРІТЬ ОДНЕ] Імплант, який повністю розтопить користувача та його спорядження після ручного запуску або в разі смерті.
+uplink-dagd-micro-bomb-implanter-desc = [ВИБЕРІТЬ ОДНЕ] Інжектор, що змушує користувача вибухнути через 5 секунд після ручного запуску або в разі смерті. Також знищує тіло зі всім спорядженням.
 
-nukeops-uplink-uplink-implanter-name = Nuclear Operative Uplink Implanter
-nukeops-uplink-uplink-implanter-desc = Stealthily order equipment without the need to carry an uplink. Swallow telecrystals to top up the uplink.
+nukeops-uplink-uplink-implanter-name = Інжектор ап лінка ядерного оперативника
+nukeops-uplink-uplink-implanter-desc = Непомітно замовляйте обладнання без потреби носити з собою ап лінк. Проковтніть телекристали, щоб поповнити ап лінк.

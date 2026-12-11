@@ -1,10 +1,10 @@
-guidebook-window-title = Guidebook
-guidebook-placeholder-text = Select an entry.
-guidebook-placeholder-text-2 = If you're new, head over to "New? Start here!"
-guidebook-filter-placeholder-text = Filter items
+guidebook-window-title = Путівник
+guidebook-placeholder-text = Виберіть розділ.
+guidebook-placeholder-text-2 = Якщо ви новачок, зазирніть до «Новенький? Починай звідси!»
+guidebook-filter-placeholder-text = Фільтрувати елементи
 
-guidebook-parser-error = Parser Error
-guidebook-error-message = Error Message
+guidebook-parser-error = Помилка парсера
+guidebook-error-message = Повідомлення про помилку
 
-guidebook-monkey-unspin = Unspin Monkey
-guidebook-monkey-disco = Disco Monkey
+guidebook-monkey-unspin = Прибрати обертання мавпи
+guidebook-monkey-disco = Мавпа-диско

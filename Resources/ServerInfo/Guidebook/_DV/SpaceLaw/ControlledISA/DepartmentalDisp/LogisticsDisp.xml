@@ -1,6 +1,6 @@
 <Document>
-  # Logistics
-  Members of a station’s Logistics department are permitted to approve any order with the direct permission of an individual with legal access to the contents of that order. Additionally, they may deny any order, at any time, for lack of funds, authority, or any other reason deemed sufficient by their direct superior.
+  # Логістика
+  Члени відділу логістики станції мають право схвалити будь-яке замовлення за прямої згоди особи, що має законний доступ до вмісту цього замовлення. Крім того, вони можуть відхилити будь-яке замовлення в будь-який час — через брак коштів, повноважень чи з будь-якої іншої причини, яку їхній безпосередній керівник вважає достатньою.
 
-  Unlocked crates, orders stored outside the department, and supplies illegally distributed to unauthorized personnel carry the risk of Endangerment of even Black Marketeering charges. Crates of [textlink="Controlled Items" link="ControlledItems"], [textlink="Controlled Substances" link="ControlledSub"], or [textlink="Controlled Armaments" link="ControlledArms"] should be stored securely within the department, with a copy of their invoices on file.
+  Незаперті ящики, замовлення, розміщені поза межами відділу, і припаси, незаконно передані особам без дозволу, несуть ризик звинувачення в створенні небезпеки або навіть у чорному ринку. Ящики з [textlink="контрольованими предметами" link="ControlledItems"], [textlink="контрольованими речовинами" link="ControlledSub"] або [textlink="контрольованою зброєю" link="ControlledArms"] слід надійно зберігати в межах відділу, а копії їхніх накладних тримати в справах.
 </Document>

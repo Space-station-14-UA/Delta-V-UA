@@ -1,3 +1,3 @@
-name-format-nukie-warden = Warden {$part0}
-name-format-ccintern = Intern {$part0}
-name-format-SRTagent = Special Agent {$part0}
+name-format-nukie-warden = Доглядач {$part0}
+name-format-ccintern = Інтерн {$part0}
+name-format-SRTagent = Спеціальний агент {$part0}

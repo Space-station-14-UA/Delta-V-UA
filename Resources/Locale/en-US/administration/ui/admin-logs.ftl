@@ -1,23 +1,23 @@
-﻿admin-logs-title = Admin Logs Panel
-admin-logs-count = Showing {$showing}/{$total} of {$round}
-admin-logs-export = Export
-admin-logs-pop-out = Pop Out
+﻿admin-logs-title = Панель журналів адміністратора
+admin-logs-count = Показано {$showing}/{$total} з {$round}
+admin-logs-export = Експорт
+admin-logs-pop-out = Відкрити в вікні
 
 # Round
-admin-logs-round = Round{" "}
-admin-logs-reset = Reset
-admin-logs-reset-with-id = Reset Round (#{$id})
+admin-logs-round = Раунд{" "}
+admin-logs-reset = Скинути
+admin-logs-reset-with-id = Скинути раунд (#{$id})
 
 # Types
-admin-logs-search-types-placeholder = Search Types (OR)
-admin-logs-select-all = All
-admin-logs-select-none = None
+admin-logs-search-types-placeholder = Пошук типів (АБО)
+admin-logs-select-all = Усі
+admin-logs-select-none = Ніякі
 
 # Players
-admin-logs-search-players-placeholder = Search Players (OR)
-admin-logs-include-non-player = Include Non-players
+admin-logs-search-players-placeholder = Пошук гравців (АБО)
+admin-logs-include-non-player = Враховувати не-гравців
 
 # Logs
-admin-logs-search-logs-placeholder = Search Logs
-admin-logs-refresh = Refresh
-admin-logs-next = Next
+admin-logs-search-logs-placeholder = Пошук у журналах
+admin-logs-refresh = Оновити
+admin-logs-next = Далі

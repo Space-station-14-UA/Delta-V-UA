@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Consumable/Drinks/drinks_cups.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-DrinkGoldenCup = золотий кубок
+ent-DrinkGoldenCup-desc = Золотий кубок.
+ent-DrinkTeacupEmpty = чайна чашка
+ent-DrinkTeacupEmpty-desc = Проста біла порцелянова чашка для чаю.
+ent-DrinkGlassCoupeShaped = келих-купе
+ent-DrinkGlassCoupeShaped-desc = Класичний тонкий келих-купе на довгій ніжці, символ тендітних етикеток на ящиках по всій галактиці.
+ent-DrinkWaterCup = стакан для води
+ent-DrinkWaterCup-desc = Паперовий стакан для води.
+ent-DrinkMug = кухоль
+ent-DrinkMug-desc = Простий білий кухоль.
+ent-DrinkMugBlack = чорний кухоль
+ent-DrinkMugBlack-desc = Гладкий чорний кухоль.
+ent-DrinkMugBlue = синій кухоль
+ent-DrinkMugBlue-desc = Синьо-чорний кухоль.
+ent-DrinkMugGreen = зелений кухоль
+ent-DrinkMugGreen-desc = Блідо-зелено-рожевий кухоль.
+ent-DrinkMugDog = кухоль з кумедним песиком
+ent-DrinkMugDog-desc = Виглядає як мультяшний бігль.
+ent-DrinkMugHeart = кухоль із серцем
+ent-DrinkMugHeart-desc = Білий кухоль з яскравим червоним серцем.
+ent-DrinkMugMetal = металевий кухоль
+ent-DrinkMugMetal-desc = Металевий кухоль. Ви не впевнені, з якого саме металу.
+ent-DrinkMugMoebius = кухоль Мебіуса
+ent-DrinkMugMoebius-desc = Кухоль із логотипом «Мебіус Лабораторіз». Навіть ранкова кава не в безпеці від корпоративної реклами.
+ent-DrinkMugOne = кухоль «№1»
+ent-DrinkMugOne-desc = Білий кухоль із великим «№1».
+ent-DrinkMugRainbow = веселковий кухоль
+ent-DrinkMugRainbow-desc = Веселковий кухоль. Кольори майже такі ж сліпучі, як зварювальний апарат.
+ent-DrinkMugRed = червоний кухоль
+ent-DrinkMugRed-desc = Червоно-чорний кухоль.
+ent-DrinkHotCoco = гарячий шоколад
+ent-DrinkHotCoco-desc = Підігрітий напій із розтопленого шоколаду та гарячого молока.
+ent-DrinkHotCoffee = кава
+ent-DrinkHotCoffee-desc = Кава — напій, зварений зі смаженого насіння кавового дерева, яке зазвичай називають кавовими зернами.
+ent-DrinkCafeLatte = кава-латте
+ent-DrinkCafeLatte-desc = Приємний, міцний і смачний напій до читання.
+ent-DrinkTeacup = чай
+ent-DrinkGreenTea = зелений чай
+ent-DrinkLean = Lean # Delta V : Re-adds Lean
+ent-DrinkLean-desc = У компанії солодкої дурман-трави ця суміш — основа життя справжнього О.Джи. # Delta V : Re-Re-adds Lean

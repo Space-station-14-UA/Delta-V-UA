@@ -1,33 +1,33 @@
 <Document>
-# Reverse Engineering
+# Зворотна розробка
 
 <GuideEntityEmbed Entity="ReverseEngineeringMachine"/>
 
-The reverse engineering machine allows salvage to bootstrap their way into unlocking powerful lathe recipes that are otherwise unacquirable.
+Машина зворотної розробки дозволяє утилізаторам самотужки відкрити потужні рецепти токарного верстата, які інакше недосяжні.
 
-The machine's power is very limited without upgrades to its matter bin and manipulator.
-The matter bin increases its analysis power and the manipulator decreases the chance of destruction with safety turned off.
+Без покращень біна матерії та маніпулятора потужність машини дуже обмежена.
+Бін матерії підвищує силу аналізу, а маніпулятор зменшує шанс знищення при вимкненій безпеці.
 
-## Operation
+## Експлуатація
 
-The machine will only accept items it can reverse engineer. Currently this is most circuit boards and machine parts, but it accepts quite a variety of objects.
+Машина приймає лише предмети, які вона може зворотно розробити. Наразі це більшість плат і машинних деталей, але вона приймає доволі широкий асортимент об'єктів.
 
-It does not accept firearms and never will.
+Вогнепальну зброю вона не приймає і ніколи не прийматиме.
 
-To use the machine, insert an item and use the buttons on the left.
+Щоб скористатися машиною, вставте предмет і скористайтеся кнопками ліворуч.
 
-- [color=#a4885c]Analyze:[/color]
-This starts a new reverse engineering attempt.
+- [color=#a4885c]Аналізувати:[/color]
+Починає нову спробу зворотної розробки.
 
-- [color=#a4885c]Safety:[/color]
-With safety off, you have more analysis power, but there is a chance to destroy the item.
+- [color=#a4885c]Безпека:[/color]
+З вимкненою безпекою ви маєте більшу силу аналізу, але є шанс знищити предмет.
 
-- [color=#a4885c]AutoProbe:[/color]
-This will automatically start a new attempt when the last one ends.
+- [color=#a4885c]Автозондування:[/color]
+Автоматично починає нову спробу, щойно завершується попередня.
 
-- [color=#a4885c]Stop:[/color]
-Stops the current attempt.
+- [color=#a4885c]Стоп:[/color]
+Зупиняє поточну спробу.
 
-- [color=#a4885c]Item:[/color]
-Ejects the item.
+- [color=#a4885c]Предмет:[/color]
+Виштовхує предмет.
 </Document>

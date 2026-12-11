@@ -1,15 +1,15 @@
 ﻿<Document>
-  # Manual Valve
-  The manual valve is as simple as it gets.
-  Allows or blocks the flow of gasses depending on if it's open or closed.
+  # Ручний вентиль
+  Ручний вентиль — це найпростіший варіант.
+  Він дозволяє або блокує потік газів залежно від того, відкритий він чи закритий.
   <Box>
     <GuideEntityEmbed Entity="GasValve"/>
   </Box>
 
-  Gas can freely flow between both sides with no restrictions.
+  Газ може вільно рухатися між обома сторонами без обмежень.
 
-  Manual valves are used in a variety of applications, for example:
-  - Allowing or blocking the bypass of a recyclernet, to space waste gas directly
-  - Connecting or isolating heaters/coolers from the station's distro
+  Ручні вентилі використовують у різних ситуаціях, наприклад:
+  - для відкриття чи перекриття обхідної лінії рециркуляційної мережі, щоб стравити стічний газ просто в космос
+  - для під'єднання або від'єднання нагрівачів/охолоджувачів від станційного дистро
 
 </Document>

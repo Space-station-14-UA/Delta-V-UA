@@ -1,49 +1,49 @@
-devil-contract-contractee = contractee
-devil-contract-contractor = contractor
+devil-contract-contractee = контрактодержатель
+devil-contract-contractor = підрядник
 
-devil-contract-early-sign-failed = The contractor must wait for the contractee to sign first!
-devil-contract-no-soul-sign-failed = You do not have a soul to sell!
-devil-sign-invalid-user = You do not have the power to fulfill this contract!
-revival-contract-no-mind = They have no mind to accept a deal!
-devil-contract-mind-shielded-failed = A voice comes from your Nanotrasen™ mindshield. "Nice try."
+devil-contract-early-sign-failed = Підрядник повинен зачекати, поки контрактодержатель підпише першим!
+devil-contract-no-soul-sign-failed = У вас немає душі, яку можна продати!
+devil-sign-invalid-user = У вас немає повноважень для виконання цього контракту!
+revival-contract-no-mind = У нього немає розуму, щоб прийняти угоду!
+devil-contract-mind-shielded-failed = З вашого захисту розуму Nanotrasen™ лунає голос: «Гарна спроба».
 
-contract-summon-flavor = {$name}'s hand bursts into flames before revealing a black roll of parchment...
-burn-contract-prompt = Burn contract.
-burn-contract-popup-success = The contract bursts into flames! It seems someones fate has been sealed...
-burn-contract-popup-fail = You cannot burn a contract during a deal!
+contract-summon-flavor = Рука {$name} спалахує полум'ям, а потім виявляє чорний сувій пергаменту...
+burn-contract-prompt = Спалити контракт.
+burn-contract-popup-success = Контракт спалахує полум'ям! Здається, чиюсь долю було запечатано...
+burn-contract-popup-fail = Неможливо спалити контракт під час угоди!
 
 
-contract-victim-signed = A chill runs down your spine as you lift the pen...
-contract-devil-signed = The contract pulses with dark energy...
-contract-soul-added = You gain another soul in your possession...
-contract-uneven-odds = These odds aren't fair. You need {$number} more contract weight.
-devil-contract-examined = This contract has a weight of: {$weight}.
+contract-victim-signed = По вашій спині пробігає холон, коли ви піднімаєте ручку...
+contract-devil-signed = Контракт пульсує темною енергією...
+contract-soul-added = Ви отримуєте ще одну душу у своє володіння...
+contract-uneven-odds = Ці шанси несправедливі. Вам потрібно ще {$number} ваги контракту.
+devil-contract-examined = Вага цього контракту: {$weight}.
 
-devil-deal-time-ran-out = Your vision goes black as your muscles fail you. You've run out of time.
+devil-deal-time-ran-out = Ваш зір затьмарюється, а м'язи підводять вас. Час вийшов.
 
-revival-contract-accepted = You feel your connection to your body strengthen...
-revival-contract-rejected = You reject the unholy offer.
-revival-contract-expired = Times up.
-revival-contract-prompt = {$offerer} offers to restore your life for a price... Do you accept?
-revival-contract-use-success = You offer {$target} a deal no man could refuse...
-revival-contract-use-failed = You cannot offer {$target} this deal.
+revival-contract-accepted = Ви відчуваєте, як ваш зв'язок з тілом зміцнюється...
+revival-contract-rejected = Ви відхиляєте нечестиву пропозицію.
+revival-contract-expired = Час вийшов.
+revival-contract-prompt = {$offerer} пропонує повернути вам життя за певну ціну... Чи приймаєте ви?
+revival-contract-use-success = Ви пропонуєте {$target} угоду, від якої ніхто б не відмовився...
+revival-contract-use-failed = Ви не можете запропонувати {$target} цю угоду.
 
-revival-contract-prompt-reject = Reject Offer
-revival-contract-prompt-accept = Accept Offer
+revival-contract-prompt-reject = Відхилити пропозицію
+revival-contract-prompt-accept = Прийняти пропозицію
 
-revival-contract-menu-title = Contract From the Depths
-revival-contract-menu-prompt = Sell your soul for a second chance?
+revival-contract-menu-title = Контракт із глибин
+revival-contract-menu-prompt = Продаєте свою душу за другий шанс?
 
-default-contract-content = This binding contract made this day between:
+default-contract-content = Цей обов'язковий до виконання контракт, укладений цього дня між:
 
-            - The Infernal Party (Hereinafter "Contractor")
-            - The Mortal Party (Hereinafter "Contractee")
+            - Пекельною стороною (далі — «Підрядник»)
+            - Смертною стороною (далі — «Контрактодержатель»)
 
-            {"["}bold]Clauses of Binding:{"["}/bold]
-            {"["}italic]The following parties give up the following possessions{"["}/italic{"]"}
+            {"["}bold]Пункти обов'язку:{"["}/bold]
+            {"["}italic]Наступні сторони відмовляються від наступних володінь{"["}/italic{"]"}
 
-            Contractee: Soul Ownership
-            Contractee: Death
+            Контрактодержатель: Право володіння душею
+            Контрактодержатель: Смерть
 
-            {"["}italic]All clauses come into effect upon signing of this paper by both parties.{"["}/italic]
-            {"["}italic]{"["}color=#ac3a0d]Clauses may not be broken. Ever.{"["}/color]{"["}/italic]
+            {"["}italic]Усі пункти набирають чинності після підписання цього паперу обома сторонами.{"["}/italic]
+            {"["}italic]{"["}color=#ac3a0d]Пункти не можна порушувати. Ніколи.{"["}/color]{"["}/italic]

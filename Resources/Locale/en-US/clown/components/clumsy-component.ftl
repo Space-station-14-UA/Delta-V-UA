@@ -1,10 +1,10 @@
-clumsy-vaulting-fail-forced-message = { CAPITALIZE($bonker) } bonks { $victim }s head against { THE($bonkable) }!
-clumsy-vaulting-fail-message-user = You bonk your head against { THE($bonkable) }!
-clumsy-vaulting-fail-message-others = { $victim } bonks their head against { THE($bonkable) }!
+clumsy-vaulting-fail-forced-message = { CAPITALIZE($bonker) } розбиває голову { $victim } об { THE($bonkable) }!
+clumsy-vaulting-fail-message-user = Ви влучаєте головою об { THE($bonkable) }!
+clumsy-vaulting-fail-message-others = { $victim } влучає головою об { THE($bonkable) }!
 
-clumsy-gun-fail-message = The gun blows up in your face!
+clumsy-gun-fail-message = Пістолет вибухає вам в обличчя!
 
-clumsy-hypospray-fail-message = Oops! You injected yourself.
+clumsy-hypospray-fail-message = Ой! Ви вкололи препарат собі.
 
-clumsy-catch-fail-message-user = { CAPITALIZE(THE($item)) } hits your head!
-clumsy-catch-fail-message-others = { CAPITALIZE(THE($item)) } hits { THE($catcher) }'s head!
+clumsy-catch-fail-message-user = { CAPITALIZE(THE($item)) } влучає вам у голову!
+clumsy-catch-fail-message-others = { CAPITALIZE(THE($item)) } влучає в голову { THE($catcher) }!

@@ -1,4 +1,4 @@
-uplink-appraisal-tool-gun-name = Appraisal Tool Gun
-uplink-appraisal-tool-gun-desc = A modified Viper to appear as an appraisal tool, at the cost of slightly slower firerate
+uplink-appraisal-tool-gun-name = Пістолет-оцінювач
+uplink-appraisal-tool-gun-desc = Модифікований Viper, що виглядає як інструмент оцінювання, ціною дещо зниженої швидкострільності
 
-uplink-modkit-indoors-desc = A modification kit which allows PKAs to do greatly increased damage while indoors. Occupies 35% mod capacity.
+uplink-modkit-indoors-desc = Набір модифікацій, що дозволяє протокінетичним ускорювачам завдавати значно більшої шкоди в приміщеннях. Займає 35% ємності модифікацій.

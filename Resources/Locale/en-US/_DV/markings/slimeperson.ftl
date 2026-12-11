@@ -1,54 +1,54 @@
 # Ears
-marking-SlimeLongEars = Long Ears Standard
-marking-SlimeLongEars-slime_ears_standard = Long Ears Standard
+marking-SlimeLongEars = Довгі вуха (стандартні)
+marking-SlimeLongEars-slime_ears_standard = Довгі вуха (стандартні)
 
-marking-SlimeEarsWide = Long Ears Wide
-marking-SlimeEarsWide-slime_ears_wide = Long Ears Wide
+marking-SlimeEarsWide = Довгі вуха (широкі)
+marking-SlimeEarsWide-slime_ears_wide = Довгі вуха (широкі)
 
-marking-SlimeEarsSmall = Long Ears Small
-marking-SlimeEarsSmall-slime_ears_small = Long Ears Small
+marking-SlimeEarsSmall = Довгі вуха (малі)
+marking-SlimeEarsSmall-slime_ears_small = Довгі вуха (малі)
 
-marking-SlimeEarsUpwards = Long Ears Upwards
-marking-SlimeEarsUpwards-slime_ears_upwards = Long Ears Upwards
+marking-SlimeEarsUpwards = Довгі вуха (підняті)
+marking-SlimeEarsUpwards-slime_ears_upwards = Довгі вуха (підняті)
 
-marking-SlimeEarsTall = Long Ears Tall
-marking-SlimeEarsTall-slime_ears_tall = Long Ears Tall
+marking-SlimeEarsTall = Довгі вуха (високі)
+marking-SlimeEarsTall-slime_ears_tall = Довгі вуха (високі)
 
-marking-SlimeEarsThin = Long Ears Thin
-marking-SlimeEarsThin-slime_ears_thin = Long Ears Thin
+marking-SlimeEarsThin = Довгі вуха (тонкі)
+marking-SlimeEarsThin-slime_ears_thin = Довгі вуха (тонкі)
 
 # Eyes
-marking-SlimeEyesDroopyRight = Droopy Eyes (Right)
-marking-SlimeEyesDroopyRight-droopyR = Droopy Eyes (Right)
+marking-SlimeEyesDroopyRight = Опущені очі (праве)
+marking-SlimeEyesDroopyRight-droopyR = Опущені очі (праве)
 
-marking-SlimeEyesFourEyes = 4 Eyes
-marking-SlimeEyesFourEyes-foureyes = 4 Eyes
+marking-SlimeEyesFourEyes = 4 очі
+marking-SlimeEyesFourEyes-foureyes = 4 очі
 
-marking-SlimeEyesLEyeLower = Left Eye (Lower)
-marking-SlimeEyesLEyeLower-lefteye_lower = Left Eye (Lower)
+marking-SlimeEyesLEyeLower = Ліве око (нижнє)
+marking-SlimeEyesLEyeLower-lefteye_lower = Ліве око (нижнє)
 
-marking-SlimeEyesREyeLower = Right Eye (Lower)
-marking-SlimeEyesREyeLower-righteye_lower = Right Eye (Lower)
+marking-SlimeEyesREyeLower = Праве око (нижнє)
+marking-SlimeEyesREyeLower-righteye_lower = Праве око (нижнє)
 
 # Makeup
-marking-MakeupFoureyesEyeshadow-foureyes_eyeshadow = Eyeshadow Foureyes
-marking-MakeupFoureyesEyeshadow = Eyeshadow Foureyes
+marking-MakeupFoureyesEyeshadow-foureyes_eyeshadow = Тіні на чотири очі
+marking-MakeupFoureyesEyeshadow = Тіні на чотири очі
 
-marking-MakeupDroopyLEyeshadowUpper = Eyeshadow Droopy Upper (Left)
-marking-MakeupDroopyLEyeshadowUpper-droopyL_eyeshadow_upper = Eyeshadow Droopy Upper (Left)
+marking-MakeupDroopyLEyeshadowUpper = Тіні (верхні, ліве око)
+marking-MakeupDroopyLEyeshadowUpper-droopyL_eyeshadow_upper = Тіні (верхні, ліве око)
 
-marking-MakeupDroopyLEyeshadowLower = Eyeshadow Droopy Lower (Left)
-marking-MakeupDroopyLEyeshadowLower-droopyL_eyeshadow_lower = Eyeshadow Droopy Lower (Left)
+marking-MakeupDroopyLEyeshadowLower = Тіні (нижні, ліве око)
+marking-MakeupDroopyLEyeshadowLower-droopyL_eyeshadow_lower = Тіні (нижні, ліве око)
 
-marking-MakeupDroopyREyeshadowUpper = Eyeshadow Droopy Upper (Right)
-marking-MakeupDroopyREyeshadowUpper-droopyR_eyeshadow_upper = Eyeshadow Droopy Upper (Right)
+marking-MakeupDroopyREyeshadowUpper = Тіні (верхні, праве око)
+marking-MakeupDroopyREyeshadowUpper-droopyR_eyeshadow_upper = Тіні (верхні, праве око)
 
-marking-MakeupDroopyREyeshadowLower = Eyeshadow Droopy Lower (Right)
-marking-MakeupDroopyREyeshadowLower-droopyR_eyeshadow_lower = Eyeshadow Droopy Lower (Right)
+marking-MakeupDroopyREyeshadowLower = Тіні (нижні, праве око)
+marking-MakeupDroopyREyeshadowLower-droopyR_eyeshadow_lower = Тіні (нижні, праве око)
 
 # Chest
-marking-TorsoBitsF = Torso Bits
-marking-TorsoBitsF-torsobits_f = Torso Bits
+marking-TorsoBitsF = Фрагменти тулуба
+marking-TorsoBitsF-torsobits_f = Фрагменти тулуба
 
-marking-TorsoBitsM = Torso Bits
-marking-TorsoBitsM-torsobits_m = Torso Bits
+marking-TorsoBitsM = Фрагменти тулуба
+marking-TorsoBitsM-torsobits_m = Фрагменти тулуба

@@ -1,6 +1,6 @@
 ﻿## Default
-teleportation-menu-default-window-title = Teleportation Menu
+teleportation-menu-default-window-title = Меню телепортації
 
 ## Wizard
-teleportation-scroll-window-title = Teleportation Scroll
-teleportation-scroll-speech-wizard = EY TCHEL TORT TU {$location}
+teleportation-scroll-window-title = Сувій телепортації
+teleportation-scroll-speech-wizard = ЕЙ ТЧЕЛ ТОРТ ТУ {$location}

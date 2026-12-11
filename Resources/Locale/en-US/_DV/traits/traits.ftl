@@ -1,87 +1,87 @@
-trait-scottish-accent-name = Scottish accent
-trait-scottish-accent-desc = Fer tha folk who come frae Hielan clan.
+trait-scottish-accent-name = Шотландський акцент
+trait-scottish-accent-desc = Для тих, хто прийшов із горянських кланів.
 
-trait-french-accent-name = French accent
-trait-french-accent-desc = 'Ze winds are changing, and you 'ave a strong desire for wine and baguettes.
+trait-french-accent-name = Французький акцент
+trait-french-accent-desc = «Зе вітер міняється, а вас охоплює сильне бажання мати вино та багети.
 
-trait-spanish-accent-name = Spanish accent
-trait-spanish-accent-desc = Your Espanish traditions shine through, get those espesos!
+trait-spanish-accent-name = Іспанський акцент
+trait-spanish-accent-desc = Ваші іспанські традиції просвічують, заробляйте ті еспесос!
 
-trait-mobster-accent-name = Mobster accent
-trait-mobster-accent-desc = Fugeddaboutit! Yous talk numhally, capiche?
+trait-mobster-accent-name = Акцент гангстера
+trait-mobster-accent-desc = Забудь про це! Ти розмовляєш нормально, капіш?
 
-trait-irish-accent-name = Irish accent
-trait-irish-accent-desc = Ya sap! Seems you got a pet hate fer rubbish!
+trait-irish-accent-name = Ірландський акцент
+trait-irish-accent-desc = Ах ти ж боягузе! Схоже, ти ненавидиш сміття всією душею!
 
-trait-ultravision-name = Ultraviolet vision
-trait-ultravision-desc = Whether through custom bionic eyes, random mutation,
-                         or being a Harpy, you perceive the world with ultraviolet light.
+trait-ultravision-name = Ультрафіолетовий зір
+trait-ultravision-desc = Чи то через замовлені біонічні очі, випадкову мутацію,
+                         чи те, що ви гарпія, ви сприймаєте світ в ультрафіолетовому світлі.
 
-trait-deuteranopia-name = Deuteranopia
-trait-deuteranopia-desc = Whether through custom bionic eyes, random mutation,
-                          or being a Vulpkanin, you have red-green colour blindness.
+trait-deuteranopia-name = Дейтеранопія
+trait-deuteranopia-desc = Чи то через замовлені біонічні очі, випадкову мутацію,
+                          чи те, що ви вульпканін, ви не розрізняєте червоний і зелений кольори (дальтонізм).
 
-trait-hushed-name = Hushed
-trait-hushed-desc = You are unable to speak louder than a whisper.
+trait-hushed-name = Приглушений голос
+trait-hushed-desc = Ви не можете говорити голосніше, ніж пошепки.
 
-trait-uncloneable-name = Uncloneable
-trait-uncloneable-desc = You cannot be cloned.
+trait-uncloneable-name = Не піддається клонуванню
+trait-uncloneable-desc = Вас неможливо клонувати.
 
-trait-chronic-pain-name = Chronic pain
-trait-chronic-pain-desc = You're constantly in discomfort. You need painkillers to function.
+trait-chronic-pain-name = Хронічний біль
+trait-chronic-pain-desc = Ви постійно відчуваєте дискомфорт. Щоб функціонувати, вам потрібні знеболювальні.
 
-trait-addicted-name = Addicted
-trait-addicted-desc = You crave the substance, and your thoughts keep drifting back to it. Without it, you feel incomplete, anxious, and on edge.
+trait-addicted-name = Залежність
+trait-addicted-desc = Ви жадаєте речовину, і ваші думки постійно повертаються до неї. Без неї ви відчуваєте себе неповноцінним, тривожним і на нервах.
 
-trait-unborgable-name = Machine incompatible
-trait-unborgable-desc = Your brain cannot be put into a man-machine interface.
+trait-unborgable-name = Несумісний з машиною
+trait-unborgable-desc = Ваш мозок неможливо помістити в інтерфейс «людина-машина».
 
-trait-depression-name = Depression
-trait-depression-desc = No mechanical effect. The world is dark but there is a light somewhere, calling to you.
+trait-depression-name = Депресія
+trait-depression-desc = Без механічного ефекту. Світ темний, але десь є світло, що кличе вас.
 
-trait-dysgraphia-name = Unable to write
-trait-dysgraphia-desc = You cannot write, whether because of a disability, your history, or by choice.
+trait-dysgraphia-name = Нездатність писати
+trait-dysgraphia-desc = Ви не можете писати — через ваду, своє минуле чи власний вибір.
 
-trait-amputee-left-arm-name = Amputee (Arm, Left)
+trait-amputee-left-arm-name = Ампутант (рука, ліва)
 trait-amputee-left-arm-desc =
-    Your left arm is missing!
-    (Note: Amputee traits do not appear in the character editor preview!)
+    У вас немає лівої руки!
+    (Примітка: риси ампутанта не з'являються в попередньому перегляді редактора персонажа!)
 
-trait-amputee-right-arm-name = Amputee (Arm, Right)
+trait-amputee-right-arm-name = Ампутант (рука, права)
 trait-amputee-right-arm-desc =
-    Your right arm is missing!
-    (Note: Amputee traits do not appear in the character editor preview!)
+    У вас немає правої руки!
+    (Примітка: риси ампутанта не з'являються в попередньому перегляді редактора персонажа!)
 
-trait-redshirt-name = Redshirt
+trait-redshirt-name = Червона сорочка
 trait-redshirt-desc =
-    Sets your death threshold to 100 damage. You no longer have a critical state.
+    Встановлює ваш поріг смерті на 100 шкоди. У вас більше немає критичного стану.
 
-    "They said this air would be breathable.
-    Get in, get out again, and no one gets hurt.
-    Something is pulling me up the hill.
-    I look down in my red shirt.
-    I look down in my red shirt."
+    «Вони казали, що це повітря можна дихати.
+    Увійти, вийти, і ніхто не постраждає.
+    Щось тягне мене вгору по пагорбу.
+    Я дивлюся на свою червону сорочку.
+    Я дивлюся на свою червону сорочку.»
 
-trait-anglish-name = Anglish tung
-trait-anglish-desc = Your tung is of the Saxons, and say unlike others aboard this skyship.
+trait-anglish-name = Англійська мова
+trait-anglish-desc = Ваша мова — від саксів, і звучить інакше, ніж у інших на цьому небесному кораблі.
 
-trait-protected-name = Marked as Protected
-trait-protected-desc = Due to your position, value, or circumstances, your survival is considered preferable. You won't be targeted by kill objectives.
+trait-protected-name = Позначений як захищений
+trait-protected-desc = Через вашу посаду, цінність чи обставини ваша виживаність вважається кращою. Вас не обиратимуть цілями вбивств.
 
-trait-slavic-name = Slavic accent
-trait-slavic-desc = You kome from ze East, and speak vith strong Slavic accent!
+trait-slavic-name = Слов'янський акцент
+trait-slavic-desc = Ви зі Сходу і говорите з сильним слов'янським акцентом!
 
-trait-no-paradox-clone-name = No Paradox Clone
-trait-no-paradox-clone-desc = For whatever reason, the universe will only ever have one of you. You won't be able to have a paradox clone.
+trait-no-paradox-clone-name = Без парадоксального клону
+trait-no-paradox-clone-desc = З тих чи інших причин у всесвіті може існувати лише один ви. Парадоксального клона у вас не буде.
 
-trait-badcough-name = Persistent Cough
-trait-badcough-desc = Because of allergies, smoking, or just general poor health, you can't stop coughing.
+trait-badcough-name = Нав'язливий кашель
+trait-badcough-desc = Через алергію, куріння чи загалом слабке здоров'я ви не можете перестати кашляти.
 
-trait-ion-storm-susceptible-name = Susceptible to Ion Storms
-trait-ion-storm-susceptible-desc = Your synthetic body lacks protection against ion storms. You have a high chance of being shocked in an event of an ion storm.
+trait-ion-storm-susceptible-name = Схильність до іонних штормів
+trait-ion-storm-susceptible-desc = Ваше синтетичне тіло не має захисту від іонних штормів. У разі іонного шторму у вас висока ймовірність отримати удар струмом.
 
-trait-mechanical-synthetic-name = Mechanical Synthetic
-trait-mechanical-synthetic-desc = Your synthetic body is fully mechanical rather than biomechanical.
+trait-mechanical-synthetic-name = Механічний синтетик
+trait-mechanical-synthetic-desc = Ваше синтетичне тіло повністю механічне, а не біомеханічне.
 
-trait-normal-drinker-name = Normal Drinker
-trait-normal-drinker-desc = You're not like your kin. You drink more sophisticated, but you do not drink nearly as fast as other vulpkanins.
+trait-normal-drinker-name = Помірний п'яниця
+trait-normal-drinker-desc = Ви не такі, як ваші родичі. Ви п'єте вишуканіші напої, але аж ніяк не так швидко, як інші вульпканіни.

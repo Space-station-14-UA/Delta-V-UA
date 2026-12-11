@@ -1,2 +1,2 @@
-﻿cmd-me-desc = Perform an action.
-cmd-me-help = Usage: me <text>
+﻿cmd-me-desc = Виконує дію.
+cmd-me-help = Використання: me <текст>

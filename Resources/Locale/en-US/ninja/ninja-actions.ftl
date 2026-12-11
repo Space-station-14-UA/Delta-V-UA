@@ -1,11 +1,11 @@
-ninja-no-power = Not enough charge in suit battery!
-ninja-revealed = You have been revealed!
-ninja-suit-cooldown = The suit needs time to recuperate from the last attack.
-ninja-cell-downgrade = The suit will only accept a new power cell that is better than the current one!
-ninja-cell-too-large = This power source does not fit in the ninja suit!
+ninja-no-power = У батарері костюма недостатньо заряду!
+ninja-revealed = Вас викрито!
+ninja-suit-cooldown = Костюму потрібен час, щоб відновитися після останньої атаки.
+ninja-cell-downgrade = Костюм прийме лише нову батарею, кращу за поточну!
+ninja-cell-too-large = Це джерело живлення не влазить у костюм ніндзя!
 
-ninja-download-fail = Server has no research data...
-ninja-research-steal-fail = No new research nodes were stolen...
-ninja-research-steal-success = Stole {$count} new nodes from {THE($server)}.
+ninja-download-fail = На сервері немає дослідницьких даних...
+ninja-research-steal-fail = Не вдалося викрасти нові вузли досліджень...
+ninja-research-steal-success = Викрадено {$count} нових вузлів із {THE($server)}.
 
-ninja-criminal-records-hack-announcement = ERROR: Criminal records has detected a [REDACTED] error #*;"
+ninja-criminal-records-hack-announcement = ПОМИЛКА: Кримінальні записи виявили [ВИДАЛЕНО] помилку #*;"

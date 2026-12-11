@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Catalog/Fills/Boxes/ammunition.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-BoxMagazine = Коробка магазинів
+ent-BoxMagazine-desc = Коробка, повна магазинів.
+ent-BoxMagazinePistolCaselessRifle = Коробка магазинів .25 безгільзових
+ent-BoxMagazinePistolCaselessRifle-desc = Коробка, повна безгільзових магазинів .25.
+ent-BoxMagazinePistolCaselessRiflePractice = Коробка магазинів .25 безгільзових (тренувальних)
+ent-BoxMagazinePistolCaselessRiflePractice-desc = Коробка, повна безгільзових тренувальних магазинів .25.
+ent-BoxMagazineLightRifle = Коробка магазинів .30 для гвинтівок
+ent-BoxMagazineLightRifle-desc = Коробка, повна гвинтівкових магазинів .30.
+ent-BoxMagazineLightRiflePractice = Коробка магазинів .30 для гвинтівок (тренувальних)
+ent-BoxMagazineLightRiflePractice-desc = Коробка, повна гвинтівкових тренувальних магазинів .30.
+ent-BoxMagazineMagnumSubMachineGun = Коробка магазинів SMG .45 magnum
+ent-BoxMagazineMagnumSubMachineGun-desc = Коробка, повна магазинів SMG .45 magnum.
+ent-BoxMagazineMagnumSubMachineGunPractice = Коробка магазинів SMG .45 magnum (тренувальних)
+ent-BoxMagazineMagnumSubMachineGunPractice-desc = Коробка, повна тренувальних магазинів SMG .45 magnum.
+ent-BoxMagazinePistolSubMachineGunTopMounted = Коробка магазинів WT550 .35 auto
+ent-BoxMagazinePistolSubMachineGunTopMounted-desc = Коробка, повна магазинів WT550 .35 auto.
+ent-BoxMagazinePistol = Коробка пістолетних магазинів .35 auto
+ent-BoxMagazinePistol-desc = Коробка, повна пістолетних магазинів .35 auto.
+ent-BoxMagazinePistolPractice = Коробка пістолетних магазинів .35 auto (тренувальних)
+ent-BoxMagazinePistolPractice-desc = Коробка, повна магазинів.
+ent-BoxMagazinePistolHighCapacity = Коробка магазинів машинного пістолета .35 auto
+ent-BoxMagazinePistolHighCapacity-desc = Коробка, повна магазинів машинного пістолета .35 auto.
+ent-BoxMagazinePistolHighCapacityPractice = Коробка магазинів машинного пістолета .35 auto (тренувальних)
+ent-BoxMagazinePistolHighCapacityPractice-desc = Коробка, повна тренувальних магазинів машинного пістолета .35 auto.
+ent-BoxMagazinePistolSubMachineGun = Коробка магазинів SMG .35 auto
+ent-BoxMagazinePistolSubMachineGun-desc = Коробка, повна магазинів SMG .35 auto.
+ent-BoxMagazinePistolSubMachineGunPractice = Коробка магазинів SMG .35 auto (тренувальних)
+ent-BoxMagazinePistolSubMachineGunPractice-desc = Коробка, повна тренувальних магазинів SMG .35 auto.
+ent-BoxMagazineShotgun = Коробка барабанів (.50 картеч)
+ent-BoxMagazineShotgun-desc = Коробка, повна барабанів (.50 картеч).
+ent-BoxMagazineShotgunBeanbag = Коробка барабанів (.50 травматичні)
+ent-BoxMagazineShotgunBeanbag-desc = Коробка, повна барабанів (.50 травматичні).
+ent-BoxMagazineShotgunSlug = Коробка барабанів (.50 кулі)
+ent-BoxMagazineShotgunSlug-desc = Коробка, повна барабанів (.50 кулі).
+ent-BoxMagazineShotgunIncendiary = Коробка барабанів (.50 запалювальні)
+ent-BoxMagazineShotgunIncendiary-desc = Коробка, повна барабанів (.50 запалювальні).
+ent-BoxMagazineRifle = Коробка магазинів .20 для гвинтівок
+ent-BoxMagazineRifle-desc = Коробка, повна гвинтівкових магазинів .20.
+ent-BoxMagazineRiflePractice = Коробка магазинів .20 для гвинтівок (тренувальних)
+ent-BoxMagazineRiflePractice-desc = Коробка, повна гвинтівкових тренувальних магазинів .20.

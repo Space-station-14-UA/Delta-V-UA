@@ -1,8 +1,8 @@
-tiles-cosmiccult-floor-glyph = malign glyphic surface
-tiles-cosmiccult-floor-smooth = malign smooth surface
-tiles-cosmiccult-floor-half = malign half-pattern surface
-tiles-cosmiccult-floor-notched = malign notch-pattern surface
-tiles-cosmiccult-floor-split = malign split-pattern surface
+tiles-cosmiccult-floor-glyph = зловісна поверхня з гліфом
+tiles-cosmiccult-floor-smooth = зловісна гладка поверхня
+tiles-cosmiccult-floor-half = зловісна напіввізерункова поверхня
+tiles-cosmiccult-floor-notched = зловісна поверхня з виїмками
+tiles-cosmiccult-floor-split = зловісна розділена поверхня
 
-tiles-cosmiccult-floor-void = void floor surface
-tiles-cosmiccult-floor-malign = malign surface
+tiles-cosmiccult-floor-void = порожня поверхня підлоги
+tiles-cosmiccult-floor-malign = зловісна поверхня

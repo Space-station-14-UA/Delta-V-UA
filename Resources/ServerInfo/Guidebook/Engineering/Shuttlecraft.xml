@@ -1,12 +1,12 @@
 <Document>
-  # Shuttle-craft
+  # Будівництво шатлів
 
-  Shuttle construction is straightforward, albeit rather expensive and hard to pull off within an hour.
+  Збирання шатла — справа нескладна, хоча досить витратна, і навряд чи її вдасться здійснити за годину.
 
-  It's a good activity if you have a significant amount of spare time on your hands and want a bit of a challenge.
+  Це гарне заняття, якщо у вас багато вільного часу і хочеться трохи випробування.
 
-  ## Getting started
-  <Box>Required parts:</Box>
+  ## З чого почати
+  <Box>Необхідні частини:</Box>
   <Box>
   <GuideEntityEmbed Entity="Thruster"/>
   <GuideEntityEmbed Entity="Gyroscope"/>
@@ -21,10 +21,10 @@
   <GuideEntityEmbed Entity="APCBasic"/>
   </Box>
 
-  <Box>Optional parts:</Box>
+  <Box>Необов'язкові частини:</Box>
   <Box>
   <GuideEntityEmbed Entity="AirCanister"/>
-  <GuideEntityEmbed Entity="LightTube" Caption="lighting"/>
+  <GuideEntityEmbed Entity="LightTube" Caption="освітлення"/>
   <GuideEntityEmbed Entity="AirlockGlassShuttle"/>
   <GuideEntityEmbed Entity="SMESBasic"/>
   </Box>
@@ -33,8 +33,8 @@
   <GuideEntityEmbed Entity="NuclearBomb"/>
   </Box>
 
-  ## Foundation
-  For this step you'll need steel sheets, metal rods, and floor tiles (optional).
+  ## Основа
+  Для цього кроку вам знадобляться сталеві аркуші, металеві прути та плитки підлоги (необов'язково).
 
   <Box>
     <GuideEntityEmbed Entity="SheetSteel" Caption=""/>
@@ -46,32 +46,32 @@
     <GuideEntityEmbed Entity="FloorTileItemWhite" Caption=""/>
   </Box>
 
-  Head out into space with steel sheets and metal rods in hand and click on the edge of the station to place lattice.
+  Вийдіть у відкритий косис зі сталевими аркушами та металевими прутами в руках і клікніть по краю станції, щоб поставити решітку.
 
-  Place a line of lattice about 3-4 tiles away from the station, then start building a platform with lattice.
+  Поставте лінію решітки приблизно за 3–4 тайли від станції, потім почніть зводити платформу з решітки.
 
-  Keep doing this until you have a platform that is at least 3x3 in size, which is connected to the station via a single lattice line.
+  Продовжуйте, доки не матимете платформу розміром щонайменше 3×3, з'єднану зі станцією однією лінією решітки.
 
-  Once you're finished constructing the base of your shuttle, you can use wirecutters to snip the connecting lattice that joins your new ship and the station.
+  Щойно закінчите зводити основу шатла, можна кусачками перекусити сполучну решітку, яка з'єднує ваш новий корабель зі станцією.
 
-  This platform is considered a different grid from the station and thus will not have any gravity or be held in place by a station anchor — it can move around freely.
+  Ця платформа вважається окремою сіткою від станції, а отже, на ній немає гравітації, і її не тримає станційний якір — вона може вільно рухатися.
 
-  You can expand your lattice platform further by clicking just off the edge with some rods in hand.
+  Платформу з решітки можна розширювати далі, клікаючи трохи за її краєм з прутами в руках.
 
-  ## Docking Ports
-  Shuttle airlocks serve as docking ports, where ships can dock to stations safely.
+  ## Стикувальні порти
+  Шатлові шлюзи виконують роль стикувальних портів, де кораблі можуть безпечно стикуватися зі станціями.
 
-  The orientation of docking ports is important, as it determines on which face the shuttle will dock.
+  Орієнтація стикувальних портів важлива, адже вона визначає, з якого боку шатл пристикується.
 
-  The little numb on the bottom of the docking port determines the direction of the docking port.
+  Маленький виступ унизу стикувального порту визначає напрямок порту.
 
   <Box>
     <GuideEntityEmbed Entity="AirlockShuttle"/>
     <GuideEntityEmbed Entity="AirlockGlassShuttle"/>
   </Box>
 
-  ## Directional Control
-  From there, once you have the shape you want, bring out and install thrusters at the edges.
+  ## Керування напрямком
+  Далі, коли маєте потрібну форму, дістаньте та встановіть двигуни по краях.
 
   <Box>
     <GuideEntityEmbed Entity="Thruster" Caption="" Rotation="0"/>
@@ -80,28 +80,28 @@
     <GuideEntityEmbed Entity="Thruster" Caption="" Rotation="270"/>
   </Box>
 
-  It's a good idea to install four thrusters, one on each side of the platform, to ensure you can move in any direction.
+  Варто встановити чотири двигуни — по одному з кожного боку платформи, щоб гарантувати рух у будь-якому напрямку.
 
-  They must be pointing outward into space to function and will not fire if there's a tile in the way of the nozzle.
-  You can rotate thrusters—even anchored ones—using either [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] or [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color] to rotate clockwise or counterclockwise.
+  Вони мають бути звернені назовні у космос, щоб функціонувати, і не працюватимуть, якщо на шляху сопла стоїть тайл.
+  Двигуни можна обертати — навіть закріплені — через [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] або [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color] — за годинниковою чи проти годинникової стрілки.
 
-  Thrusters can be disabled or enabled using [color=yellow][bold][keybind="Use"][/bold][/color] with an empty hand or [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color].
+  Двигуни можна вимикати й увімкнути через [color=yellow][bold][keybind="Use"][/bold][/color] порожньою рукою або через [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color].
 
-  ## Rotational Control
-  Now that you have directional control, you'll need to install a gyroscope to control your rotation.
+  ## Керування обертанням
+  Тепер, коли у вас є керування напрямком, потрібно встановити гіроскоп для керування обертанням.
 
   <Box>
     <GuideEntityEmbed Entity="Gyroscope"/>
   </Box>
-  The placement of the gyroscope is not as important as the thrusters, but it should be somewhere convenient for you to access and power.
+  Розташування гіроскопа не таке важливе, як двигунів, але він має бути в зручному місці для доступу та живлення.
 
-  Note for large mass objects, you may need more than one gyroscope to rotate effectively.
+  Зауважте: для об'єктів великої маси може знадобитися більше одного гіроскопа для ефективного обертання.
 
-  ## Power
-  Now that you have all the systems in place, you'll need to power them.
+  ## Живлення
+  Тепер, коли всі системи на місці, їх треба живити.
 
-  For small shuttles, a J.R.P.A.C.M.A.N.-type portable generator is a good choice. It provides straight LV power, so you don't have to worry about transformers.
-  Fuel for the generator is also commonly found in maintenance tunnels.
+  Для малих шатлів добрим вибором буде портативний генератор типу J.R.P.A.C.M.A.N. Він дає одразу низьковольтне живлення, тому не треба хвилюватися про трансформатори.
+  Паливо для генератора теж зазвичай легко знайти в технічних тунелях.
 
   <Box HorizontalAlignment="Stretch">
     <Box>
@@ -112,9 +112,9 @@
     </Box>
   </Box>
 
-  Some stations, however, provide much better generators and compact solutions like the Shuttle APU or the static generator.
-  These output HV and will have to be stepped down to MV and LV.
-  Luckily, these stations also usually provide wallmount substation boards for this purpose.
+  Проте деякі станції надають значно кращі генератори та компактні рішення, як-от шатловий АПУ або стаціонарний генератор.
+  Вони видають високу напругу, яку треба понижати до середньої та низької.
+  На щастя, ці станції зазвичай теж надають настінні плати підстанцій саме для цього.
 
   <Box HorizontalAlignment="Stretch">
     <Box>
@@ -128,9 +128,9 @@
     </Box>
   </Box>
 
-  ## Piloting
-  Finally, install the shuttle computer wherever it is convenient and ensure all your thrusters and gyroscopes are receiving power (remember to wire the MV and LV networks!).
-  If they are, congratulations! You should have a functional shuttle!
+  ## Пілотування
+  Нарешті, встановіть комп'ютер шатла там, де зручно, і переконайтеся, що всі двигуни та гіроскопи отримують живлення (пам'ятайте про прокладання мереж середньої та низької напруги!).
+  Якщо так — вітаємо! У вас має бути робочий шатл!
 
-  Making it livable and good-looking is left as an exercise to the reader.
+  Зробити його затишним і гарним лишаємо як вправу для читача.
 </Document>

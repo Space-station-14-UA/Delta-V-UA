@@ -1,32 +1,32 @@
-ghost-gui-spawn-vent-critter-window-title = Spawn as Vent Critter
-ghost-gui-spawn-vent-critter-spawn-button = Spawn
-ghost-gui-spawn-vent-critter-spawn-cooldown = Spawn ({$time}s)
-ghost-gui-spawn-vent-critter-none = There are no vent critters available.
-ghost-gui-spawn-vent-critter-no-vents = No suitable vents were found.
-ghost-gui-spawn-vent-critter-cooldown-popup = You can spawn as a vent critter again in {$time}s.
+ghost-gui-spawn-vent-critter-window-title = З'явитися як вентиляційна істота
+ghost-gui-spawn-vent-critter-spawn-button = З'явитися
+ghost-gui-spawn-vent-critter-spawn-cooldown = З'явитися ({$time}с)
+ghost-gui-spawn-vent-critter-none = Доступних вентиляційних істот немає.
+ghost-gui-spawn-vent-critter-no-vents = Придатних вентиляційних шахт не знайдено.
+ghost-gui-spawn-vent-critter-cooldown-popup = Ви зможете з'явитися як вентиляційна істота за {$time}с.
 
-ghost-gui-spawn-vent-critter-button = Vent Critter
+ghost-gui-spawn-vent-critter-button = Вентиляційна істота
 
 dv-spawnable-MobMouse =
-    .name = Mouse
-    .description = A hungry and mischievous mouse.
+    .name = Миша
+    .description = Голодна і зла миша.
 
 dv-spawnable-MobMothroach =
-    .name = Mothroach
-    .description = A cute but mischievous mothroach.
+    .name = Мотрох
+    .description = Милий, але злісний мотрох.
 
 dv-spawnable-MobSnail =
-    .name = Snail
-    .description = A little snail who doesn't mind a bit of space. Just stay on grid!
+    .name = Равлик
+    .description = Маленький равлик, якого не лякає трохи космосу. Тільки не сходьте з сітки!
 
 dv-spawnable-MobSnailSpeed =
-    .name = Speed Snail
-    .description = A little snail with snailborn thrusters.
+    .name = Швидкісний равлик
+    .description = Маленький равлик із равликовими двигунами.
 
 dv-spawnable-MobSnailMoth =
-    .name = Snoth
-    .description = A little snoth who doesn't mind a bit of space. Just stay on grid!
+    .name = Мотравлик
+    .description = Маленький мотравлик, якого не лякає трохи космосу. Тільки не сходьте з сітки!
 
 dv-spawnable-MobDionaNymph =
-    .name = Diona Nymph
-    .description = A lone diona nymph. Do whatever it is that nymphs do.
+    .name = Німфа діони
+    .description = Самотня німфа діони. Зробіть те, що роблять німфи.

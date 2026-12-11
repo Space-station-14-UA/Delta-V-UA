@@ -1,29 +1,29 @@
-fugitive-set-hitman-name = hitman's kit
+fugitive-set-hitman-name = набір найманого вбивці
 fugitive-set-hitman-description =
-    You've taken lives before and are prepared to do so again if necessary.
-    Comes with a loaded viper and a spare mag.
+    Ви й раніше відбирали життя і готові зробити це знову, якщо буде потрібно.
+    У комплекті заряджена гадюка і запасний магазин.
 
-fugitive-set-saboteur-name = saboteur's kit
+fugitive-set-saboteur-name = набір диверсанта
 fugitive-set-saboteur-description =
-    Making engineers miserable is your life's mission.
-    Comes with EMP grenades and a brick of C4.
+    Робити життя інженерів нещасним — місія всього вашого життя.
+    У комплекті ЕМІ-гранати і цеглина C4.
 
-fugitive-set-ghost-name = ghost's kit
+fugitive-set-ghost-name = набір привида
 fugitive-set-ghost-description =
-    Disappear in the middle of a chase to secure your freedom!
-    Comes with 2 smoke grenades and a scram implanter that can teleport you.
+    Зникніть посеред погоні, щоб забезпечити свою свободу!
+    У комплекті 2 димові гранати і імплантер скрамблера, який може вас телепортувати.
 
-fugitive-set-leverage-name = leverage kit
+fugitive-set-leverage-name = набір тиску
 fugitive-set-leverage-description =
-    Your years in the clown college taught you to slip security very well.
-    Use a death adicifier on you or a "friend" to get what you want!
+    Роки в клоунському коледжі навчили вас чудово підковувати службу безпеки.
+    Використайте смерть-адикафікатор на собі або «другові», щоб отримати бажане!
 
-fugitive-set-infiltrator-name = infiltrator's kit
+fugitive-set-infiltrator-name = набір інфільтратора
 fugitive-set-infiltrator-description =
-    Use an Agent ID to steal access from others and go anywhere.
-    Your freedom implanter can be used as a plan B if all else fails.
+    Використовуйте ідентифікаційну картку агента, щоб красти доступи інших і ходити будь-куди.
+    Ваш імплантер свободи стане планом Б, якщо все інше провалиться.
 
-fugitive-set-disruptor-name = disruptor's kit
+fugitive-set-disruptor-name = набір руйнівника
 fugitive-set-disruptor-description =
-    Hack the stations various systems and use them to your advantage.
-    Comes with a cryptographic sequencer and camera bug.
+    Зламуйте різні системи станції і використовуйте їх собі на користь.
+    У комплекті криптографічний секвенсор і камера-жучок.

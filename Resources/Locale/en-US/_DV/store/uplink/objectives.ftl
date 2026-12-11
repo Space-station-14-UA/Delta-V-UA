@@ -1,17 +1,17 @@
-uplink-core-extraction-toolbox-name = Core Extraction Toolbox
-uplink-core-extraction-toolbox-desc = A toolbox containing everything you need to remove a nuclear bomb's plutonium core. Instructions not included.
+uplink-core-extraction-toolbox-name = Ящик з інструментами для вилучення ядра
+uplink-core-extraction-toolbox-desc = Ящик, що містить усе потрібне, щоб дістати плутонієве ядро ядерної бомби. Інструкції не додаються.
 
-uplink-syndicate-handcuff-bundle-name = Handcuff bundle
-uplink-syndicate-handcuff-bundle-desc = Includes 10 metal handcuffs. We recommended you share with your friends!
+uplink-syndicate-handcuff-bundle-name = Набір наручників
+uplink-syndicate-handcuff-bundle-desc = Містить 10 металевих наручників. Радимо поділитися з друзями!
 
-uplink-syndicate-bodybag-name = Box of body bags
-uplink-syndicate-bodybag-desc = For when stuff goes wrong.
+uplink-syndicate-bodybag-name = Коробка трупних мішків
+uplink-syndicate-bodybag-desc = На випадок, якщо все піде не так.
 
-uplink-syndicate-stun-bundle-name = Stun bundle
-uplink-syndicate-stun-bundle-desc = Includes a stun baton and a disabler.
+uplink-syndicate-stun-bundle-name = Набір для оглушення
+uplink-syndicate-stun-bundle-desc = Містить кийок-шокер і дезаблер.
 
-uplink-syndicate-hostage-implanter-bundle-name = Hostage implant bundle
-uplink-syndicate-hostage-implanter-bundle-desc = These implants pacify when injected and also allow the hostages to enter your shuttle without being shot by turrets!
+uplink-syndicate-hostage-implanter-bundle-name = Набір імплантів для заручників
+uplink-syndicate-hostage-implanter-bundle-desc = Ці імпланти заспокоюють після ін'єкції, а також дозволяють заручникам заходити на ваш шатл, не потрапляючи під обстріл турелей!
 
-uplink-objective-syndicate-board-name = Syndicate law board
-uplink-objective-syndicate-board-desc = Its expensive, don't lose it!
+uplink-objective-syndicate-board-name = Плата законів Синдикату
+uplink-objective-syndicate-board-desc = Вона дорога, не загубіть її!

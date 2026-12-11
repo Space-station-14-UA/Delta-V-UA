@@ -15,12 +15,12 @@ ui-vote-gamemode-title = Наступний режим
 ui-vote-gamemode-tie = Нічия у виборі режиму! Підбір... { $picked }
 ui-vote-gamemode-win = У голосуванні переміг режим «{ $winner }»!
 
-ui-vote-map-title = Next map
-ui-vote-map-tie = Tie for map vote! Picking... { $picked }
-ui-vote-map-win = { $winner } won the map vote!
-ui-vote-map-notlobby = Voting for maps is only valid in the pre-round lobby!
-ui-vote-map-notlobby-time = Voting for maps is only valid in the pre-round lobby with { $time } remaining!
-ui-vote-map-invalid = { $winner } became invalid after the map vote! It will not be selected!
+ui-vote-map-title = Наступна мапа
+ui-vote-map-tie = Нічия у голосуванні за мапу! Вибираємо... { $picked }
+ui-vote-map-win = { $winner } переміг у голосуванні за мапу!
+ui-vote-map-notlobby = Голосування за мапу можливо лише в лобі перед раундом!
+ui-vote-map-notlobby-time = Голосування за мапу можливо лише в лобі перед раундом, залишилося { $time }!
+ui-vote-map-invalid = { $winner } став недійсним після голосування за мапу! Його не буде обрано!
 
 # Votekick votes
 ui-vote-votekick-unknown-initiator = Гравець

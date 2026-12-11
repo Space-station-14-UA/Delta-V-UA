@@ -1,10 +1,10 @@
 ### EscapeMenu.xaml
 
-ui-escape-title = Game Menu
-ui-escape-options = Options
-ui-escape-rules = Rules
-ui-escape-guidebook = Guidebook
-ui-escape-wiki = Wiki
-ui-escape-disconnect = Disconnect
-ui-escape-quit = Quit
-ui-escape-feedback = Feedback
+ui-escape-title = Ігрове меню
+ui-escape-options = Параметри
+ui-escape-rules = Правила
+ui-escape-guidebook = Путівник
+ui-escape-wiki = Вікі
+ui-escape-disconnect = Від'єднатися
+ui-escape-quit = Вийти
+ui-escape-feedback = Відгук

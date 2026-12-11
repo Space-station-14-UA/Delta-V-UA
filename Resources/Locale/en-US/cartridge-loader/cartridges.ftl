@@ -5,9 +5,9 @@ notekeeper-program-name = Нотатоник
 nano-task-program-name = НаноТаск
 news-read-program-name = Новини станції
 
-crew-manifest-program-name = Crew manifest
-crew-manifest-cartridge-loading = Loading ...
-crew-manifest-cartridge-loading-failed = Failed to load crew manifest!
+crew-manifest-program-name = Маніфест екіпажу
+crew-manifest-cartridge-loading = Завантаження ...
+crew-manifest-cartridge-loading-failed = Не вдалося завантажити маніфест екіпажу!
 
 net-probe-program-name = НетПроб
 net-probe-scan = Проскановано {$device}!

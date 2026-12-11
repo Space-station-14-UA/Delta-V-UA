@@ -1,35 +1,35 @@
-bwoink-user-title = Admin Message
-bwoink-admin-title = Admin Help
+bwoink-user-title = Повідомлення адміністратора
+bwoink-admin-title = Довідка адміністратора
 
-bwoink-system-starmute-message-no-other-users = *System: Nobody is available to receive your message. Try pinging Game Admins on Discord.
+bwoink-system-starmute-message-no-other-users = *Система: Ніхто не може отримати ваше повідомлення. Спробуйте тегнути ігрових адміністраторів у Discord.
 
 bwoink-system-messages-being-relayed-to-discord =
-    All messages are relayed to game administrators via Discord.
-    Issues may be handled without a response.
+    Усі повідомлення передаються ігровим адміністраторам через Discord.
+    Питання можуть бути вирішені без відповіді.
 
 bwoink-system-introductory-message =
-    Please describe the issue that you have encountered in detail. Assume that the game administrator who is resolving the problem does not have first-hand knowledge of what has occurred.
-    Event related querys should be directed to Curator Help.
-    Any bugs and other related issues should be reported through Discord or Github.
-    Misuse of this message system may result in disciplinary action.
+    Опишіть детально проблему, з якою ви зіткнулися. Вважайте, що адміністратор, який її вирішує, не бачив, що сталося, на власні очі.
+    Питання щодо подій слід направляти до Довідки Кураторів.
+    Про баги та інші пов'язані проблеми повідомляйте через Discord або Github.
+    Зловживання цією системою повідомлень може призвести до дисциплінарних заходів.
 
 bwoink-system-typing-indicator = {$players} {$count ->
-[one] is
-*[other] are
-} typing...
+[one] пише
+*[other] пишуть
+}...
 
-admin-ahelp-admin-only = Admin Only
-admin-ahelp-admin-only-tooltip = If checked, then the message won't be visible for the player,
-    but will be visible for other admins and still will be Discord relayed.
+admin-ahelp-admin-only = Лише для адміністраторів
+admin-ahelp-admin-only-tooltip = Якщо позначено, повідомлення не буде видимим для гравця,
+    але його побачать інші адміністратори, і воно все одно передаватиметься в Discord.
 
-admin-bwoink-play-sound = Bwoink?
+admin-bwoink-play-sound = Звуковий сигнал?
 
-bwoink-title-none-selected = None selected
+bwoink-title-none-selected = Нічого не вибрано
 
-bwoink-system-rate-limited = System: you are sending messages too quickly.
-bwoink-system-player-disconnecting = has disconnected.
-bwoink-system-player-reconnecting = has reconnected.
-bwoink-system-player-banned = has been banned for: {$banReason}
+bwoink-system-rate-limited = Система: ви надсилаєте повідомлення надто швидко.
+bwoink-system-player-disconnecting = від'єднався.
+bwoink-system-player-reconnecting = повторно під'єднався.
+bwoink-system-player-banned = був заблокований за: {$banReason}
 
-bwoink-message-admin-only = (Admin Only)
-bwoink-message-silent = (S)
+bwoink-message-admin-only = (Лише для адміністраторів)
+bwoink-message-silent = (Т)

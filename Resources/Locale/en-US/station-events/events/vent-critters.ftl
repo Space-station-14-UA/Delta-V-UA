@@ -1,1 +1,1 @@
-﻿station-event-vent-creatures-start-horde-announcement = Attention. A large influx of unknown life forms have been detected moving through the station's ventilation systems. They are expected to emerge near {$location}. Please evacuate the area to avoid loss of personnel.
+﻿station-event-vent-creatures-start-horde-announcement = Увага. Виявлено велику кількість невідомих форм життя, які пересуваються вентиляційними системами станції. Очікується, що вони з'являться біля {$location}. Будь ласка, покиньте цей район, щоб уникнути втрат серед персоналу.

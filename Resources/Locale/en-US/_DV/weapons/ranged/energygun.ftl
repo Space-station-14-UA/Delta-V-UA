@@ -1,4 +1,4 @@
-energygun-examine-fire-mode = The fire mode is set to [color=yellow]{$mode}[/color].
+energygun-examine-fire-mode = Режим вогню встановлено на [color=yellow]{$mode}[/color].
 
 # Pop-up Message
-energygun-set-fire-mode = Set fire mode to {$mode}.
+energygun-set-fire-mode = Режим вогню встановлено на {$mode}.

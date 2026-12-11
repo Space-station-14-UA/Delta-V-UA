@@ -1,14 +1,14 @@
-uplink-recruiter-realcapfruit-name = Capfruit seeds
-uplink-recruiter-realcapfruit-desc = We're 99% sure these don't make guns, but you don't need to tell that to whoever you're giving these.
+uplink-recruiter-realcapfruit-name = Насіння капфруту
+uplink-recruiter-realcapfruit-desc = Ми на 99% впевнені, що з них не виходить зброя, але тому, кому ви їх даруєте, про це можна не розповідати.
 
-uplink-recruiter-maid-name = Tactical Maid kit
-uplink-recruiter-maid-desc = A full tactical maid uniform. The gloves are insulated! Comes in a snazzy lunchbox.
+uplink-recruiter-maid-name = Тактичний набір покоївки
+uplink-recruiter-maid-desc = Повна тактична форма покоївки. Рукавиці ізоляційні! Постачається в ефектній коробці для обіду.
 
-uplink-recruiter-cyberpen-name = Cybersun pen
-uplink-recruiter-cyberpen-desc = Cybersun's legal department pen with a hard-light tip. Can forge documents, act as a screwdriver or emergency weapon. Pricey.
+uplink-recruiter-cyberpen-name = Ручка Кіберсан
+uplink-recruiter-cyberpen-desc = Ручка юридичного відділу Кіберсан із наконечником з жорсткого світла. Підходить для підробки документів, може слугувати викруткою або аварійною зброєю. Недешево.
 
-uplink-recruiter-microwave-name = Donk Co. microwave
-uplink-recruiter-microwave-desc = An advanced microwave that cooks at double speed. If somebody knew how, they could also use it to make edible weapons, but how would they?
+uplink-recruiter-microwave-name = Мікрохвильовка Donk Co.
+uplink-recruiter-microwave-desc = Просунута мікрохвильова піч, що готує вдвічі швидше. Якби хтось знав як, він міг би використовувати її для створення їстівної зброї, але хто б це знав?
 
-uplink-recruiter-bribe5k-name = 5000 Spesos
-uplink-recruiter-bribe5k-desc = A 5000 Speso dividend, for use in bribing security or as a tempting sign-on bonus. We are only giving you up to 5 of these.
+uplink-recruiter-bribe5k-name = 5000 спесо
+uplink-recruiter-bribe5k-desc = Дивіденд у 5000 спесо для підкупу служби безпеки чи як спокуслий вступний бонус. Ми даємо вам щонайбільше 5 таких.

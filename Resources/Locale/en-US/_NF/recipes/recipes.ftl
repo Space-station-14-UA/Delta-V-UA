@@ -1,2 +1,2 @@
-construction-recipe-maple-mothroach-cloak = maple mothroach cloak
-construction-recipe-description-maple-mothroach-cloak = As you stare into those lifeless eyes you know this is what you, I mean they, would have wanted.
+construction-recipe-maple-mothroach-cloak = плащ із рожевого кленового тарганоміля
+construction-recipe-description-maple-mothroach-cloak = Коли дивишся в ці неживі очі, ти розумієш: саме цього ти... тобто вони, і хотіли б.

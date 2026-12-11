@@ -1,37 +1,37 @@
 # System
-station-ai-fixer-console-is-locked = The console is locked.
-station-ai-fixer-console-station-ai-holder-required = Only AI storage units can be inserted into the console.
-station-ai-fixer-console-examination-station-ai-holder-present = There is {INDEFINITE($holder)} [color=cyan]{$holder}[/color] inserted in the console.
-station-ai-fixer-console-examination-station-ai-holder-absent = There is an unoccupied slot for an [color=cyan]AI storage unit[/color].
-station-ai-fixer-console-repair-finished = Repair complete. Attempting to reboot AI...
-station-ai-fixer-console-repair-successful = Repair complete. AI successfully rebooted.
-station-ai-fixer-console-purge-successful = Purge complete. AI successfully deleted.
+station-ai-fixer-console-is-locked = Консоль заблоковано.
+station-ai-fixer-console-station-ai-holder-required = У консоль можна вставити лише сховище ШІ.
+station-ai-fixer-console-examination-station-ai-holder-present = У консоль вставлено {INDEFINITE($holder)} [color=cyan]{$holder}[/color].
+station-ai-fixer-console-examination-station-ai-holder-absent = Є вільний слот для [color=cyan]сховища ШІ[/color].
+station-ai-fixer-console-repair-finished = Ремонт завершено. Спроба перезавантаження ШІ...
+station-ai-fixer-console-repair-successful = Ремонт завершено. ШІ успішно перезавантажено.
+station-ai-fixer-console-purge-successful = Очищення завершено. ШІ успішно видалено.
 
 # UI
-station-ai-fixer-console-window = AI restoration console
-station-ai-fixer-console-window-no-station-ai = No AI detected
-station-ai-fixer-console-window-no-station-ai-status = Waiting
-station-ai-fixer-console-window-station-ai-online = Online
-station-ai-fixer-console-window-station-ai-offline = Offline
-station-ai-fixer-console-window-station-ai-rebooting = Rebooting...
+station-ai-fixer-console-window = Консоль відновлення ШІ
+station-ai-fixer-console-window-no-station-ai = ШІ не виявлено
+station-ai-fixer-console-window-no-station-ai-status = Очікування
+station-ai-fixer-console-window-station-ai-online = У мережі
+station-ai-fixer-console-window-station-ai-offline = Не в мережі
+station-ai-fixer-console-window-station-ai-rebooting = Перезавантаження...
 
-station-ai-fixer-console-window-controls-locked = Controls locked
+station-ai-fixer-console-window-controls-locked = Керування заблоковано
 
-station-ai-fixer-console-window-station-ai-eject = Eject storage unit
-station-ai-fixer-console-window-station-ai-repair = Run repair tool
-station-ai-fixer-console-window-station-ai-purge = Initiate AI purge
+station-ai-fixer-console-window-station-ai-eject = Витягнути сховище
+station-ai-fixer-console-window-station-ai-repair = Запустити інструмент ремонту
+station-ai-fixer-console-window-station-ai-purge = Почати очищення ШІ
 
-station-ai-fixer-console-window-action-progress-repair = Repair in progress...
-station-ai-fixer-console-window-action-progress-purge = Purge in progress...
-station-ai-fixer-console-window-action-progress-eta = Time remaining: {$time} {$units}
+station-ai-fixer-console-window-action-progress-repair = Виконується ремонт...
+station-ai-fixer-console-window-action-progress-purge = Виконується очищення...
+station-ai-fixer-console-window-action-progress-eta = Час, що залишився: {$time} {$units}
 
-station-ai-fixer-console-window-flavor-left = Lock this console when it is not in use
+station-ai-fixer-console-window-flavor-left = Блокуйте консоль, коли вона не використовується
 station-ai-fixer-console-window-flavor-right = v4.0.4
 
-station-ai-fixer-console-window-continue-action = Continue
-station-ai-fixer-console-window-cancel-action = Cancel
+station-ai-fixer-console-window-continue-action = Продовжити
+station-ai-fixer-console-window-cancel-action = Скасувати
 
-station-ai-fixer-console-window-purge-warning-title = Initiating AI purge
-station-ai-fixer-console-window-purge-warning-1 = You are about to permanently delete an artifical intelligence. 
-station-ai-fixer-console-window-purge-warning-2 = Once this operation is complete, the intelligence will be gone and cannot be revived.
-station-ai-fixer-console-window-purge-warning-3 = Do you wish to proceed?
+station-ai-fixer-console-window-purge-warning-title = Починається очищення ШІ
+station-ai-fixer-console-window-purge-warning-1 = Ви збираєтеся назавжди видалити штучний інтелект.
+station-ai-fixer-console-window-purge-warning-2 = Після завершення цієї операції інтелект зникне, і його не можна буде відновити.
+station-ai-fixer-console-window-purge-warning-3 = Бажаєте продовжити?

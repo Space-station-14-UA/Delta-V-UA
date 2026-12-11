@@ -1,22 +1,22 @@
 ## ear markings
 
-marking-KitsuneEarsDefault = Kitsune Ears
-marking-KitsuneEarsDefault-kitsune_fluffy_ears = Kitsune Ears
-marking-KitsuneEarsDefault-kitsune_fluffy_fluff = Kitsune fluff
-marking-KitsuneEarsFox = Kitsune Fox Ears
-marking-KitsuneEarsFox-foxears = Kitsune Fox Ears
+marking-KitsuneEarsDefault = Вуха кіцуне
+marking-KitsuneEarsDefault-kitsune_fluffy_ears = Вуха кіцуне
+marking-KitsuneEarsDefault-kitsune_fluffy_fluff = Пух кіцуне
+marking-KitsuneEarsFox = Лисячі вуха кіцуне
+marking-KitsuneEarsFox-foxears = Лисячі вуха кіцуне
 
 ## tail markings
 
-marking-KitsuneTailDefault = Kitsune Tail
-marking-KitsuneTailDefault-kitsune_primary = Kitsune tail
-marking-KitsuneTailDefault-kitsune_secondary = Kitsune tail tip
-marking-KitsuneTailsNine = Kitsune Ninetails
-marking-KitsuneTailsNine-foxninetailstone1 = Kitsune Ninetails
-marking-KitsuneTailsNine-foxninetailstone2 = Kitsune Ninetails tip
-marking-KitsuneTailsThree = Kitsune Three tails
-marking-KitsuneTailsThree-foxthreetailstone1 = Kitsune Three Tails
-marking-KitsuneTailsThree-foxthreetailstone2 = Kitsune Three Tails tip
-marking-KitsuneTailsTwo = Kitsune Two Tails
-marking-KitsuneTailsTwo-foxtwotailstone1 = Kitsune Two Tails
-marking-KitsuneTailsTwo-foxtwotailstone2 = Kitsune Two Tails tip
+marking-KitsuneTailDefault = Хвіст кіцуне
+marking-KitsuneTailDefault-kitsune_primary = Хвіст кіцуне
+marking-KitsuneTailDefault-kitsune_secondary = Кінчик хвоста кіцуне
+marking-KitsuneTailsNine = Дев'ять хвостів кіцуне
+marking-KitsuneTailsNine-foxninetailstone1 = Дев'ять хвостів кіцуне
+marking-KitsuneTailsNine-foxninetailstone2 = Кінчик дев'яти хвостів кіцуне
+marking-KitsuneTailsThree = Три хвости кіцуне
+marking-KitsuneTailsThree-foxthreetailstone1 = Три хвости кіцуне
+marking-KitsuneTailsThree-foxthreetailstone2 = Кінчик трьох хвостів кіцуне
+marking-KitsuneTailsTwo = Два хвости кіцуне
+marking-KitsuneTailsTwo-foxtwotailstone1 = Два хвости кіцуне
+marking-KitsuneTailsTwo-foxtwotailstone2 = Кінчик двох хвостів кіцуне

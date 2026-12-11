@@ -1,60 +1,60 @@
-comms-console-announcement-title-unauthorized = Unauthorized
-comms-console-menu-exfiltration-shuttle-button-tooltip = Calls or recalls the exfiltration shuttle.
-comms-console-menu-exfiltration-time-remaining = ETA of exfiltration shuttle: {$time}
-comms-console-menu-recall-exfiltration = Recall exfiltration shuttle
+comms-console-announcement-title-unauthorized = Неавторизовано
+comms-console-menu-exfiltration-shuttle-button-tooltip = Викликає або відкликає евакуаційний шатл.
+comms-console-menu-exfiltration-time-remaining = Час прибуття евакуаційного шатла: {$time}
+comms-console-menu-recall-exfiltration = Відкликати евакуаційний шатл
 
 comms-console-menu-screen-content =
-    .Text = Text
-    .CurrentTime = Current Time
-    .EstimatedTimeOfArrival = ETA / ETD
-    .AlertLevel = Alert Level
+    .Text = Текст
+    .CurrentTime = Поточний час
+    .EstimatedTimeOfArrival = Час прибуття / відправлення
+    .AlertLevel = Рівень тривоги
 
 comms-console-menu-tab =
-    .Announcement = Make an announcement
-    .Screen = Configure status displays
-    .Shuttles = Manage shuttles
-    .AlertLevel = Set the alert level
-    .KeycardAuthenticationDevice = Keycard Authentication Device
+    .Announcement = Зробити оголошення
+    .Screen = Налаштувати статусні екрани
+    .Shuttles = Керувати шатлами
+    .AlertLevel = Установити рівень тривоги
+    .KeycardAuthenticationDevice = Пристрій автентифікації картками
 
-comms-console-menu-line-1 = Line 1:
-comms-console-menu-line-2 = Line 2:
-comms-console-menu-alert-level-border = Alert level border:
-comms-console-menu-alert-level = Alert level
-comms-console-menu-screen-contents = Screen contents:
-comms-console-menu-send-announcement = Send announcement
-comms-console-menu-update-screen-text = Update text
-comms-console-menu-enable-border = Enable alert level border
-comms-console-menu-home = Home
-comms-console-menu-emergency-shuttle = Emergency shuttle
-comms-console-menu-exfiltration-shuttle = Exfiltration shuttle
-comms-console-menu-shuttle-not-coming = This shuttle is not currently requested.
-comms-console-menu-shuttle-eta = This shuttle will arrive in {$time}.
-comms-console-menu-screen-text = Screen text
-comms-console-menu-screen-configuration = Screen options
+comms-console-menu-line-1 = Рядок 1:
+comms-console-menu-line-2 = Рядок 2:
+comms-console-menu-alert-level-border = Межа рівня тривоги:
+comms-console-menu-alert-level = Рівень тривоги
+comms-console-menu-screen-contents = Вміст екрана:
+comms-console-menu-send-announcement = Надіслати оголошення
+comms-console-menu-update-screen-text = Оновити текст
+comms-console-menu-enable-border = Увімкнути межу рівня тривоги
+comms-console-menu-home = Головна
+comms-console-menu-emergency-shuttle = Аварійний шатл
+comms-console-menu-exfiltration-shuttle = Евакуаційний шатл
+comms-console-menu-shuttle-not-coming = Цей шатл наразі не запитували.
+comms-console-menu-shuttle-eta = Цей шатл прибуде через {$time}.
+comms-console-menu-screen-text = Текст екрана
+comms-console-menu-screen-configuration = Параметри екрана
 
-comms-console-menu-current-alert-level = The current alert level is [color={$color}]{$name}[/color]. {$description}
-comms-console-menu-change-alert-level = Change alert level
+comms-console-menu-current-alert-level = Поточний рівень тривоги — [color={$color}]{$name}[/color]. {$description}
+comms-console-menu-change-alert-level = Змінити рівень тривоги
 
-comms-console-menu-station-title = Station
-comms-console-menu-transit-title = Transit
-comms-console-menu-emergency-title = Emergency
+comms-console-menu-station-title = Станція
+comms-console-menu-transit-title = У дорозі
+comms-console-menu-emergency-title = Надзвичайна ситуація
 
 comms-console-menu-declare-mayday =
-    .title = Declare mayday
-    .desc = Declare the station unfit for life and send out a distress signal to all nearby vessels. Requires two simultaneous authorizations.
-    .button = Declare Code Zeta
+    .title = Оголосити mayday
+    .desc = Оголосити станцію непридатною для життя та надіслати сигнал лиха всім суднам поруч. Потрібні два одночасні підтвердження.
+    .button = Оголосити код Дзета
 
 comms-console-menu-request-codes =
-    .title = Scuttle the station
-    .desc = Order the destruction of the station to prevent capture, containment breach, or further threats to the sector. Requires three simultaneous authorizations.
-    .button = Request nuclear authorization codes
+    .title = Затопити станцію
+    .desc = Наказати знищення станції, щоб унеможливити захоплення, витік утримання або подальші загрози сектору. Потрібні три одночасні підтвердження.
+    .button = Запросити коди ядерної авторизації
 
 comms-console-menu-call-emergency =
-    .True = Call emergency shuttle
-    .False = Recall emergency shuttle
+    .True = Викликати аварійний шатл
+    .False = Відкликати аварійний шатл
 
 comms-console-menu-call-exfiltration =
-    .True = Call exfiltration shuttle
-    .False = Recall exfiltration shuttle
+    .True = Викликати евакуаційний шатл
+    .False = Відкликати евакуаційний шатл
 
-comms-console-menu-announcement-text = Announcement text
+comms-console-menu-announcement-text = Текст оголошення

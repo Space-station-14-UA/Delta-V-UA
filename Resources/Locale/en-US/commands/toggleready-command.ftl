@@ -1,2 +1,2 @@
-﻿cmd-toggleready-desc = Toggle the players ready status.
-cmd-toggleready-help = Usage: toggleready <ready>
+﻿cmd-toggleready-desc = Перемикає статус готовності гравців.
+cmd-toggleready-help = Використання: toggleready <ready>

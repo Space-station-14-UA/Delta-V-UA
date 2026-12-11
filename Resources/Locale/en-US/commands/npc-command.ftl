@@ -1,2 +1,2 @@
-﻿cmd-npc-desc = Opens the debug window for NPCs.
-cmd-npc-help = Usage: npc
+﻿cmd-npc-desc = Відкриває вікно налагодження для NPC.
+cmd-npc-help = Використання: npc

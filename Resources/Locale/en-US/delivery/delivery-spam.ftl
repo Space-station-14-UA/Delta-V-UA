@@ -32,176 +32,175 @@
 
 ## Spam letters
 
-delivery-spam-1 =   Robust Toolbox - Special Offer!
-    .desc =         An advertisement for robust toolboxes.
+delivery-spam-1 =   Robust Toolbox - Спеціальна пропозиція!
+    .desc =         Реклама надійних ящиків для інструментів.
     .content =      [color=blue][head=1]
                     ░░▄▀░░
-                    ░▄█▄▄▀ [head=3]ROBUST - TOOLBOXES AND TOOLS[/head]
+                    ░▄█▄▄▀ [head=3]ROBUST - ЯЩИКИ ТА ІНСТРУМЕНТИ[/head]
                     ██▀░░░ [/head][/color]
 
-                    {"[bold]BUY ONE TOOLBOX, GET ONE SET OF TOOLS FOR FREE![/bold]"}
+                    {"[bold]КУПИ ОДИН ЯЩИК — ОТРИМАЙ НАБІР ІНСТРУМЕНТІВ БЕЗКОШТОВНО![/bold]"}
 
-                    AS YOU ARE ONE OF OUR VALUED CUSTOMERS, YOU GET A CUSTOMER BONUS, YOUR TOOLS COME RUST AND LEAD-FREE!!! ISN'T THAT AMAZING? THE TOOLBOX ON THE OTHER HAND, COMES WITH EXTRA LEAD! AMAZING FOR SMASHING SKULLS AND STOPPING RADIATION ALIKE!
+                    ОСКІЛЬКИ ВИ — НАШ ЦІННИЙ КЛІЄНТ, ВИ ОТРИМУЄТЕ КЛІЄНТСЬКИЙ БОНУС: ВАШІ ІНСТРУМЕНТИ БЕЗ ІРЖІ ТА СВИНЦЮ!!! ХІБА ЦЕ НЕ ЧУДОВО? А ОСЬ ЯЩИК ДЛЯ ІНСТРУМЕНТІВ, ДО РЕЧІ, МАЄ ДОДАТКОВИЙ СВИНЕЦЬ! ЧУДОВО ПІДХОДИТЬ І ЩОБ РОЗБИВАТИ ЧЕРЕПИ, І ЩОБ ЗУПИНЯТИ РАДІАЦІЮ!
 
-                    {"[bold]ALL THIS AND POSSIBLY MORE FOR ONLY ONE ORGAN![/bold]"}
+                    {"[bold]УСЕ ЦЕ — І МОЖЛИВО ЩЕ БІЛЬШЕ — ВСЬГО ЗА ОДИН ОРГАН![/bold]"}
 
-                    ROBUST - TOOLBOXES AND TOOLS:%
-                    -LEAD AND ASBESTOS FREE!
-                    -OR WITH LEAD AND ASBESTOS, IF YOU PREFER!
-                    -CHEAP! ONLY ONE ORGAN! THAT'S LESS THAN TWO ORGANS!
-                    -DOESN'T HAVE TO BE YOUR ORGAN! WE DON'T JUDGE!
+                    ROBUST - ЯЩИКИ ТА ІНСТРУМЕНТИ:%
+                    -БЕЗ СВИНЦЮ ТА АБЕСТОСУ!
+                    -АБО ЗІ СВИНЦЕМ ТА АБЕСТОСОМ, ЯКЩО ВИ БАЖАЄТЕ!
+                    -ДИШЕВО! ЛИШЕ ОДИН ОРГАН! ЦЕ МЕНШЕ, НІЖ ДВА ОРГАНИ!
+                    -ОРГАН НЕ ОБОВ'ЯЗКОВО ПОВИНЕН БУТИ ВАШИМ! МИ НЕ ЗАСУДЖУЄМО!
 
-delivery-spam-2 =   Reasons to choose Nanotrasen!
-    .desc =         An advertisement for Nanotrasen.
+delivery-spam-2 =   Причини обирати Nanotrasen!
+    .desc =         Реклама Nanotrasen.
     .content =      {-delivery-header-nanotrasen}
 
-                    {"[head=2]TOP THREE REASONS WHY THE SYNDICATE IS INCOMPETENT[/head]"}
+                    {"[head=2]ТОП-ТРИ ПРИЧИНИ, ЧОМУ СИНДИКАТ НЕСПРОМОЖНИЙ[/head]"}
 
-                    {"[bold]NUMBER ONE[/bold]"}
-                    THEIR SLEEPER AGENTS ARE INCOMPETENT! THEY CAN'T EVEN KILL A PASSENGER WITH A DEATHWISH!
+                    {"[bold]ПЕРША[/bold]"}
+                    ЇХНІ СПАЛЬНІ АГЕНТИ НЕСПРОМОЖНІ! ВОНИ НЕ ЗДАТНІ ВБИТИ ПАСАЖИРА, ЯКИЙ САМ ЦЬОГО БАЖАЄ!
 
-                    {"[bold]NUMBER TWO[/bold]"}
-                    THEIR CIVILIANS ARE WEAK TO BULLETS! TRUST ME, WE TRIED! UNLIKE THE NANOTRASEN CIVILIANS, SYNDICATE CIVILIANS DIE FROM A BULLET TO THE SKULL! BULLETS WE HAVE!
+                    {"[bold]ДРУГА[/bold]"}
+                    ЇХНІ ЦИВІЛЬНІ ВРАЗЛИВІ ДО КУЛЬ! ПОВІРТЕ, МИ ПЕРЕВІРИЛИ! НА ВІДМІНУ ВІД ЦИВІЛЬНИХ NANOTRASEN, ЦИВІЛЬНІ СИНДИКАТУ ВМИРАЮТЬ ВІД КУЛІ В ЧЕРЕП! А КУЛІ В НАС Є!
 
-                    {"[bold]NUMBER THREE[/bold]"}
-                    THEIR LOGO IS HORRIBLE! THEY THINK THEY'RE COOL WITH THEIR LOGO! OOH, LOOK AT ME, I'M SO COOL! OOH, SNAKE THAT'S ALSO AN S! HOW CREATIVE! MY THREE YEAR OLD SON COULD DRAW A BETTER LOGO!
+                    {"[bold]ТРЕТЯ[/bold]"}
+                    ЇХНІЙ ЛОГОТИП ЖАХЛИВИЙ! ВОНИ ДУМАЮТЬ, ЩО З НИМ КРУТІ! О, ПОДИВІТЬСЯ НА МЕНЕ, Я ТАКИЙ КРУТИЙ! О, ЗМІЯ, ЩО ВОДНОЧАС Є ЛІТЕРОЮ S! ЯКБА Ж ТВОРЧО! МОЙ ТРИРІЧНИЙ СИН НАМАЛЮВАВ БИ КРАЩИЙ ЛОГОТИП!
 
-delivery-spam-3 =   Reasons to choose The Syndicate!
-    .desc =         An advertisement for The Syndicate.
+delivery-spam-3 =   Причини обирати Синдикат!
+    .desc =         Реклама Синдикату.
     .content =      {-delivery-header-syndicate}
 
-                    {"[head=2]TOP THREE REASONS WHY NANOTRASEN IS INCOMPETENT[/head]"}
+                    {"[head=2]ТОП-ТРИ ПРИЧИНИ, ЧОМУ NANOTRASEN НЕСПРОМОЖНИЙ[/head]"}
 
-                    {"[bold]NUMBER ONE[/bold]"}
-                    THEIR GUNS SUCK! THEY DON'T EVEN HAVE SNIPER RIFLES! THEIR SECURITY FORCES CAN'T EVEN CARRY BIG GUNS IN MOST SITUATIONS!
+                    {"[bold]ПЕРША[/bold]"}
+                    ЇХНЯ ЗБРОЯ ЛОХМАНА! У НИХ НАВІТЬ НЕМАЄ СНАЙПЕРСЬКИХ ГВИНТІВ! ЇХНІ СИЛИ БЕЗПЕКИ В БІЛЬШОСТІ СИТУАЦІЙ НЕ МОЖУТЬ НОСИТИ ВЕЛИКУ ЗБРОЮ!
 
-                    {"[bold]NUMBER TWO[/bold]"}
-                    THEIR COMMANDERS? THEY DIE FROM A SINGLE SHOT! NO COOL ARMOR! JUST BANG, DEAD! LAME! OUR COMMANDERS GET COOL HARDSUITS!
+                    {"[bold]ДРУГА[/bold]"}
+                    ЇХНІ КОМАНДИРИ? ВОНИ ВМИРАЮТЬ ВІД ОДНОГО ПОСТРІЛУ! ЖОДНОГО КРУТОГО БРОНІ! ПРОСТО БАХ — І МЕРТВИЙ! ЛАМЕ! А НАШІ КОМАНДИРИ ОТРИМУЮТЬ КРУТІ ХАРДСУЇТИ!
 
-                    {"[bold]NUMBER THREE[/bold]"}
-                    THEIR MURDER METHODS ARE UNINSPIRED! IT'S JUST GUN! THERE'S NO THROWING PEOPLE INTO DEEP SPACE, NO FEEDING PEOPLE INTO RECYCLERS WITH SAFETY MODE DISENGAGED, NO SLIPPING BOMBS INTO POCKETS! SO BORING!
+                    {"[bold]ТРЕТЯ[/bold]"}
+                    ЇХНІ МЕТОДИ ВБИВСТВА БЕЗФАНТАЗІЙНІ! ПРОСТО ГВИНТІВКА! НІКОГО НЕ ВКИДАЮТЬ У ГЛИБИНИ КОСМОСУ, НІКОГО НЕ ГОДУЮТЬ УТИЛІЗАТОРАМ З ВИМКНЕНИМ РЕЖИМОМ БЕЗПЕКИ, НІХТО НЕ ПІДКИДУЄ БОМБИ В КИШЕНІ! ТАК НУДНО!
 
-delivery-spam-4 =   Tired of science blowing up?
-    .desc =         Follow these simple steps to ensure it never happens again!
-    .content =      [head=3]Science will LOVE you for this!!
+delivery-spam-4 =   Наділи науку, що вибухає?
+    .desc =         Виконайте ці прості кроки, щоб це більше ніколи не повторилося!
+    .content =      [head=3]Наука вас ЗА це ПОЛЮБИТЬ!!
 
-                    are [bold]YOU[/bold] Tired of your Station's Science Department blowing up withoutdoing any actual science?
-                    Well Your in luck![/head]
+                    ви [bold]ВЖЕ[/bold] Наділи від того, що Науковий відділ вашої Станції вибухає, не провівши жодних справжніх досліджень?
+                    Що ж, вам пощастило![/head]
 
-                    Folow this simple guide, and we'll ensure your Science [italic]Never Works Again![/italic]
+                    Просто дотримуйтеся цього простого гайду, і ми гарантуємо, що ваша Наука [italic]Ніколи більше не Працюватиме![/italic]
 
-                    Simply do the following:
-                    - Step One: Locate your Science Department's Research Server
-                    - Step Two: Un-anchor the Research Server from the ground
-                    - Step Three: Hurl the Research Server into space, preferably in the direction of the Spider Clan Super Secret Space Dojo
-                    - Step Four: Wait appproximately 3-5 Business Shifts
-                    - Step Five: Our Workers at Spid-ex Inc will provide your station with one (1) techdisk per week.
+                    Просто зробіть наступне:
+                    - Крок перший: Знайдіть дослідницький сервер вашого Наукового відділу
+                    - Крок другий: Від'єднайте дослідницький сервер від підлоги
+                    - Крок третій: Запустіть дослідницький сервер у космос, бажано в напрямку Суперекретного космічного додзьо клану Павуків
+                    - Крок четвертий: Зачекайте приблизно 3-5 робочих змін
+                    - Крок п'ятий: Наші працівники у Spid-ex Inc надаватимуть вашій станції один (1) технологічний диск на тиждень.
 
-                    {"[color=lightgray]Note: Spider Clan is not responsible for any punishment issued by your supervisors.[/color]"}
+                    {"[color=lightgray]Примітка: Клан Павуків не несе відповідальності за будь-які покарання, призначені вашими керівниками.[/color]"}
 
-delivery-spam-5 =   FREE ALL AXCESS!!
-    .desc =         Did you ever want free all access?!
-    .content =      [head=3]Have You ever wanted to have [italic][color=green]Free [bold]All Axcess!?!?[/bold][/color][/italic][/head]
-                    {"[head=2]Well NOW YOU CAN!![/head]!"}
+delivery-spam-5 =   БЕЗКОШТОВНИЙ ПОВНИЙ ДОСТУП!!
+    .desc =         Чи будь-коли хотіли ви отримати повний доступ безкоштовно?!
+    .content =      [head=3]Чи будь-коли хотіли ви мати [italic][color=green]безкоштовний [bold]повний доступ!?!?[/bold][/color][/italic][/head]
+                    {"[head=2]Що ж, ТЕПЕР ЦЕ МОЖЛИВО!![/head]!"}
 
-                    All you need to do is call [color=blue]555-GOUR-LECKSSS[/color] and state your Staton ID# !!!
-                    Once youve done that,  we can simply remotely query the wallet of Yourstation's Cargo department, extacting our required fees of three [italic] EASY[/italic] payments, allowing you to claim your
-                    {"[head=2][color=green] [bolditalic] FREE AA!!!!!!!!!![/bolditalic][/color][/head]"}
+                    Все, що вам потрібно, — зателефонувати за номером [color=blue]555-ГАВ-ВАШ-ID[/color] та назвати номер вашого Станційного ID# !!!
+                    Після цього ми просто віддалено знямо кошти з гаманця карго-відділу вашої станції, стягнувши наші необхідні збори у трьох [italic]ПРОСТИХ[/italic] платежах, після чого ви зможете отримати свій
+                    {"[head=2][color=green] [bolditalic] БЕЗКОШТОВНИЙ ДОСТУП!!!!!!!!!![/bolditalic][/color][/head]"}
 
 
                     {"[color=gray]"}
-                    {"[bullet/]Note: station ID must be stated in the format of \"NT/NX - ###\""}
-                    {"[bullet/]Note: Payments lodged to the client's station's cargo department amount to roughly $5000 spesos per transaction, not including individual processing fees"}
-                    {"[bullet/]Note: We at Gour-Lecksss LMT. are not responsible if your station's HoP forces you to fill out an ACTUAL Free AA form if they find out about this letter"}
+                    {"[bullet/]Примітка: станційний ID потрібно називати у форматі \\\"NT/NX - ###\\\""}
+                    {"[bullet/]Примітка: платежі, що надходять до карго-відділу станції клієнта, становлять приблизно $5000 спесо за транзакцію, не враховуючи індивідуальних комісій"}
+                    {"[bullet/]Примітка: ми, компанія Gour-Lecksss LMT., не несемо відповідальності, якщо ГП вашої станції, дізнавшись про цей лист, змусить вас заповнити СПРАВЖНЮ форму на безкоштовний доступ"}
                     {"[/color]"}
 
-delivery-spam-6 =   NOTICE FROM NANOTRASN!!
-    .desc =         An official notice from the CEO of Nanotrasn?!
-    .content =      [color=red] THIS IS AN OFICAL NOTICE FROM THE HEAD OF [color=blue]NANOTRASN[/color][/color]
+delivery-spam-6 =   ПОВІДОМЛЕННЯ ВІД NANOTRASN!!
+    .desc =         Офіційне повідомлення від генерального директора Nanotrasn?!
+    .content =      [color=red] ЦЕ ОФІЦІЙНЕ ПОВІДОМЛЕННЯ ВІД ГОЛВИ [color=blue]NANOTRASN[/color][/color]
 
-                    Dear Sir, Madam, or Other Insignificat station personell
+                    Шановний пане, пано чи інша незначна станційна персоно
 
-                    If you do not wish for this station to be declared Unprofitable in the eyes of
-                    {"[head=2][italic] Our Great and Glorious [color=blue]Nanotransen[[/color][/head]"}
-                    Then you must organize for three [color=blue]Nt[/color] Standard Stacks of [color=blue]nt[/color] Standard Gold Ingots to be sent to your station's Away Trade Outpots within 5 [color=blue]nT[/color] Standard work shifts.
+                    Якщо ви не бажаєте, щоб ця станція була оголошена Збитковою в очах
+                    {"[head=2][italic] Нашої Величної та Славної [color=blue]Nanotransen[[/color][/head]"}
+                    Тоді ви повинні організувати відправлення трьох [color=blue]Nt[/color] стандартних стопок [color=blue]nt[/color] стандартних золотих злитків на торгові аванпости вашої станції протягом 5 [color=blue]nT[/color] стандартних робочих змін.
 
-                    {"[head=2][color=red]IGNORE THIS ORDER AT RISK OF RETRIBUTON FROM [color=green]CENTCO[/color]!!!!![/head][/color]"}
+                    {"[head=2][color=red]ПРОІГНОРУЙТЕ ЦЕЙ НАКАЗ НА РИЗИК ПОКАРАННЯ ВІД [color=green]ЦК[/color]!!!!![/head][/color]"}
 
-delivery-spam-7 =   Send reinforcements!
-    .desc =         An official notice from... an alternate timeline?
+delivery-spam-7 =   Надішліть підкріплення!
+    .desc =         Офіційне повідомлення з... альтернативного таймлайну?
     .content =      {-delivery-header-nanotrasen-alternate-timeline}
-                    {"[head=2]This is an official notice from the [color=red]Chief Security Officer[/color] at a Nanotrasen's Space Station 15.[/head]"}
+                    {"[head=2]Це офіційне повідомлення від [color=red]Голови служби безпеки[/color] космічної станції 15 Nanotrasen.[/head]"}
 
-                    To whoever receives this letter. I am Sergeant Rigel. My occupation is the CSO. We need immediate assistance.
+                    Тому, хто отримає цей лист. Я сержант Рігел. Моя посада — ГСБ. Нам потрібна негайна допомога.
 
-                    Our station is currently under attack by Atomic Agents, this letter is being thrown into a destabilized bluespace anomaly created by our [color=purple]Head of Research[/color].
+                    Нашу станцію зараз атакують Атомні агенти, цей лист кинуто в дестабілізовану аномалію блюспейсу, створену нашим [color=purple]Директором досліджень[/color].
 
-                    I am currently bolted in the Bridge, if you receive this message, please send aid immediately. I don't know how much longer we can last.
+                    Я зараз забарикадувався на Мостіку; якщо ви отримали це повідомлення, будь ласка, надішліть допомогу негайно. Я не знаю, скільки ще ми протримаємося.
 
-                    Glory to Nanotrasen.
+                    Слава Nanotrasen.
 
-delivery-spam-8 =   The Children of Nar'Sie
-    .desc =         A local cult is looking for recruits.
-    .content =      [color=#134975][head=2]The Children of Nar'Sie[/head][/color]
-                                                    The Beginning of a New Era
+delivery-spam-8 =  Діти Нар'Сі
+    .desc =         Місцевий культ шукає нових членів.
+    .content =      [color=#134975][head=2]Діти Нар'Сі[/head][/color]
+                                                    Початок нової ери
                     {"[bold]══──══──══──══──══──══──══──══──══──══──══[/bold]"}
 
-                    {"[head=3]Do you feel lost in the vastness of our cosmos?[/head]"}
-                    In the modern era, it's easy for wayward souls to feel like cogs in the machine of vast corporations.
+                    {"[head=3]Ви відчуваєте себе загубленими у безмежі нашого космосу?[/head]"}
+                    У сучасну еру блудним душам легко почуватися шестернями у машині величезних корпорацій.
 
-                    {"[head=3]Do you feel as if you're made for a better purpose?[/head]"}
-                    Do you tire of the life of mundanity forced upon you? Mopping floors, delivering boxes, or filling out endless paperwork?
+                    {"[head=3]Ви відчуваєте, що створені для вищого призначення?[/head]"}
+                    Вам набридло життя посеред буденності, нав'язане вам? Мити підлоги, розносити коробки чи заповнювати нескінченні папірці?
 
-                    {"[head=3]Do you want to make the galaxy a better place?[/head]"}
+                    {"[head=3]Хочете зробити галактику кращим місцем?[/head]"}
 
 
-                    If you answered "Yes" to any of these questions, then contact one of our representatives today! We have members across stations all over the galaxy eager to welcome new members into our flock. Be one of the blades that helps welcome the Geometer of Blood into our universe so that all may know his bliss!
+                    Якщо ви відповіли «Так» хоча б на одне з цих питань, зв'яжіться з одним із наших представників уже сьогодні! У нас є члени по всьому численним станціям галактики, які з радістю вітатимуть нових членів у нашій пастві. Станьте одним із клинків, що допоможуть зустріти Геометра Крові у нашому всесвіті, щоб усі могли пізнати його блаженство!
 
-                    All you have to do is say [color=#FF0000][italic]"Sas'so c'arta forbici!"[/italic][/color]
+                    Все, що від вас потрібно, — сказати [color=#FF0000][italic]"Sas'so c'arta forbici!"[/italic][/color]
 
-delivery-spam-9 =   Do you want to fight?!
-    .desc =         Advertisement for a local fighting club.
+delivery-spam-9 =  Хочеш битися?!
+    .desc =         Реклама місцевого бійцівського клубу.
     .content =      [color=#aaaaaa]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
-                                                {"[bold][head=1]THE RAGE CAGE[/head][/bold]"}
+                                                {"[bold][head=1]КЛІТКА ЛЮТІ[/head][/bold]"}
                     {"[color=#aaaaaa]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/color]"}
-                    {"[bold][color=#FF0000][head=3]DO YOU WANT TO FIGHT?[/head][/color][/bold]"}
-                    {"[bold][color=#FF0000][head=3]DO YOU WANT TO WIN?[/head][/color][/bold]"}
-                    {"[bold][color=#FF0000][head=3]DO YOU WANT TO DOMINATE?![/head][/color][/bold]"}
+                    {"[bold][color=#FF0000][head=3]ХОЧЕШ БИТИСЯ?[/head][/color][/bold]"}
+                    {"[bold][color=#FF0000][head=3]ХОЧЕШ ПЕРЕМОГАТИ?[/head][/color][/bold]"}
+                    {"[bold][color=#FF0000][head=3]ХОЧЕШ ПАНУВАТИ?![/head][/color][/bold]"}
 
 
 
-                    Then come on down to... [color=#FF0000][bold][head=2]THE RAGE CAGE[/head][/bold][/color]
+                    Тоді завітай до... [color=#FF0000][bold][head=2]КЛІТКИ ЛЮТІ[/head][/bold][/color]
 
 
 
-                    Hidden in the depths of your local Nanotrasen station is the patented [color=#FF0000][bold]RAGE CAGE[/bold][/color]. An electrified fighting arena designed for only the strongest of fighters, the [color=#FF0000][bold]RAGE CAGE[/bold][/color] seperates the Wimps from the Warriors, the Scrubs from the Soldiers, and the Losers from the Winners.
+                    У глибинах вашої локальної станції Nanotrasen ховається запатентована [color=#FF0000][bold]КЛІТКА ЛЮТІ[/bold][/color]. Електрифікована бійцівська арена, розрахована лише на найсильніших бійців, [color=#FF0000][bold]КЛІТКА ЛЮТІ[/bold][/color] відокремлює боягузів від воїнів, слабаків від солдатів і невдах від переможців.
                     ──────────────────────────────────────────
-                    In the [color=#FF0000][bold]RAGE CAGE[/bold][/color] there is only one rule: [italic]Two fighters enter. One fighter leaves. [/italic]
+                    У [color=#FF0000][bold]КЛІТЦІ ЛЮТІ[/bold][/color] є лише одне правило: [italic]Двоє бійців входять. Один виходить. [/italic]
                     ──────────────────────────────────────────
-                    No weapons, no armor, just pure unadulterated [bold]COMBAT[/bold]. Don't lose out and be a [bold]WIMP[/bold]. Win the glory of being your station's most robust fighter in the [color=#FF0000][bold]RAGE CAGE[/bold][/color] today!
+                    Без зброї, без броні — лише чиста нещадна [bold]БИТВА[/bold]. Не прогадуй і не будь [bold]СЛАБАКОМ[/bold]. Завоюй славу найсильнішого бійця своєї станції у [color=#FF0000][bold]КЛІТЦІ ЛЮТІ[/bold][/color] вже сьогодні!
 
-delivery-spam-10 =  DO NOT OPEN THIS MAIL
-    .desc =         You have been cursed!
-    .content =      [color=#FF0000][bold][head=2]STOP[/head][/bold][/color]
+delivery-spam-10 =  НЕ ВІДКРИВАЙТЕ ЦЕЙ ЛИСТ
+    .desc =         Ви проклянуті!
+    .content =      [color=#FF0000][bold][head=2]СТІЙ[/head][/bold][/color]
 
-                    If yore reading this letter...[color=#FF0000][head=3]YOUR ALRAEDY CURSED!!![/head][/color]
+                    Якщо ви читаєте цей лист...[color=#FF0000][head=3]ВИ ВЖЕ ПРОКЛЯТІ!!![/head][/color]
 
-                    Im sorry to do this to you but I have to warn you about:
+                    Мені шкода так робити з вами, але я мусжу попередити вас про:
 
-                            {"[color=#FF0000][head=1]The Ghost of The Bloody Lizardd[/head][/color]"}
+                            {"[color=#FF0000][head=1]Привид Кривавої Ящірки[/head][/color]"}
 
-                    It all started when i to got a letter in the mail: it was a scary image of a lizard plushie with BLOODY EYES staring RIGHT AT ME. the letter said I was cursed...and if I didn't send this letter to 30 people within 30 days then the Blood Lizard would come in the middle of the night...
+                    Все почалося тоді, коли я теж отримав листа поштою: там було страшне зображення іграшкової ящірки з КРОВАВИМИ ОЧАМА, яка дивилася ПРЯМО НА МЕНЕ. У листі було сказано, що я проклятий... і що якщо я не надішлю цей лист 30 людям протягом 30 днів, то Кривава Ящірка прийде посеред ночі...
 
-                    {"[italic]and KILL ME.[/italic]"}
+                    {"[italic]і ВБ'Є МЕНЕ.[/italic]"}
 
-                    im sorry......but your one of the 30 people i have to send this too..and now yoor cursed too...
+                    мені шкода......але ти один із 30 людей, яким я маю надіслати цей лист..і тепер ти тоже проклятий...
 
-                    please send this letter to 30 other people to stop the curse! you can still save yorself! theres still time! don't let the bloody lizard get you too, and take this thingie! it will keep you safe from dark spiirts...[head=3]FOR NOW[/head]
-
-
+                    будь ласка, надішли цей лист ще 30 людям, щоб зупинити прокляття! ти ще можеш урятуватися! час ще є! не дозволяй кривавій ящірці дістати і тебе, і візьми цю штуку! вона вбереже тебе від темних духів...[head=3]ПОКА ЩО[/head]
 
 
-                    {"[head=1]OH NO THERE IT IS!!!!!!!![/head]"}
+
+                    {"[head=1]ОЙ НІ, ОСЬ ВОНА!!!!!!!![/head]"}
 
                     ░░░░░░░░░█░░[color=#67CC40]████████[/color]█[color=#67CC40]███[/color]░░░░░░░░░░
                     ░░░░░░[color=#FF0000]████[/color]█[color=#6EC543]█[/color][color=#67CC40]███████[/color]█[color=#FF0000]██████[/color]░░░░░░░░
@@ -221,25 +220,25 @@ delivery-spam-10 =  DO NOT OPEN THIS MAIL
                     ░░░░░░[color=#6EC543]████[/color]░░░░░░░░[color=#6EC543]████████[/color]░░░░░░░░
                     ░░░░░░░░░░░░░░░░░░░░[color=#6EC543]████[/color]░░░░░░░░░░
 
-delivery-spam-11 =  Help mom and dad!
-    .desc =         Parents in need of financial support.
-    .content =      [bold]Hello Child,[/bold]
-                    This is your Parents writing to you: we are in need of money! Our taxes have been audited and we owe $100,000 in spesos to governnment! please help! they only want gift cards so you will need to send us 100 $1000 spesos Bisa gift cards.
+delivery-spam-11 =  Допоможіть мамі й тату!
+    .desc =         Батьки потребують фінансової допомоги.
+    .content =      [bold]Привіт, дитинко,[/bold]
+                    Це твої батьки пишуть тобі: нам потрібні гроші! Наші податки пройшли аудит, і ми винні уряду $100,000 спесо! будь ласка, допоможи! вони приймають лише подарункові картки, тож тобі треба надіслати нам 100 подарункових карток Bisa по $1000 спесо.
 
-                    please mail to:
-                    50192 Spess Lane
-                    Station City, Ignius 40195-243
-                    Gamma Quadrant
-                    Guilimin System
+                    будь ласка, надсилайте на:
+                    50192 Спейс-лейн
+                    Місто Станція, Ігніус 40195-243
+                    Квадрант Гамма
+                    Система Гілімін
 
-                    if we do not get this money in 10 days then the govertment will come to take away childhood home and we will be homeless.
+                    якщо ми не отримаємо ці гроші за 10 днів, то уряд прийде забрати дитячий дім, і ми станемо бездомними.
 
-                    {"[bold]thank you and we love you,[/bold]"}
-                    {"[italic]parents[/italic]"}
+                    {"[bold]дякуємо і ми тебе любимо,[/bold]"}
+                    {"[italic]батьки[/italic]"}
 
-delivery-spam-12 =  Join us on the maiden voyage!
-    .desc =         Advertisement for a relaxing voyage.
-    .content =      [head=2]Join us on the maiden voyage of the...[/head]
+delivery-spam-12 =  Приєднуйтесь до першого рейсу!
+    .desc =         Реклама розслаблюючої подорожі.
+    .content =      [head=2]Приєднуйтесь до першого рейсу...[/head]
 
                         ░█▀▀░█▀▀░░░█▀▄░█▀▀░█░░░█▀█░█░█░█▀█░█▀▄
                         ░▀▀█░▀▀█░░░█▀▄░█▀▀░█░░░█▀█░▄▀▄░█░█░█▀▄
@@ -248,33 +247,32 @@ delivery-spam-12 =  Join us on the maiden voyage!
 
                     {"[bold]══════════════════════════════════════════[/bold]"}
 
-                    The latest in Comfortech™ and the most beautiful sights this side of the Iraxsi System! The [italic]SS Relaxor[/italic] is a state of the art luxury Cruiser taking you on the journey of a lifetime!
+                    Найновіші технології Comfortech™ і найкрасивіші краєвиди цього боку системи Іраксі! [italic]SS Relaxor[/italic] — це сучасний розкішний круїзний лайнер, який відправить вас у подорож усього життя!
 
-                    {"[head=3]Experience the phosphorous lakes of Galimar* from the comfort of our LuxuCabins™ with the all the modern amenities you could ever wish for![/head]"}
+                    {"[head=3]Насолоджуйтесь фосфорними озерами Галімара* з комфортом наших LuxuCabins™ з усіма сучасними зручностями, про які можна тільки мріяти![/head]"}
 
-                    {"[head=3]Gaze in awe at the Eye of the Cosmos** while enjoying meals from our Five Star Galaxy class chefs![/head]"}
+                    {"[head=3]Замилуйтеся Оком Космосу**, насолоджуючись стравами від наших шеф-кухарів п'ятизіркового галактичного класу![/head]"}
 
-                    {"[head=3]Explore the ruins of Agathar***, now open to the public with the assistance of Nanotrasen's top Scientists. All the mysteries of the old Agatharian civilization are excavated and displayed for your viewing pleasure![/head]"}
+                    {"[head=3]Дослідіть руїни Агатара***, нині відкриті для публіки за сприяння найкращих учених Nanotrasen. Усі таємниці стародавньої агатарської цивілізації розкопано й виставлено на огляд для вашої втіхи![/head]"}
 
-                    For the low, low cost of $5,000 spesos a night, the six month luxury cruise could be yours for the vacation of your dreams! Call us today at [color=#00FF00]RELAX-NOW[/color] to book your cruise. Don't wait! Act now!
-
-
+                    За низьку-пренизьку ціну $5,000 спесо за ніч шестимісячний розкішний круїз може стати вашою відпусткою мрії! Телефонуйте нам сьогодні за номером [color=#00FF00]RELAX-NOW[/color], щоб забронювати круїз. Не зволікайте! Дійте зараз!
 
 
 
 
-                    {"[italic]*Phosphorus lakes are not for swimming, you waive all rights to legal representations with Relaxination Destinations upon landing on Galimar.[/italic]"}
-                    {"[italic]**Eye of the Cosmos must not be looked at for longer than five seconds at a time. You do not hear the call of the Eye.[/italic]"}
-                    {"[italic]***Must sign safety waiver before landing, Relaxination Destinations does not guarantee the safety of the Agatharian ruins. Disappearances of tour groups are down to an acceptable margin of 0.23% of all tour groups that visit the ruins.[/italic]"}
+
+                    {"[italic]*Фосфорні озера не для купання; висаджуючись на Галімарі, ви відмовляєтеся від усіх прав на юридичне представництво на користь Relaxination Destinations.[/italic]"}
+                    {"[italic]**На Око Космосу не можна дивитися довше п'яти секунд поспіль. Ви не чуєте поклику Ока.[/italic]"}
+                    {"[italic]***Перед висадкою потрібно підписати відмову від претензій щодо безпеки; Relaxination Destinations не гарантує безпеку агатарських руїн. Зникнення туристичних груп знизилися до прийнятного рівня 0,23% від усіх груп, що відвідують руїни.[/italic]"}
 
 delivery-spam-13 =  paper
-    .desc =         A letter to the editor.
-    .content =      To whom it may concern,
+    .desc =         Лист до редакції.
+    .content =      До кого це може стосуватися,
 
-                    The famous Adventures of Ian and Renault book series is one that is enjoyed by young children and at least one severely dyslexic lizard (don't worry, I got better). However, there was an error in the publication, as Ian and Renault would never make a mistake writing. It appears that in The Adventures of Ian and Renault: An Arctic Journey of Courage and Friendship, two lines from The Adventures of Ian and Renault: Exploring the City were used.
-                    This made no sense. How did Ian and Renault find a little kitten in the Arctic? What was the little kitten doing there? Why were Ian and Renault doing more than average today? And the worst offender is the second misplaced line, which is "As the day turned to night, they were exhausted abut happy from their adventure in the city" (Ian and Renault, 1). OH, SORRY!!! I'M NOT AWARE THAT THERE'S A CITY IN THE ARCTIC!!! THAT THEY JUST STOPPED AT. YOU KNOW. FOR A COFFEE. OH WAIT!! COFFEE KILLS DOGS AND FOXES!!!!!!!!! WHO WOULD PUBLISH THIS!!!!! YOU'VE JUST KILLED IAN AND RENAULT!!!!!!!!!!!!!!!!!!! HOW COULD YOU!!!!!!!!!!!!!!!!!!! YOU MONSTER!!!!!!!!!!!!!!!!!
-                    And what did you get for killing Ian and Renault. Hmm? A slightly longer book? You need that longer book, don't you? Longer books sell for more, do they? You wanted to make more money? 
-                    LOOK AT WHERE THAT GOT YOU. YOU'VE KILLED THE TWO. CONGRATS. 
-                    THERE WILL BE NO MORE SEQUELS NOW. 
-                    HOW'S THAT FOR MAKING MONEY???? IT SUCKS???? 
-                    {"["}bold]WELL YOU SHOULDN'T HAVE KILLED THEM!!!!!!!!!!!!!!![/bold]
+                    Знаменита серія книг «Пригоди Іана та Рено» — та, якою насолоджуються малі діти та принаймні одна сильно дислексична ящірка (не хвилюйтеся, мені стало краще). Однак у публікації сталася помилка, адже Іан та Рено ніколи б не помилилися при написанні. Здається, у книзі «Пригоди Іана та Рено: Арктична подорож мужності та дружби» було використано два рядки з книги «Пригоди Іана та Рено: Дослідження міста».
+                    Це не має жодного сенсу. Як Іан та Рено знайшли маленьке кошеня в Арктиці? Що воно там робило? Чому Іан та Рено сьогодні робили більше, ніж зазвичай? А найгірший злочин — другий неправильно вставлений рядок, а саме: «Коли день перетворився на ніч, вони були виснажені abut щасливі від своєї пригоди в місті» (Іан та Рено, 1). ОЙ, ВИБАЧТЕ!!! Я НЕ ЗНАВ, ЩО В АРКТИЦІ Є МІСТО!!! КУДИ ВОНИ ПРОСТО ЗАВІТАЛИ. АГА. ЗА КОВИЛЯМИ. ТА СТРІЙ!! КОВИЛАМИ ВБИВАЮТЬ СОБАК І ЛИСИЦЬ!!!!!!!!! ХТО ЦЕ ВЗагалі ПУБЛІКУЄ!!!!!! ВИ ЩОЙНО ВБИЛИ ІАНА ТА РЕНО!!!!!!!!!!!!!!!!!!! ЯК ВИ ЗМОГЛИ!!!!!!!!!!!!!!!!!!! ВИ ЧУДОВИЩЕ!!!!!!!!!!!!!!!!!
+                    І що ви отримали за вбивство Іана та Рено. Гм? Трохи довшу книгу? Вам же потрібна була та довша книга, чи не так? Довші книги продаються дорожче, так? Ви хотіли заробити більше грошей? 
+                    ПОДИВІТЬСЯ, КУДИ ЦЕ ВАС ПРИВЕЛО. ВИ ВБИЛИ ОБОХ. ВІТАЮ. 
+                    ТЕПЕР ПРОДОВЖЕНЬ НЕ БУДЕ. 
+                    ЯК ВАМ ТАКЕ ЗАРОБЛЮВАННЯ???? ПОВНЕ ЛАЙНО???? 
+                    {"["}bold]ТУТ ВИ САМІ ВИННІ, ЩО ВБИЛИ ЇХ!!!!!!!!!!!!!!![/bold]

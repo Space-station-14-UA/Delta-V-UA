@@ -1,27 +1,27 @@
-book-text-escalation = When it comes to getting robusted, it's all about strategy. Do it right and you'll be the envy of the station. Do it wrong and the gods themselves may turn against you. Personally, I always aim for the former...
+book-text-escalation = Коли йдеться про те, щоб когось роздолбати, усе залежить від стратегії. Зробите правильно — і вся станція заздритиме вам. Зробите неправильно — і самі боги можуть обернутися проти вас. Особисто я завжди цілюся в перше...
 
-        First things first: let the insults fly! This is your chance to really let your opponent know what you think of their ridiculously large shoes and that annoying bike horn.
+        Спершу звільніть грубості! Це ваш шанс справді дати опонентові зрозуміти, що ви думаєте про його безглуздо великі черевики та той дратівливий велосипедний гудок.
 
-        No conflict is complete without a little bit of physicality. Give your opponent a good shove or two, and if you're lucky, they'll stumble and fall, providing even more opportunities for insults.
+        Жоден конфлікт не обходиться без трохи фізики. Гарненько штовхніть опонента раз чи два, і, якщо пощастить, він спотикнеться та впаде, даючи ще більше можливостей для образ.
 
-        But beware, because by now your opponent is probably trying to kill you. So, try to calm things down a bit. It'll make you look good during the inevitable homicide investigation.
+        Але обережно, бо до цього часу ваш опонент, найімовірніше, вже намагається вас убити. Тож спробуйте трохи заспокоїти ситуацію. Це зігратиме вам на руку під час неминучого розслідування вбивства.
 
-        If deescalation doesn't work, it's time to grab a weapon. But be smart about it - choose something that looks like it couldn't possibly be deadly, like this book.
+        Якщо деескалація не спрацювала, час брати зброю. Але будьте розумними - оберіть щось, що виглядає неможливо смертельним, як-от ця книга.
 
-        And if you're both still standing, it's time to pull out the big guns. Find the sharpest thing you can and end things, because everyone's getting kind of tired of this by now.
+        І якщо ви обидва ще стоїте, час діставати важку артилерію. Знайдіть найгостріше, що зможете, і завершіть цю справу, бо всі вже щось стомилися від цього.
 
-        Now parade your vanquished opponent through the halls to the medbay so that everyone knows just how robust you really are.
+        Тепер проведіть переможеного опонента коридорами до медвідділу, щоб усі бачили, наскільки ви справді круто роздолбали його.
 
-        Remember, it's all about conserving energy. Let your opponent do some of the escalation for you - it's a win-win!
+        Пам'ятайте, усе тримається на збереженні сил. Дозвольте опонентові частину ескалації зробити за вас - усі залишаються в плюсі!
 
-book-text-escalation-security = Get it right and you'll have the whole station calling you shitsec. Get it wrong and you'll face harmbatoning from the gods. Personally, I always aim for the former...
+book-text-escalation-security = Зробите все правильно - і вся станція називатиме вас поганою безпекою. Зробите неправильно - і боги вручать вам паралізер по гузці. Особисто я завжди цілюся в перше...
 
-        They say the pen is mightier than the sword, but you don't have a sword, you have a stun baton, and as soon as you start writing, any suspect is going to leave.
+        Кажуть, перо могутніше за меч, але в вас немає меча - у вас є паралізер, і щойно ви почнете писати, будь-який підозрюваний зникне.
 
-        So, try starting your confrontations with words. It probably won't get you called shitsec, but it's also not likely to be very effective against someone with lethal intent.
+        Тож спробуйте починати свої конфронтації зі слів. Швидше за все, вас не назвуть поганою безпекою, але й дуже ефективним це навряд чи буде проти когось зі смертельними намірами.
 
-        Your next move should be to use non-lethal or less lethal devices, like stun batons, disablers, flashes, and flashbangs. Just make sure you get some training on these before trying to use them - offering them to a suspect in exchange for their cooperation is not an effective use of these tools.
+        Ваш наступний крок - використовувати нелетальні або менш летальні пристрої, як-от паралізери, дисейблери, спалахи та світлошумові гранати. Просто переконайтеся, що ви пройшли певне навчання з ними, перш ніж намагатися ними користуватися - пропонування їх підозрюваному в обмін на співпрацю не є ефективним використанням цих інструментів.
 
-        If you're lucky enough to run into a suspect who is a lethal threat, it's time to bust out all the goodies you've been hoarding from the armory.
+        Якщо вам пощастить натрапити на підозрюваного, який становить смертельну загрозу, настав час дістати всі ласощі, які ви накопичували з арсеналу.
 
-        For an extra intimidation factor, take your robusted suspects to the medbay to be healed instead of the brig. That way, the whole crew can see just how robust you are.
+        Заради додаткового залякування відвозьте своїх роздолбаних підозрюваних на лікування в медвідділ замість бригу. Так уся станція побачить, наскільки ви круто роздолбали їх.

@@ -1,2 +1,2 @@
-﻿cmd-makesentient-desc = Makes an entity sentient (able to be controlled by a player).
-cmd-makesentient-help = Usage: makesentient <entityUid>
+﻿cmd-makesentient-desc = Робить сутність розумною (здатною до керування гравцем).
+cmd-makesentient-help = Використання: makesentient <entityUid>

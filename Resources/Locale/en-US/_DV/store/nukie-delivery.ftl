@@ -1,2 +1,2 @@
-nukie-delivery-medicine-bundle-desc-deltav = Contains jugs of basic medicine that are essential for any Nuclear Operation:
-  Bicaridine, Puncturase, Dermaline, Dylovene, Hyronalin, Saline, Salbutamol, and Tranexamic Acid.
+nukie-delivery-medicine-bundle-desc-deltav = Містить глечики з базовими ліками, необхідними для будь-якої ядерної операції:
+  Бікаридин, Пунктразу, Дермалін, Диловен, Гіроналін, Фізрозчин, Сальбутамол і Транексамову кислоту.

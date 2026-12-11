@@ -1,9 +1,9 @@
 <Document>
-# Frequently Used Chemicals
+# Часто вживані хімікати
 
-## Basic Medicines
+## Базові ліки
 
-These medicines are the absolute basic you will see stocked in any medical ward that wants to function.
+Це абсолютно базові ліки, які ви побачите в запасах будь-якого медичного відділення, що прагне працювати належно.
 
 <GuideReagentEmbed Reagent="Bicaridine"/>
 <GuideReagentEmbed Reagent="Dexalin"/>
@@ -11,26 +11,26 @@ These medicines are the absolute basic you will see stocked in any medical ward 
 <GuideReagentEmbed Reagent="Dylovene"/>
 <GuideReagentEmbed Reagent="Saline"/>
 
-## Better Medicines
+## Кращі ліки
 
-These medicines are generally effective, but have specific conditions required for them to work, or noticeable side effects.
+Ці ліки загалом ефективні, але мають певні умови, потрібні для їх дії, або помітні побічні ефекти.
 
 <GuideReagentEmbed Reagent="Convermol"/>
 <GuideReagentEmbed Reagent="Oxandrolone"/>
 <GuideReagentEmbed Reagent="Salbutamol"/>
 <GuideReagentEmbed Reagent="SalicylicAcid"/>
 
-## Advanced Brute Medicines
+## Просунуті ліки від фізичної шкоди
 
-These medicines are very potent, but only effective on a single type of brute damage. Mixing them will damage the patient.
+Ці ліки дуже сильні, але ефективні лише щодо одного типу фізичної шкоди. Змішування їх зашкодить пацієнтові.
 
 <GuideReagentEmbed Reagent="Bruizine"/>
 <GuideReagentEmbed Reagent="Lacerinol"/>
 <GuideReagentEmbed Reagent="Puncturase"/>
 
-## Advanced Burn Medicines
+## Просунуті ліки від опіків
 
-These medicines are very potent, but only effective on a single type of burn. Mixing them will damage the patient.
+Ці ліки дуже сильні, але ефективні лише щодо одного типу опіку. Змішування їх зашкодить пацієнтові.
 
 <GuideReagentEmbed Reagent="Insuzine"/>
 <GuideReagentEmbed Reagent="Leporazine"/>

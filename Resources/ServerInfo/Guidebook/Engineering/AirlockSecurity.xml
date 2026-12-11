@@ -1,76 +1,76 @@
 <Document>
-  # Airlock Upgrades
-  It is not uncommon for plucky individuals to try and bypass an airlock by meddling with its internal wiring.
+  # Покращення шлюзів
+  Не рідкість, коли спритні індивіди намагаються обійти шлюз, копирсаючись у його внутрішній проводці.
 
-  Fortunately, certain countermeasures can be installed into airlocks to inconvenience any would-be trespassers.
+  На щастя, у шлюзи можна встановити певні контрзаходи, які зіпсують настрій будь-якому потенційному порушнику.
 
-  ## Medium security airlocks
-  The most basic form of intrusion deterrence is to install a secured steel plating that will prevent access to internal wiring of the airlock.
+  ## Шлюзи середнього рівня безпеки
+  Найпростіший спосіб стримати злом — встановити зміцнені сталеві пластини, які ускладнять доступ до внутрішньої проводки шлюза.
 
-  To upgrade a basic airlock to a medium security airlock, you will require the following materials:
+  Щоб покращити базовий шлюз до шлюза середнього рівня безпеки, знадобляться такі матеріали:
   <Box HorizontalAlignment="Stretch">
 	  <Box>
-		  <GuideEntityEmbed Entity="SheetSteel" Caption="2 steel sheets"/>
+		  <GuideEntityEmbed Entity="SheetSteel" Caption="2 сталеві листи"/>
 	  </Box>
 	  <Box>
-		  <GuideEntityEmbed Entity="Screwdriver" Caption="Screwdriver"/>
+		  <GuideEntityEmbed Entity="Screwdriver" Caption="Викрутка"/>
 	  </Box>
 	  <Box>
-		  <GuideEntityEmbed Entity="Welder" Caption="Welder"/>
+		  <GuideEntityEmbed Entity="Welder" Caption="Зварювальний апарат"/>
 	  </Box>
   </Box>
 
-  To upgrade a basic airlock:
-  -	Use the screwdriver to open the airlock maintenance panel.
-  -	Add the steel sheets to the airlock.
-  -	Weld the steel sheets into place.
-  -	Close the maintenance panel using the screwdriver.
+  Щоб покращити базовий шлюз:
+  -	Викруткою відкрийте панель обслуговування шлюза.
+  -	Додайте сталеві листи до шлюза.
+  -	Заваріть сталеві листи на місці.
+  -	Викруткою закрийте панель обслуговування.
 
-  ## High security airlocks
-  For airlocks leading to the more sensitive areas of the space station, the use of stronger deterrents are advised. High security airlocks have improved armor plating to protect its internal wiring.
+  ## Шлюзи високого рівня безпеки
+  Для шлюзів, що ведуть до найчутливіших зон космічної станції, радиться використовувати надійніші засоби. Шлюзи високого рівня безпеки мають покращену броню, яка захищає їхню внутрішню проводку.
 
-  To upgrade a medium security airlock to a high security airlock, you will require the following materials:
+  Щоб покращити шлюз середнього рівня безпеки до шлюза високого рівня безпеки, знадобляться такі матеріали:
   <Box HorizontalAlignment="Stretch">
 	  <Box>
-		  <GuideEntityEmbed Entity="SheetPlasteel" Caption="2 plasteel sheets"/>
+		  <GuideEntityEmbed Entity="SheetPlasteel" Caption="2 пласталеві листи"/>
 	  </Box>
 	  <Box>
-		  <GuideEntityEmbed Entity="Screwdriver" Caption="Screwdriver"/>
+		  <GuideEntityEmbed Entity="Screwdriver" Caption="Викрутка"/>
 	  </Box>
 	  <Box>
-		  <GuideEntityEmbed Entity="Welder" Caption="Welder"/>
+		  <GuideEntityEmbed Entity="Welder" Caption="Зварювальний апарат"/>
 	  </Box>
   </Box>
 
-  To upgrade a medium security airlock:
-  - Use the screwdriver to open the airlock maintenance panel.
-  - Add the plasteel sheets to the airlock.
-  - Weld the plasteel sheets into place.
-  - Close the maintenance panel using the screwdriver.
+  Щоб покращити шлюз середнього рівня безпеки:
+  - Викруткою відкрийте панель обслуговування шлюза.
+  - Додайте пласталеві листи до шлюза.
+  - Заваріть пласталеві листи на місці.
+  - Викруткою закрийте панель обслуговування.
 
-  ## Maximum security airlocks
-  You can optionally upgrade a high security airlock to a maximum security airlock. Maximum security airlocks possess an additional layer of electrified wire mesh on top of its other protections, which can shock any unauthorized personnel attempting to tamper with the airlock.
+  ## Шлюзи максимального рівня безпеки
+  Можна також покращити шлюз високого рівня безпеки до шлюза максимального рівня безпеки. Шлюзи максимального рівня безпеки мають додатковий шар електрифікованої сітки поверх інших захисних засобів, який б'є струмом будь-який неавторизований персонал, що намагається втрутитися в роботу шлюза.
 
-  To upgrade a high security airlock to a maximum security airlock, you will require the following materials:
+  Щоб покращити шлюз високого рівня безпеки до шлюза максимального рівня безпеки, знадобляться такі матеріали:
   <Box HorizontalAlignment="Stretch">
 	  <Box>
-		  <GuideEntityEmbed Entity="SheetPlasteel" Caption="2 plasteel sheets"/>
+		  <GuideEntityEmbed Entity="SheetPlasteel" Caption="2 пласталеві листи"/>
 	  </Box>
     <Box>
-      <GuideEntityEmbed Entity="PartRodMetal" Caption="2 metal rods"/>
+      <GuideEntityEmbed Entity="PartRodMetal" Caption="2 металеві прути"/>
     </Box>
 	  <Box>
-		  <GuideEntityEmbed Entity="Screwdriver" Caption="Screwdriver"/>
+		  <GuideEntityEmbed Entity="Screwdriver" Caption="Викрутка"/>
 	  </Box>
 	  <Box>
-		  <GuideEntityEmbed Entity="Welder" Caption="Welder"/>
+		  <GuideEntityEmbed Entity="Welder" Caption="Зварювальний апарат"/>
 	  </Box>
   </Box>
 
-  To upgrade a high security airlock:
-  -	Use the screwdriver to open the airlock maintenance panel.
-  -	Add the plasteel sheets to the airlock.
-  -	Weld the plasteel sheets into place.
-  - Add the metal rods to the airlock.
-  -	Close the maintenance panel using the screwdriver.
+  Щоб покращити шлюз високого рівня безпеки:
+  -	Викруткою відкрийте панель обслуговування шлюза.
+  -	Додайте пласталеві листи до шлюза.
+  -	Заваріть пласталеві листи на місці.
+  - Додайте металеві прути до шлюза.
+  -	Викруткою закрийте панель обслуговування.
 </Document>

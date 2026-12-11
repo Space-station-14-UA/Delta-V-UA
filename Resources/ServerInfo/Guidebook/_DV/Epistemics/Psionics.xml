@@ -1,88 +1,88 @@
 <Document>
-# Psionics
-[color=#a4885c]Psionics[/color] are mental abilities that interface with the [color=#a4885c]noösphere[/color]. Humans have limited access to the noösphere's full potential, allowing some to find ways to command it.
-The abilities originate from distorting a noöspheric imprint into a specific shape, a bit like a lock and key. This means that humans can only have a single ability at a time.
-An imprint shaped for metapsionics will not work for invisibility, and vice versa.
+# Псіоніка
+[color=#a4885c]Псіоніка[/color] — це ментальні здібності, що взаємодіють із [color=#a4885c]ноосферою[/color]. Люди мають обмежений доступ до повного потенціалу ноосфери, що дозволяє деяким з них знаходити способи керувати нею.
+Ці здібності виникають зі спотворення ноосферного відбитка в певну форму, дещо схоже на замок і ключ. Це означає, що людина може мати лише одну здібність одночасно.
+Відбиток, сформований для метапсіоніки, не спрацює для невидимості, і навпаки.
 
 <GuideEntityEmbed Entity="MobIfritFamiliar" />
-Many other creatures are much more in tune with it than humans, allowing them to access more powerful psionics like [color=#a4885c]kineses[/color].
+Багато інших істот значно тісніше пов'язані з неосферою, ніж люди, що дозволяє їм мати потужніші псіонічні здібності, як-от [color=#a4885c]кінези[/color].
 
-## Telepathy
-All psionic entities have a shared telepathic communication channel. It's anonymized, so you never know who you are talking to. Statistically, it probably is not human.
+## Телепатія
+Усі псіонічні сутності мають спільний телепатичний канал зв'язку. Він анонімний, тому ви ніколи не знаєте, з ким говорите. Статистично, це навряд чи людина.
 
-## Glimmer
-[bold]Glimmer[/bold] is the term we use for [color=#a4885c]noöspheric pressure[/color], measured in [color=#ea79cc]milli-Psi (mΨ)[/color]. The noösphere is unique; as that it will globally affect all of the station (and by extension, all sectors) with noöspheric discharge events! And also at our dismay, meeting [textlink="Glimmer-based entities." link="GlimmerCreatures"]
-When Glimmer is at dangerous levels, it is to be met with a [bold]Code White[/bold] unless there is another crisis affecting the station. So it is important that you keep [bold]Glimmer[/bold] low at all times during your work!
+## Меркання
+[bold]Меркання[/bold] (Glimmer) — це термін, який ми використовуємо для [color=#a4885c]ноосферного тиску[/color], що вимірюється в [color=#ea79cc]міллі-Псі (mΨ)[/color]. Ноосфера унікальна тим, що вона глобально впливає на всю станцію (а отже, і на всі сектори) ноосферними розрядними подіями! А ще, на наш жаль, призводить до зустрічей із [textlink="сутностями, що живляться від Меркання." link="GlimmerCreatures"]
+Коли Меркання сягає небезпечних рівнів, оголошується [bold]білий код[/bold], якщо на станції немає іншої кризи. Тож важливо, щоб ви тримали [bold]Меркання[/bold] низьким упродовж усієї роботи!
 
-### Tracking Glimmer
-[italic]There are two ways to track glimmer.[/italic]
+### Відстеження Меркання
+[italic]Є два способи відстежувати Меркання.[/italic]
 
 <GuideEntityEmbed Entity="SophicScribe"/>
-The [color=#a4885c]sophic scribe[/color] is interconnected with the noösphere, giving us consistent updates for glimmer. It occasionally broadcasts the current glimmer level and also brodcasts changes in glimmer whenever a [bold]noöspheric discharge[/bold] happens!
-You can also get the current glimmer level by interacting with the [color=#a4885c]sophic scribe[/color].
+[color=#a4885c]Софічний писар[/color] взаємопов'язаний із ноосферою, що дає нам стабільні оновлення щодо Меркань. Він час від часу транслює поточний рівень Меркань, а також повідомляє про зміни, щойно відбувається [bold]ноосферний розряд[/bold]!
+Поточний рівень Меркань також можна дізнатися, взаємодіючи з [color=#a4885c]софічним писарем[/color].
 
 <Box>
-<GuideEntityEmbed Entity="SciencePDA" Caption="Any Epistemic PDA"/>
+<GuideEntityEmbed Entity="SciencePDA" Caption="Будь-який КПК епістеміка"/>
 <GuideEntityEmbed Entity="GlimmerMonitorCartridge"/>
 </Box>
-Epistemic PDAs come with the [color=#ea79cc]Glimmer Monitor[/color] program. You may access a graph of the Glimmer by interacting with your PDA and clicking the Glimmer Monitor program.
-The program will display a line-graph of the grimmer levels from 1 minute, 5 minutes or 10 minutes ago; along with the current glimmer.
-[bold]Make sure its synced often![/bold]
+КПК епістеміків мають програму [color=#ea79cc]Монітор Меркань[/color]. Графік Меркань можна побачити, взаємодіючи з КПК і клацнувши програму Монітор Меркань.
+Програма показує лінійний графік рівнів Меркань за 1, 5 чи 10 хвилин тому, разом із поточним Мерканням.
+[bold]Не забувайте часто синхронізувати його![/bold]
 
-## Controlling Glimmer
+## Контроль Меркань
 
 <Box>
 <GuideEntityEmbed Entity="GlimmerProber"/>
 <GuideEntityEmbed Entity="GlimmerDrain"/>
 </Box>
 
-Epistemics can build devices to interact with glimmer. These are usually the main determiners of where glimmer is going.
-[color=#a4885c]Glimmer probers[/color] will increase glimmer, but directly generate research points depending on how much glimmer there is. [color=#a4885c]Glimmer drains[/color] simply drain glimmer at the cost of electricity.
+Епістеміки можуть будувати пристрої для взаємодії з Мерканням. Зазвичай саме вони визначають, куди рухається Меркання.
+[color=#a4885c]Зонди Меркань[/color] підвищують Меркання, але прямо генерують дослідницькі бали залежно від того, скільки Меркань є. [color=#a4885c]Зливальні Меркань[/color] просто зливають Меркання за рахунок електроенергії.
 
-Any use of psionic powers will increase glimmer, as will [color=#a4885c]noöspheric storms[/color].
+Будь-яке використання псіонічних здібностей підвищує Меркання, як і [color=#a4885c]ноосферні бурі[/color].
 
-## Discharges
-Glimmer will occasionally discharge if it's above 100 mΨ, causing a wide range of effects based on just how high it is. The most common is giving all entities with psionic potential a small seizure,
-which is something most people working on stations with an Epistemics department have grown used to.
+## Розряди
+Меркання час від часу розряджається, якщо воно вище за 100 mΨ, викликаючи широкий спектр ефектів залежно від того, наскільки воно високе. Найпоширеніший — невеликий напад у всіх сутностей із псіонічним потенціалом,
+до чого більшість людей, які працюють на станціях із департаментом епістеміки, уже звикли.
 
-## Acquiring Psionics
+## Здобуття псіоніки
 <GuideEntityEmbed Entity="Oracle" />
 
-Psionics can be acquired in a number of ways. The oracle will sometimes dispense a strange liquid called [color=#a4885c]lotophagoi oil[/color], which at high glimmer levels is guaranteed to give psionics.
+Псіоніку можна здобути кількома способами. Оракул іноді видає дивну рідину під назвою [color=#a4885c]олія лотофагів[/color], яка за високого рівня Меркань гарантовано дає псіоніку.
 
-Random discharges may give you psionics as the seizure knocks your noöspheric imprint into just the right shape.
+Випадкові розряди можуть дати вам псіоніку, якщо напад «виструнчить» ваш ноосферний відбиток у правильну форму.
 
-[color=#a4885c]Space drugs[/color] are an easier to acquire but much weaker alternative to lotophagoi oil.
+[color=#a4885c]Космічні наркотики[/color] — легший у здобутті, але значно слабший замінник олії лотофагів.
 
-## Psionic Insulation
+## Псіонічна ізоляція
 <Box>
 <GuideEntityEmbed Entity="ClothingHeadTinfoil"/>
 <GuideEntityEmbed Entity="ClothingHeadHelmetInsulated"/>
 <GuideEntityEmbed Entity="ClothingHeadHatGnome"/>
 <GuideEntityEmbed Entity="ChemistryBottleCryptobiolin" />
 </Box>
-[color=#a4885c]Insulative clothing[/color] and [color=#a4885c]cryptobiolin[/color] will render you immune to psionics, but prevent you from using any you have (This is not true for gnome hats, which are insulative while also allowing the use of psionic powers).
+[color=#a4885c]Ізоляційний одяг[/color] і [color=#a4885c]криптобіолін[/color] роблять вас несприйнятливими до псіоніки, але позбавляють можливості використовувати власну (Це не стосується гномових шапок, які ізолюють, але водночас дозволяють використовувати псіонічні здібності).
 
 <GuideEntityEmbed Entity="ClothingHeadCage" />
-Security has a more forcible option for insulative clothing.
+Служба безпеки має примусовіший варіант ізоляційного одягу.
 
-## Handling Glimmer Emergencies
+## Дії за надзвичайних ситуацій із Мерканням
 <GuideEntityEmbed Entity="GlimmerProber"/>
-Probers should be turned off before glimmer exceeds 500 mΨ.
+Зонди слід вимкнути, перш ніж Меркання перевищить 500 mΨ.
 
 <GuideEntityEmbed Entity="GlimmerDrain"/>
-Glimmer drains are quite effective at draining glimmer, taking it out as fast as a prober can put it in.
+Зливальні Меркань досить ефективно зливають Меркання, забираючи його так само швидко, як зонд додає.
 
 <GuideEntityEmbed Entity="AltarNanotrasen" />
-Sacrificing psychics will reduce glimmer instantly by a decent amount.
+Жертвування псіоніків миттєво зменшує Меркання на пристойну кількість.
 
 <GuideEntityEmbed Entity="PillMindbreakerToxin" />
-Metabolizing 20u or more of [color=#a4885c]mindbreaker[/color] will remove psionics from a person, meaning they will not generate any more glimmer.
+Метаболізація 20u або більше [color=#a4885c]ламача розуму[/color] забирає в людини псіоніку, тобто вона більше не генеруватиме Меркання.
 
 <GuideEntityEmbed Entity="ShellSoulbreaker" />
-[color=#a4885c]Soulbreaker[/color] shells will remove psionics from psychics they hit.
+Патрони [color=#a4885c]ламача душ[/color] забирають псіоніку в псіоніків, у яких влучають.
 
 <GuideEntityEmbed Entity="Ectoplasm" />
-[color=#a4885c]Ectoplasm[/color], combined in a beaker with equal parts holy water, ash, blood, and plasma, will produce a normality crystal when heated enough. [color=#fcdf03]Use a hot plate for this.[/color]
+[color=#a4885c]Ектоплазма[/color], змішана в склянці з рівними частинами свяченої води, попелу, крові та плазми, за достатнього нагрівання утворює кристал нормальності. [color=#fcdf03]Використовуйте для цього нагрівальну плитку.[/color]
 
 </Document>

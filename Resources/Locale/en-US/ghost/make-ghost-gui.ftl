@@ -1,21 +1,21 @@
-make-ghost-roles-window-title = Make Ghost Role
+make-ghost-roles-window-title = Створити роль для привида
 
-make-ghost-roles-window-entity-label = Entity
-make-ghost-roles-window-role-name-label = Role Name
-make-ghost-roles-window-role-description-label = Role Description
-make-ghost-roles-window-role-rules-label = Role Rules
-make-ghost-roles-window-make-sentient-label = Make Sentient
-make-ghost-roles-window-initial-duration-label = Initial Duration (s)
-make-ghost-roles-window-join-extends-by-label = Joins Extend By (s)
-make-ghost-roles-window-max-duration-label = Max Duration (s)
+make-ghost-roles-window-entity-label = Сутність
+make-ghost-roles-window-role-name-label = Назва ролі
+make-ghost-roles-window-role-description-label = Опис ролі
+make-ghost-roles-window-role-rules-label = Правила ролі
+make-ghost-roles-window-make-sentient-label = Зробити розумною
+make-ghost-roles-window-initial-duration-label = Початкова тривалість (с)
+make-ghost-roles-window-join-extends-by-label = Приєднання продовжує на (с)
+make-ghost-roles-window-max-duration-label = Максимальна тривалість (с)
 
-make-ghost-roles-window-make-button = Make
+make-ghost-roles-window-make-button = Створити
 
 # Raffle
-make-ghost-roles-window-raffle-not-button = Don't raffle
-make-ghost-roles-window-raffle-custom-settings-button = Custom settings
+make-ghost-roles-window-raffle-not-button = Без розіграшу
+make-ghost-roles-window-raffle-custom-settings-button = Власні налаштування
 
-make-ghost-roles-window-raffle-role-label = Raffle Role?
-make-ghost-roles-window-raffle-settings-label = {$id} (initial {$initialDuration}s, max {$maxDuration}s, join adds {$joinExtendsDurationBy}s)
+make-ghost-roles-window-raffle-role-label = Розігрувати роль?
+make-ghost-roles-window-raffle-settings-label = {$id} (початок {$initialDuration}с, максимум {$maxDuration}с, приєднання додає {$joinExtendsDurationBy}с)
 
-make-ghost-roles-window-raffle-warning-tooltip = The initial duration must not exceed the maximum duration.
+make-ghost-roles-window-raffle-warning-tooltip = Початкова тривалість не повинна перевищувати максимальну.

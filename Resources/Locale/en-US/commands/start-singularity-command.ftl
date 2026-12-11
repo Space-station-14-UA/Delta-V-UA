@@ -1,2 +1,2 @@
-﻿cmd-startsingularityengine-desc = Automatically turns on the particle accelerator and containment field emitters.
-cmd-startsingularityengine-help = Usage: startsingularityengine
+﻿cmd-startsingularityengine-desc = Автоматично вмикає прискорювач частинок та емітери утримувального поля.
+cmd-startsingularityengine-help = Використання: startsingularityengine

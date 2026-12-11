@@ -1,4 +1,4 @@
-objective-condition-kill-person-title = Kill or maroon {$targetName}, {CAPITALIZE($job)}
-objective-condition-kill-maroon-title = Kill and maroon {$targetName}, {CAPITALIZE($job)}
-objective-condition-kill-station-ai = Destroy {$targetName}, {CAPITALIZE($job)} and ensure they remain out of commission.
-objective-condition-maroon-person-title = Prevent {$targetName}, {CAPITALIZE($job)} from reaching CentComm.
+objective-condition-kill-person-title = Убийте або покиньте {$targetName}, {CAPITALIZE($job)}
+objective-condition-kill-maroon-title = Убийте й покиньте {$targetName}, {CAPITALIZE($job)}
+objective-condition-kill-station-ai = Знищте {$targetName}, {CAPITALIZE($job)}, і переконайтеся, що він більше не запрацює.
+objective-condition-maroon-person-title = Не дайте {$targetName}, {CAPITALIZE($job)}, дістатися до ЦК.

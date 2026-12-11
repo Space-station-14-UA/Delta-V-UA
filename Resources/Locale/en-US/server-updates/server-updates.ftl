@@ -1,3 +1,3 @@
-﻿server-updates-received = Update has been received, server will automatically restart for update at the end of this round.
-server-updates-shutdown = Server is shutting down for update and will automatically restart.
-server-updates-shutdown-uptime = Server is shutting down for periodic cleanup and will automatically restart.
+﻿server-updates-received = Оновлення отримано, сервер автоматично перезапуститься для встановлення оновлення наприкінці цього раунду.
+server-updates-shutdown = Сервер вимикається для встановлення оновлення та автоматично перезапуститься.
+server-updates-shutdown-uptime = Сервер вимикається для періодичного очищення та автоматично перезапуститься.

@@ -1,28 +1,28 @@
 # specific places
-phrase-location-ats = ATS
-phrase-location-shipyard = Shipyard
-phrase-location-boxing-ring = Boxing Ring
-phrase-location-outpost = Outpost
-phrase-location-escape-shuttle = Escape shuttle
-phrase-location-shuttle = Shuttle
-phrase-location-maintenance = Maintenance
+phrase-location-ats = САС
+phrase-location-shipyard = Верф
+phrase-location-boxing-ring = Боксерський ринг
+phrase-location-outpost = Форпост
+phrase-location-escape-shuttle = Евакуаційний шатл
+phrase-location-shuttle = Шатл
+phrase-location-maintenance = Техпростір
 
 # relative
-phrase-location-near = Near
-phrase-location-far = Far
-phrase-location-inside = Inside
-phrase-location-outside = Outside
-phrase-location-up = Up
-phrase-location-down = Down
-phrase-location-left = Left
-phrase-location-right = Right
+phrase-location-near = Поблизу
+phrase-location-far = Далеко
+phrase-location-inside = Всередині
+phrase-location-outside = Зовні
+phrase-location-up = Вгору
+phrase-location-down = Вниз
+phrase-location-left = Ліворуч
+phrase-location-right = Праворуч
 
 # compass
-phrase-location-north = North
-phrase-location-east = East
-phrase-location-south = South
-phrase-location-west = West
-phrase-location-northeast = Northeast
-phrase-location-southeast = Southeast
-phrase-location-southwest = Southwest
-phrase-location-northwest = Northwest
+phrase-location-north = Північ
+phrase-location-east = Схід
+phrase-location-south = Південь
+phrase-location-west = Захід
+phrase-location-northeast = Північний схід
+phrase-location-southeast = Південний схід
+phrase-location-southwest = Південний захід
+phrase-location-northwest = Північний захід

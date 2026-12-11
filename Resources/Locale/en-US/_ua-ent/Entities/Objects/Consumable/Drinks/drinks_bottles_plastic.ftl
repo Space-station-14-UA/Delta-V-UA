@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Consumable/Drinks/drinks_bottles_plastic.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-CustomDrinkJug = глечик для напоїв
+ent-CustomDrinkJug-desc = Глечик для зберігання саморобних напоїв.
+ent-DrinkWaterBottleFull = пляшка води
+ent-DrinkWaterBottleFull-desc = Прості чиста вода невідомого походження. Здається, вам не хотілося б знати, звідки вона.
+ent-DrinkColaBottleFull = пляшка Space Cola
+ent-DrinkColaBottleFull-desc = Кола. У космосі!
+ent-DrinkSpaceMountainWindBottleFull = пляшка Space Solar Wind
+ent-DrinkSpaceMountainWindBottleFull-desc = Продуває вас наскрізь, як сонячний вітер.
+ent-DrinkSpaceUpBottleFull = пляшка Space-Up
+ent-DrinkSpaceUpBottleFull-desc = На смак — як пробоїна в обшивці у вашому роті.
+ent-DrinkSodaWaterBottleFull = пляшка газованої води
+ent-DrinkSodaWaterBottleFull-desc = Як вода, але зла!
+ent-DrinkTonicWaterBottleFull = пляшка тоніку
+ent-DrinkTonicWaterBottleFull-desc = Як газована вода, але, мабуть, зліша? Часто солодша.
+ent-DrinkSugarJug = глечик цукру
+ent-DrinkSugarJug-desc = Деякі додають це у свою каву...
+ent-DrinkLemonLimeJug = глечик Smite
+ent-DrinkLemonLimeJug-desc = Подвійне цитрусове відчуття.
+ent-DrinkMeadJug = глечик медовухи
+ent-DrinkMeadJug-desc = Зберігати медовуху в пластиковому глечику мало б бути злочином.
+ent-DrinkIceJug = глечик льоду
+ent-DrinkIceJug-desc = Вперта вода. Доволі круто.
+ent-DrinkCoconutWaterJug = глечик кокосової води
+ent-DrinkCoconutWaterJug-desc = Цінує те, що всередині кокоса.
+ent-DrinkCoffeeJug = глечик кави
+ent-DrinkCoffeeJug-desc = Прокидай-сік, до того ж підігрітий.
+ent-DrinkTeaJug = глечик чаю
+ent-DrinkTeaJug-desc = Напій вибору британців та хіпстерів.
+ent-DrinkGreenTeaJug = глечик зеленого чаю
+ent-DrinkGreenTeaJug-desc = Це як чай... тільки зелений! Чудово заспокоює шлунок.
+ent-DrinkIcedTeaJug = глечик холодного чаю
+ent-DrinkIcedTeaJug-desc = Коли звичайний чай занадто гарячий для вас. Ой-ой.
+ent-DrinkDrGibbJug = глечик Dr. Gibb
+ent-DrinkDrGibbJug-desc = 42 різні смаки... у глечику!
+ent-DrinkRootBeerJug = глечик рут-біру
+ent-DrinkRootBeerJug-desc = Від цього напою сміються австралійці.
+ent-DrinkWaterMelonJuiceJug = глечик кавунового соку
+ent-DrinkWaterMelonJuiceJug-desc = Може містити залишки насіння.
+ent-DrinkEnergyDrinkJug = глечик Red Bool
+ent-DrinkEnergyDrinkJug-desc = Глечик Red Bool із стількох кофеїну, що вистачило б убити цілу станцію.

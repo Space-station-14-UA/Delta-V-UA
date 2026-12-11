@@ -1,2 +1,2 @@
-reagent-name-liquidpie = liquid pie
-reagent-desc-liquidpie = Pulped banana cream pie.
+reagent-name-liquidpie = рідкий пиріг
+reagent-desc-liquidpie = Подрібнений бананово-кремовий пиріг.

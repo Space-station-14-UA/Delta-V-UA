@@ -1,1 +1,1 @@
-﻿mannitol-effect-enlightened = You feel ENLIGHTENED!
+﻿mannitol-effect-enlightened = Ви відчуваєте ПРОСВІТЛЕННЯ!

@@ -1,51 +1,51 @@
 <Document>
-    # Reactor Rod Material Effects
-    This table lists the effects of each material within the reactor.
+    # Вплив матеріалів паливних стрижнів
+    Ця таблиця описує вплив кожного матеріалу в реакторі.
 
-    Values for Neutron Stimulated Emmission Chance, Stimulated Emmission Chance, Neutron Decay Chance, and Decay Chance assume the material is fresh and has not undergone any interactions. These values will change as the material is used.
+    Значення шансу нейтронної стимульованої емісії, шансу стимульованої емісії, шансу нейтронного розпаду та шансу розпаду наведено для свіжого матеріалу, який ще не зазнав жодних взаємодій. Ці значення змінюватимуться в міру використання матеріалу.
 
-    Neutron Stimulated Emmission Chance, Stimulated Emmission Chance, and Reflection Chance require that it passes the Neutron Interact Chance first.
+    Для шансу нейтронної стимульованої емісії, шансу стимульованої емісії та шансу відбиття потрібне попереднє проходження шансу взаємодії нейтронів.
 
-    (*) means the statistic is multiplied by Neutron Cross Section, which changes based on rod type. Those statistics are written assuming Neutron Cross Section = 1.
+    (*) означає, що показник множиться на нейтронний переріз, який змінюється залежно від типу стрижня. Показники наведено з розрахунку нейтронного перерізу = 1.
     <Table Columns="8">
         <ColorBox>
             <Box>
-                Material
+                Матеріал
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Thermal Transfer Value
+                Значення теплопередачі
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Neutron Interact Chance*
+                Шанс взаємодії нейтронів*
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Neutron Stimulated Emmission Chance 
+                Шанс нейтронної стимульованої емісії 
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Stimulated Emmission Chance
+                Шанс стимульованої емісії
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Neutron Decay Chance*
+                Шанс нейтронного розпаду*
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Decay Chance*
+                Шанс розпаду*
             </Box>
         </ColorBox>
         <ColorBox>
             <Box>
-                Reflection Chance
+                Шанс відбиття
             </Box>
         </ColorBox>
         
@@ -133,7 +133,7 @@
         
         <ColorBox Color="#b18b25">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Brass
+                Латунь
             </Box>
         </ColorBox>
         <ColorBox>
@@ -215,7 +215,7 @@
         
         <ColorBox Color="#80ffff">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Diamond
+                Алмаз
             </Box>
         </ColorBox>
         <ColorBox>
@@ -256,7 +256,7 @@
         
         <ColorBox Color="#a8ccd7">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Glass
+                Скло
             </Box>
         </ColorBox>
         <ColorBox>
@@ -297,7 +297,7 @@
         
         <ColorBox Color="#ffd700">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Gold
+                Золото
             </Box>
         </ColorBox>
         <ColorBox>
@@ -338,7 +338,7 @@
         
         <ColorBox Color="#7e009e">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Plasma
+                Плазма
             </Box>
         </ColorBox>
         <ColorBox>
@@ -379,7 +379,7 @@
         
         <ColorBox Color="#b35989">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Plasma Glass
+                Плазмове скло
             </Box>
         </ColorBox>
         <ColorBox>
@@ -420,7 +420,7 @@
         
         <ColorBox Color="#696969">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Plasteel
+                Пласталь
             </Box>
         </ColorBox>
         <ColorBox>
@@ -461,7 +461,7 @@
         
         <ColorBox Color="#404888">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Plutonium
+                Плутоній
             </Box>
         </ColorBox>
         <ColorBox>
@@ -502,7 +502,7 @@
         
         <ColorBox Color="#c0c0c0">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Silver
+                Срібло
             </Box>
         </ColorBox>
         <ColorBox>
@@ -543,7 +543,7 @@
         
         <ColorBox Color="#808080">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Steel
+                Сталь
             </Box>
         </ColorBox>
         <ColorBox>
@@ -584,7 +584,7 @@
         
         <ColorBox Color="#32a852">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Uranium
+                Уран
             </Box>
         </ColorBox>
         <ColorBox>
@@ -625,7 +625,7 @@
         
         <ColorBox Color="#3cab38">
             <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-                Uranium Glass
+                Уранове скло
             </Box>
         </ColorBox>
         <ColorBox>
@@ -665,36 +665,36 @@
         </ColorBox>
     </Table>
 
-	## Neutron Cross Sections
-	- Fuel Rod: 1
-	- Control Rod: 0-2 (depending on insertion level)
-	- Gas Channel: 0.5
-	- Heat Exhanger: 0.1
+	## Нейтронні перерізи
+	- Паливний стрижень: 1
+	- Керуючий стрижень: 0–2 (залежно від рівня занурення)
+	- Газовий канал: 0.5
+	- Теплообмінник: 0.1
 
-	# Turbine Part Material Effects
-	These tables list the effects of each material within the turbine.
+	# Вплив матеріалів частин турбіни
+	Ці таблиці описують вплив кожного матеріалу в турбіні.
 	
-	## Blades
+	## Лопаті
 	<Table Columns="3">
 		<ColorBox>
 			<Box>
-				Material
+				Матеріал
 			</Box>
 		</ColorBox>
 		<ColorBox>
 			<Box>
-				Integrity
+				Міцність
 			</Box>
 		</ColorBox>
 		<ColorBox>
 			<Box>
-				Inertia
+				Інерція
 			</Box>
 		</ColorBox>
 
 		<ColorBox Color="#b18b25">
 			<Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-				Brass
+				Латунь
 			</Box>
 		</ColorBox>
 		<ColorBox>
@@ -710,7 +710,7 @@
 
 		<ColorBox Color="#80ffff">
 			<Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-				Diamond
+				Алмаз
 			</Box>
 		</ColorBox>
 		<ColorBox>
@@ -726,7 +726,7 @@
 
 		<ColorBox Color="#ffd700">
 			<Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-				Gold
+				Золото
 			</Box>
 		</ColorBox>
 		<ColorBox>
@@ -742,7 +742,7 @@
 
 		<ColorBox Color="#696969">
 			<Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-				Plasteel
+				Пласталь
 			</Box>
 		</ColorBox>
 		<ColorBox>
@@ -758,7 +758,7 @@
 
 		<ColorBox Color="#808080">
 			<Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-				Steel
+				Сталь
 			</Box>
 		</ColorBox>
 		<ColorBox>
@@ -773,22 +773,22 @@
 		</ColorBox>
     </Table>
 
-	## Stators
+	## Статори
 	<Table Columns="2">
 		<ColorBox>
 			<Box>
-				Material
+				Матеріал
 			</Box>
 		</ColorBox>
 		<ColorBox>
 			<Box>
-				Efficiency
+				ККД
 			</Box>
 		</ColorBox>
 		
 		<ColorBox Color="#ffd700">
 			<Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-				Gold
+				Золото
 			</Box>
 		</ColorBox>
 		<ColorBox>
@@ -799,7 +799,7 @@
 
 		<ColorBox Color="#c0c0c0">
 			<Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-				Silver
+				Срібло
 			</Box>
 		</ColorBox>
 		<ColorBox>
@@ -810,7 +810,7 @@
 
 		<ColorBox Color="#808080">
 			<Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="2">
-				Steel
+				Сталь
 			</Box>
 		</ColorBox>
 		<ColorBox>

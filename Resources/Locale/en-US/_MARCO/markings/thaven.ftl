@@ -1,153 +1,153 @@
 # Chest
 
-marking-BodyhairThaven = Body Hair
-marking-BodyhairThaven-hair = Body Hair
+marking-BodyhairThaven = Волосся на тілі
+marking-BodyhairThaven-hair = Волосся на тілі
 
-marking-Gills = Gills
-marking-Gills-gills = Gills
+marking-Gills = Зябра
+marking-Gills-gills = Зябра
 
-marking-ThavenAbs = Muscles
-marking-ThavenAbs-muscular = Muscles
+marking-ThavenAbs = М'язи
+marking-ThavenAbs-muscular = М'язи
 
-marking-ThavenBiteMark = Big Bite Scar
-marking-ThavenBiteMark-bitemark = Big Bite Scar
+marking-ThavenBiteMark = Великий шрам від укусу
+marking-ThavenBiteMark-bitemark = Великий шрам від укусу
 
-marking-ThavenBodyStripes = Pinstripes
-marking-ThavenBodyStripes-stripes = Pinstripes
+marking-ThavenBodyStripes = Тонкі смуги
+marking-ThavenBodyStripes-stripes = Тонкі смуги
 
-marking-ThavenChestScales = Scales
-marking-ThavenChestScales-scales = Scales
+marking-ThavenChestScales = Луска
+marking-ThavenChestScales-scales = Луска
 
-marking-ThavenChestTattoo1 = Back Tattoo
-marking-ThavenChestTattoo1-tat1 = Back Tattoo
+marking-ThavenChestTattoo1 = Тату на спині
+marking-ThavenChestTattoo1-tat1 = Тату на спині
 
-marking-ThavenSpinechill = Spinechill
-marking-ThavenSpinechill-spinechill = Spinechill
+marking-ThavenSpinechill = Холодок по хребту
+marking-ThavenSpinechill-spinechill = Холодок по хребту
 
-marking-ThavenSpines = Spines
-marking-ThavenSpines-spines = Spines
+marking-ThavenSpines = Шипи
+marking-ThavenSpines-spines = Шипи
 
-marking-ThavenTattooWave = Wave Tattoo
-marking-ThavenTattooWave-tattoowave = Wave Tattoo
+marking-ThavenTattooWave = Тату «Хвиля»
+marking-ThavenTattooWave-tattoowave = Тату «Хвиля»
 
-marking-ThavenTattooVines = Vine Tattoo
-marking-ThavenTattooVines-tattoovines = Vine Tattoo
+marking-ThavenTattooVines = Тату «Лоза»
+marking-ThavenTattooVines-tattoovines = Тату «Лоза»
 
-marking-ThavenTiger = Tiger Stripes
-marking-ThavenTiger-tiger1 = Tiger Belly
-marking-ThavenTiger-tiger2 = Tiger Stripes
+marking-ThavenTiger = Тигрові смуги
+marking-ThavenTiger-tiger1 = Тигровий живіт
+marking-ThavenTiger-tiger2 = Тигрові смуги
 
-marking-ThavenTopSurgery = Top Surgery
-marking-ThavenTopSurgery-nonaturals = Top Surgery
+marking-ThavenTopSurgery = Топ-хірургія
+marking-ThavenTopSurgery-nonaturals = Топ-хірургія
 
 # Head
 
-marking-ThavenHeadCap = Dappled Crown
-marking-ThavenHeadCap-cap1 = Crown
-marking-ThavenHeadCap-cap2 = Dapples
+marking-ThavenHeadCap = Плямиста корона
+marking-ThavenHeadCap-cap1 = Корона
+marking-ThavenHeadCap-cap2 = Плями
 
-marking-ThavenHeadScales = Scales
-marking-ThavenHeadScales-scales = Scales
+marking-ThavenHeadScales = Луска
+marking-ThavenHeadScales-scales = Луска
 
-marking-ThavenHeadStripes = Pinstripes
-marking-ThavenHeadStripes-stripes = Pinstripes
+marking-ThavenHeadStripes = Тонкі смуги
+marking-ThavenHeadStripes-stripes = Тонкі смуги
 
-marking-ThavenShadow = Gloomy
-marking-ThavenShadow-shadowthaven = Gloomy
+marking-ThavenShadow = Похмурий
+marking-ThavenShadow-shadowthaven = Похмурий
 
 # Snout
 
 # Eyes
 
-marking-SharkminnowEyeliner = Sharkminnow Eyeliner
-marking-SharkminnowEyeliner-sharkminnoweyeliner = Sharkminnow Eyeliner
+marking-SharkminnowEyeliner = Акуляча підводка
+marking-SharkminnowEyeliner-sharkminnoweyeliner = Акуляча підводка
 
-marking-ThavenEyesSharkminnow = Sharkminnow Eyes
-marking-ThavenEyesSharkminnow-sharkminnow = Sharkminnow Eyes
+marking-ThavenEyesSharkminnow = Акулячі очі
+marking-ThavenEyesSharkminnow-sharkminnow = Акулячі очі
 
-marking-ThavenEyesSharkminnowGlowing = Glowing Sharkminnow Eyes
-marking-ThavenEyesSharkminnowGlowing-sharkminnow = Glowing Sharkminnow Eyes
+marking-ThavenEyesSharkminnowGlowing = Акулячі очі, що світяться
+marking-ThavenEyesSharkminnowGlowing-sharkminnow = Акулячі очі, що світяться
 
-marking-ThavenLEyeGlow = Glowing Eye (Left)
-marking-ThavenLEyeGlow-glowleft = Glowing Eye (Left)
+marking-ThavenLEyeGlow = Око, що світиться (Ліве)
+marking-ThavenLEyeGlow-glowleft = Око, що світиться (Ліве)
 
-marking-ThavenREyeGlow = Glowing Eye (Right)
-marking-ThavenREyeGlow-glowright = Glowing Eye (Right)
+marking-ThavenREyeGlow = Око, що світиться (Праве)
+marking-ThavenREyeGlow-glowright = Око, що світиться (Праве)
 
 # RArm
 
-marking-ThavenRArmScales = Scales (Right Arm)
-marking-ThavenRArmScales-scales = Scales (Right Arm)
+marking-ThavenRArmScales = Луска (Права рука)
+marking-ThavenRArmScales-scales = Луска (Права рука)
 
-marking-ThavenRArmTattoo1 =  Arm Band (Right)
-marking-ThavenRArmTattoo1-tat1 = Arm Band (Right)
+marking-ThavenRArmTattoo1 = Тату на руці (Права)
+marking-ThavenRArmTattoo1-tat1 = Тату на руці (Права)
 
-marking-ThavenTigerRArm = Tiger Stripes (Right)
-marking-ThavenTigerRArm-tiger = Tiger Stripes (Right)
+marking-ThavenTigerRArm = Тигрові смуги (Праві)
+marking-ThavenTigerRArm-tiger = Тигрові смуги (Праві)
 
 # LArm
 
-marking-ThavenLArmScales = Scales (Left Arm)
-marking-ThavenLArmScales-scales = Scales (Left Arm)
+marking-ThavenLArmScales = Луска (Ліва рука)
+marking-ThavenLArmScales-scales = Луска (Ліва рука)
 
-marking-ThavenLArmTattoo1 = Arm Band (Left)
-marking-ThavenLArmTattoo1-tat1 = Arm Band (Left)
+marking-ThavenLArmTattoo1 = Тату на руці (Ліва)
+marking-ThavenLArmTattoo1-tat1 = Тату на руці (Ліва)
 
-marking-ThavenTigerLArm = Tiger Stripes (Left)
-marking-ThavenTigerLArm-tiger = Tiger Stripes (Left)
+marking-ThavenTigerLArm = Тигрові смуги (Ліві)
+marking-ThavenTigerLArm-tiger = Тигрові смуги (Ліві)
 
 # RLeg
 
-marking-ThavenRLegScales = Scales (Right)
-marking-ThavenRLegScales-scales = Scales (Right)
+marking-ThavenRLegScales = Луска (Права)
+marking-ThavenRLegScales-scales = Луска (Права)
 
 # LLeg
 
-marking-ThavenLLegScales = Scales (Left)
-marking-ThavenLLegScales-scales = Scales (Left)
+marking-ThavenLLegScales = Луска (Ліва)
+marking-ThavenLLegScales-scales = Луска (Ліва)
 
 # UndergarmentBottom
 
-marking-UnderwearBriefsT = Briefs
-marking-UnderwearBriefsT-briefs = Underwear
+marking-UnderwearBriefsT = Плавки
+marking-UnderwearBriefsT-briefs = Нижня білизна
 
-marking-UnderwearDefaultT = Boxers
-marking-UnderwearDefaultT-boxers = Underwear
+marking-UnderwearDefaultT = Боксери
+marking-UnderwearDefaultT-boxers = Нижня білизна
 
-marking-UnderwearLowridersT = Lowriders
-marking-UnderwearLowridersT-lowriders = Underwear
+marking-UnderwearLowridersT = Лоурайдери
+marking-UnderwearLowridersT-lowriders = Нижня білизна
 
-marking-UnderwearSatinT = Satin
-marking-UnderwearSatinT-satin = Underwear
+marking-UnderwearSatinT = Атлас
+marking-UnderwearSatinT-satin = Нижня білизна
 
-marking-UnderwearTangaT = Tanga
-marking-UnderwearTangaT-tanga = Underwear
+marking-UnderwearTangaT = Танга
+marking-UnderwearTangaT-tanga = Нижня білизна
 
 # UndergarmentTop
 
-marking-UndergarmentTopBinderT = Binder
-marking-UndergarmentTopBinderT-binder = Binder
+marking-UndergarmentTopBinderT = Биндер
+marking-UndergarmentTopBinderT-binder = Биндер
 
-marking-UndershirtBraClassicT = Bra
-marking-UndershirtBraClassicT-classic = Bra
+marking-UndershirtBraClassicT = Бра
+marking-UndershirtBraClassicT-classic = Бра
 
-marking-UndershirtBraSportsT = Bra (Sports)
-marking-UndershirtBraSportsT-sports = Bra
+marking-UndershirtBraSportsT = Бра (Спортивна)
+marking-UndershirtBraSportsT-sports = Бра
 
-marking-UndershirtBraStraplessT = Bra (Strapless)
-marking-UndershirtBraStraplessT-strapless = Bra
+marking-UndershirtBraStraplessT = Бра (Без бретелів)
+marking-UndershirtBraStraplessT-strapless = Бра
 
-marking-UndershirtDefaultT = Undershirt
-marking-UndershirtDefaultT-undershirt = Undershirt
+marking-UndershirtDefaultT = Футболка
+marking-UndershirtDefaultT-undershirt = Футболка
 
-marking-UndershirtGrossSleevelessT = Tanktop (Gross)
-marking-UndershirtGrossSleevelessT-grosssleeveless = Tanktop
+marking-UndershirtGrossSleevelessT = Маєчка (Відразлива)
+marking-UndershirtGrossSleevelessT-grosssleeveless = Маєчка
 
-marking-UndershirtNanotrasenT = Undershirt (Nanotrasen)
-marking-UndershirtNanotrasenT-nanotrasen = Undershirt
+marking-UndershirtNanotrasenT = Футболка (Nanotrasen)
+marking-UndershirtNanotrasenT-nanotrasen = Футболка
 
-marking-UndershirtRolledT = Undershirt (Cropped)
-marking-UndershirtRolledT-rolledundershirt = Undershirt
+marking-UndershirtRolledT = Футболка (Укорочена)
+marking-UndershirtRolledT-rolledundershirt = Футболка
 
 # LFoot
 
@@ -161,717 +161,717 @@ marking-UndershirtRolledT-rolledundershirt = Undershirt
 
 # Hair
 
-marking-BurqaSolidThaven = Burqa
-marking-BurqaSolidThaven-burqa = Burqa
+marking-BurqaSolidThaven = Бурка
+marking-BurqaSolidThaven-burqa = Бурка
 
-marking-HairFloralLongThaven = Floral hair (Long)
-marking-HairFloralLongThaven-florallong1 = Hair
-marking-HairFloralLongThaven-florallong2 = Flowers
+marking-HairFloralLongThaven = Квіткове волосся (Довге)
+marking-HairFloralLongThaven-florallong1 = Волосся
+marking-HairFloralLongThaven-florallong2 = Квіти
 
-marking-HairFloralMidThaven = Floral hair (Medium)
-marking-HairFloralMidThaven-floralmid1 = Hair
-marking-HairFloralMidThaven-floralmid2 = Flowers
+marking-HairFloralMidThaven = Квіткове волосся (Середнє)
+marking-HairFloralMidThaven-floralmid1 = Волосся
+marking-HairFloralMidThaven-floralmid2 = Квіти
 
-marking-HijabFashionableThaven = Hijab (Fashionable)
-marking-HijabFashionableThaven-hijabchic = Hijab (Fashionable)
+marking-HijabFashionableThaven = Хіджаб (Модний)
+marking-HijabFashionableThaven-hijabchic = Хіджаб (Модний)
 
-marking-HijabSimpleThaven = Hijab (Simple)
-marking-HijabSimpleThaven-hijabsimple = Hijab (Simple)
+marking-HijabSimpleThaven = Хіджаб (Простий)
+marking-HijabSimpleThaven-hijabsimple = Хіджаб (Простий)
 
-marking-MessyPonytailThaven = Messy Ponytail
-marking-MessyPonytailThaven-messyponytail = Messy Ponytail
+marking-MessyPonytailThaven = Неохайний хвостик
+marking-MessyPonytailThaven-messyponytail = Неохайний хвостик
 
-marking-NiqabThaven = Niqab
-marking-NiqabThaven-niqab = Niqab
+marking-NiqabThaven = Нікаб
+marking-NiqabThaven-niqab = Нікаб
 
-marking-ThavenHair80s = Short Hair 80s
-marking-ThavenHair80s-80s = Short Hair 80s
+marking-ThavenHair80s = Коротке волосся 80-х
+marking-ThavenHair80s-80s = Коротке волосся 80-х
 
-marking-ThavenHairA = Short Hair
-marking-ThavenHairA-a = Short Hair
+marking-ThavenHairA = Коротке волосся
+marking-ThavenHairA-a = Коротке волосся
 # did anyone else hear just one single angelic note
 
-marking-ThavenHairB = Shoulder-length Hair
-marking-ThavenHairB-b = Shoulder-length Hair
+marking-ThavenHairB = Волосся до плечей
+marking-ThavenHairB-b = Волосся до плечей
 
-marking-ThavenHairBald = Bald
-marking-ThavenHairBald-bald = Bald
+marking-ThavenHairBald = Лисина
+marking-ThavenHairBald-bald = Лисина
 
-marking-ThavenHairBaldfade = Fade (Bald)
-marking-ThavenHairBaldfade-baldface = Fade (Bald)
+marking-ThavenHairBaldfade = Фейд (Лисий)
+marking-ThavenHairBaldfade-baldface = Фейд (Лисий)
 
-marking-ThavenHairBalding = Balding Hair
-marking-ThavenHairBalding-e = Balding Hair
+marking-ThavenHairBalding = Лисіюче
+marking-ThavenHairBalding-e = Лисіюче
 
-marking-ThavenHairBedhead = Bedhead
-marking-ThavenHairBedhead-bedhead = Bedhead
+marking-ThavenHairBedhead = Недоглянутість
+marking-ThavenHairBedhead-bedhead = Недоглянутість
 
-marking-ThavenHairBedheadv2 = Bedhead 2
-marking-ThavenHairBedheadv2-bedhead2 = Bedhead 2
+marking-ThavenHairBedheadv2 = Недоглянутість 2
+marking-ThavenHairBedheadv2-bedhead2 = Недоглянутість 2
 
-marking-ThavenHairBedheadv3 = Bedhead 3
-marking-ThavenHairBedheadv3-bedhead3 = Bedhead 3
+marking-ThavenHairBedheadv3 = Недоглянутість 3
+marking-ThavenHairBedheadv3-bedhead3 = Недоглянутість 3
 
-marking-ThavenHairBeehive = Beehive
-marking-ThavenHairBeehive-beehive = Beehive
+marking-ThavenHairBeehive = Вулик
+marking-ThavenHairBeehive-beehive = Вулик
 
-marking-ThavenHairBeehive2 = Beehive 2
-marking-ThavenHairBeehive2-beehive2 = Beehive 2
+marking-ThavenHairBeehive2 = Вулик 2
+marking-ThavenHairBeehive2-beehive2 = Вулик 2
 
-marking-ThavenHairBigflattop = Flat Top (Big)
-marking-ThavenHairBigflattop-bigflattop = Flat Top (Big)
+marking-ThavenHairBigflattop = Флет-топ (Великий)
+marking-ThavenHairBigflattop-bigflattop = Флет-топ (Великий)
 
-marking-ThavenHairBigpompadour = Pompadour (Big)
-marking-ThavenHairBigpompadour-bigpompadour = Pompadour (Big)
+marking-ThavenHairBigpompadour = Помпадур (Великий)
+marking-ThavenHairBigpompadour-bigpompadour = Помпадур (Великий)
 
-marking-ThavenHairBob = Bob Hair
-marking-ThavenHairBob-bob = Bob Hair
+marking-ThavenHairBob = Каре
+marking-ThavenHairBob-bob = Каре
 
-marking-ThavenHairBob2 = Bob Hair 2
-marking-ThavenHairBob2-bob2 = Bob Hair 2
+marking-ThavenHairBob2 = Каре 2
+marking-ThavenHairBob2-bob2 = Каре 2
 
-marking-ThavenHairBob4 = Bob Hair 4
-marking-ThavenHairBob4-bob4 = Bob Hair 4
+marking-ThavenHairBob4 = Каре 4
+marking-ThavenHairBob4-bob4 = Каре 4
 
-marking-ThavenHairBob5 = Bob Hair 5
-marking-ThavenHairBob5-bob5 = Bob Hair 5
+marking-ThavenHairBob5 = Каре 5
+marking-ThavenHairBob5-bob5 = Каре 5
 
-marking-ThavenHairBobcurl = Bobcurl
-marking-ThavenHairBobcurl-bobcurl = Bobcurl
+marking-ThavenHairBobcurl = Кучеряве каре
+marking-ThavenHairBobcurl-bobcurl = Кучеряве каре
 
-marking-ThavenHairBobcut = Bob Hair 3
-marking-ThavenHairBobcut-bobcut = Bob Hair 3
+marking-ThavenHairBobcut = Каре 3
+marking-ThavenHairBobcut-bobcut = Каре 3
 
-marking-ThavenHairBowlcut = Bowlcut
-marking-ThavenHairBowlcut-bowlcut = Bowlcut
+marking-ThavenHairBowlcut = Горщиком
+marking-ThavenHairBowlcut-bowlcut = Горщиком
 
-marking-ThavenHairBowlcut2 = Bowlcut 2
-marking-ThavenHairBowlcut2-bowlcut2 = Bowlcut 2
+marking-ThavenHairBowlcut2 = Горщиком 2
+marking-ThavenHairBowlcut2-bowlcut2 = Горщиком 2
 
-marking-ThavenHairBraid = Braid (Floorlength)
-marking-ThavenHairBraid-braid = Braid (Floorlength)
+marking-ThavenHairBraid = Коса (До підлоги)
+marking-ThavenHairBraid-braid = Коса (До підлоги)
 
-marking-ThavenHairBraid2 = Braid (High)
-marking-ThavenHairBraid2-braid2 = Braid (High)
+marking-ThavenHairBraid2 = Коса (Висока)
+marking-ThavenHairBraid2-braid2 = Коса (Висока)
 
-marking-ThavenHairBraided = Braided
-marking-ThavenHairBraided-braided = Braided
+marking-ThavenHairBraided = Заплетене
+marking-ThavenHairBraided-braided = Заплетене
 
-marking-ThavenHairBraidfront = Braided Front
-marking-ThavenHairBraidfront-braidfront = Braided Front
+marking-ThavenHairBraidfront = Заплетена передня частина
+marking-ThavenHairBraidfront-braidfront = Заплетена передня частина
 
-marking-ThavenHairBraidtail = Braided Tail
-marking-ThavenHairBraidtail-braidtail = Braided Tail
+marking-ThavenHairBraidtail = Заплетений хвіст
+marking-ThavenHairBraidtail-braidtail = Заплетений хвіст
 
-marking-ThavenHairBun = Bun Head
-marking-ThavenHairBun-bun = Bun Head
+marking-ThavenHairBun = Пучок
+marking-ThavenHairBun-bun = Пучок
 
-marking-ThavenHairBun3 = Bun Head 3
-marking-ThavenHairBun3-bun3 = Bun Head 3
+marking-ThavenHairBun3 = Пучок 3
+marking-ThavenHairBun3-bun3 = Пучок 3
 
-marking-ThavenHairBunhead2 = Bun Head 2
-marking-ThavenHairBunhead2-bunhead2 = Bun Head 2
+marking-ThavenHairBunhead2 = Пучок 2
+marking-ThavenHairBunhead2-bunhead2 = Пучок 2
 
-marking-ThavenHairBusiness = Business Hair
-marking-ThavenHairBusiness-business = Business Hair
+marking-ThavenHairBusiness = Ділове волосся
+marking-ThavenHairBusiness-business = Ділове волосся
 
-marking-ThavenHairBusiness2 = Business Hair 2
-marking-ThavenHairBusiness2-business2 = Business Hair 2
+marking-ThavenHairBusiness2 = Ділове волосся 2
+marking-ThavenHairBusiness2-business2 = Ділове волосся 2
 
-marking-ThavenHairBusiness3 = Business Hair 3
-marking-ThavenHairBusiness3-business3 = Business Hair 3
+marking-ThavenHairBusiness3 = Ділове волосся 3
+marking-ThavenHairBusiness3-business3 = Ділове волосся 3
 
-marking-ThavenHairBusiness4 = Business Hair 4
-marking-ThavenHairBusiness4-business4 = Business Hair 4
+marking-ThavenHairBusiness4 = Ділове волосся 4
+marking-ThavenHairBusiness4-business4 = Ділове волосся 4
 
-marking-ThavenHairBuzzcut = Buzzcut
-marking-ThavenHairBuzzcut-buzzcut = Buzzcut
+marking-ThavenHairBuzzcut = Під машинку
+marking-ThavenHairBuzzcut-buzzcut = Під машинку
 
-marking-ThavenHairC = Cut Hair
-marking-ThavenHairC-c = Cut Hair
+marking-ThavenHairC = Стрижка
+marking-ThavenHairC-c = Стрижка
 
-marking-ThavenHairCia = CIA
-marking-ThavenHairCia-cia = CIA
+marking-ThavenHairCia = ЦРУ
+marking-ThavenHairCia-cia = ЦРУ
 
-marking-ThavenHairClassicAfro = Classic Afro
-marking-ThavenHairClassicAfro-classicafro = Classic Afro
+marking-ThavenHairClassicAfro = Класичне афро
+marking-ThavenHairClassicAfro-classicafro = Класичне афро
 
-marking-ThavenHairClassicCia = Classic CIA
-marking-ThavenHairClassicCia-classiccia = Classic CIA
+marking-ThavenHairClassicCia = Класичне ЦРУ
+marking-ThavenHairClassicCia-classiccia = Класичне ЦРУ
 
-marking-ThavenHairClassicciaBusiness = Classic CIA Business
-marking-ThavenHairClassicciaBusiness-classicciabusiness = Classic CIA Business
+marking-ThavenHairClassicciaBusiness = Класичне ЦРУ-бізнес
+marking-ThavenHairClassicciaBusiness-classicciabusiness = Класичне ЦРУ-бізнес
 
-marking-ThavenHairClassicCornrows = Classic Cornrows
-marking-ThavenHairClassicCornrows-classiccornrows = Classic Cornrows
+marking-ThavenHairClassicCornrows = Класичні корнроу
+marking-ThavenHairClassicCornrows-classiccornrows = Класичні корнроу
 
-marking-ThavenHairClassicCornrows2 = Classic Cornrows 2
-marking-ThavenHairClassicCornrows2-cornrows2 = Classic Cornrows 2
+marking-ThavenHairClassicCornrows2 = Класичні корнроу 2
+marking-ThavenHairClassicCornrows2-cornrows2 = Класичні корнроу 2
 
-marking-ThavenHairClassicFloorlengthBedhead = Classic Floorlength Bedhead
-marking-ThavenHairClassicFloorlengthBedhead-classicfloorlengthbedhead = Classic Floorlength Bedhead
+marking-ThavenHairClassicFloorlengthBedhead = Класична недоглянутість до підлоги
+marking-ThavenHairClassicFloorlengthBedhead-classicfloorlengthbedhead = Класична недоглянутість до підлоги
 
-marking-ThavenHairClassicLong2 = Classic Long Hair 2
-marking-ThavenHairClassicLong2-classiclong2 = Classic Long Hair 2
+marking-ThavenHairClassicLong2 = Класичне довге волосся 2
+marking-ThavenHairClassicLong2-classiclong2 = Класичне довге волосся 2
 
-marking-ThavenHairClassicLong3 = Classic Long Hair 3
-marking-ThavenHairClassicLong3-classiclong3 = Classic Long Hair 3
+marking-ThavenHairClassicLong3 = Класичне довге волосся 3
+marking-ThavenHairClassicLong3-classiclong3 = Класичне довге волосся 3
 
-marking-ThavenHairClassicModern = Classic Modern
-marking-ThavenHairClassicModern-modern = Classic Modern
+marking-ThavenHairClassicModern = Класичне сучасне
+marking-ThavenHairClassicModern-modern = Класичне сучасне
 
-marking-ThavenHairClassicMulder = Classic Mulder
-marking-ThavenHairClassicMulder-classicmulder = Classic Mulder
+marking-ThavenHairClassicMulder = Класичний Малдер
+marking-ThavenHairClassicMulder-classicmulder = Класичний Малдер
 
-marking-ThavenHairClassicWisp = Classic Wisp
-marking-ThavenHairClassicWisp-classicwisp = Classic Wisp
+marking-ThavenHairClassicWisp = Класична пасминка
+marking-ThavenHairClassicWisp-classicwisp = Класична пасминка
 
-marking-ThavenHairCoffeeHouse = Coffee House
-marking-ThavenHairCoffeeHouse-coffeehouse = Coffee House
+marking-ThavenHairCoffeeHouse = Кав'ярня
+marking-ThavenHairCoffeeHouse-coffeehouse = Кав'ярня
 
-marking-ThavenHairCombover = Combover
-marking-ThavenHairCombover-combover = Combover
+marking-ThavenHairCombover = Комбовер
+marking-ThavenHairCombover-combover = Комбовер
 
-marking-ThavenHairCornrowbraid = Cornrow Braid
-marking-ThavenHairCornrowbraid-cornrowbraid = Cornrow Braid
+marking-ThavenHairCornrowbraid = Корнроу-коса
+marking-ThavenHairCornrowbraid-cornrowbraid = Корнроу-коса
 
-marking-ThavenHairCornrowbun = Cornrow Bun
-marking-ThavenHairCornrowbun-cornrowbun = Cornrow Bun
+marking-ThavenHairCornrowbun = Корнроу-пучок
+marking-ThavenHairCornrowbun-cornrowbun = Корнроу-пучок
 
-marking-ThavenHairCornrows = Cornrows
-marking-ThavenHairCornrows-cornrows = Cornrows
+marking-ThavenHairCornrows = Корнроу
+marking-ThavenHairCornrows-cornrows = Корнроу
 
-marking-ThavenHairCornrows2 = Cornrows 2
-marking-ThavenHairCornrows2-cornrows2 = Cornrows 2
+marking-ThavenHairCornrows2 = Корнроу 2
+marking-ThavenHairCornrows2-cornrows2 = Корнроу 2
 
-marking-ThavenHairCornrowtail = Cornrow Tail
-marking-ThavenHairCornrowtail-cornrowtail = Cornrow Tail
+marking-ThavenHairCornrowtail = Корнроу-хвостик
+marking-ThavenHairCornrowtail-cornrowtail = Корнроу-хвостик
 
-marking-ThavenHairCountry = Ponytail (Country)
-marking-ThavenHairCountry-country = Ponytail (Country)
+marking-ThavenHairCountry = Хвостик (Сільський)
+marking-ThavenHairCountry-country = Хвостик (Сільський)
 
-marking-ThavenHairCrewcut = Crewcut
-marking-ThavenHairCrewcut-crewcut = Crewcut
+marking-ThavenHairCrewcut = Крюкут
+marking-ThavenHairCrewcut-crewcut = Крюкут
 
-marking-ThavenHairCrewcut2 = Crewcut 2
-marking-ThavenHairCrewcut2-crewcut2 = Crewcut 2
+marking-ThavenHairCrewcut2 = Крюкут 2
+marking-ThavenHairCrewcut2-crewcut2 = Крюкут 2
 
-marking-ThavenHairCurls = Curls
-marking-ThavenHairCurls-curls = Curls
+marking-ThavenHairCurls = Кучері
+marking-ThavenHairCurls-curls = Кучері
 
-marking-ThavenHairDandypompadour = Dandy Pompadour
-marking-ThavenHairDandypompadour-dandypompadour = Dandy Pompadour
+marking-ThavenHairDandypompadour = Денді-помпадур
+marking-ThavenHairDandypompadour-dandypompadour = Денді-помпадур
 
-marking-ThavenHairDevilock = Devil Lock
-marking-ThavenHairDevilock-devilock = Devil Lock
+marking-ThavenHairDevilock = Диявольська прядь
+marking-ThavenHairDevilock-devilock = Диявольська прядь
 
-marking-ThavenHairDoublebun = Double Bun
-marking-ThavenHairDoublebun-doublebun = Double Bun
+marking-ThavenHairDoublebun = Подвійний пучок
+marking-ThavenHairDoublebun-doublebun = Подвійний пучок
 
-marking-ThavenHairDoublebunLong = Double Bun Long
-marking-ThavenHairDoublebunLong-doublebunlong = Double Bun Long
+marking-ThavenHairDoublebunLong = Подвійний пучок (Довгий)
+marking-ThavenHairDoublebunLong-doublebunlong = Подвійний пучок (Довгий)
 
-marking-ThavenHairDreads = Dreadlocks
-marking-ThavenHairDreads-dreads = Dreadlocks
+marking-ThavenHairDreads = Дредлоки
+marking-ThavenHairDreads-dreads = Дредлоки
 
-marking-ThavenHairDrillHair = Drill Hair
-marking-ThavenHairDrillHair-drillhair = Drill Hair
+marking-ThavenHairDrillHair = Кудрі-дрилі
+marking-ThavenHairDrillHair-drillhair = Кудрі-дрилі
 
-marking-ThavenHairDrillhairextended = Drill Hair (Extended)
-marking-ThavenHairDrillhairextended-drillhairextended = Drill Hair (Extended)
+marking-ThavenHairDrillhairextended = Кудрі-дрилі (Подовжені)
+marking-ThavenHairDrillhairextended-drillhairextended = Кудрі-дрилі (Подовжені)
 
-marking-ThavenHairDrillruru = Drillruru
-marking-ThavenHairDrillruru-drillruru = Drillruru
+marking-ThavenHairDrillruru = Дрілрору
+marking-ThavenHairDrillruru-drillruru = Дрілрору
 
-marking-ThavenHairDyedLong = Dyed Long
-marking-ThavenHairDyedLong-dyedlong1 = Dyed Long
+marking-ThavenHairDyedLong = Фарбоване (Довге)
+marking-ThavenHairDyedLong-dyedlong1 = Фарбоване (Довге)
 
-marking-ThavenHairDyedShort = Dyed Short
-marking-ThavenHairDyedShort-dyedshort1 = Dyed Short
+marking-ThavenHairDyedShort = Фарбоване (Коротке)
+marking-ThavenHairDyedShort-dyedshort1 = Фарбоване (Коротке)
 
-marking-ThavenHairEmo2 = Emo
-marking-ThavenHairEmo2-emo2 = Emo
+marking-ThavenHairEmo2 = Емо
+marking-ThavenHairEmo2-emo2 = Емо
 
-marking-ThavenHairEmofringe = Emo Fringe
-marking-ThavenHairEmofringe-emofringe = Emo Fringe
+marking-ThavenHairEmofringe = Емо-чубчик
+marking-ThavenHairEmofringe-emofringe = Емо-чубчик
 
-marking-ThavenHairFather = Father
-marking-ThavenHairFather-father = Father
+marking-ThavenHairFather = Отець
+marking-ThavenHairFather-father = Отець
 
-marking-ThavenHairFeather = Feather
-marking-ThavenHairFeather-feather = Feather
+marking-ThavenHairFeather = Перо
+marking-ThavenHairFeather-feather = Перо
 
-marking-ThavenHairFlair = Flair
-marking-ThavenHairFlair-flair = Flair
+marking-ThavenHairFlair = Флер
+marking-ThavenHairFlair-flair = Флер
 
-marking-ThavenHairFloorlengthBedhead = Floorlength Bedhead
-marking-ThavenHairFloorlengthBedhead-floorlengthbedhead = Floorlength Bedhead
+marking-ThavenHairFloorlengthBedhead = Недоглянутість до підлоги
+marking-ThavenHairFloorlengthBedhead-floorlengthbedhead = Недоглянутість до підлоги
 
-marking-ThavenHairFlow = Flow Hair
-marking-ThavenHairFlow-f = Flow Hair
+marking-ThavenHairFlow = Струмісте волосся
+marking-ThavenHairFlow-f = Струмісте волосся
 
-marking-ThavenHairFrenchbraid = French Braid
-marking-ThavenHairFrenchbraid-frenchbraid = French Braid
+marking-ThavenHairFrenchbraid = Французька коса
+marking-ThavenHairFrenchbraid-frenchbraid = Французька коса
 
-marking-ThavenHairFringetail = Ponytail (Fringe)
-marking-ThavenHairFringetail-fringetail = Ponytail (Fringe)
+marking-ThavenHairFringetail = Хвостик (З чубчиком)
+marking-ThavenHairFringetail-fringetail = Хвостик (З чубчиком)
 
-marking-ThavenHairGelled = Gelled Back
-marking-ThavenHairGelled-gelled = Gelled Back
+marking-ThavenHairGelled = Закладене гелем
+marking-ThavenHairGelled-gelled = Закладене гелем
 
-marking-ThavenHairGentle = Gentle
-marking-ThavenHairGentle-gentle = Gentle
+marking-ThavenHairGentle = Ніжне
+marking-ThavenHairGentle-gentle = Ніжне
 
-marking-ThavenHairHalfbang = Half-banged Hair
-marking-ThavenHairHalfbang-halfbang = Half-banged Hair
+marking-ThavenHairHalfbang = З чубчиком
+marking-ThavenHairHalfbang-halfbang = З чубчиком
 
-marking-ThavenHairHalfbang2 = Half-banged Hair 2
-marking-ThavenHairHalfbang2-halfbang2 = Half-banged Hair 2
+marking-ThavenHairHalfbang2 = З чубчиком 2
+marking-ThavenHairHalfbang2-halfbang2 = З чубчиком 2
 
-marking-ThavenHairHalfshaved = Half-shaved
-marking-ThavenHairHalfshaved-halfshaved = Half-shaved
+marking-ThavenHairHalfshaved = Наполовину вибрите
+marking-ThavenHairHalfshaved-halfshaved = Наполовину вибрите
 
-marking-ThavenHairHalfUpLong = Half-Up (Long)
-marking-ThavenHairHalfUpLong-halfuplong = Half-Up (Long)
+marking-ThavenHairHalfUpLong = Наполовину зібране (Довге)
+marking-ThavenHairHalfUpLong-halfuplong = Наполовину зібране (Довге)
 
-marking-ThavenHairHalfUpShort = Half-Up (Short)
-marking-ThavenHairHalfUpShort-halfupshort = Half-Up (Short)
+marking-ThavenHairHalfUpShort = Наполовину зібране (Коротке)
+marking-ThavenHairHalfUpShort-halfupshort = Наполовину зібране (Коротке)
 
-marking-ThavenHairHalfUpUndercut = Half-Up (Undercut)
-marking-ThavenHairHalfUpUndercut-halfupundercut = Half-Up (Undercut)
+marking-ThavenHairHalfUpUndercut = Наполовину зібране (Андеркат)
+marking-ThavenHairHalfUpUndercut-halfupundercut = Наполовину зібране (Андеркат)
 
-marking-ThavenHairHbraid = Braid (Low)
-marking-ThavenHairHbraid-hbraid = Braid (Low)
+marking-ThavenHairHbraid = Коса (Низька)
+marking-ThavenHairHbraid-hbraid = Коса (Низька)
 
-marking-ThavenHairHedgehog = Hedgehog Hair
-marking-ThavenHairHedgehog-hedgehog = Hedgehog Hair
+marking-ThavenHairHedgehog = Їжачок
+marking-ThavenHairHedgehog-hedgehog = Їжачок
 
-marking-ThavenHairHighfade = Fade (High)
-marking-ThavenHairHighfade-highfade = Fade (High)
+marking-ThavenHairHighfade = Фейд (Високий)
+marking-ThavenHairHighfade-highfade = Фейд (Високий)
 
-marking-ThavenHairHighponytail = Ponytail (High)
-marking-ThavenHairHighponytail-highponytail = Ponytail (High)
+marking-ThavenHairHighponytail = Хвостик (Високий)
+marking-ThavenHairHighponytail-highponytail = Хвостик (Високий)
 
-marking-ThavenHairHimecut = Hime Cut
-marking-ThavenHairHimecut-himecut = Hime Cut
+marking-ThavenHairHimecut = Хіме
+marking-ThavenHairHimecut-himecut = Хіме
 
-marking-ThavenHairHimecut2 = Hime Cut 2
-marking-ThavenHairHimecut2-himecut2 = Hime Cut 2
+marking-ThavenHairHimecut2 = Хіме 2
+marking-ThavenHairHimecut2-himecut2 = Хіме 2
 
-marking-ThavenHairHimeup = Hime Updo
-marking-ThavenHairHimeup-himeup = Hime Updo
+marking-ThavenHairHimeup = Хіме-вузол
+marking-ThavenHairHimeup-himeup = Хіме-вузол
 
-marking-ThavenHairHitop = Hitop
-marking-ThavenHairHitop-hitop = Hitop
+marking-ThavenHairHitop = Хай-топ
+marking-ThavenHairHitop-hitop = Хай-топ
 
-marking-ThavenHairJade = Jade
-marking-ThavenHairJade-jade = Jade
+marking-ThavenHairJade = Джейд
+marking-ThavenHairJade-jade = Джейд
 
-marking-ThavenHairJensen = Jensen Hair
-marking-ThavenHairJensen-jensen = Jensen Hair
+marking-ThavenHairJensen = Волосся Дженсена
+marking-ThavenHairJensen-jensen = Волосся Дженсена
 
-marking-ThavenHairJoestar = Joestar
-marking-ThavenHairJoestar-joestar = Joestar
+marking-ThavenHairJoestar = Джостар
+marking-ThavenHairJoestar-joestar = Джостар
 
-marking-ThavenHairKagami = Pigtails
-marking-ThavenHairKagami-kagami = Pigtails
+marking-ThavenHairKagami = Косички
+marking-ThavenHairKagami-kagami = Косички
 
-marking-ThavenHairKeanu = Keanu Hair
-marking-ThavenHairKeanu-keanu = Keanu Hair
+marking-ThavenHairKeanu = Волосся Кіану
+marking-ThavenHairKeanu-keanu = Волосся Кіану
 
-marking-ThavenHairKusanagi = Kusanagi Hair
-marking-ThavenHairKusanagi-kusanagi = Kusanagi Hair
+marking-ThavenHairKusanagi = Волосся Кусанагі
+marking-ThavenHairKusanagi-kusanagi = Волосся Кусанагі
 
-marking-ThavenHairLargebun = Bun (Large)
-marking-ThavenHairLargebun-largebun = Bun (Large)
+marking-ThavenHairLargebun = Пучок (Великий)
+marking-ThavenHairLargebun-largebun = Пучок (Великий)
 
-marking-ThavenHairLbangs = Long Bangs
-marking-ThavenHairLbangs-lbangs = Long Bangs
+marking-ThavenHairLbangs = Довгий чубчик
+marking-ThavenHairLbangs-lbangs = Довгий чубчик
 
-marking-ThavenHairLong = Long Hair 1
-marking-ThavenHairLong-long = Long Hair 1
+marking-ThavenHairLong = Довге волосся 1
+marking-ThavenHairLong-long = Довге волосся 1
 
-marking-ThavenHairLong2 = Long Hair 2
-marking-ThavenHairLong2-long2 = Long Hair 2
+marking-ThavenHairLong2 = Довге волосся 2
+marking-ThavenHairLong2-long2 = Довге волосся 2
 
-marking-ThavenHairLong3 = Long Hair 3
-marking-ThavenHairLong3-long3 = Long Hair 3
+marking-ThavenHairLong3 = Довге волосся 3
+marking-ThavenHairLong3-long3 = Довге волосся 3
 
-marking-ThavenHairLongBedhead = Long Bedhead
-marking-ThavenHairLongBedhead-longbedhead = Long Bedhead
+marking-ThavenHairLongBedhead = Довга недоглянутість
+marking-ThavenHairLongBedhead-longbedhead = Довга недоглянутість
 
-marking-ThavenHairLongBedhead2 = Long Bedhead 2
-marking-ThavenHairLongBedhead2-longbedhead2 = Long Bedhead 2
+marking-ThavenHairLongBedhead2 = Довга недоглянутість 2
+marking-ThavenHairLongBedhead2-longbedhead2 = Довга недоглянутість 2
 
-marking-ThavenHairLongeremo = Longer Emo
-marking-ThavenHairLongeremo-longeremo = Longer Emo
+marking-ThavenHairLongeremo = Довге емо
+marking-ThavenHairLongeremo-longeremo = Довге емо
 
-marking-ThavenHairLongest = Very Long Hair 2
-marking-ThavenHairLongest-longest = Very Long Hair 2
+marking-ThavenHairLongest = Дуже довге волосся 2
+marking-ThavenHairLongest-longest = Дуже довге волосся 2
 
-marking-ThavenHairLongest2 = Very Long Over Eye
-marking-ThavenHairLongest2-longest2 = Very Long Over Eye
+marking-ThavenHairLongest2 = Дуже довге на око
+marking-ThavenHairLongest2-longest2 = Дуже довге на око
 
-marking-ThavenHairLongfringe = Long Fringe
-marking-ThavenHairLongfringe-longfringe = Long Fringe
+marking-ThavenHairLongfringe = Довгий чубчик
+marking-ThavenHairLongfringe-longfringe = Довгий чубчик
 
-marking-ThavenHairLongovereye = Long Over Eye
-marking-ThavenHairLongovereye-longovereye = Long Over Eye
+marking-ThavenHairLongovereye = Довге на око
+marking-ThavenHairLongovereye-longovereye = Довге на око
 
-marking-ThavenHairLongsidepart = Long Side Part
+marking-ThavenHairLongsidepart = Довгий бічний проділ
 
-marking-ThavenHairLongstraightponytail = Ponytail (Long)
-marking-ThavenHairLongstraightponytail-longsidepart = Ponytail (Long)
+marking-ThavenHairLongstraightponytail = Хвостик (Довгий)
+marking-ThavenHairLongstraightponytail-longsidepart = Хвостик (Довгий)
 
-marking-ThavenHairLongWithBundles = Long With Bundles
-marking-ThavenHairLongWithBundles-longbundled = Long With Bundles
+marking-ThavenHairLongWithBundles = Довге з пасмами
+marking-ThavenHairLongWithBundles-longbundled = Довге з пасмами
 
-marking-ThavenHairLowfade = Fade (Low)
-marking-ThavenHairLowfade-lowfade = Fade (Low)
+marking-ThavenHairLowfade = Фейд (Низький)
+marking-ThavenHairLowfade-lowfade = Фейд (Низький)
 
-marking-ThavenHairManbun = Bun (Manbun)
-marking-ThavenHairManbun-manbun = Bun (Manbun)
+marking-ThavenHairManbun = Пучок (Чоловічий)
+marking-ThavenHairManbun-manbun = Пучок (Чоловічий)
 
-marking-ThavenHairMedfade = Fade (Medium)
-marking-ThavenHairMedfade-medfade = Fade (Medium)
+marking-ThavenHairMedfade = Фейд (Середній)
+marking-ThavenHairMedfade-medfade = Фейд (Середній)
 
-marking-ThavenHairMediumSidepart = Medium Side Part
-marking-ThavenHairMediumSidepart-mediumsidepart = Medium Side Part
+marking-ThavenHairMediumSidepart = Середній бічний проділ
+marking-ThavenHairMediumSidepart-mediumsidepart = Середній бічний проділ
 
-marking-ThavenHairMegaeyebrows = Mega Eyebrows
-marking-ThavenHairMegaeyebrows-megaeyebrows = Mega Eyebrows
+marking-ThavenHairMegaeyebrows = Мега-брови
+marking-ThavenHairMegaeyebrows-megaeyebrows = Мега-брови
 
-marking-ThavenHairMessy = Messy
-marking-ThavenHairMessy-messy = Messy
+marking-ThavenHairMessy = Неохайне
+marking-ThavenHairMessy-messy = Неохайне
 
-marking-ThavenHairMidPartLong = Middle Part (Long)
-marking-ThavenHairMidPartLong-midpartlong = Middle Part (Long)
+marking-ThavenHairMidPartLong = Проділ посередині (Довгий)
+marking-ThavenHairMidPartLong-midpartlong = Проділ посередині (Довгий)
 
-marking-ThavenHairMidPartLonger = Middle Part (Longer)
-marking-ThavenHairMidPartLonger-midpartlonger = Middle Part (Longer)
+marking-ThavenHairMidPartLonger = Проділ посередині (Довший)
+marking-ThavenHairMidPartLonger-midpartlonger = Проділ посередині (Довший)
 
-marking-ThavenHairModern = Modern
-marking-ThavenHairModern-modern = Modern
+marking-ThavenHairModern = Сучасне
+marking-ThavenHairModern-modern = Сучасне
 
-marking-ThavenHairMohawk = Mohawk
-marking-ThavenHairMohawk-d = Mohawk
+marking-ThavenHairMohawk = Ірокез
+marking-ThavenHairMohawk-d = Ірокез
 
-marking-ThavenHairMulder = Mulder
-marking-ThavenHairMulder-mulder = Mulder
+marking-ThavenHairMulder = Малдер
+marking-ThavenHairMulder-mulder = Малдер
 
-marking-ThavenHairMullet = Mullet
-marking-ThavenHairMullet-mullet = Mullet
+marking-ThavenHairMullet = Маллет
+marking-ThavenHairMullet-mullet = Маллет
 
-marking-ThavenHairMulletSideshave = Mullet (Sideshave)
-marking-ThavenHairMulletSideshave-mulletsideshave = Mullet (Sideshave)
+marking-ThavenHairMulletSideshave = Маллет (Вибритий бік)
+marking-ThavenHairMulletSideshave-mulletsideshave = Маллет (Вибритий бік)
 
-marking-ThavenHairNitori = Nitori
-marking-ThavenHairNitori-nitori = Nitori
+marking-ThavenHairNitori = Ніторі
+marking-ThavenHairNitori-nitori = Ніторі
 
-marking-ThavenHairNofade = Fade (None)
-marking-ThavenHairNofade-nofade = Fade (None)
+marking-ThavenHairNofade = Фейд (Немає)
+marking-ThavenHairNofade-nofade = Фейд (Немає)
 
-marking-ThavenHairOdango = Odango
-marking-ThavenHairOdango-odango = Odango
+marking-ThavenHairOdango = Оданго
+marking-ThavenHairOdango-odango = Оданго
 
-marking-ThavenHairOmbre = Ombre
-marking-ThavenHairOmbre-ombre = Ombre
+marking-ThavenHairOmbre = Омбре
+marking-ThavenHairOmbre-ombre = Омбре
 
-marking-ThavenHairOneshoulder = One Shoulder
-marking-ThavenHairOneshoulder-oneshoulder = One Shoulder
+marking-ThavenHairOneshoulder = На одне плече
+marking-ThavenHairOneshoulder-oneshoulder = На одне плече
 
-marking-ThavenHairOxton = Oxton
-marking-ThavenHairOxton-oxton = Oxton
+marking-ThavenHairOxton = Окстон
+marking-ThavenHairOxton-oxton = Окстон
 
-marking-ThavenHairPart = Parted (Side)
-marking-ThavenHairPart-part = Parted (Side)
+marking-ThavenHairPart = Проділ (Бічний)
+marking-ThavenHairPart-part = Проділ (Бічний)
 
-marking-ThavenHairParted = Parted
-marking-ThavenHairParted-parted = Parted
+marking-ThavenHairParted = Проділ
+marking-ThavenHairParted-parted = Проділ
 
-marking-ThavenHairPigtails = Pigtails 2
-marking-ThavenHairPigtails-pigtails = Pigtails 2
+marking-ThavenHairPigtails = Косички 2
+marking-ThavenHairPigtails-pigtails = Косички 2
 
-marking-ThavenHairPigtails2 = Pigtails 3
-marking-ThavenHairPigtails2-pigtails2 = Pigtails 3
+marking-ThavenHairPigtails2 = Косички 3
+marking-ThavenHairPigtails2-pigtails2 = Косички 3
 
-marking-ThavenHairPixie = Pixie Cut
-marking-ThavenHairPixie-pixie = Pixie Cut
+marking-ThavenHairPixie = Піксі
+marking-ThavenHairPixie-pixie = Піксі
 
-marking-ThavenHairPompadour = Pompadour
-marking-ThavenHairPompadour-pompadour = Pompadour
+marking-ThavenHairPompadour = Помпадур
+marking-ThavenHairPompadour-pompadour = Помпадур
 
-marking-ThavenHairPonytail = Ponytail
-marking-ThavenHairPonytail-ponytail = Ponytail
+marking-ThavenHairPonytail = Хвостик
+marking-ThavenHairPonytail-ponytail = Хвостик
 
-marking-ThavenHairPonytail2 = Ponytail 2
-marking-ThavenHairPonytail2-ponytail2 = Ponytail 2
+marking-ThavenHairPonytail2 = Хвостик 2
+marking-ThavenHairPonytail2-ponytail2 = Хвостик 2
 
-marking-ThavenHairPonytail3 = Ponytail 3
-marking-ThavenHairPonytail3-ponytail3 = Ponytail 3
+marking-ThavenHairPonytail3 = Хвостик 3
+marking-ThavenHairPonytail3-ponytail3 = Хвостик 3
 
-marking-ThavenHairPonytail4 = Ponytail 4
-marking-ThavenHairPonytail4-ponytail4 = Ponytail 4
+marking-ThavenHairPonytail4 = Хвостик 4
+marking-ThavenHairPonytail4-ponytail4 = Хвостик 4
 
-marking-ThavenHairPonytail5 = Ponytail 5
-marking-ThavenHairPonytail5-ponytail5 = Ponytail 5
+marking-ThavenHairPonytail5 = Хвостик 5
+marking-ThavenHairPonytail5-ponytail5 = Хвостик 5
 
-marking-ThavenHairPonytail6 = Ponytail 6
-marking-ThavenHairPonytail6-ponytail6 = Ponytail 6
+marking-ThavenHairPonytail6 = Хвостик 6
+marking-ThavenHairPonytail6-ponytail6 = Хвостик 6
 
-marking-ThavenHairPonytail7 = Ponytail 7
-marking-ThavenHairPonytail7-ponytail7 = Ponytail 7
+marking-ThavenHairPonytail7 = Хвостик 7
+marking-ThavenHairPonytail7-ponytail7 = Хвостик 7
 
-marking-ThavenHairPoofy = Poofy
-marking-ThavenHairPoofy-poofy = Poofy
+marking-ThavenHairPoofy = Пишне
+marking-ThavenHairPoofy-poofy = Пишне
 
-marking-ThavenHairProtagonist = Slightly Long Hair
-marking-ThavenHairProtagonist-protagonist = Slightly Long Hair
+marking-ThavenHairProtagonist = Трохи довге волосся
+marking-ThavenHairProtagonist-protagonist = Трохи довге волосся
 
-marking-ThavenHairQuiff = Quiff
-marking-ThavenHairQuiff-quiff = Quiff
+marking-ThavenHairQuiff = Квиф
+marking-ThavenHairQuiff-quiff = Квиф
 
-marking-ThavenHairReversemohawk = Mohawk (Reverse)
-marking-ThavenHairReversemohawk-reversemohawk = Mohawk (Reverse)
+marking-ThavenHairReversemohawk = Ірокез (Навпаки)
+marking-ThavenHairReversemohawk-reversemohawk = Ірокез (Навпаки)
 
-marking-ThavenHairRonin = Ronin
-marking-ThavenHairRonin-ronin = Ronin
+marking-ThavenHairRonin = Ронін
+marking-ThavenHairRonin-ronin = Ронін
 
-marking-ThavenHairRosa = Short Hair Rosa
-marking-ThavenHairRosa-rosa = Short Hair Rosa
+marking-ThavenHairRosa = Коротке волосся «Роза»
+marking-ThavenHairRosa-rosa = Коротке волосся «Роза»
 
-marking-ThavenHairSargeant = Flat Top
-marking-ThavenHairSargeant-sargeant = Flat Top
+marking-ThavenHairSargeant = Флет-топ
+marking-ThavenHairSargeant-sargeant = Флет-топ
 
-marking-ThavenHairShaved = Shaved
-marking-ThavenHairShaved-shaved = Shaved
+marking-ThavenHairShaved = Вибрито
+marking-ThavenHairShaved-shaved = Вибрито
 
-marking-ThavenHairShavedMohawk = Shaved Mohawk
-marking-ThavenHairShavedMohawk-shavedmohawk = Shaved Mohawk
+marking-ThavenHairShavedMohawk = Вибритий ірокез
+marking-ThavenHairShavedMohawk-shavedmohawk = Вибритий ірокез
 
-marking-ThavenHairShavedpart = Shaved Part
-marking-ThavenHairShavedpart-shavedpart = Shaved Part
+marking-ThavenHairShavedpart = Вибритий проділ
+marking-ThavenHairShavedpart-shavedpart = Вибритий проділ
 
-marking-ThavenHairShortbangs = Short Bangs
-marking-ThavenHairShortbangs-shortbangs = Short Bangs
+marking-ThavenHairShortbangs = Короткий чубчик
+marking-ThavenHairShortbangs-shortbangs = Короткий чубчик
 
-marking-ThavenHairShortbraid = Braid (Short)
-marking-ThavenHairShortbraid-shortbraid = Braid (Short)
+marking-ThavenHairShortbraid = Коса (Коротка)
+marking-ThavenHairShortbraid-shortbraid = Коса (Коротка)
 
-marking-ThavenHairShorthair2 = Short Hair 2
-marking-ThavenHairShorthair2-shorthair2 = Short Hair 2
+marking-ThavenHairShorthair2 = Коротке волосся 2
+marking-ThavenHairShorthair2-shorthair2 = Коротке волосся 2
 
-marking-ThavenHairShorthair3 = Short Hair 3
-marking-ThavenHairShorthair3-shorthair3 = Short Hair 3
+marking-ThavenHairShorthair3 = Коротке волосся 3
+marking-ThavenHairShorthair3-shorthair3 = Коротке волосся 3
 
-marking-ThavenHairShorthair9 = Short Hair 9
-marking-ThavenHairShorthair9-shorthair9 = Short Hair 9
+marking-ThavenHairShorthair9 = Коротке волосся 9
+marking-ThavenHairShorthair9-shorthair9 = Коротке волосся 9
 
-marking-ThavenHairShorthime = Hime Cut (Short)
-marking-ThavenHairShorthime-shorthime = Hime Cut (Short)
+marking-ThavenHairShorthime = Хіме (Коротке)
+marking-ThavenHairShorthime-shorthime = Хіме (Коротке)
 
-marking-ThavenHairShortovereye = Over Eye
-marking-ThavenHairShortovereye-shortovereye = Over Eye
+marking-ThavenHairShortovereye = На око
+marking-ThavenHairShortovereye-shortovereye = На око
 
-marking-ThavenHairShoulderLengthOverEye = Shoulder-length Over Eye
-marking-ThavenHairShoulderLengthOverEye-shoulderlengthovereye = Shoulder-length Over Eye
+marking-ThavenHairShoulderLengthOverEye = До плечей, на око
+marking-ThavenHairShoulderLengthOverEye-shoulderlengthovereye = До плечей, на око
 
-marking-ThavenHairSidecut = Sidecut
-marking-ThavenHairSidecut-sidecut = Sidecut
+marking-ThavenHairSidecut = Сайдкат
+marking-ThavenHairSidecut-sidecut = Сайдкат
 
-marking-ThavenHairSideshaveCurly = Sideshave (Curly)
-marking-ThavenHairSideshaveCurly-sideshavecurly = Sideshave (Curly)
+marking-ThavenHairSideshaveCurly = Вибритий бік (Кучерявий)
+marking-ThavenHairSideshaveCurly-sideshavecurly = Вибритий бік (Кучерявий)
 
-marking-ThavenHairSidetail = Ponytail (Side)
-marking-ThavenHairSidetail-sidetail = Ponytail (Side)
+marking-ThavenHairSidetail = Хвостик (Збоку)
+marking-ThavenHairSidetail-sidetail = Хвостик (Збоку)
 
-marking-ThavenHairSidetail2 = Ponytail (Side) 2
-marking-ThavenHairSidetail2-sidetail2 = Ponytail (Side) 2
+marking-ThavenHairSidetail2 = Хвостик (Збоку) 2
+marking-ThavenHairSidetail2-sidetail2 = Хвостик (Збоку) 2
 
-marking-ThavenHairSidetail3 = Ponytail (Side) 3
-marking-ThavenHairSidetail3-sidetail3 = Ponytail (Side) 3
+marking-ThavenHairSidetail3 = Хвостик (Збоку) 3
+marking-ThavenHairSidetail3-sidetail3 = Хвостик (Збоку) 3
 
-marking-ThavenHairSidetail4 = Ponytail (Side) 4
-marking-ThavenHairSidetail4-sidetail4 = Ponytail (Side) 4
+marking-ThavenHairSidetail4 = Хвостик (Збоку) 4
+marking-ThavenHairSidetail4-sidetail4 = Хвостик (Збоку) 4
 
-marking-ThavenHairSkinhead = High And Tight
-marking-ThavenHairSkinhead-skinhead = High And Tight
+marking-ThavenHairSkinhead = Коротко і високо
+marking-ThavenHairSkinhead-skinhead = Коротко і високо
 
-marking-ThavenHairSpiky = Spiky 2
-marking-ThavenHairSpiky-spiky = Spiky 2
+marking-ThavenHairSpiky = Гостре 2
+marking-ThavenHairSpiky-spiky = Гостре 2
 
-marking-ThavenHairSpikyponytailLong = Ponytail (Spiky Long)
-marking-ThavenHairSpikyponytailLong-spikyponytaillong = Ponytail (Spiky Long)
+marking-ThavenHairSpikyponytailLong = Хвостик (Довгий гострий)
+marking-ThavenHairSpikyponytailLong-spikyponytaillong = Хвостик (Довгий гострий)
 
-marking-ThavenHairSpikyponytail = Ponytail (Spiky)
-marking-ThavenHairSpikyponytail-spikyponytail = Ponytail (Spiky)
+marking-ThavenHairSpikyponytail = Хвостик (Гострий)
+marking-ThavenHairSpikyponytail-spikyponytail = Хвостик (Гострий)
 
-marking-ThavenHairSpookyLong = Spooky Long
-marking-ThavenHairSpookyLong-spookylong = Spooky Long
+marking-ThavenHairSpookyLong = Жахливо довге
+marking-ThavenHairSpookyLong-spookylong = Жахливо довге
 
-marking-ThavenHairStail = Ponytail (Short)
-marking-ThavenHairStail-stail = Ponytail (Short)
+marking-ThavenHairStail = Хвостик (Короткий)
+marking-ThavenHairStail-stail = Хвостик (Короткий)
 
-marking-ThavenHairSwept = Swept Back Hair
-marking-ThavenHairSwept-swept = Swept Back Hair
+marking-ThavenHairSwept = Зачесане назад
+marking-ThavenHairSwept-swept = Зачесане назад
 
-marking-ThavenHairSwept2 = Swept Back Hair 2
-marking-ThavenHairSwept2-swept2 = Swept Back Hair 2
+marking-ThavenHairSwept2 = Зачесане назад 2
+marking-ThavenHairSwept2-swept2 = Зачесане назад 2
 
-marking-ThavenHairTailed = Tailed
-marking-ThavenHairTailed-tailed = Tailed
+marking-ThavenHairTailed = З хвостиком
+marking-ThavenHairTailed-tailed = З хвостиком
 
-marking-ThavenHairThinning = Thinning
-marking-ThavenHairThinning-thinning = Thinning
+marking-ThavenHairThinning = Рідке
+marking-ThavenHairThinning-thinning = Рідке
 
-marking-ThavenHairThinningfront = Thinning (Front)
-marking-ThavenHairThinningfront-thinningfront = Thinning (Front)
+marking-ThavenHairThinningfront = Рідке (Спереду)
+marking-ThavenHairThinningfront-thinningfront = Рідке (Спереду)
 
-marking-ThavenHairThinningrear = Thinning (Rear)
-marking-ThavenHairThinningrear-thinningrear = Thinning (Rear)
+marking-ThavenHairThinningrear = Рідке (Ззаду)
+marking-ThavenHairThinningrear-thinningrear = Рідке (Ззаду)
 
-marking-ThavenHairTightbun = Bun (Tight)
-marking-ThavenHairTightbun-tightbun = Bun (Tight)
+marking-ThavenHairTightbun = Пучок (Тугий)
+marking-ThavenHairTightbun-tightbun = Пучок (Тугий)
 
-marking-ThavenHairTopknot = Topknot
-marking-ThavenHairTopknot-topknot = Topknot
+marking-ThavenHairTopknot = Вузол на маківці
+marking-ThavenHairTopknot-topknot = Вузол на маківці
 
-marking-ThavenHairTressshoulder = Tress Shoulder
-marking-ThavenHairTressshoulder-tressshoulder = Tress Shoulder
+marking-ThavenHairTressshoulder = Прядь на плечі
+marking-ThavenHairTressshoulder-tressshoulder = Прядь на плечі
 
-marking-ThavenHairTrimflat = Trim Flat
-marking-ThavenHairTrimflat-trimflat = Trim Flat
+marking-ThavenHairTrimflat = Рівне коротке
+marking-ThavenHairTrimflat-trimflat = Рівне коротке
 
-marking-ThavenHairTrimmed = Trimmed
-marking-ThavenHairTrimmed-trimmed = Trimmed
+marking-ThavenHairTrimmed = Підстрижене
+marking-ThavenHairTrimmed-trimmed = Підстрижене
 
-marking-ThavenHairTwintail = Twintails
-marking-ThavenHairTwintail-twintail = Twintails
+marking-ThavenHairTwintail = Два хвостики
+marking-ThavenHairTwintail-twintail = Два хвостики
 
-marking-ThavenHairTwoStrands = Two Strands
-marking-ThavenHairTwoStrands-twostrands = Two Strands
+marking-ThavenHairTwoStrands = Дві пряді
+marking-ThavenHairTwoStrands-twostrands = Дві пряді
 
-marking-ThavenHairUndercut = Undercut
-marking-ThavenHairUndercut-undercut = Undercut
+marking-ThavenHairUndercut = Андеркат
+marking-ThavenHairUndercut-undercut = Андеркат
 
-marking-ThavenHairUndercutCurly = Undercut (Curly)
-marking-ThavenHairUndercutCurly-undercutcurly = Undercut (Curly)
+marking-ThavenHairUndercutCurly = Андеркат (Кучерявий)
+marking-ThavenHairUndercutCurly-undercutcurly = Андеркат (Кучерявий)
 
-marking-ThavenHairUndercutleft = Undercut Left
-marking-ThavenHairUndercutleft-undercutleft = Undercut Left
+marking-ThavenHairUndercutleft = Андеркат (Ліворуч)
+marking-ThavenHairUndercutleft-undercutleft = Андеркат (Ліворуч)
 
-marking-ThavenHairUndercutright = Undercut Right
-marking-ThavenHairUndercutright-undercutright = Undercut Right
+marking-ThavenHairUndercutright = Андеркат (Праворуч)
+marking-ThavenHairUndercutright-undercutright = Андеркат (Праворуч)
 
-marking-ThavenHairUneven = Uneven
-marking-ThavenHairUneven-uneven = Uneven
+marking-ThavenHairUneven = Нерівномірне
+marking-ThavenHairUneven-uneven = Нерівномірне
 
-marking-ThavenHairUnkept = Unkept
-marking-ThavenHairUnkept-unkept = Unkept
+marking-ThavenHairUnkept = Неохайне
+marking-ThavenHairUnkept-unkept = Неохайне
 
-marking-ThavenHairVeryshortovereyealternate = Very Short Over Eye
-marking-ThavenHairVeryshortovereyealternate-veryshortovereyealternate = Very Short Over Eye
+marking-ThavenHairVeryshortovereyealternate = Дуже коротке на око
+marking-ThavenHairVeryshortovereyealternate-veryshortovereyealternate = Дуже коротке на око
 
-marking-ThavenHairVlong = Very Long Hair
-marking-ThavenHairVlong-vlong = Very Long Hair
+marking-ThavenHairVlong = Дуже довге волосся
+marking-ThavenHairVlong-vlong = Дуже довге волосся
 
-marking-ThavenHairVlongfringe = Very Long with Fringe
-marking-ThavenHairVlongfringe-vlongfringe = Very Long with Fringe
+marking-ThavenHairVlongfringe = Дуже довге з чубчиком
+marking-ThavenHairVlongfringe-vlongfringe = Дуже довге з чубчиком
 
-marking-ThavenHairVolaju = Volaju
-marking-ThavenHairVolaju-volaju = Volaju
+marking-ThavenHairVolaju = Волажу
+marking-ThavenHairVolaju-volaju = Волажу
 
-marking-ThavenHairWisp = Wisp
-marking-ThavenHairWisp-wisp = Wisp
+marking-ThavenHairWisp = Пасминка
+marking-ThavenHairWisp-wisp = Пасминка
 
-marking-TichelFashionableThaven = Tichel (Fashionable)
-marking-TichelFashionableThaven-tichelfashionable = Tichel (Fashionable)
+marking-TichelFashionableThaven = Тіхель (Модний)
+marking-TichelFashionableThaven-tichelfashionable = Тіхель (Модний)
 
-marking-TichelSimpleThaven = Tichel (Simple)
-marking-TichelSimpleThaven-tichelsimple = Tichel (Simple)
+marking-TichelSimpleThaven = Тіхель (Простий)
+marking-TichelSimpleThaven-tichelsimple = Тіхель (Простий)
 
-marking-ShaggyThaven = Shaggy
-marking-ShaggyThaven-shaggythaven = Shaggy
+marking-ShaggyThaven = Кудлате
+marking-ShaggyThaven-shaggythaven = Кудлате
 
-marking-ShaggyLongerThaven = Shaggy (Longer)
-marking-ShaggyLongerThaven-shaggylongerthaven = Shaggy (Longer)
+marking-ShaggyLongerThaven = Кудлате (Довше)
+marking-ShaggyLongerThaven-shaggylongerthaven = Кудлате (Довше)
 
-marking-SusieThaven = Mean Girl (Bangs)
-marking-SusieThaven-susiethaven = Mean Girl (Bangs)
+marking-SusieThaven = Злючка (З чубчиком)
+marking-SusieThaven-susiethaven = Злючка (З чубчиком)
 
-marking-SusieNoBangsThaven = Mean Girl
-marking-SusieNoBangsThaven-susienobangsthaven = Mean Girl
+marking-SusieNoBangsThaven = Злючка
+marking-SusieNoBangsThaven-susienobangsthaven = Злючка
 
 # HeadSide
 
-marking-ThavenEars1 = Small Ears
-marking-ThavenEars1-ears1 = Small Ears
+marking-ThavenEars1 = Малі вуха
+marking-ThavenEars1-ears1 = Малі вуха
 
-marking-ThavenEars2 = Medium Ears
-marking-ThavenEars2-ears2 = Medium Ears
+marking-ThavenEars2 = Середні вуха
+marking-ThavenEars2-ears2 = Середні вуха
 
-marking-ThavenEars3 = Long Ears
-marking-ThavenEars3-ears3 = Long Ears
+marking-ThavenEars3 = Довгі вуха
+marking-ThavenEars3-ears3 = Довгі вуха
 
-marking-ThavenEars4 = Droopy Ears
-marking-ThavenEars4-ears4 = Droopy Ears
+marking-ThavenEars4 = Висячі вуха
+marking-ThavenEars4-ears4 = Висячі вуха
 
-marking-ThavenEarsBigFins = Big Fins
-marking-ThavenEarsBigFins-bigfins = Outer
-marking-ThavenEarsBigFins-bigfins2 = Inner
+marking-ThavenEarsBigFins = Великі плавці
+marking-ThavenEarsBigFins-bigfins = Зовнішній
+marking-ThavenEarsBigFins-bigfins2 = Внутрішній
 
-marking-ThavenEarsTwinFins = Twin Fins
-marking-ThavenEarsTwinFins-twinfin = Twin Fins
+marking-ThavenEarsTwinFins = Парні плавці
+marking-ThavenEarsTwinFins-twinfin = Парні плавці
 
-marking-ThavenFishEars = Finned Ears
-marking-ThavenFishEars-fishears = Finned Ears
+marking-ThavenFishEars = Плавникові вуха
+marking-ThavenFishEars-fishears = Плавникові вуха
 
-marking-ThavenNoEars = Recolorable ears
-marking-ThavenNoEars-noears = For use with head coverings
+marking-ThavenNoEars = Вуха, що перекрашуються
+marking-ThavenNoEars-noears = Для використання з головними уборами
 
 # HeadTop
 
-marking-ThavenHibiscus = Hibiscus
-marking-ThavenHibiscus-hibiscus1 = Petals
-marking-ThavenHibiscus-hibiscus2 = Anthers
+marking-ThavenHibiscus = Гібіскус
+marking-ThavenHibiscus-hibiscus1 = Пелюстки
+marking-ThavenHibiscus-hibiscus2 = Пильовики
 
-marking-ThavenPiercings =  Helix Piercing
-marking-ThavenPiercings-piercings = Helix Piercing
+marking-ThavenPiercings = Пірсинг хелікса
+marking-ThavenPiercings-piercings = Пірсинг хелікса
 
-marking-ThavenPiercings2 = Hoop Piercing
-marking-ThavenPiercings2-piercings2 = Hoop Piercing
+marking-ThavenPiercings2 = Пірсинг-кільце
+marking-ThavenPiercings2-piercings2 = Пірсинг-кільце
 
 # Tail
 
-marking-ThavenBasicTail = Basic Tail
-marking-ThavenBasicTail-basic = Basic Tail
+marking-ThavenBasicTail = Звичайний хвіст
+marking-ThavenBasicTail-basic = Звичайний хвіст
 
-marking-ThavenBigTail = Big Tail
-marking-ThavenBigTail-big1 = Tail
-marking-ThavenBigTail-big2 = Fin
+marking-ThavenBigTail = Великий хвіст
+marking-ThavenBigTail-big1 = Хвіст
+marking-ThavenBigTail-big2 = Плавець
 
-marking-ThavenTadpoleTail = Tadpole Tail
-marking-ThavenTadpoleTail-tadpole1 = Tail
-marking-ThavenTadpoleTail-tadpole2 = Fin
+marking-ThavenTadpoleTail = Хвостик пуголовка
+marking-ThavenTadpoleTail-tadpole1 = Хвіст
+marking-ThavenTadpoleTail-tadpole2 = Плавець
 
-marking-ThavenTailEel = Eel Tail
-marking-ThavenTailEel-eel1 = Eel Tail Trunk
-marking-ThavenTailEel-eel2 = Eel Tail Tip
+marking-ThavenTailEel = Вугрехвіст
+marking-ThavenTailEel-eel1 = Тіло вугрехвоста
+marking-ThavenTailEel-eel2 = Кінчик вугрехвоста
 
-marking-ThavenTailEelOverlay = Eel Tail (Overlay)
-marking-ThavenTailEelOverlay-eel3 = Eel Inner
-marking-ThavenTailEelOverlay-eel4 = Eel Outer
+marking-ThavenTailEelOverlay = Вугрехвіст (Накладка)
+marking-ThavenTailEelOverlay-eel3 = Вугор (Внутрішній)
+marking-ThavenTailEelOverlay-eel4 = Вугор (Зовнішній)
 
-marking-ThavenTailNurse = Swept Tail
-marking-ThavenTailNurse-nurse1 = Tail
-marking-ThavenTailNurse-nurse2 = Stripes
+marking-ThavenTailNurse = Завіяний хвіст
+marking-ThavenTailNurse-nurse1 = Хвіст
+marking-ThavenTailNurse-nurse2 = Смуги
 
-marking-ThavenTailStub = Stub Tail
-marking-ThavenTailStub-stub1 = Tail
-marking-ThavenTailStub-stub2 = Stripes
+marking-ThavenTailStub = Обрубаний хвіст
+marking-ThavenTailStub-stub1 = Хвіст
+marking-ThavenTailStub-stub2 = Смуги
 
-marking-ThavenTailThresher = Thresher Tail
-marking-ThavenTailThresher-thresher1 = Tail
-marking-ThavenTailThresher-thresher2 = Stripes
+marking-ThavenTailThresher = Хвіст-трешер
+marking-ThavenTailThresher-thresher1 = Хвіст
+marking-ThavenTailThresher-thresher2 = Смуги
 
 # RArmExtension

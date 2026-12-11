@@ -1,1 +1,1 @@
-guide-entry-exotic = Exotic
+guide-entry-exotic = Екзотичні реактиви

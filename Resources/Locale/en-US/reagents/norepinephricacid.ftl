@@ -1,8 +1,8 @@
-﻿norepinephricacid-effect-eyelids = Your eyelids are rapidly twitching.
-norepinephricacid-effect-eyes-itch = Your eyes feel itchy.
-norepinephricacid-effect-vision-fade = You feel your vision fading.
-norepinephricacid-effect-vision-fail = You can feel your vision failing you.
-norepinephricacid-effect-eye-pain = You feel a deep pain in your eyes!
-norepinephricacid-effect-blindness = Your eyes cease function!
-norepinephricacid-effect-darkness = You are plunged into a world of darkness!
-norepinephricacid-effect-eye-disconnect = Your eyes feel like they're disconnecting!
+﻿norepinephricacid-effect-eyelids = Ваші повіки швидко тремтять.
+norepinephricacid-effect-eyes-itch = Ваші очі сверблять.
+norepinephricacid-effect-vision-fade = Ви відчуваєте, як зір тьмяніє.
+norepinephricacid-effect-vision-fail = Ви відчуваєте, що ваш зір вас підводить.
+norepinephricacid-effect-eye-pain = Ви відчуваєте глибокий біль в очах!
+norepinephricacid-effect-blindness = Ваші очі перестають функціонувати!
+norepinephricacid-effect-darkness = Вас занурює у світ темряви!
+norepinephricacid-effect-eye-disconnect = Ваші очі немов від'єднуються!

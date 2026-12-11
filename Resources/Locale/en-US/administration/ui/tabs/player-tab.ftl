@@ -1,15 +1,15 @@
-﻿player-tab-player-count = Players: { $count }
-player-tab-username = Username
-player-tab-character = Character
-player-tab-job = Job
-player-tab-roletype = Role Type
-player-tab-playtime = Playtime
-player-tab-show-disconnected = Show Disconnected
-player-tab-overlay = Overlay
-player-tab-entry-tooltip = Playtime is displayed in days:hours:minutes.
-player-tab-filter-line-edit-placeholder = Filter
-player-tab-is-antag-yes = YES
-player-tab-is-antag-no = NO
+﻿player-tab-player-count = Гравці: { $count }
+player-tab-username = Ім'я користувача
+player-tab-character = Персонаж
+player-tab-job = Професія
+player-tab-roletype = Тип ролі
+player-tab-playtime = Час гри
+player-tab-show-disconnected = Показати від'єднаних
+player-tab-overlay = Оверлей
+player-tab-entry-tooltip = Час гри показано у форматі дні:години:хвилини.
+player-tab-filter-line-edit-placeholder = Фільтр
+player-tab-is-antag-yes = ТАК
+player-tab-is-antag-no = НІ
 
 player-tab-character-name-antag-symbol = {$symbol} {$name}
 

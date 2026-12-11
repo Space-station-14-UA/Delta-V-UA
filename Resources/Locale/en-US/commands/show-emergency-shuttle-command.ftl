@@ -1,2 +1,2 @@
-﻿cmd-showemergencyshuttle-desc = Shows the expected position of the emergency shuttle.
-cmd-showemergencyshuttle-status = Set emergency shuttle debug to {$status}.
+﻿cmd-showemergencyshuttle-desc = Показує очікуване місце прибуття аварійного шатла.
+cmd-showemergencyshuttle-status = Налагодження аварійного шатла встановлено на {$status}.

@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Clothing/Back/satchel.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-ClothingBackpackSatchel = Сумка
+ent-ClothingBackpackSatchel-desc = Модна на вигляд сумка.
+ent-ClothingBackpackSatchelLeather = Шкіряна сумка
+ent-ClothingBackpackSatchelLeather-desc = Така, що задає тренди сумка з минулої епохи.
+ent-ClothingBackpackSatchelEngineering = Інженерна сумка
+ent-ClothingBackpackSatchelEngineering-desc = Міцна сумка з додатковими кишенями.
+ent-ClothingBackpackSatchelAtmospherics = Сумка атмосферників
+ent-ClothingBackpackSatchelAtmospherics-desc = Міцна сумка із вогнестійких волокон. Пахне плазмою.
+ent-ClothingBackpackSatchelClown = Сумка клоуна
+ent-ClothingBackpackSatchelClown-desc = Для швидкої втечі від безпеки.
+ent-ClothingBackpackSatchelMime = Сумка міма
+ent-ClothingBackpackSatchelMime-desc = Сумка, розроблена для німого та виразного мистецтва мімів.
+ent-ClothingBackpackSatchelMedical = Медична сумка
+ent-ClothingBackpackSatchelMedical-desc = Стерильна сумка, що використовується в медичних відділах.
+ent-ClothingBackpackSatchelChemistry = Хімічна сумка
+ent-ClothingBackpackSatchelChemistry-desc = Стерильна сумка в кольорах хіміка.
+ent-ClothingBackpackSatchelVirology = Сумка вірусології
+ent-ClothingBackpackSatchelVirology-desc = Сумка із гіпоалергенних волокон. Створена, щоб допомагати запобігати поширенню хвороб. Пахне мавпою.
+ent-ClothingBackpackSatchelGenetics = Сумка генетики
+ent-ClothingBackpackSatchelGenetics-desc = Стерильна сумка в кольорах генетика.
+ent-ClothingBackpackSatchelScience = Сумка епистеміки # DeltaV - Epistemics Department replacing Science
+ent-ClothingBackpackSatchelScience-desc = Корисна для зберігання дослідницьких матеріалів.
+ent-ClothingBackpackSatchelSecurity = Сумка безпеки
+ent-ClothingBackpackSatchelSecurity-desc = Міцна сумка для потреб безпеки.
+ent-ClothingBackpackSatchelBrigmedic = Сумка фельдшера # DeltaV - rename brigmedic to corpsman
+ent-ClothingBackpackSatchelBrigmedic-desc = Стерильна сумка для медичних потреб.
+ent-ClothingBackpackSatchelCaptain = Сумка капітана
+ent-ClothingBackpackSatchelCaptain-desc = Ексклюзивна сумка для офіцерів Nanotrasen.
+ent-ClothingBackpackSatchelHydroponics = Сумка гідропоніки
+ent-ClothingBackpackSatchelHydroponics-desc = Сумка з цілком природних волокон.
+ent-ClothingBackpackSatchelCargo = Сумка логістики # DeltaV - Logistics Department replacing Cargo
+ent-ClothingBackpackSatchelCargo-desc = Міцна сумка для крадіжки статків логістики. # DeltaV - Logistics Department replacing Cargo
+ent-ClothingBackpackSatchelSalvage = Сумка утилізатора
+ent-ClothingBackpackSatchelSalvage-desc = Міцна сумка для сховування ваших статків.
+ent-ClothingBackpackSatchelNinja = Сумка клану павуків
+ent-ClothingBackpackSatchelNinja-desc = Міцна сумка для сховування ваших статків.
+ent-ClothingBackpackSatchelHolding = Сумка-безодня
+ent-ClothingBackpackSatchelHolding-desc = Сумка, що відкривається в локальну кишеню блекспейсу.
+ent-ClothingBackpackSatchelAdmin = Сумка адміністрування
+ent-ClothingBackpackSatchelAdmin-desc = Якщо ви якимось чином це бачите — то ні, не бачите.

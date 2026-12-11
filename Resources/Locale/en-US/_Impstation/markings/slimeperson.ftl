@@ -1,11 +1,11 @@
-marking-SlimeEyesDefault = Eyes (Default)
-marking-SlimeEyesDefault-default = Eyes (Default)
+marking-SlimeEyesDefault = Очі (стандартні)
+marking-SlimeEyesDefault-default = Очі (стандартні)
 
-marking-SlimeEyesDroopyLeft = Droopy Eyes (Left)
-marking-SlimeEyesDroopyLeft-droopyL = Droopy Eyes (Left)
+marking-SlimeEyesDroopyLeft = Пониклі очі (ліві)
+marking-SlimeEyesDroopyLeft-droopyL = Пониклі очі (ліві)
 
-marking-SlimeEyesCyclops = Cyclops Eye
-marking-SlimeEyesCyclops-cyclops = Cyclops Eye
+marking-SlimeEyesCyclops = Око циклопа
+marking-SlimeEyesCyclops-cyclops = Око циклопа
 
-marking-SlimeNose = Nose (Profile)
-marking-SlimeNose-nose = Nose (Profile)
+marking-SlimeNose = Ніс (профіль)
+marking-SlimeNose-nose = Ніс (профіль)

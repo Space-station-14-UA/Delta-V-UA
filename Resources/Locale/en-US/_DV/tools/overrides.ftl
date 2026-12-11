@@ -1,5 +1,5 @@
-ent-JetpackSecurity = security jetpack
-    .desc = A jetpack utilized by station security when patrolling the station's exterior. Not intended for long range travel, it holds only 3.0 L of gas.
+ent-JetpackSecurity = реактивний ранець служби безпеки
+    .desc = Реактивний ранець, який служба безпеки станції використовує під час патрулювання зовнішнього периметра. Не призначений для далеких подорожей, вміщує лише 3.0 л газу.
 
-ent-JetpackSecurityFilled = security jetpack
-    .desc = A jetpack utilized by station security when patrolling the station's exterior. Not intended for long range travel, it holds only 3.0 L of gas.
+ent-JetpackSecurityFilled = реактивний ранець служби безпеки
+    .desc = Реактивний ранець, який служба безпеки станції використовує під час патрулювання зовнішнього периметра. Не призначений для далеких подорожей, вміщує лише 3.0 л газу.

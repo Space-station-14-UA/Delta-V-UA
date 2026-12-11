@@ -16,7 +16,7 @@ wieldable-component-not-enough-free-hands = {$number ->
 }
 wieldable-component-not-in-hands = { CAPITALIZE($item) } не у ваших руках!
 
-wieldable-component-requires = { CAPITALIZE(THE($item))} must be wielded!
+wieldable-component-requires = { CAPITALIZE(THE($item))} потрібно тримати двома руками!
 
 gunwieldbonus-component-examine = Ця зброя має підвищену точність стрільби.
 

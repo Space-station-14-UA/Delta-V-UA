@@ -1,3 +1,3 @@
 # DeltaV spellbook catalogs
 
-spellbook-event-summon-ghosts-description-deltav = Summons ghosts for all to see! Disables refunds when bought!
+spellbook-event-summon-ghosts-description-deltav = Прикликає привидів на огляд усім! При покупці вимикає повернення коштів!

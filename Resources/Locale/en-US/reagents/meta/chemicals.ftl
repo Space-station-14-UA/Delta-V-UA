@@ -34,8 +34,8 @@ reagent-desc-cellulose = Кристалічний полімер полідек�
 reagent-name-rororium = Роріум
 reagent-desc-rororium = Дивна речовина, яка наповнює ядра хайлордів, що блукають шахтарським астероїдом. Вважається джерелом їхньої регенеративної сили.
 
-reagent-name-salicylic-acid = salicylic acid
-reagent-desc-salicylic-acid = A powdery substance used for dermatological treatments.
+reagent-name-salicylic-acid = саліцилова кислота
+reagent-desc-salicylic-acid = Порошкоподібна речовина, що використовується для дерматологічних процедур.
 
 reagent-name-lye = Луг
 reagent-desc-lye = Прозорий помаранчевий лужний розчин, який використовують у традиційному виробництві мила.

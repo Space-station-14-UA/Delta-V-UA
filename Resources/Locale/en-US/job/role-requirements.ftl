@@ -13,6 +13,6 @@ role-timer-blacklisted-traits = Ваш персонаж не повинен ма
 
 role-timer-locked = Заблоковано (наведіть курсор, щоб переглянути деталі)
 
-role-timer-department-unknown = Unknown Department
+role-timer-department-unknown = Невідомий відділ
 
 role-ban = Вам заборонено цю роль.

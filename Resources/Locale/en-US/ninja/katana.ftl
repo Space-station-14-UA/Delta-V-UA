@@ -1,6 +1,6 @@
-ninja-katana-recalled = Your Energy Katana teleports into your hand!
-ninja-hands-full = Your hands are full!
+ninja-katana-recalled = Ваша Енергетична Катана телепортується вам у руку!
+ninja-hands-full = Ваші руки зайняті!
 
-dash-ability-not-held = You aren't holding your katana!
-dash-ability-no-charges = No charges left!
-dash-ability-cant-see = You can't see that!
+dash-ability-not-held = Ви не тримаєте свою катану!
+dash-ability-no-charges = Заряди скінчилися!
+dash-ability-cant-see = Ви цього не бачите!

@@ -1,2 +1,2 @@
-﻿cmd-addbodypart-desc = Adds a given entity to a containing body.
-cmd-addbodypart-help = Usage: addbodypart <entity uid> <body uid> <part slot> <part type>
+﻿cmd-addbodypart-desc = Додає вказану сутність до тіла, яке її містить.
+cmd-addbodypart-help = Використання: addbodypart <entity uid> <body uid> <слот частини> <тип частини>

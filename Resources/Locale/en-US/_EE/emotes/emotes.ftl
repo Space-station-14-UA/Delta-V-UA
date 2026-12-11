@@ -1,4 +1,4 @@
 # DeltaV
-chat-emote-name-whirr = Whirr
+chat-emote-name-whirr = Джурчання
 # DeltaV
-chat-emote-name-boop = Boop
+chat-emote-name-boop = Буп

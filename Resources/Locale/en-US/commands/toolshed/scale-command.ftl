@@ -1,10 +1,10 @@
 command-description-scale-set =
-    Sets an entity's sprite size to a certain scale (without changing its fixture).
+    Установлює розмір спрайта сутності на певний масштаб (не змінюючи її fixture).
 command-description-scale-get =
-    Get an entity's sprite scale as set by ScaleVisualsComponent. Does not include any changes directly made in the SpriteComponent.
+    Повертає масштаб спрайта сутності, установлений ScaleVisualsComponent. Не враховує зміни, зроблені безпосередньо в SpriteComponent.
 command-description-scale-multiply =
-    Multiply an entity's sprite size with a certain factor (without changing its fixture).
+    Множить розмір спрайта сутності на певний коефіцієнт (не змінюючи її fixture).
 command-description-scale-multiplyvector =
-    Multiply an entity's sprite size with a certain 2d vector (without changing its fixture).
+    Множить розмір спрайта сутності на певний 2d-вектор (не змінюючи її fixture).
 command-description-scale-multiplywithfixture =
-    Multiply an entity's sprite size with a certain factor (including its fixture).
+    Множить розмір спрайта сутності на певний коефіцієнт (включно з її fixture).

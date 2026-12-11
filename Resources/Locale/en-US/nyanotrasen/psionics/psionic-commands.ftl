@@ -1,9 +1,9 @@
 # Delta-V - Change glimmershow to showglimmer
-command-showglimmer-description = Show the current glimmer level.
-command-showglimmer-help = No arguments.
+command-showglimmer-description = Показати поточний рівень мерехтіння.
+command-showglimmer-help = Без аргументів.
 
-command-glimmerset-description = Set glimmer to a number.
-command-glimmerset-help = glimmerset (integer)
+command-glimmerset-description = Встановити мерехтіння на певне число.
+command-glimmerset-help = glimmerset (ціле число)
 
-command-lspsionic-description = List psionics.
-command-lspsionic-help = No arguments.
+command-lspsionic-description = Показати список псіоніків.
+command-lspsionic-help = Без аргументів.

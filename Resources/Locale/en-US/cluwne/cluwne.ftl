@@ -1,4 +1,4 @@
-cluwne-transform = {CAPITALIZE(THE($target))} turned into a cluwne!
-cluwne-name-prefix = cluwnified {$baseName}
-cluwne-knock-emote = spasms
-cluwne-giggle-emote = honks
+cluwne-transform = {CAPITALIZE(THE($target))} перетворюється на клувні!
+cluwne-name-prefix = клувніфікований {$baseName}
+cluwne-knock-emote = сіпається
+cluwne-giggle-emote = гудить

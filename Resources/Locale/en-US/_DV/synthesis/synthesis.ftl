@@ -1,3 +1,3 @@
-synthesis-round-end-agent-name = Synthesis Specialist
+synthesis-round-end-agent-name = Фахівець із синтезу
 
-synthesis-role-briefing = You are Interdyne's Synthesis Specialist! Prescribe deadly medications, barter your goods, and make a killing.
+synthesis-role-briefing = Ви — фахівець із синтезу Інтердайну! Виписуйте смертельні медикаменти, збувайте свій товар і наживайте капітал.

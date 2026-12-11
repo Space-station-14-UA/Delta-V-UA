@@ -1,39 +1,39 @@
 <Document>
-# Security
-Ensuring the safety of both station and crew is number one for [color=#2596be]Security[/color]. They are ready for any situation, and [color=#2596be]Security[/color] are on hand to maintain order and control crowds.
+# Служба безпеки
+Забезпечення безпеки як станції, так і екіпажу — справа номер один для [color=#2596be]Служби безпеки[/color]. Вони готові до будь-якої ситуації, а [color=#2596be]безпека[/color] завжди на місці, щоб підтримувати порядок і стримувати натовп.
 
-They face [textlink="Syndicate Agents" link="Traitors"], [textlink="Nuclear Operatives" link="NuclearOperatives"], [textlink="Zombies" link="Zombies"] and unruly staff.
+Їм протистоять [textlink="агенти Синдикату" link="Traitors"], [textlink="ядерні оперативники" link="NuclearOperatives"], [textlink="зомбі" link="Zombies"] і неслухняний персонал.
 
-## Personnel
-[color=#2596be]Security[/color]'s staff is made up of Security Cadets, Security Officers, and the Detective. [color=#2596be]Security[/color] is run by the Warden and Head of Security.
+## Персонал
+Штат [color=#2596be]безпеки[/color] складається з курсантів, офіцерів служби безпеки та детектива. [color=#2596be]Безпекою[/color] керують наглядач і голова служби безпеки.
 
   <Box>
-    <GuideEntityEmbed Entity="ToyFigurineSecurity" Caption="Secoff"/>
-    <GuideEntityEmbed Entity="ToyFigurineDetective" Caption="Detective"/>
-    <GuideEntityEmbed Entity="ToyFigurineWarden" Caption="Warden"/>
-    <GuideEntityEmbed Entity="ToyFigurineHeadOfSecurity" Caption="HoS"/>
+    <GuideEntityEmbed Entity="ToyFigurineSecurity" Caption="Офіцер"/>
+    <GuideEntityEmbed Entity="ToyFigurineDetective" Caption="Детектив"/>
+    <GuideEntityEmbed Entity="ToyFigurineWarden" Caption="Наглядач"/>
+    <GuideEntityEmbed Entity="ToyFigurineHeadOfSecurity" Caption="ГСБ"/>
   </Box>
 
-## Gear
-First we have non-lethals a step above simply telling someone to cooperate with instructions. Both the stunbaton and disabler are capable of limiting the movement of an assailant, whereas handcuffs can be applied to deny a criminal free movement and access to their hands. Cuffs will also shove the person down if your [color=red]harm mode[/color] is active during uncuff.
+## Спорядження
+Спершу — нелетальні засоби, які на крок сильніші, ніж просто попросити людину співпрацювати. І паралізатор, і вимикач здатні обмежити пересування нападника, тоді як наручники позбавляють злочинця волі пересуватися та доступу до рук. Наручники також збивають людину з ніг, якщо під час одягання у вас увімкнений [color=red]бойовий режим[/color].
   <Box>
     <GuideEntityEmbed Entity="Stunbaton"/>
     <GuideEntityEmbed Entity="Handcuffs"/>
    <GuideEntityEmbed Entity="WeaponDisabler"/>
   </Box>
 
-## Flashes
-[color=#a4885c]Flashes[/color] are an effective tool for dispersing crowds and apprehending particularly evasive targets, with a large area of effect blinding all those without protection.
-It is worth noting that flashes can be both used in a large area ([color=yellow]Z[/color] hotkey) and if you attack somebody with it while [color=red]harm mode[/color] is active. Important to note that localized flashes last [color=yellow]2.5[/color] times as long as large area ones.
-[color=#2596be]Security[/color] and [color=#a4885c]some[/color] other members of staff have eye protection from flashbangs and flashes.
+## Спалахи
+[color=#a4885c]Спалахи[/color] — ефективний інструмент для розгону натовпу і затримання особливо ухилянних цілей: їх велика площа дії засліплює всіх, хто без захисту.
+Варто зауважити, що спалахи можна застосовувати і на великій площі (гаряча клавіша [color=yellow]Z[/color]), і якщо вдарити ними когось у [color=red]бойовому режимі[/color]. Важливо знати: прицільний спалах діє в [color=yellow]2,5[/color] раза довше, ніж на велику площу.
+[color=#2596be]Безпека[/color] та [color=#a4885c]деякі[/color] інші співробітники мають захист очей від світлошумових гранат і спалахів.
   <Box>
     <GuideEntityEmbed Entity="Flash"/>
     <GuideEntityEmbed Entity="ClothingEyesGlassesSecurity"/>
     <GuideEntityEmbed Entity="GrenadeFlashBang"/>
   </Box>
 
-## Lethals
-Should the situation dictate, [color=#2596be]Security[/color] have access to laser rifles, shotguns, handguns and automatic rifles able to put down substancial fire against any who would stand against the station.
+## Летальна зброя
+Якщо ситуація того вимагає, [color=#2596be]безпека[/color] має доступ до лазерних гвинтівок, дробовиків, пістолетів і автоматичних гвинтівок, здатних дати гідну відсіч будь-кому, хто підніме руку на станцію.
   <Box>
     <GuideEntityEmbed Entity="WeaponLaserCarbine"/>
     <GuideEntityEmbed Entity="WeaponShotgunKammerer"/>

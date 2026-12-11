@@ -1,44 +1,44 @@
 <Document>
-  # Diona
+  # Діона
 
   <Box>
     <GuideEntityEmbed Entity="MobDiona" Caption=""/>
   </Box>
 
-  They can't wear shoes, but are not slowed by Kudzu.
-  They get hungry slower and thirsty faster.
-  Their "blood" is tree sap and can't be metabolised from Iron.
-  Being plants, Weed Killer poisons them, while Robust Harvest heals them (but not without risk when overused!)
+  Вони не можуть носити взуття, але не сповільнюються від кудзу.
+  Вони голодніють повільніше, а спрагу відчувають швидше.
+  Їхня «кров» — це деревний сік, і вона не може метаболізуватися з заліза.
+  Будучи рослинами, вони отруюються засобом від бур'янів, тоді як Robust Harvest їх лікує (але не без ризику при надмірному використанні!)
 
-  They take [color=#1e90ff]40% less Blunt damage, 40% less Piercing damage and 30% less Slash damage[/color];
-  but [color=#ffa500]50% more Heat damage, 20% more Shock damage, and they can easily
-  catch on fire when receiving enough Heat damage from *any* source[/color],
-  Due to their sturdiness, Diona also [color=#ffa500]sprint 33% slower and walk 60% slower[/color].
+  Вони отримують [color=#1e90ff]на 40% менше тупої шкоди, на 40% менше колючої шкоди та на 30% менше різальної шкоди[/color];
+  але [color=#ffa500]на 50% більше шкоди від жару, на 20% більше шкоди від розряду, і вони легко
+  спалахують, отримавши достатньо шкоди від жару з *будь-якого* джерела[/color],
+  Через свою міцність діона також [color=#ffa500]біжить на 33% повільніше та ходить на 60% повільніше[/color].
 
-  ## Make Like A Tree And Leave
+  ## Зроби з себе дерево й піди
   <Box>
     <GuideEntityEmbed Entity="FloraTree" Caption=""/>
   </Box>
-  Being exposed to too much Robust Harvest will cause a Diona to grow out of control, turning into an immobile tree (dropping all their equipment).
-  Cutting down the tree will "restore" the Diona to their mobile state.
+  Надмірний вплив Robust Harvest призведе до того, що діона виросте неконтрольовано, перетворившись на нерухоме дерево (яке втратить все своє обладнання).
+  Зрубання дерева «поверне» діону в рухомий стан.
 
-  ## Diona Nymphs
+  ## Німфи діони
   <Box>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
   </Box>
-  After death, a Diona can voluntarily destroy their own body, releasing their "internal organs" as three Nymphs,
-  with the player taking control of the Brain Nymph.
-  It can talk but has no hands or inventory, and can't do much.
+  Після смерті діона може добровільно знищити власне тіло, вивільнивши свої «внутрішні органи» у вигляді трьох німф,
+  при цьому гравець бере під контроль мозкову німфу.
+  Вона може говорити, але не має рук чи інвентаря, і мало що може зробити.
 
-  After 10 minutes, a Nymph can reform into a whole Diona. This will be a new randomised body with a random name,
-  and there will be little to no evidence beyond their word about who they were before.
+  Через 10 хвилин німфа може відновитися в цілісну діону. Це буде нове випадкове тіло з випадковим ім'ям,
+  і не буде майже жодних доказів, крім її слів, про те, ким вона була раніше.
 
-  ## Praise the Sun
+  ## Славте Сонце
   <Box>
     <GuideEntityEmbed Entity="BarSignTheSunFake" Caption=""/>
   </Box>
-  Diona are photosynthetic, and will slowly [color=#1e90ff]heal 6% brute, burn, toxin, and airloss damage per minute[/color] when in direct sunlight. However, in pitch darkness they'll suffer [color=#ffa500]1% heat damage per second and a 30% movement speed penalty[/color].
+  Діони фотосинтезують і повільно [color=#1e90ff]відновлюють 6% тупої, опікової, токсичної шкоди та шкоди від браку повітря за хвилину[/color] під прямим сонячним промінням. Однак у повній темряві вони зазнають [color=#ffa500]1% шкоди від жару за секунду та 30% штрафу до швидкості пересування[/color].
 
 </Document>

@@ -1,34 +1,34 @@
-cmd-panicbunker-desc = Toggles the panic bunker, which enables stricter restrictions on who's allowed to join the server.
+cmd-panicbunker-desc = Перемикає Panic Bunker, який уможливлює суворіші обмеження на те, кому дозволено приєднуватися до сервера.
 cmd-panicbunker-help = Usage: panicbunker
-panicbunker-command-enabled = Panic bunker has been enabled.
-panicbunker-command-disabled = Panic bunker has been disabled.
+panicbunker-command-enabled = Panic Bunker увімкнено.
+panicbunker-command-disabled = Panic Bunker вимкнено.
 
-cmd-panicbunker_disable_with_admins-desc = Toggles whether or not the panic bunker will disable when an admin connects.
+cmd-panicbunker_disable_with_admins-desc = Перемикає, чи буде Panic Bunker вимикатися, коли під'єднується адміністратор.
 cmd-panicbunker_disable_with_admins-help = Usage: panicbunker_disable_with_admins
-panicbunker-command-disable-with-admins-enabled = The panic bunker will automatically disable with admins online.
-panicbunker-command-disable-with-admins-disabled = The panic bunker will not automatically disable with admins online.
+panicbunker-command-disable-with-admins-enabled = Panic Bunker буде автоматично вимикатися, коли адміністратори онлайн.
+panicbunker-command-disable-with-admins-disabled = Panic Bunker не буде автоматично вимикатися, коли адміністратори онлайн.
 
-cmd-panicbunker_enable_without_admins-desc = Toggles whether or not the panic bunker will enable when the last admin disconnects.
+cmd-panicbunker_enable_without_admins-desc = Перемикає, чи буде Panic Bunker вмикатися, коли останній адміністратор від'єднується.
 cmd-panicbunker_enable_without_admins-help = Usage: panicbunker_enable_without_admins
-panicbunker-command-enable-without-admins-enabled = The panic bunker will automatically enable without admins online.
-panicbunker-command-enable-without-admins-disabled = The panic bunker will not automatically enable without admins online.
+panicbunker-command-enable-without-admins-enabled = Panic Bunker буде автоматично вмикатися, коли адміністратори офлайн.
+panicbunker-command-enable-without-admins-disabled = Panic Bunker не буде автоматично вмикатися, коли адміністратори офлайн.
 
-cmd-panicbunker_count_deadminned_admins-desc = Toggles whether or not to count deadminned admins when automatically enabling and disabling the panic bunker.
+cmd-panicbunker_count_deadminned_admins-desc = Перемикає, чи враховувати адміністраторів без адмінських повноважень при автоматичному вмиканні та вимиканні Panic Bunker.
 cmd-panicbunker_count_deadminned_admins-help = Usage: panicbunker_count_deadminned_admins
-panicbunker-command-count-deadminned-admins-enabled = The panic bunker will count deadminned admins when made to automatically enable and disable.
-panicbunker-command-count-deadminned-admins-disabled = The panic bunker will not count deadminned admins when made to automatically enable and disable.
+panicbunker-command-count-deadminned-admins-enabled = Panic Bunker буде враховувати адміністраторів без повноважень при автоматичному вмиканні та вимиканні.
+panicbunker-command-count-deadminned-admins-disabled = Panic Bunker не буде враховувати адміністраторів без повноважень при автоматичному вмиканні та вимиканні.
 
-cmd-panicbunker_show_reason-desc = Toggles whether or not to show connecting clients the reason why the panic bunker blocked them from joining.
+cmd-panicbunker_show_reason-desc = Перемикає, чи показувати клієнтам, які під'єднуються, причину, через яку Panic Bunker заблокував їм вхід.
 cmd-panicbunker_show_reason-help = Usage: panicbunker_show_reason
-panicbunker-command-show-reason-enabled = The panic bunker will now show a reason to users it blocks from connecting.
-panicbunker-command-show-reason-disabled = The panic bunker will no longer show a reason to users it blocks from connecting.
+panicbunker-command-show-reason-enabled = Panic Bunker тепер показуватиме причину користувачам, яким блокує під'єднання.
+panicbunker-command-show-reason-disabled = Panic Bunker більше не показуватиме причину користувачам, яким блокує під'єднання.
 
-cmd-panicbunker_min_account_age-desc = Gets or sets the minimum account age in minutes that an account must have to be allowed to connect with the panic bunker enabled.
+cmd-panicbunker_min_account_age-desc = Отримує або задає мінімальний вік облікового запису в хвилинах, потрібний для входу з увімкненим Panic Bunker.
 cmd-panicbunker_min_account_age-help = Usage: panicbunker_min_account_age <minutes>
-panicbunker-command-min-account-age-is = The minimum account age for the panic bunker is {$minutes} minutes.
-panicbunker-command-min-account-age-set = Set the minimum account age for the panic bunker to {$minutes} minutes.
+panicbunker-command-min-account-age-is = Мінімальний вік облікового запису для Panic Bunker — {$minutes} хвилин.
+panicbunker-command-min-account-age-set = Мінімальний вік облікового запису для Panic Bunker задано на {$minutes} хвилин.
 
-cmd-panicbunker_min_overall_minutes-desc = Gets or sets the minimum overall playtime in minutes that an account must have to be allowed to connect with the panic bunker enabled.
+cmd-panicbunker_min_overall_minutes-desc = Отримує або задає мінімальний загальний час гри в хвилинах, потрібний для входу з увімкненим Panic Bunker.
 cmd-panicbunker_min_overall_minutes-help = Usage: panicbunker_min_overall_minutes <minutes>
-panicbunker-command-min-overall-minutes-is = The minimum overall playtime for the panic bunker is {$minutes} minutes.
-panicbunker-command-min-overall-minutes-set = Set the minimum overall playtime for the panic bunker to {$minutes} minutes.
+panicbunker-command-min-overall-minutes-is = Мінімальний загальний час гри для Panic Bunker — {$minutes} хвилин.
+panicbunker-command-min-overall-minutes-set = Мінімальний загальний час гри для Panic Bunker задано на {$minutes} хвилин.

@@ -1,22 +1,22 @@
-alerts-vow-silence-desc-delta = You have taken a vow forbidding verbal communication as part of initiation into the Mystiko Tagma Mimon. Click to break your vow.
+alerts-vow-silence-desc-delta = Ви дали обітницю, що забороняє словесне спілкування, як частину посвяти в Містико Тагма Мімон. Натисніть, щоб порушити обітницю.
 
-alerts-vow-broken-desc-delta = You've broken your vows to Mimes everywhere. You can speak, but you've lost your powers for at least 5 entire minutes!!! Click to try and retake your vow.
+alerts-vow-broken-desc-delta = Ви порушили обітницю всіх мімів. Ви можете говорити, але втратили свої сили щонайменше на цілі 5 хвилин!!! Натисніть, щоб спробувати знову дати обітницю.
 
-alerts-grappled-name = [color=yellow]Grappled[/color]
-alerts-grappled-desc = You're [color=yellow]grappled[/color] and cannot move, your hands may be bound.
+alerts-grappled-name = [color=yellow]Утримуєтесь[/color]
+alerts-grappled-desc = Ви [color=yellow]утримуєтесь[/color] і не можете рухатися, ваші руки можуть бути зв'язані.
 
-alerts-light-level-dark-name = Darkness
-alerts-light-level-dark-desc = You are in an area with very low light.
-alerts-light-level-neutral-name = Dim Light
-alerts-light-level-neutral-desc = You are in an area with dim light.
-alerts-light-level-bright-name = Bright Light
-alerts-light-level-bright-desc = You are in an area with bright light.
+alerts-light-level-dark-name = Темрява
+alerts-light-level-dark-desc = Ви перебуваєте в зоні з дуже слабким освітленням.
+alerts-light-level-neutral-name = Притлумлене світло
+alerts-light-level-neutral-desc = Ви перебуваєте в зоні з притлумленим освітленням.
+alerts-light-level-bright-name = Яскраве світло
+alerts-light-level-bright-desc = Ви перебуваєте в зоні з яскравим освітленням.
 
-alerts-resurrecting-name = Resurrecting
-alerts-resurrecting-desc = You are currently dead, but will resurrect soon.
+alerts-resurrecting-name = Воскресіння
+alerts-resurrecting-desc = Ви зараз мертві, але скоро воскреснете.
 
-alert-heavy-clothing-name = You're [color=yellow]heavy[/color]
-alert-heavy-clothing-desc = Heavy gear is weighing you down, rendering you [color=yellow]immune[/color] to space wind and slippery surfaces!
+alert-heavy-clothing-name = Ви [color=yellow]важкий[/color]
+alert-heavy-clothing-desc = Важке спорядження пригнічує вас, роблячи вас [color=yellow]нечутливими[/color] до космічного вітру та слизьких поверхонь!
 
-alerts-sunk-claws-name = Claws Protracted
-alerts-sunk-claws-desc = You're digging your claws into the ground. You can't slip but it is hard to move.
+alerts-sunk-claws-name = Кігті випущені
+alerts-sunk-claws-desc = Ви вп'яли кігтями в землю. Ви не підковзнетесь, але рухатися важко.

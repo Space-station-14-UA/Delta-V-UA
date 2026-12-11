@@ -1,2 +1,2 @@
-ghost-role-information-centcom-intern-name = CentComm Intern
-ghost-role-information-centcom-intern-description = Perform tasks given by CentComm officials and assist in their duties, such as inspecting the station, taking notes, and managing the fax machine.
+ghost-role-information-centcom-intern-name = Стажист ЦК
+ghost-role-information-centcom-intern-description = Виконуйте завдання, дані чиновниками ЦК, і допомагайте їм у їхніх обов'язках: інспектуйте станцію, робіть нотатки й керуйте факсом.

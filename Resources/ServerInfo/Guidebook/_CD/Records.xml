@@ -1,29 +1,32 @@
 <Document>
 
-## Character Records
+## Записи персонажів
 
-You can create records for you characters in the records tab of the character
-creator. Just simply fill in the values and save. Entries should typically be
-written from the perspective of a CentCom official.
+Ви можете створити записи для своїх персонажів у вкладці записів конструктора
+персонажів. Просто заповніть поля та збережіть. Записи зазвичай слід писати
+з перспективи чиновника ЦК.
 
-## Employment Entries
+## Записи про зайнятість
 
-Employment Entries should include your characters education, previous jobs, and
-anything that you think NanoTrasen would log about your characters past that is
-not security related.
+Записи про зайнятість мають містити освіту вашого персонажа, попередні місця
+роботи та все, що, на вашу думку, NanoTrasen зберігала б про минуле вашого
+персонажа, не пов'язане з безпекою.
 
-## Medical Entries
+## Медичні записи
 
-Medical Entries should include anything a doctor should know before treating
-your character, major surgeries, prescriptions, and any psychological evaluations.
+Медичні записи мають містити все, що лікар мав би знати перед лікуванням
+вашого персонажа: великі хірургічні втручання, рецепти та будь-які
+психологічні оцінки.
 
-## Security Entries
+## Записи безпеки
 
-Security Entries should include any major arrests/incidents your character has
-had in their past or while working with NanoTrasen. Do not log minor incidents.
+Записи безпеки мають містити будь-які великі арешти/інциденти, які ваш
+персонаж мав у минулому чи під час роботи в NanoTrasen. Не записуйте дрібні
+інциденти.
 
-## Accessing Records
-You can access the records of your crewmates in game from their respective consoles.
+## Доступ до записів
+Ви можете отримати доступ до записів своїх колег по екіпажу в грі через їхні
+відповідні консолі.
 
 <Box>
 <GuideEntityEmbed Entity="ComputerMedicalRecords" Caption="Medical"/>
@@ -31,10 +34,9 @@ You can access the records of your crewmates in game from their respective conso
 <GuideEntityEmbed Entity="ComputerStationRecords" Caption="Station"/>
 </Box>
 
-It is currently not possible to create new records in game. This is something
-that will be added in the future. If there is something that occurs in the round
-that you think is relevant for a record entry, it is on you to write it at the
-moment. Keep in mind that records should typically be written from the
-perspective of some CentCom official.
+Наразі неможливо створювати нові записи в грі. Це буде додано в майбутньому.
+Якщо під час раунду відбувається щось, що, на вашу думку, є релевантним для
+запису, це на вашій відповідальності — записати це в даний момент. Майте на
+увазі, що записи зазвичай слід писати з перспективи якогось чиновника ЦК.
 
 </Document>

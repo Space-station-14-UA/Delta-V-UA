@@ -1,2 +1,2 @@
-﻿cmd-say-desc = Send chat messages to the local channel or a specified radio channel.
-cmd-say-help = Usage: say <text>
+﻿cmd-say-desc = Надсилає повідомлення в локальний канал або вказаний радіоканал.
+cmd-say-help = Використання: say <текст>

@@ -1,21 +1,21 @@
 reagent-effect-guidebook-cleanse-cultist =
     { $chance ->
-        [1] cleanses
-        *[other] cleanse
-    } otherwordly influences
+        [1] очищає
+        *[other] очищає
+    } від потойбічних впливів
 
-entropy-effect-numb = You feel eerily numb.
+entropy-effect-numb = Ви відчуваєте моторошне заціпеніння.
 
-reagent-name-entropy = liquid entropy
+reagent-name-entropy = рідка ентропія
 
-reagent-desc-entropy = An unnerving, malign substance.
+reagent-desc-entropy = Моторошна, зловісна субстанція.
 
-flavor-complex-entropy = sharply eerie
-reagent-name-anti-entropy = liquid anti-entropy
+flavor-complex-entropy = різко моторошна
+reagent-name-anti-entropy = рідка анти-ентропія
 
-reagent-desc-anti-entropy = A mysterious substance that seems to deny the laws of thermodynamics themselves. Overloads the body with malign energy if ingested.
+reagent-desc-anti-entropy = Загадкова субстанція, що, здається, заперечує самі закони термодинаміки. При вживанні перевантажує тіло зловісною енергією.
 
-reagent-physical-desc-malign = malign
+reagent-physical-desc-malign = зловісна
 
-reagent-condition-is-cultist = target is a cosmic cultist
-reagent-condition-is-not-cultist = target is not a cosmic cultist
+reagent-condition-is-cultist = ціль — культіст Космічного культу
+reagent-condition-is-not-cultist = ціль не є культистом Космічного культу

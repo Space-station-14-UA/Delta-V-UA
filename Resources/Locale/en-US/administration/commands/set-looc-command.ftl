@@ -1,4 +1,4 @@
-cmd-setlooc-description = Allows you to enable or disable LOOC.
+cmd-setlooc-description = Дозволяє вам увімкнути або вимкнути LOOC.
 cmd-setlooc-help = Usage: setlooc OR setlooc [value]
-cmd-setlooc-looc-enabled = LOOC chat has been enabled.
-cmd-setlooc-looc-disabled = LOOC chat has been disabled.
+cmd-setlooc-looc-enabled = Чат LOOC увімкнено.
+cmd-setlooc-looc-disabled = Чат LOOC вимкнено.

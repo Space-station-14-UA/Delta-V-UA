@@ -1,3 +1,3 @@
 ## Species Names
-species-name-allulalo = Allulalo
-species-name-thaven = Thaven
+species-name-allulalo = Алулало
+species-name-thaven = Тавен

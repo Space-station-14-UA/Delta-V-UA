@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Clothing/Head/misc.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-ClothingHeadHatBunny = вушка кролика
+ent-ClothingHeadHatBunny-desc = Милі вушка кролика.
+ent-ClothingHeadHatCake = торт-капелюх
+ent-ClothingHeadHatCake-desc = Ви наділи торт на голову. Геніально.
+ent-ClothingHeadHatChickenhead = куряча голова
+ent-ClothingHeadHatChickenhead-desc = Це куряча голова. Ко-ко-ко!
+ent-ClothingHeadHatFlowerWreath = вінок із квітів
+ent-ClothingHeadHatFlowerWreath-desc = Вінок із різнокольорових квітів. Можна носити і на голові, і на шиї.
+ent-ClothingHeadHatPumpkin = гарбузовий капелюх
+ent-ClothingHeadHatPumpkin-desc = Світильник на Гелловін! Вважається, що відлякує злих духів.
+ent-ClothingHeadHatPwig = перука-косичка
+ent-ClothingHeadHatPwig-desc = Чесно кажучи, це виглядає просто смішно.
+ent-ClothingHeadMirror = лобове дзеркало
+ent-ClothingHeadMirror-desc = Сумніваюся, що навіть головний лікар знає, як цим користуватися.
+ent-ClothingHeadHatRichard = Річард
+ent-ClothingHeadHatRichard-desc = Тобі подобається завдавати людям біль?
+ent-ClothingHeadHatSkub = шапка «Скуб»
+ent-ClothingHeadHatSkub-desc = Найкраще поєднується зі скафандром «Скуб».
+ent-ClothingHeadHatShrineMaidenWig = перука жриці храму
+ent-ClothingHeadHatShrineMaidenWig-desc = Бірка читається: «Усі кошти йдуть храму Хакурей».
+ent-ClothingHeadHatCone = попереджувальний конус
+ent-ClothingHeadHatCone-desc = Цей конус намагається вам щось попередити!
+ent-ClothingHeadHatFancyCrown = вишукана корона
+ent-ClothingHeadHatFancyCrown-desc = Пахне мертвою щуром. Дозволяє розмовляти, як він!
+ent-ClothingHeadHatCatEars = котячі вушка
+ent-ClothingHeadHatCatEars-desc = НЯ!
+ent-ActionBecomeValid = Стати дійсним
+ent-ActionBecomeValid-desc = *помічає ваш знак убивства* оу, що це таке
+ent-ClothingHeadHatDogEars = псячі вушка
+ent-ClothingHeadHatDogEars-desc = Тільки для хороших хлопчиків.
+ent-ClothingHeadHatSquid = кальмарик
+ent-ClothingHeadHatSquid-desc = Налякайте друзів цією містичною маскою.
+ent-ClothingHeadHatRedRacoon = шапка червоного єнота
+ent-ClothingHeadHatRedRacoon-desc = Пухнаста шапка червоного єнота!
+ent-WaterDropletHat = краплина води
+ent-WaterDropletHat-desc = Робить друзів із вісьмома очима у вісім разів милішими!
+ent-ClothingHeadHatHairflower = квітка у волоссі
+ent-ClothingHeadHatHairflower-desc = Гарна квітка для волосся, яку можна вставити між пасмами.
+ent-ClothingHeadPerformerWig = перука артиста
+ent-ClothingHeadPerformerWig-desc = Придивившись, можна помітити, що вона зроблена з оптичного волокна.

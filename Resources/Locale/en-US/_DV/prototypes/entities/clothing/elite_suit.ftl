@@ -1,5 +1,5 @@
-ent-ClothingOuterHardsuitSyndieElite = syndicate thermal hardsuit
-    .desc = An alternate version of the blood-red hardsuit, with improved mobility and fireproofing, but less resistance to physical damage. Property of Gorlex Marauders.
+ent-ClothingOuterHardsuitSyndieElite = термальний скафандр синдикату
+    .desc = Альтернативна версія кроваво-червоного скафандра з покращеною рухливістю та вогнестійкістю, але меншою стійкістю до фізичних пошкоджень. Власність Горлекс Мародерів.
 
-ent-ClothingHeadHelmetHardsuitSyndieElite = syndicate thermal helmet
-    .desc = An alternate version of the blood-red hardsuit helmet, with improved mobility and fireproofing, but less resistance to physical damage. Property of Gorlex Marauders.
+ent-ClothingHeadHelmetHardsuitSyndieElite = термальний шолом синдикату
+    .desc = Альтернативна версія шолома кроваво-червоного скафандра з покращеною рухливістю та вогнестійкістю, але меншою стійкістю до фізичних пошкоджень. Власність Горлекс Мародерів.

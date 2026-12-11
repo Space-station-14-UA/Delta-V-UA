@@ -1,6 +1,6 @@
-cmd-nukearm-desc = Toggle nuclear bomb timer. You can set timer directly. Uid is optional.
-cmd-nukearm-help = nukearm <timer> <uid>
-cmd-nukearm-not-found = Can't find any entity with a NukeComponent.
+cmd-nukearm-desc = Перемикає таймер ядерної бомби. Ви можете встановити таймер напряму. Uid необов'язковий.
+cmd-nukearm-help = nukearm <таймер> <uid>
+cmd-nukearm-not-found = Не вдалося знайти жодної сутності з NukeComponent.
 
-cmd-nukearm-1-help = Time (in seconds)
-cmd-nukearm-2-help = Nuke
+cmd-nukearm-1-help = Час (у секундах)
+cmd-nukearm-2-help = Ядерна бомба

@@ -25,11 +25,11 @@ fax-machine-ui-paper-not-inserted = Немає паперу
 
 fax-machine-chat-notify = Отримано нове повідомлення від "{$fax}" факсу
 
-fax-machine-printed-paper-name = printed paper
+fax-machine-printed-paper-name = роздрукований папір
 
 fax-machine-sender-info =
     ─────────────────────────────────────
-    Fax sent
-    from: {$sender_name} [address: {$sender_addr}]
-    to: {$recipient_name} [address: {$recipient_addr}]
-    at: {$time}
+    Факс надіслано
+    від: {$sender_name} [адреса: {$sender_addr}]
+    до: {$recipient_name} [адреса: {$recipient_addr}]
+    о: {$time}

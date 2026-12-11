@@ -1,31 +1,31 @@
-deltav-uplink-revolver-python-desc = A brutally simple, effective, and loud Syndicate revolver. Comes loaded with regular rounds, but can also shoot armor-piercing ones. Uses .45 magnum.
+deltav-uplink-revolver-python-desc = Брутально простий, ефективний і гучний револьвер Синдикату. Постачається зарядженим звичайними набоями, але може стріляти й бронебійними. Використовує .45 магнум.
 
-uplink-home-run-bat-name = Home Run Bat
-uplink-home-run-bat-desc = Rigged bat pre-coated in blood for Syndicate tee-ball practice. Launch your foes!
+uplink-home-run-bat-name = Бита «хоум-ран»
+uplink-home-run-bat-desc = Споряджена бита, заздалегідь вкрита кров'ю для тренувань Синдикату з тіболу. Запускайте своїх ворогів у політ!
 
-uplink-foam-sabre-name = Sharp Foam Sabre
-uplink-foam-sabre-desc = A blade disguised as a toy foam sabre. Perfect for assassins that pretend playing around.
+uplink-foam-sabre-name = Гостра пінаста шабля
+uplink-foam-sabre-desc = Клинок, замаскований під іграшкову пінасту шаблю. Ідеально для вбивць, які прикидаються, що просто граються.
 
-uplink-rigged-laser-tag-gun-name = Rigged Laser Tag Gun
-uplink-rigged-laser-tag-gun-desc = This laser tag gun has been tampered with to fire a much more harmful laser and can switch modes to be more covert and look like a regular laser tag gun.
+uplink-rigged-laser-tag-gun-name = Споряджений лазертаговий пістолет
+uplink-rigged-laser-tag-gun-desc = Цей лазертаговий пістолет було перероблено, щоб стріляти значно небезпечнішим лазером, і він може перемикати режими, щоб виглядати як звичайний лазертаговий пістолет.
 
-uplink-desword-name = Double-Bladed Energy Sword
-uplink-desword-desc = Now with twice as much energy per sword! Not the most practical design, but at least you can swing it faster now, albeit at a cost of lower damage per hit. Good luck blocking any bullets with it.
+uplink-desword-name = Двосічний енергомеч
+uplink-desword-desc = Тепер з подвійною кількістю енергії на меч! Не найпрактичніший дизайн, але тепер ним можна махати швидше, хай і ціною меншої шкоди за удар. Удачі блокувати ним кулі.
 
-uplink-harbinger-name = Harbinger Bundle
-uplink-harbinger-desc = A bundle with a full set of Harbinger armor and an Accursed scythe. Strike fear into the hearts of your enemies with this ancient design.
+uplink-harbinger-name = Набір «Вісник»
+uplink-harbinger-desc = Набір із повного комплекту броні «Вісник» та проклятої коси. Вселяйте страх у серця своїх ворогів цим стародавнім дизайном.
 
-uplink-dualswords-name = Dual Swords
-uplink-dualswords-desc = A set of dual swords made for those who prefer something a bit faster. Where they suffer in individual power, they excel in speed and mobility.
+uplink-dualswords-name = Парні мечі
+uplink-dualswords-desc = Набір парних мечів для тих, хто воліє щось швидше. Де їм бракає окремої потужності, вони перевершують у швидкості та мобільності.
 
-uplink-leveraction-name = SKL93 AP Bundle
-uplink-leveraction-desc = A bundle containing a SKL93 lever action sniper loaded with AP ammo. Comes with a spare box of standard magnum.
+uplink-leveraction-name = Набір SKL93 AP
+uplink-leveraction-desc = Набір зі снайперською гвинтівкою SKL93 з перезарядкою важільним механізмом, зарядженою бронебійними набоями. У комплекті запасна коробка стандартних магнумів.
 
-uplink-anaconda-name = Anaconda Bundle
-uplink-anaconda-desc = A inaccurate one handed SMG with a 100 bullet mag. Perfect for laying down supressive fire.
+uplink-anaconda-name = Набір «Анаконда»
+uplink-anaconda-desc = Неточний одноручний пістолет-кулемет із магазином на 100 набоїв. Ідеально для придушувального вогню.
 
-uplink-pacifier-bundle-name = Pacifier Bundle
-uplink-pacifier-bundle-desc = A compact grenade launcher that fires cluster bombs which spreads corrosive smoke over large areas. Perfect support weapon for creating impassable smoke screens and clearing out foxholes. Comes with 11 acid grenades.
+uplink-pacifier-bundle-name = Набір «Умиротворювач»
+uplink-pacifier-bundle-desc = Компактний гранатомет, що стріляє кластерними бомбами, які розкидають корозійний дим на великі площі. Ідеальна зброя підтримки для створення непрохідних димових завіс і зачистки бліндажів. У комплекті 11 кислотних гранат.
 
-uplink-akm-bundle-name = AKM Bundle
-uplink-akm-bundle-desc = An ancient relic of a rifle that can still take a beating. Comes bundled with 2 spare .30 rifle magazines.
+uplink-akm-bundle-name = Набір AKM
+uplink-akm-bundle-desc = Старовинна реліктова гвинтівка, яка все ще може витримати побої. У комплекті 2 запасні магазини .30 для гвинтівки.

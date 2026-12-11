@@ -1,32 +1,32 @@
 <Document>
-# Logistics
-The [color=#b18644]Logistics[/color] department is in charge of keeping the station stocked up on necessary resources, such as fuel and raw materials. Though, they are not restricted to simple goods, and can order a wide variety of different items from off-station. The point is, it's [color=#b18644]Logistics[/color]' job to get the rest of the station what they need.
+# Логістика
+Відділ [color=#b18644]Логістики[/color] відповідає за те, щоб станція була забезпечена потрібними ресурсами, як-от пальним і сировиною. Проте вони не обмежуються простими товарами і можуть замовляти з-за меж станції найрізноманітніші речі. Головне, що робота [color=#b18644]Логістики[/color] — забезпечити решту станції всім, що їм потрібно.
 
-## Ordering
+## Замовлення
   <Box>
     <GuideEntityEmbed Entity="ComputerCargoOrders"/>
   </Box>
-Every transaction you make will begin at a [color=#a4885c]cargo request computer[/color], from which you can make orders for specific products. Making any order requires [color=#118C4F]spesos[/color], the currency of the station. To make an order, click the "request" button next to whatever you need, type an appropriate reason for why you're ordering it, and hit "approve" when it appears below the request list.
+Кожна ваша транзакція починається з [color=#a4885c]комп'ютера запитів карго[/color], з якого можна оформлювати замовлення на конкретні товари. Будь-яке замовлення вимагає [color=#118C4F]спесо[/color] — валюти станції. Що оформити замовлення, натисніть кнопку «замовити» біля потрібної речі, введіть слушну причину замовлення та натисніть «підтвердити», коли замовлення з'явиться під списком запитів.
 
-## Piloting
-Orders are shipped to the station via the [color=#a4885c]Trade Station[/color], and then transported with the cargo shuttle, a remotely piloted shuttle that logistics uses to transport goods back and forth from the trade station. In order to move the shuttle, you must first find the [color=#a4885c]cargo shuttle computer[/color] either on the station, or the shuttle itself.
+## Пілотування
+Замовлення надходять на станцію через [color=#a4885c]Торговельну станцію[/color], а далі їх перевозить вантажний шатл — шатл із дистанційним керуванням, яким логістика возить туди-сюди товари з торговельної станції. Щоб керувати шатлом, спершу знайдіть [color=#a4885c]комп'ютер вантажного шатла[/color] — на станції або в самому шатлі.
   <Box>
     <GuideEntityEmbed Entity="ComputerShuttleCargo"/>
   </Box>
-After clicking the computer, you should see a radar view of the shuttle. Here are the steps for piloting the shuttle back and forth:
+Після натискання на комп'ютер ви побачите радар із шатлом. Ось кроки для пілотування шатла туди й назад:
 
-- First, disconnect any airlocks that are connected to the dock.
-- Then, you actually get to pilot the shuttle. The controls are fairly simple, with [color=#028ed9]"W"[/color] and [color=#028ed9]"S"[/color] being forward and backward, [color=#028ed9]"A"[/color] and [color=#028ed9]"D"[/color] being left and right, and [color=#028ed9]"Q"[/color] and [color=#028ed9]"E"[/color] being rotating left and right; and [color=#028ed9]"spacebar"[/color] being the brake and moving precicely by holding the [color=#028ed9]"spacebar"[/color] while doing other inputs.
-- Then pilot the shuttle to the [textlink="Trade Station" link="TradeStation"].
+- По-перше, від'єднайте всі шлюзи, приєднані до стикувального порту.
+- Потім ви власне можете пілотувати шатл. Керування доволі просте: [color=#028ed9]«W»[/color] і [color=#028ed9]«S»[/color] — вперед і назад, [color=#028ed9]«A»[/color] і [color=#028ed9]«D»[/color] — ліворуч і праворуч, [color=#028ed9]«Q»[/color] і [color=#028ed9]«E»[/color] — поворот ліворуч і праворуч; [color=#028ed9]«пробіл»[/color] — гальмо, а для точного руху утримуйте [color=#028ed9]«пробіл»[/color], вводячи інші команди.
+- Потім приведіть шатл до [textlink="Торговельної станції" link="TradeStation"].
 
-## Making Money
-So, you want to order something, but don't have the money for it? You just need to sell something! Almost everything on the station has economic value, which an [color=#a4885c]appraisal tool[/color] can read out to you.
+## Заробіток
+Отже, ви хочете щось замовити, але не маєте грошей? Треба щось продати! Майже все на станції має економічну вартість, яку [color=#a4885c]оцінювач цінності[/color] вам підкаже.
   <Box>
     <GuideEntityEmbed Entity="AppraisalTool"/>
     <GuideEntityEmbed Entity="CargoPallet"/>
   </Box>
-After finding something worth selling, place it on the cargo shuttle, and then fly it to the [textlink="Trade Station" link="TradeStation"]. Then sell the item and collect the spesos from the terminal. You can also make even more money by completing [textlink="bounties" link="CargoBounties"] or selling valuable items from [textlink="salvage" link="Salvage"].
+Знайшовши щось варте продажу, покладіть це на вантажний шатл і приведіть його до [textlink="Торговельної станції" link="TradeStation"]. Потім продайте річ і заберіть спесо з терміналу. Заробити ще більше можна, виконуючи [textlink="нагороди" link="CargoBounties"] або продаючи цінні речі з [textlink="утилізації" link="Salvage"].
 
-[textlink="Still broke? Click here to learn about bounties, another source of income." link="CargoBounties"]
+[textlink="Все ще без грошей? Натисніть тут, щоб дізнатися про нагороди — ще одне джерело доходу." link="CargoBounties"]
 
 </Document>

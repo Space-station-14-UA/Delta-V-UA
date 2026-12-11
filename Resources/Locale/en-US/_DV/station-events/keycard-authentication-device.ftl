@@ -1,2 +1,2 @@
-keycard-authentication-device-sender = Keycard Authentication Device
-keycard-authentication-device-warning = Unsuccessful authorization attempt of the keycard authentication device detected. Administering deterrence measures and initiating keycard authentication device lockdown.
+keycard-authentication-device-sender = Пристрій автентифікації карток
+keycard-authentication-device-warning = Виявлено невдалу спробу авторизації на пристрої автентифікації карток. Застосовуються стримувальні заходи та ініціюється блокування пристрою автентифікації карток.

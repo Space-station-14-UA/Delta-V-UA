@@ -1,3 +1,3 @@
 # lsobjectives
-cmd-lsobjectives-desc = Lists all objectives in a players mind.
+cmd-lsobjectives-desc = Показує всі цілі в розумі гравця.
 cmd-lsobjectives-help = Usage: lsobjectives <username>

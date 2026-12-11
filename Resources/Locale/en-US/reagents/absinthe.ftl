@@ -1,4 +1,4 @@
 ﻿### Messages that pop up when metabolizing absinthe.
 
-absinthe-effect-hear-voice = You hear a tiny voice. "Tee hee hee!"
-absinthe-effect-feel-tulips = You feel tulips brush up against your legs.
+absinthe-effect-hear-voice = Ви чуєте тоненький голосок. «Хі-хі-хі!»
+absinthe-effect-feel-tulips = Ви відчуваєте, як тюльпани торкаються ваших ніг.

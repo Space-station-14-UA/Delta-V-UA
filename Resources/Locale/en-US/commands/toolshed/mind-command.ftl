@@ -1,4 +1,4 @@
 command-description-mind-get =
-    Grabs the mind from the entity, if any.
+    Бере розум із сутності, якщо він є.
 command-description-mind-control =
-    Assumes control of an entity with the given player.
+    Передає керування сутністю вказаному гравцю.

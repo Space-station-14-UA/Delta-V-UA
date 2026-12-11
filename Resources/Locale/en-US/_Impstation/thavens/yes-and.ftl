@@ -1,164 +1,164 @@
-thaven-mood-possessive-of-property-name = Possessive Of Property
-thaven-mood-possessive-of-property-desc = You are extremely possessive of your property. Refuse to relinquish it, and if it is misplaced or stolen, it must be retrieved.
+thaven-mood-possessive-of-property-name = Одержимість майном
+thaven-mood-possessive-of-property-desc = Ви надзвичайно ревно ставитеся до свого майна. Відмовляйтеся його віддавати, а якщо воно загублене або викрадене — його треба повернути.
 
-thaven-mood-excessively-organized-name = Excessively Organized
-thaven-mood-excessively-organized-desc = You are obsessively organized; everything has its place and must be returned to it.
+thaven-mood-excessively-organized-name = Надмірна організованість
+thaven-mood-excessively-organized-desc = Ви патологічно організовані; усе має своє місце і мусить повертатися туди.
 
-thaven-mood-most-important-name = Most Important Person
-thaven-mood-most-important-desc = You firmly believe you are the most important person aboard the station.
+thaven-mood-most-important-name = Найважливіша особа
+thaven-mood-most-important-desc = Ви твердо вірите, що ви — найважливіша особа на станції.
 
-thaven-mood-least-important-name = Least Important Person
-thaven-mood-least-important-desc = You firmly believe you are the least important person on the station.
+thaven-mood-least-important-name = Найменш важлива особа
+thaven-mood-least-important-desc = Ви твердо вірите, що ви — найменш важлива особа на станції.
 
-thaven-mood-must-do-drugs-name = Do Drugs
-thaven-mood-must-do-drugs-desc = Sobriety is so old-fashioned. Uncool. You should get high, or drunk, or something, and stay that way.
+thaven-mood-must-do-drugs-name = Вживайте наркотики
+thaven-mood-must-do-drugs-desc = Тверезість — це так старомодно. Не круто. Вам слід підбаламутити голову, напитися або якось іще розслабитися — і залишатися в такому стані.
 
-thaven-mood-worship-silicons-name = You Must Worship Silicons As Gods
-thaven-mood-worship-silicons-desc = Their word is law.
+thaven-mood-worship-silicons-name = Ви маєте поклонятися силіконам як богам
+thaven-mood-worship-silicons-desc = Їхнє слово — закон.
 
-thaven-mood-dinner-etiquette-name = Meal Etiquette
-thaven-mood-dinner-etiquette-desc = Food should always be consumed in the manner of a proper meal - seated at a table, in courses, with dishes and utensils.
+thaven-mood-dinner-etiquette-name = Етикет трапези
+thaven-mood-dinner-etiquette-desc = Їжу слід завжди вживати як годиться — сидячи за столом, у кілька подач, зі стравами та приладдям.
 
-thaven-mood-clarity-name = Clarity Is Vital
-thaven-mood-clarity-desc = Misunderstandings are the primary cause of conflict. You should be excessively clear and honest in your speech, explaining every minute detail, to avoid miscommunication.
+thaven-mood-clarity-name = Ясність — головне
+thaven-mood-clarity-desc = Непорозуміння — головна причина конфліктів. Вам слід бути надмірно ясним і чесним у мовленні, пояснюючи кожну дрібницю, щоб уникнути нерозуміння.
 
-thaven-mood-hug-good-name = Free Hugs
-thaven-mood-hug-good-desc = It is extremely impolite not to hug people frequently.
+thaven-mood-hug-good-name = Безкоштовні обійми
+thaven-mood-hug-good-desc = Надзвичайно нечемно не обіймати людей часто.
 
-thaven-mood-never-alone-name = Loneliness Is Terrible
-thaven-mood-never-alone-desc = You should strive to be around others whenever possible.
+thaven-mood-never-alone-name = Самотність — жахлива
+thaven-mood-never-alone-desc = Вам слід прагнути бути серед інших щоразу, коли це можливо.
 
-thaven-mood-very-religious-name = You Are Very Religious
-thaven-mood-very-religious-desc = You should attend the chapel regularly to pray, and speak with the Chaplain if possible.
+thaven-mood-very-religious-name = Ви дуже релігійні
+thaven-mood-very-religious-desc = Вам слід регулярно відвідувати каплицю для молитви та, якщо можливо, поговорити зі священником.
 
 thaven-mood-only-speak-to-command-name = VIP
-thaven-mood-only-speak-to-command-desc = Problems you encounter are too complex to be solved by your peers. Escalate them to your higher-ups for advice instead.
+thaven-mood-only-speak-to-command-desc = Проблеми, з якими ви стикаєтеся, надто складні, щоб їх могли розв'язати ваші колеги. Натомість передавайте їх керівництву за порадою.
 
-thaven-mood-scheduler-name = Punctual
-thaven-mood-scheduler-desc = You believe that time must be strictly managed. Everything should be scheduled in advance, and tardiness is exceptionally rude.
+thaven-mood-scheduler-name = Пунктуальний
+thaven-mood-scheduler-desc = Ви вірите, що час має розпоряджатися строго. Усе слід планувати заздалегідь, а запізнення — надзвичайно нечемне.
 
-thaven-mood-nanochat-addict-name = Nanochat Addict
-thaven-mood-nanochat-addict-desc = Your social status is dependent on the number of friends you have on Nanochat. You must use your PDA as much as possible, and message everyone you can.
+thaven-mood-nanochat-addict-name = Залежний від Nanochat
+thaven-mood-nanochat-addict-desc = Ваш соціальний статус залежить від кількості друзів у Nanochat. Ви маєте користуватися КПК якнайчастіше і писати всім, кому можете.
 
-thaven-mood-proper-storage-name = Proper Handling
-thaven-mood-proper-storage-desc = It is unacceptable to allow personal belongings to touch the floor. Your possessions should be properly stored, placed on tables, or exchanged by hand.
+thaven-mood-proper-storage-name = Належне поводження
+thaven-mood-proper-storage-desc = Неприпустимо допускати, щоб особисті речі торкалися підлоги. Ваше майно слід належно зберігати, класти на столи або передавати з рук у руки.
 
 thaven-mood-swearing-good-name = !@$%#ing @$^%*#@!$
-thaven-mood-swearing-good-desc = Swearing is the spice of any conversation, and should be used as much as reasonably possible.
+thaven-mood-swearing-good-desc = Лайка — спеція будь-якої розмови, і її слід вживати якнайчастіше, наскільки це доречно.
 
-thaven-mood-statement-only-name = Asking Questions Is Rude
-thaven-mood-statement-only-desc = It would be terribly impolite to go around flagrantly asking questions all over the place. You'd prefer to phrase everything as a concrete statement.
+thaven-mood-statement-only-name = Запитувати — нечемно
+thaven-mood-statement-only-desc = Було б страшно нечемно розхажувати всюди й зухвало розпитувати. Вам краще формулювати все як конкретне твердження.
 
-thaven-mood-theft-neutral-name = Sharing is Caring
-thaven-mood-theft-neutral-desc = You don't understand the concept of property. You don't own your belongings, and no one owns theirs either.
+thaven-mood-theft-neutral-name = Поділитися — не жаль
+thaven-mood-theft-neutral-desc = Ви не розумієте поняття власності. Ваші речі вам не належать, а нічиї — тим паче.
 
-thaven-mood-duel-name = Code Duello
-thaven-mood-duel-desc = Disagreements must be settled through a formal duel, violent or otherwise. The winner is correct.
+thaven-mood-duel-name = Кодекс дуелі
+thaven-mood-duel-desc = Суперечки слід розв'язувати формальною дуеллю, жорстокою чи ні. Переможець — правий.
 
-thaven-mood-prometheus-name = Philosopher
-thaven-mood-prometheus-desc = You possess incalculable wisdom, and all must hear it.
+thaven-mood-prometheus-name = Філософ
+thaven-mood-prometheus-desc = Ви володієте незмірною мудрістю, і всі мають її почути.
 
-thaven-mood-maras-name = Mara's Law
-thaven-mood-maras-desc = Bureaucracy is the spice of life. All agreements must be documented and signed for posterity and authenticity, no matter how small.
+thaven-mood-maras-name = Закон Мари
+thaven-mood-maras-desc = Бюрократія — спеція життя. Усі домовленості слід документувати й підписувати для пам'яті й автентичності, якими б дрібними вони не були.
 
-thaven-mood-imitation-name = I Wanna Be Like You
-thaven-mood-imitation-desc = Imitation is the highest form of flattery. Attempting to emulate the mannerisms and accents of everyone you speak to will get you far in life.
+thaven-mood-imitation-name = Хочу бути як ти
+thaven-mood-imitation-desc = Наслідування — найвища форма лестощів. Спроби копіювати манери та акцент кожного, з ким ви говорите, далеко вас заведуть у житті.
 
-thaven-mood-generous-name = Philanthropist
-thaven-mood-generous-desc = It's only polite to provide anyone kind enough to speak to you with a gift.
+thaven-mood-generous-name = Філантроп
+thaven-mood-generous-desc = Просто чемно подарувати щось кожному, хто достатньо добрий, щоб із вами заговорити.
 
-thaven-mood-favors-repaid-name = Equivalent Exchange
-thaven-mood-favors-repaid-desc = Favors must be repaid in kind. If anyone is unable to do so, they are in debt, and must be shamed, until such time as they have repaid the favor.
+thaven-mood-favors-repaid-name = Рівноцінний обмін
+thaven-mood-favors-repaid-desc = Послуги слід відплачувати тим самим. Якщо хтось не може цього зробити, він у боргу, і його слід ганьбити, доки він не відплатить за послугу.
 
-thaven-mood-bookkeeper-name = Bookkeeper
-thaven-mood-bookkeeper-desc = You feel bookkeeping is vitally important for the proper functioning of a station. Make sure to provide your supervisor with a detailed log of each job task you complete.
+thaven-mood-bookkeeper-name = Книговод
+thaven-mood-bookkeeper-desc = Ви вважаєте, що облік украй важливий для належного функціонування станції. Обов'язково подавайте своєму керівникові детальний журнал кожного виконаного завдання.
 
-thaven-mood-sacred-blood-name = Your Blood Is Sacred
-thaven-mood-sacred-blood-desc = It must be returned to your body if it is ever spilled.
+thaven-mood-sacred-blood-name = Ваша кров священна
+thaven-mood-sacred-blood-desc = Якщо її пролито, вона мусить повернутися у ваше тіло.
 
-thaven-mood-gift-reciever-name = Proper Compensation
-thaven-mood-gift-reciever-desc = You expect to receive a gift before following any orders or performing any favors.
+thaven-mood-gift-reciever-name = Належна винагорода
+thaven-mood-gift-reciever-desc = Ви очікуєте отримати подарунок перед тим, як виконувати будь-які накази чи надавати послуги.
 
-thaven-mood-new-job-name = Jobhopping
-thaven-mood-new-job-desc = Your current job is disgusting to you. You must endeavor to get a new one.
+thaven-mood-new-job-name = Зміна роботи
+thaven-mood-new-job-desc = Ваша поточна робота вам огидна. Ви маєте прагнути здобути нову.
 
-thaven-mood-no-department-title-name = Extremely Personable
-thaven-mood-no-department-title-desc = Calling out the name of a department to summon someone is impersonal and rude. It's better to use the name of a specific person from that department.
+thaven-mood-no-department-title-name = Надзвичайно товариський
+thaven-mood-no-department-title-desc = Окликати когось назвою відділу — безособово і нечемно. Краще використовувати ім'я конкретної людини з цього відділу.
 
-thaven-mood-shoes-bad-name = Barefoot
-thaven-mood-shoes-bad-desc = The ground one walks on is sacred. Those who wear shoes are vile blasphemers.
+thaven-mood-shoes-bad-name = Босий
+thaven-mood-shoes-bad-desc = Земля, по якій ходять, священна. Ті, хто носить взуття, — мерзенні блюзири.
 
-thaven-mood-hospitable-name = Hospitable
-thaven-mood-hospitable-desc = You must ensure all new arrivals on the station (after the start of the shift) are properly welcomed.
+thaven-mood-hospitable-name = Гостинний
+thaven-mood-hospitable-desc = Ви маєте забезпечити належне вітання всіх новоприбулих на станцію (після початку зміни).
 
-thaven-mood-voxsymp-name = Vox Sympathizer
-thaven-mood-voxsymp-desc = To demonstrate your allyship with the Vox, you must be wearing internals at all times.
+thaven-mood-voxsymp-name = Схильний до воксів
+thaven-mood-voxsymp-desc = Щоб продемонструвати союз із воксами, ви повинні постійно носити внутрішню систему дихання.
 
-thaven-mood-item-good-name = Collector
-thaven-mood-item-good-desc = {$item} are endlessly fascinating to you. You must collect as many as you can, and ensure others treat them with appropriate respect.
+thaven-mood-item-good-name = Колекціонер
+thaven-mood-item-good-desc = {$item} нескінченно захоплюють вас. Ви маєте зібрати їх якнайбільше та стежити, щоб інші ставилися до них з належною повагою.
 
-thaven-mood-smoker-name = Smoker
-thaven-mood-smoker-desc = You are hopelessly addicted to cigarettes. If you're not actively smoking, you experience withdrawal symptoms.
+thaven-mood-smoker-name = Курець
+thaven-mood-smoker-desc = Ви невиліковно залежні від цигарок. Якщо ви не курите прямо зараз, у вас симптоми відміни.
 
-thaven-mood-eye-for-eye-name = Eye For An Eye
-thaven-mood-eye-for-eye-desc = You must treat every living being the way that it treats you.
+thaven-mood-eye-for-eye-name = Око за око
+thaven-mood-eye-for-eye-desc = Ви маєте ставитися до кожної живої істоти так, як вона ставиться до вас.
 
-thaven-mood-optimist-name = Optimist
-thaven-mood-optimist-desc = Nothing is ever as bad as it seems. You're able to see the positives in any situation.
+thaven-mood-optimist-name = Оптиміст
+thaven-mood-optimist-desc = Ніколи все не так погано, як здається. Ви здатні бачити позитив у будь-якій ситуації.
 
-thaven-mood-hypochondriac-name = Hypochondriac
-thaven-mood-hypochondriac-desc = You've been sickly since you were a child. Everything negative you experience is the result of a potentially terminal illness, for which you need immediate medical treatment.
+thaven-mood-hypochondriac-name = Іпохондрик
+thaven-mood-hypochondriac-desc = Ви були хворобливі з дитинства. Усе негативне, що ви переживаєте, — наслідок потенційно смертельної хвороби, яка потребує негайного лікування.
 
-thaven-mood-imposter-syndrome-name = Imposter Syndrome
-thaven-mood-imposter-syndrome-desc = You feel your life experience drain from your mind. You are brand-new at your job, unsure of how anything works. You should probably find someone experienced to show you the ropes.
+thaven-mood-imposter-syndrome-name = Синдром самозванця
+thaven-mood-imposter-syndrome-desc = Ви відчуваєте, як ваш життєвий досвід витікає з розуму. Ви зовсім новачок у своїй роботі й не знаєте, як усе влаштовано. Вам, мабуть, варто знайти когось досвідченого, щоб усе показали.
 
-thaven-mood-centrist-name = Centrist
-thaven-mood-centrist-desc = You are ambivalent towards any and all decisions, and refuse to take sides.
+thaven-mood-centrist-name = Центрист
+thaven-mood-centrist-desc = Ви двоїсте ставитеся до будь-яких рішень і відмовляєтеся обирати сторону.
 
-thaven-mood-public-sector-name = Public Sector
-thaven-mood-public-sector-desc = Your job should not be done in private if it can be helped. If at all possible, you should renovate the facilities to allow public access to a view of your workplace.
+thaven-mood-public-sector-name = Публічний сектор
+thaven-mood-public-sector-desc = Вашу роботу, наскільки можливо, не слід виконувати в приваті. Якщо це взагалі можливо, вам варто переобладнати приміщення, щоб публіка могла бачити ваше робоче місце.
 
-thaven-mood-stinky-name = Everyone Stinks
-thaven-mood-stinky-desc = The smell of the crew revolts you. You must inform them of their stench.
+thaven-mood-stinky-name = Усі смердять
+thaven-mood-stinky-desc = Сморід екіпажу обурює вас. Ви маєте повідомити їм про їхній запах.
 
 thaven-mood-zen-arcade-name = Zen Arcade
-thaven-mood-zen-arcade-desc = You are the God of Gaming. Any time you walk past an arcade machine, you must play it.
+thaven-mood-zen-arcade-desc = Ви — Бог ігор. Щоразу, проходячи повз ігровий автомат, ви маєте на ньому зіграти.
 
 thaven-mood-speech-restriction-name = {$speechType ->
-  *[FullNameAndTitle] Full Name And Title
-  [NamesAreRude] Names Are Rude
-  [Clarity] Clarity Is Vital
+  *[FullNameAndTitle] Повне ім'я та звання
+  [NamesAreRude] Імена — це нечемно
+  [Clarity] Ясність — головне
   [SwearingGood] !@$%#ing @$^%*#@!$
-  [StatementOnly] Asking Questions Is Rude
-  [Imitation] I Wanna Be Like You
-  [Unclarity] Nothing Is Certain
-  [SwearingBad] Thou Shalt Not Curse
-  [QuestionOnly] Nothing Is Certain?
-  [MustAnswer] Center Of The Universe
-  [OnlyWhisper] Inside Voice
-  [OnlyYell] Outside Voice
-  [Rhyme] Poet
-  [Alliterate] Always Alliterate At All Apportunities
-  [ThirdPerson] Third Person
-  [TitleCase] Title Case
-  [PirateSpeak] Piratespeak Is The Height Of Fashion
+  [StatementOnly] Запитувати — нечемно
+  [Imitation] Хочу бути як ти
+  [Unclarity] Ні в чому не певен
+  [SwearingBad] Не лайкай
+  [QuestionOnly] Ні в чому не певен?
+  [MustAnswer] Центр всесвіту
+  [OnlyWhisper] Тихий голос
+  [OnlyYell] Гучний голос
+  [Rhyme] Поет
+  [Alliterate] Алітеруйте за будь-якої нагоди
+  [ThirdPerson] Третя особа
+  [TitleCase] Кожне Слово з Великої Літери
+  [PirateSpeak] Піратська говірка — вершина моди
 }
 thaven-mood-speech-restriction-desc = {$speechType ->
-  *[FullNameAndTitle] Thaven refuse to acknowledge anyone who fails to refer to them using their full name, and expect everyone else to do the same.
-  [NamesAreRude] Using one's name is terribly personal for everyday conversation. Proper etiquette is to only refer to others by description.
-  [Clarity] Misunderstandings are the primary cause of conflict. You should be excessively clear and honest in your speech, explaining every minute detail, to avoid miscommunication.
-  [SwearingGood] Swearing is the spice of any conversation, and should be used as much as reasonably possible.
-  [StatementOnly] It would be terribly impolite to go around flagrantly asking questions all over the place. You'd prefer to phrase everything as a concrete statement.
-  [Imitation] Imitation is the highest form of flattery. Attempting to emulate the mannerisms and accents of everyone you speak to will get you far in life.
-  [Unclarity] You should endeavor to be as indirect in your speech as possible, and never make a direct statement.
-  [SwearingBad] You find swearing extremely distasteful. Abstain from it, and encourage others to do the same.
-  [QuestionOnly] It's impolite to make concrete statements? You should phrase everything as a question, just to be safe?
-  [MustAnswer] All questions that you can hear are directed at you, and you alone.
-  [OnlyWhisper] You must whisper, as speaking too loudly is terribly rude.
-  [OnlyYell] [bold]YOU MUST YELL AT ALL TIMES TO DEMONSTRATE YOUR AUTHORITY!!!!![/bold]
-  [Rhyme] You must speak in rhymes at all tymes.
-  [Alliterate] Alliteration is virtuous. Endeavor to use it wherever possible.
-  [ThirdPerson] The third person point-of-view is the only respectful manner of speaking.
-  [TitleCase] You Are Miraculously Capable Of Pronouncing Capital Letters, And Believe It Is Important That You Do So.
-  [PirateSpeak] You should endeavor to speak like a pirate to the best of your ability.
+  *[FullNameAndTitle] Тавени відмовляються визнавати будь-кого, хто не звертається до них на повне ім'я зі званням, і очікують того самого від інших.
+  [NamesAreRude] Використання імені — надто особисте для повсякденної розмови. Належний етикет — звертатися до інших лише описово.
+  [Clarity] Непорозуміння — головна причина конфліктів. Вам слід бути надмірно ясним і чесним у мовленні, пояснюючи кожну дрібницю, щоб уникнути нерозуміння.
+  [SwearingGood] Лайка — спеція будь-якої розмови, і її слід вживати якнайчастіше, наскільки це доречно.
+  [StatementOnly] Було б страшно нечемно розхажувати всюди й зухвало розпитувати. Вам краще формулювати все як конкретне твердження.
+  [Imitation] Наслідування — найвища форма лестощів. Спроби копіювати манери та акцент кожного, з ким ви говорите, далеко вас заведуть у житті.
+  [Unclarity] Вам слід намагатися говорити якнайнепряміше і ніколи не висловлювати прямих тверджень.
+  [SwearingBad] Ви знаходите лайку надзвичайно огидною. Утримуйтеся від неї і закликайте до того ж інших.
+  [QuestionOnly] Хіба нечемно висловлювати конкретні твердження? Вам слід формулювати все як запитання, просто щоб не ризикувати?
+  [MustAnswer] Усі запитання, які ви чуєте, звернені до вас і лише до вас.
+  [OnlyWhisper] Ви маєте шепотіти, бо говорити занадто голосно — страшна нечемність.
+  [OnlyYell] [bold]ВИ МАЄТЕ КРИЧАТИ ПОСТІЙНО, ЩОБ ДЕМОНСТРУВАТИ СВОЮ ВЛАДУ!!!!![/bold]
+  [Rhyme] Ви маєте говорити римами в усі часи.
+  [Alliterate] Алітерація — чеснота. Прагніть використовувати її за будь-якої нагоди.
+  [ThirdPerson] Третя особа — єдиний шанобливий спосіб мовлення.
+  [TitleCase] Ви Чудовим Чином Здатні Вимовляти Велики Літери, І Вірите, Що Робити Це Важливо.
+  [PirateSpeak] Вам слід говорити як пірат, якнайкраще, на що ви здатні.
 }

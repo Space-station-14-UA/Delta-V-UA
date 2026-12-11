@@ -1,64 +1,64 @@
-﻿<Document>
-  # Air Vent
-  The air vent is a standard vent, found in all rooms that you want to pressurize with a breathable atmosphere.
-  Its primary job is to transfer gasses into the atmosphere it's exposed to until it reaches a set pressure.
+<Document>
+  # Вентиляційний клапан
+  Вентиляційний клапан — це стандартний клапан, який можна знайти в усіх приміщеннях, які потрібно заповнити придатною для дихання атмосферою.
+  Його головне завдання — подавати гази в атмосферу, з якою він з'єднаний, доки не буде досягнуто заданого тиску.
 
   <Box>
     <GuideEntityEmbed Entity="GasVentPump"/>
   </Box>
 
-  The air vent requires [textlink="power" link="Power"] through a nearby [textlink="LV cable" link="VoltageNetworks"] to function.
+  Для роботи вентиляційному клапану потрібна [textlink="електроенергія" link="Power"] через розташований поруч [textlink="кабель низької напруги" link="VoltageNetworks"].
 
-  The air vent can be welded with any welding tool to stop it from functioning.
+  Вентиляційний клапан можна заварити будь-яким зварювальним інструментом, щоб зупинити його роботу.
 
-  ## Default Operation
-  The default behavior of an air vent is to simply output gas to the exposed atmosphere at a pressure of [color=orange][protodata="GasVentPump" comp="GasVentPump" member="DefaultExternalBound"/] kPa[/color].
+  ## Стандартна робота
+  Стандартна поведінка вентиляційного клапана — просто подавати газ у відкриту атмосферу під тиском [color=orange][protodata="GasVentPump" comp="GasVentPump" member="DefaultExternalBound"/] кПа[/color].
 
-  The speed of the air vent scales with the difference between twice the connected [textlink="pipenet's" link="PipeNetworks"] pressure and the pressure of the exposed atmosphere.
-  To put it in a word equation:
+  Швидкість вентиляційного клапана залежить від різниці між подвоєним тиском приєднаної [textlink="трубомережі" link="PipeNetworks"] і тиском відкритої атмосфери.
+  У вигляді формули:
   <Box>
-    [italic]Speed = 2 × Pipenet Pressure - Exposed Atmosphere Pressure[/italic]
+    [italic]Швидкість = 2 × Тиск трубомережі − Тиск відкритої атмосфери[/italic]
   </Box>
 
-  For example, this means that an air vent will be unable to pump to 101.3 kPa if the gas inside the vent goes below half that.
+  Наприклад, це означає, що вентиляційний клапан не зможе накачати до 101,3 кПа, якщо газу всередині клапана менше за половину цього значення.
 
-  ## Pressure Lockout
-  Air vents will enter [color=red]pressure lockout[/color] when the pressure of the atmosphere it's exposed to is below [color=orange][protodata="GasVentPump" comp="GasVentPump" member="UnderPressureLockoutThreshold"/] kPa[/color].
-  This is to prevent wasting useful gasses to space if a room is not sealed.
-  The lights on the air vent will turn [color=yellow]yellow[/color] to highlight this change.
+  ## Блокування за тиском
+  Вентиляційні клапани переходять у [color=red]блокування за тиском[/color], коли тиск атмосфери, з якою вони з'єднані, падає нижче [color=orange][protodata="GasVentPump" comp="GasVentPump" member="UnderPressureLockoutThreshold"/] кПа[/color].
+  Це потрібно, щоб не витрачати корисні гази у відкритий космос, якщо приміщення не герметичне.
+  Індикатори на клапані стануть [color=yellow]жовтими[/color], показуючи цю зміну.
 
-  This can be [color=green]overridden[/color] by right-clicking on the vent and selecting 'Release pressure lock out', or setting the mode to Fill on a connected [textlink="air alarm" link="AirAlarms"].
+  Блокування можна [color=green]обійти[/color], клацнувши правою кнопкою миші по клапану й обравши «Release pressure lock out», або встановивши режим Fill у підключеному [textlink="повітряному датчику" link="AirAlarms"].
 
-  It is important to note that air vents in [color=red]pressure lockout[/color] still very slowly leak out gas.
-  The amount of gas they leak out is relative to the current pressure of the pipenet they're connected to.
+  Важливо зазначити: вентиляційні клапани в [color=red]блокуванні за тиском[/color] все одно дуже повільно випускають газ.
+  Кількість газу, який вони випускають, пропорційна поточному тиску трубомережі, до якої вони приєднані.
 
-  ## Configuration Options
-  When [textlink="linked" link="Networking"] to an [textlink="air alarm" link="AirAlarms"], air vents gain more functionality.
+  ## Параметри налаштування
+  Коли клапан [textlink="прив'язаний" link="Networking"] до [textlink="повітряного датчика" link="AirAlarms"], він отримує більше функцій.
 
-  Air vents have two "vent direction" options: Releasing and Siphoning.
-  - Releasing simply releases gasses into the atmosphere from the connected pipenet.
-  - Siphoning sucks the air out of the atmosphere and into the connected pipenet. The lights on the air vent will turn [color=red]red[/color] to highlight this change.
+  У вентиляційних клапанів є два варіанти «напрямку роботи»: подача (Releasing) і відсмоктування (Siphoning).
+  - Подача просто випускає гази з приєднаної трубомережі в атмосферу.
+  - Відсмоктування втягує повітря з атмосфери в приєднану трубомережу. Індикатори на клапані стануть [color=red]червоними[/color], показуючи цю зміну.
 
-  ## Pressure Bounds
-  Air vents have a pressure bound system, which controls the pressure at which an air vent will pressurize an atmosphere, or draw from a connected pipenet. These limits are taken into account in both releasing and siphoning modes.
+  ## Межі тиску
+  У вентиляційних клапанів є система меж тиску, яка визначає, до якого тиску клапан накачує атмосферу або звідки бере газ із приєднаної трубомережі. Ці межі враховуються в обох режимах — подачі та відсмоктування.
 
-  The "PressureBound" setting has four options:
-  - ExternalBound makes the air vent respect the pressure limits defined in the External bound entry.
-  - InternalBound makes the air vent respect the pressure limits defined in the Internal bound entry.
-  - Both makes the air vent respect the pressure limits defined in both the External and Internal bound entries.
-  - NoBound makes the air vent respect no limit.
+  Налаштування «PressureBound» має чотири варіанти:
+  - ExternalBound — клапан дотримується меж тиску, заданих у записі External bound.
+  - InternalBound — клапан дотримується меж тиску, заданих у записі Internal bound.
+  - Both — клапан дотримується меж тиску, заданих в обох записах, External і Internal bound.
+  - NoBound — клапан не дотримується жодних обмежень.
 
-  When the vent is in releasing mode:
-  - If the External bound pressure is set to 101.3 kPa, the air vent will not pressurize the atmosphere above 101.3 kPa.
-  - If the Internal bound pressure is set to 50 kPa, the air vent will not draw gas from the connected pipe if its pressure is below 50 kPa.
+  Коли клапан у режимі подачі:
+  - Якщо тиск External bound встановлено на 101,3 кПа, клапан не накачає атмосферу вище 101,3 кПа.
+  - Якщо тиск Internal bound встановлено на 50 кПа, клапан не візьме газ із труби, якщо її тиск нижче 50 кПа.
 
-  When the vent is in siphoning mode:
-  - If the External bound pressure is set to 101.3 kPa, the air vent will siphon gasses until the atmosphere reaches 101.3 kPa.
-  - If the Internal bound pressure is set to 50 kPa, the air vent will not push gasses into the pipenet if its pressure is above 50 kPa.
+  Коли клапан у режимі відсмоктування:
+  - Якщо тиск External bound встановлено на 101,3 кПа, клапан відсмоктуватиме гази, поки тиск атмосфери не сягне 101,3 кПа.
+  - Якщо тиск Internal bound встановлено на 50 кПа, клапан не подаватиме газ у трубомережу, якщо її тиск вище 50 кПа.
 
-  If you're still confused about PressureBounds, here's a simple way to think about it:
-  - You can think of the External bound as the upper limit for the exposed atmosphere. "I will not pressurize the exposed atmosphere past this pressure, or draw from the atmosphere below this pressure."
-  - You can think of the Internal bound as the lower limit for the connected pipenet. "I will not draw from my source below this pressure, or push air into the pipenet above this pressure."
-  - The "Pressure bound" settings simply define which limits to respect or ignore.
+  Якщо межі тиску все ще заплутують, ось простий спосіб про них думати:
+  - External bound — це верхня межа для відкритої атмосфери: «Я не накачуватиму відкриту атмосферу вище цього тиску і не відбиратиме з неї повітря нижче цього тиску».
+  - Internal bound — це нижня межа для приєднаної трубомережі: «Я не відбиратиму газ із джерела нижче цього тиску і не подаватиму повітря в трубомережу вище цього тиску».
+  - Налаштування «Pressure bound» просто визначає, які межі дотримуватися, а які ігнорувати.
 
 </Document>

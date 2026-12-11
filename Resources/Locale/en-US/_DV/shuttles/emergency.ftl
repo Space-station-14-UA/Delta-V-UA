@@ -1,1 +1,1 @@
-emergency-shuttle-left-deltav = The Emergency Shuttle has left the station. Estimate {$transitTime} seconds until the shuttle arrives at Midpoint Station.
+emergency-shuttle-left-deltav = Надзвичайний шатл покинув станцію. Очікується {$transitTime} секунд, доки шатл прибуде на станцію Мідпойнт.

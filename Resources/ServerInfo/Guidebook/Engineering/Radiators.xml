@@ -1,28 +1,28 @@
-﻿<Document>
-  # Radiators
-  Radiators are a device that enables the exchange of heat energy between a [textlink="pipenet" link="PipeNetworks"] and the environment.
+<Document>
+  # Радіатори
+  Радіатори — це пристрої, які дають змогу обмінюватися тепловою енергією між [textlink="трубопроводом" link="PipeNetworks"] і довкіллям.
 
   <Box>
     <GuideEntityEmbed Entity="HeatExchanger"/>
   </Box>
 
-  Radiators are completely passive: they do not require power to function.
-  They will always equalize the temperature of the gas in the [textlink="pipenet" link="PipeNetworks"] with the environment.
+  Радіатори повністю пасивні: їм не потрібна енергія для роботи.
+  Вони завжди вирівнюють температуру газу в [textlink="трубопроводі" link="PipeNetworks"] з довкіллям.
 
-  Radiators have two methods of transferring heat: convection and radiation.
-  - Convection is the transfer of heat through the movement of gas.
-  - Radiation is the transfer of heat through electromagnetic waves.
+  Радіатори мають два способи передачі тепла: конвекцію та випромінювання.
+  - Конвекція — це передача тепла через рух газу.
+  - Випромінювання — це передача тепла через електромагнітні хвилі.
 
-  If a radiator is in a vacuum, it will only be able to transfer heat through radiation.
-  If it is in an atmosphere, it will be able to transfer heat through both convection and radiation.
+  Якщо радіатор у вакуумі, він зможе передавати тепло лише через випромінювання.
+  Якщо він в атмосфері, то зможе передавати тепло і через конвекцію, і через випромінювання.
 
-  Under convection, you can only get as cold or as hot as the atmosphere or [textlink="pipenet" link="PipeNetworks"] you're exchanging heat with (given the temperature of the gas in the [textlink="pipenet" link="PipeNetworks"] or atmosphere stays the same).
+  За конвекції ви можете охолодитися чи нагрітися лише до температури атмосфери чи [textlink="трубопроводу" link="PipeNetworks"], з якими обмінюєтеся теплом (за умови, що температура газу в [textlink="трубопроводі" link="PipeNetworks"] чи атмосфері не змінюється).
 
-  If you're exchanging heat with space, you can only get as cold as space.
-  To increase the efficiency of radiation, you can build radiators on lattice, which will allow the radiator to radiate more heat, compared to being directly attached to hull tile.
+  Якщо ви обмінюєтеся теплом із космосом, то можете охолодитися лише до температури космосу.
+  Щоб підвищити ефективність випромінювання, можна будувати радіатори на решітці: це дозволить радіатору випромінювати більше тепла, ніж під час кріплення безпосередньо до плити корпусу.
 
-  Gas will flow naturally through the radiator via differences in pressure, but you can use a gas pump to increase the flow rate.
+  Газ природно тече крізь радіатор завдяки різниці тисків, але можна використати газовий насос, щоб збільшити швидкість потоку.
 
-  Increasing the flow rate of gas through the radiator will increase the rate of heat exchange.
+  Збільшення швидкості потоку газу крізь радіатор підвищить швидкість теплообміну.
 
   </Document>

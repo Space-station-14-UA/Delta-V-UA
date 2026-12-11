@@ -1,14 +1,14 @@
-changeling-catalog-arm-blade-name = Retractable Arm Blade
-changeling-catalog-arm-blade-desc = Transform your arm into a terrifying flesh blade. Can be toggled.
+changeling-catalog-arm-blade-name = Висувне лезо з руки
+changeling-catalog-arm-blade-desc = Перетворює вашу руку на жахливе м'ясне лезо. Можна вмикати й вимикати.
 
-changeling-catalog-flesh-clothing-name = Flesh Clothing
-changeling-catalog-flesh-clothing-desc = Your body's surface will adapt to mirror the clothing of any person you are transforming into. However, these clothing items are non-functional and will make you easy to identify as a changeling if someone tries to remove them. Can be toggled.
+changeling-catalog-flesh-clothing-name = Одяг з плоті
+changeling-catalog-flesh-clothing-desc = Поверхня вашого тіла адаптується, щоб відтворювати одяг будь-якої людини, у яку ви перетворюєтеся. Однак такі речі нефункціональні, і якщо хтось спробує їх зняти, вас буде легко викрити як упиря. Можна вмикати й вимикати.
 
-changeling-catalog-voice-mimic-name = Voice Mimicry
-changeling-catalog-voice-mimic-desc = Change your vocal coords at will to imitate existing (and imaginary) crew members. Perfect for luring in prey.
+changeling-catalog-voice-mimic-name = Наслідування голосу
+changeling-catalog-voice-mimic-desc = Змінюйте свої голосові зв'язки за бажанням, щоб наслідувати справжніх (і вигаданих) членів екіпажу. Ідеально для заманювання здобичі.
 
-changeling-catalog-biodegrade-name = Biodegrade
-changeling-catalog-biodegrade-desc = You learn to utilize acid glands within your body to vomit acid over constraints, setting yourself free.
+changeling-catalog-biodegrade-name = Біорозкладання
+changeling-catalog-biodegrade-desc = Ви вчитеся використовувати кислотні залози у своєму тілі, щоб облити кайдани кислотою та звільнитися.
 
-changeling-catalog-sting-dna-name = Extract DNA
-changeling-catalog-sting-dna-desc = Learn to utilize your stinger to absorb the identity of unsuspecting victims. Does not grant DNA to your store or objective progress.
+changeling-catalog-sting-dna-name = Витягти ДНК
+changeling-catalog-sting-dna-desc = Навчіться використовувати своє жало, щоб поглинати особистість нічого не підозрюючих жертв. Не дає ДНК у ваш магазин і не просуває цілі.

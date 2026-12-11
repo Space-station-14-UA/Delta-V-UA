@@ -1,5 +1,5 @@
-all-at-once-title = All at once
-all-at-once-description = It's just not your day...
+all-at-once-title = Усі одразу
+all-at-once-description = Це просто не твій день...
 
-aller-at-once-title = Aller at once
-aller-at-once-description = You have fucked up now. You *have* fucked up now.
+aller-at-once-title = Алергени одразу
+aller-at-once-description = Тепер ти влетів. Ти *точно* влетів.

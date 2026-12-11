@@ -1,0 +1,44 @@
+# Автогенеровані назви/описи сутностей з _FarHorizons/Entities/Structures/Power/Generation/FissionGenerator/reactor_components.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-CerenkiteReactorFuelRod = церенкітовий паливний стрижень # These are your basic, semi-harmless fuel rods
+ent-UraniumReactorFuelRod = урановий паливний стрижень
+ent-PlutoniumReactorFuelRod = плутонієвий паливний стрижень
+ent-PlutoniumReactorFuelRod-desc = ghost-role-information-plutonium-rod-description
+ent-BananiumReactorFuelRod = бананіумовий паливний стрижень
+ent-BananiumReactorFuelRod-desc = Хонк-стрижень для ядерного реактора.
+ent-PlasmaReactorFuelRod = плазмовий паливний стрижень
+ent-UraniumGlassReactorFuelRod = урано-скляний паливний стрижень
+ent-MeatReactorFuelRod = м'ясний паливний стрижень
+ent-MeatReactorFuelRod-desc = Паливний стрижень д-е... стоп, він живий?
+ent-BaseReactorControlRod = керуючий стрижень
+ent-BaseReactorControlRod-desc = Керуючий вузол для ядерного реактора.
+ent-BohrumReactorControlRod = бойрумовий керуючий стрижень
+ent-SteelReactorControlRod = сталевий керуючий стрижень
+ent-GoldReactorControlRod = золотий керуючий стрижень
+ent-SilverReactorControlRod = срібний керуючий стрижень
+ent-BrassReactorControlRod = латунний керуючий стрижень
+ent-PlasteelReactorControlRod = пласталієвий керуючий стрижень
+ent-GlassReactorControlRod = скляний керуючий стрижень
+ent-PlasmaGlassReactorControlRod = плазмо-скляний керуючий стрижень
+ent-DiamondReactorControlRod = діамантовий керуючий стрижень
+ent-BaseReactorGasChannel = стрижень газового каналу
+ent-BaseReactorGasChannel-desc = Газовий канал для ядерного реактора.
+ent-SteelReactorGasChannel = сталевий стрижень газового каналу
+ent-GoldReactorGasChannel = золотий стрижень газового каналу
+ent-SilverReactorGasChannel = срібний стрижень газового каналу
+ent-BrassReactorGasChannel = латунний стрижень газового каналу
+ent-PlasteelReactorGasChannel = пласталієвий стрижень газового каналу
+ent-GlassReactorGasChannel = скляний стрижень газового каналу
+ent-PlasmaGlassReactorGasChannel = плазмо-скляний стрижень газового каналу
+ent-DiamondReactorGasChannel = діамантовий стрижень газового каналу
+ent-BaseReactorHeatExchanger = стрижень теплообмінника
+ent-BaseReactorHeatExchanger-desc = Теплообмінник для ядерного реактора.
+ent-SteelReactorHeatExchanger = сталевий стрижень теплообмінника
+ent-GoldReactorHeatExchanger = золотий стрижень теплообмінника
+ent-SilverReactorHeatExchanger = срібний стрижень теплообмінника
+ent-BrassReactorHeatExchanger = латунний стрижень теплообмінника
+ent-PlasteelReactorHeatExchanger = пласталієвий стрижень теплообмінника
+ent-GlassReactorHeatExchanger = скляний стрижень теплообмінника
+ent-PlasmaGlassReactorHeatExchanger = плазмо-скляний стрижень теплообмінника
+ent-DiamondReactorHeatExchanger = діамантовий стрижень теплообмінника

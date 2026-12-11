@@ -1,12 +1,12 @@
 <Document>
-# Trade Station
-The Trade Station is an independent vessel separate from the station that you must use [bold]FTL travel[/bold] to reach, which you can do by switching to the "MAP" tab on a shuttle console. It is self-maintaining and powered by solar panels, so Logistics doesn't need to do anything for it to work.
-As it is an independent vessel, you may sometimes find crew from other NanoTrasen stations, or even other corporations, trading here on occasion. Treat them with the same respect that you'd expect from your fellow crewmembers!
+# Торгова станція
+Торгова станція — це незалежне судно, окреме від станції, до якого треба добиратися за допомогою [bold]надсвітлового польоту[/bold]; для цього переключіться на вкладку «MAP» на консолі шатла. Воно самостійно обслуговується й живиться сонячними панелями, тож логістиці не треба нічого робити для його роботи.
+Оскільки це незалежне судно, ви іноді можете зустрічати тут екіпажі з інших станцій NanoTrasen або навіть інших корпорацій, які час від часу торгують. Ставтеся до них з такою ж повагою, якої ви очікуєте від колег по екіпажу!
 
-## Selling
-Using the [color=#a4885c]cargo shuttle[/color], you are able to transport items and bounties to sell at the trade station by flying the shuttle (explained in the [textlink="Logistics" link="Cargo"] guide) and docking it to the trade station. Then you bring the objects to sell over the green cargo pallets, go to the computer inbetween the 2 sets of pallets and sell what can be sold. Dont worry, you can't sell yourself! The [color=#118C4F]spesos[/color] do not have to be deposited at a request computer and are automatically added to the Logistics balance.
+## Продаж
+Використовуючи [color=#a4885c]карго-шатл[/color], ви можете перевозити предмети та винагороди для продажу на торговій станції, полетівши шатлом (пояснено в довіднику [textlink="логістики" link="Cargo"]) і пристикувавши його до торгової станції. Потім занесіть об'єкти на продаж на зелені карго-палети, підійдіть до комп'ютера між двома наборами палет і продайте те, що можна продати. Не хвилюйтеся, себе продати не вийде! [color=#118C4F]спесо[/color] не треба здавати в комп'ютер запитів — вони автоматично додаються до балансу логістики.
 
-## Collecting Orders
-All orders are sent to the [color=#a4885c]Trade Station[/color] to be [color=#a4885c]collected[/color], this includes items sent by Central Command. To collect them you have to travel to the Trade Station. They should be on the yellow cargo pallets, ready to be taken back to the station.
+## Отримання замовлень
+Усі замовлення надсилаються на [color=#a4885c]торгову станцію[/color] для [color=#a4885c]отримання[/color], включно з предметами, надісланими Центральним командуванням. Щоб їх отримати, вам треба прилетіти до торгової станції. Вони мають бути на жовтих карго-палетах, готові до повернення на станцію.
 
 </Document>

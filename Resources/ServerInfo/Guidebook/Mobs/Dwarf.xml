@@ -1,12 +1,12 @@
 <Document>
-  # Dwarves
+  # Дворфи
 
   <Box>
     <GuideEntityEmbed Entity="MobDwarf" Caption=""/>
   </Box>
 
-  Dwarves are similar to humans in most respect, but tolerate alcohol better and are healed by it.
+  Дворфи в більшості відношень схожі на людей, але краще переносять алкоголь, і він їх лікує.
 
-  ## This species is disabled on Delta-V!
+  ## Ця раса вимкнена на Delta-V!
 
 </Document>

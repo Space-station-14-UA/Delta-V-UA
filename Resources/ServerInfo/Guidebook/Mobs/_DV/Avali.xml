@@ -1,38 +1,38 @@
 <Document>
-  # Avali
+  # Авалі
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceAvali" Caption=""/>
   </Box>
 
-  The Avali are a species of lightweight feathered raptor-like humanoids.
+  Авалі — це вид легких пір'ястих гуманоїдів, схожих на рапторів.
 
-  ## Diet
+  ## Раціон
 
-  - Can only eat fruit and meat, but can eat raw meat with no ill effects.
-  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic).
+  - Можуть їсти лише фрукти та м'ясо, але можуть їсти сире м'ясо без жодних негативних наслідків.
+  - Отруюються теоброміном (шоколад, чай, кава) та аліцином (цибуля, часник).
 
-  ## Benefits
+  ## Переваги
 
-  - Resists cold temperatures easily, and is slowed less by the cold then other species.
-  - They have naturally good eyesight, being able to [color=#1e90ff]see further out[/color] if they wish, similar to using binoculars.
+  - Легко витримують низькі температури і від холоду втрачають менше швидкості, ніж інші види.
+  - Мають природно хороший зір і за бажанням можуть [color=#1e90ff]бачити далі[/color], схоже на використання бінокля.
 
-  ## Special
+  ## Особливості
 
-  - Their claws deal Slash damage.
-  - Slightly lighter then other species.
-  - Lower natural body temperature.
+  - їхні кігті завдають порізного пошкодження.
+  - Трохи легші за інші види.
+  - Нижча природна температура тіла.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - Dangerously sensitive to high temperatures. Begins to suffer heat damage at a lower threshold, and takes much more of it from high temperatures then other species. Due to this, [color=red]Leporazine is highly dangerous[/color], and potentially lethal at higher doses.
-  - As a lightweight species, they tend to be a bit frail, taking [color=#ffa500]30% more blunt damage[/color], as well as [color=#ffa500]10% more slash and pierce[/color].
-  - For the same reason, they lack muscle, [color=#ffa500]dealing 35% less blunt damage[/color] and [color=#ffa500]15% less slash and stamina damage[/color].
+  - Небезпечно чутливі до високих температур. Починають отримувати теплове пошкодження при нижчому порозі та отримують від високих температур значно більше, ніж інші види. Через це [color=red]лепоразин надзвичайно небезпечний[/color] і може бути смертельним у більших дозах.
+  - Будучи легким видом, вони дещо кволі: отримують [color=#ffa500]на 30% більше дробового пошкодження[/color], а також [color=#ffa500]на 10% більше порізного та проколюючого[/color].
+  - З тієї ж причини у них бракує мускулатури: вони [color=#ffa500]завдають на 35% менше дробового пошкодження[/color] та [color=#ffa500]на 15% менше порізного пошкодження і пошкодження витривалості[/color].
 
-  ## Feathers
+  ## Пір'я
   <Box>
     <GuideEntityEmbed Entity="AvaliFeather" Caption=""/>
   </Box>
-  Being injured has a chance to cause an Avali to drop a feather, granting them a [color=#1e90ff]short burst of adrenaline[/color]. They can lose up to three feathers at once, which will very slowly regrow over time. Feathers can also be [color=#1e90ff]manually preened[/color] via the context menu.
+  Поранення з шансом змушує авалі втратити перо, надаючи їм [color=#1e90ff]короткий викид адреналіну[/color]. Вони можуть втратити до трьох пір'їн за раз, які дуже повільно відростають з часом. Пір'я також можна [color=#1e90ff]вручну почистити[/color] через контекстне меню.
 
 </Document>

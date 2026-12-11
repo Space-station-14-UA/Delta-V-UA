@@ -1,4 +1,4 @@
-cmd-callshuttle-desc = Calls the emergency shuttle with an optionally provided arrival time.
+cmd-callshuttle-desc = Викликає аварійний шатл із опціонально вказаним часом прибуття.
 cmd-callshuttle-help = Usage: callshuttle [m:ss]
-cmd-recallshuttle-desc = Recalls the emergency shuttle.
+cmd-recallshuttle-desc = Відкликає аварійний шатл.
 cmd-recallshuttle-help = Usage: recallshuttle

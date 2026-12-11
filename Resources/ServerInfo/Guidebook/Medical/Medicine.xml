@@ -1,8 +1,8 @@
 <Document>
 
-# Core Medications
+# Основні лікарські засоби
 
-These medications are almost always useful to medbay in one way or another.
+Ці ліки майже завжди в тому чи іншому разі корисні для медвідділення.
 
 <GuideReagentEmbed Reagent="Bicaridine"/>
 <GuideReagentEmbed Reagent="Kelotane"/>
@@ -13,9 +13,9 @@ These medications are almost always useful to medbay in one way or another.
 <GuideReagentEmbed Reagent="Salbutamol"/>
 <GuideReagentEmbed Reagent="Iron"/>
 
-# Specialty Medications
+# Спеціалізовані лікарські засоби
 
-These medications tend to have specific use cases.
+Ці ліки зазвичай мають специфічні випадки застосування.
 
 <GuideReagentEmbed Reagent="Cryoxadone"/>
 <GuideReagentEmbed Reagent="Epinephrine"/>
@@ -29,9 +29,9 @@ These medications tend to have specific use cases.
 <GuideReagentEmbed Reagent="Umbroxol"/>
 <GuideReagentEmbed Reagent="Holywater"/> <!--Delta V: Added Umbroxol and Holy Water, as they specifically heal holy and shadow-->
 
-# All Medications
+# Усі лікарські засоби
 
-This is a list of -all- medications available, including ones previously listed.
+Це перелік -усіх- наявних ліків, включно з переліченими вище.
 
 <GuideReagentGroupEmbed Group="Medicine"/>
 

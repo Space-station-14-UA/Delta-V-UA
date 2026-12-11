@@ -1,84 +1,62 @@
-news-dataset-1 = Tree stuck in tajaran; firefighters baffled.
-news-dataset-2 = Armadillos want aardvarks removed from dictionary claims 'here first'.
-news-dataset-3 = Angel found dancing on pinhead ordered to stop; cited for public nuisance.
-news-dataset-4 = Letters claim they are better than number; 'Always have been'.
-news-dataset-5 = Pens proclaim pencils obsolete, 'lead is dead'.
-news-dataset-6 = Rock and paper sues scissors for discrimination.
-news-dataset-7 = Steak tell-all book reveals he never liked sitting by potato.
-news-dataset-8 = Woodchuck stops counting how many times he’s chucked 'Never again'.
-news-dataset-9 = 'Here kitty kitty' no longer preferred tajaran retrieval technique.
-news-dataset-10 = Man travels 7000 light years to retrieve lost hankie, 'It was my favourite'.
-news-dataset-11 = New bowling lane that shoots mini-meteors at bowlers very popular.
-news-dataset-12 = Skrell marries computer; wedding attended by 100 modems.
-news-dataset-13 = Chef reports successfully using harmonica as cheese grater.
-news-dataset-14 = Nanotrasen invents handkerchief that says 'Bless you' after sneeze.
-news-dataset-15 = Clone accused of posing for other clones’s school photo.
-news-dataset-16 = Clone accused of stealing other clones’s employee of the month award.
-news-dataset-17 = Woman robs station with hair dryer; crewmen love new style.
-news-dataset-18 = This space for rent.
-news-dataset-19 = Skrell Scientist Discovers Abacus Can Be Used To Dry Towels
-news-dataset-20 = Survey: 'Cheese Louise' Voted Best Pizza Restaurant In Tau Ceti
-news-dataset-21 = Swamp Gas Verified To Be Exhalations Of Stars--Movie Stars--Long Passed
-news-dataset-22 = Tainted Broccoli Weapon Of Choice For Syndicate Assassins
-news-dataset-23 = Chefs Find Broccoli Effective Tool For Cutting Cheese
-news-dataset-24 = Broccoli Found To Cause Grumpiness In Monkeys
-news-dataset-25 = Giant Hairball Has Perfect Grammar But Rolls rr's Too Much, Linguists Say
-news-dataset-26 = Gibson Gazette Updates Frequently Absurd, Poll Indicates
-news-dataset-27 = Taj Demand Longer Breaks, Cleaner Litter, Slower Mice
-news-dataset-28 = Survey: 3 Out Of 5 Skrell Loathe Modern Art
-news-dataset-29 = Skrell Scientist Discovers Gravity While Falling Down Stairs
-news-dataset-30 = Humans Everywhere Agree: Purring Tajarans Are Happy Tajarans
-news-dataset-31 = From The Desk Of Wise Guy Sammy: One Word In This Gazette Is Sdrawkcab
-news-dataset-32 = From The Desk Of Wise Guy Sammy: It's Hard To Have Too Much Shelf Space
-news-dataset-33 = From The Desk Of Wise Guy Sammy: Wine And Friendships Get Better With Age
-news-dataset-34 = From The Desk Of Wise Guy Sammy: The Insides Of Golf Balls Are Mostly Rubber Bands
-news-dataset-35 = From The Desk Of Wise Guy Sammy: You Don't Have To Fool All The People, Just The Right Ones
-news-dataset-36 = From The Desk Of Wise Guy Sammy: If You Made The Mess, You Clean It Up
-news-dataset-37 = From The Desk Of Wise Guy Sammy: It Is Easier To Get Forgiveness Than Permission
-news-dataset-38 = From The Desk Of Wise Guy Sammy: Check Your Facts Before Making A Fool Of Yourself
-news-dataset-39 = From The Desk Of Wise Guy Sammy: You Can't Outwait A Bureaucracy
-news-dataset-40 = From The Desk Of Wise Guy Sammy: It's Better To Yield Right Of Way Than To Demand It
-news-dataset-41 = From The Desk Of Wise Guy Sammy: A Person Who Likes Cats Can't Be All Bad
-news-dataset-42 = From The Desk Of Wise Guy Sammy: Help Is The Sunny Side Of Control
-news-dataset-43 = From The Desk Of Wise Guy Sammy: Two Points Determine A Straight Line
-news-dataset-44 = From The Desk Of Wise Guy Sammy: Reading Improves The Mind And Lifts The Spirit
-news-dataset-45 = From The Desk Of Wise Guy Sammy: Better To Aim High And Miss Then To Aim Low And Hit
-news-dataset-46 = From The Desk Of Wise Guy Sammy: Meteors Often Strike The Same Place More Than Once
-news-dataset-47 = Tommy B. Saif Sez: Look Both Ways Before Boarding The Shuttle
-news-dataset-48 = Tommy B. Saif Sez: Hold On; Sudden Stops Sometimes Necessary
-news-dataset-49 = Tommy B. Saif Sez: Keep Fingers Away From Moving Panels
-news-dataset-50 = Tommy B. Saif Sez: No Left Turn, Except Shuttles
-news-dataset-51 = Tommy B. Saif Sez: Return Seats And Trays To Their Proper Upright Position
-news-dataset-52 = Tommy B. Saif Sez: Eating And Drinking In Docking Bays Is Prohibited
-news-dataset-53 = Tommy B. Saif Sez: Accept No Substitutes, And Don't Be Fooled By Imitations
-news-dataset-54 = Tommy B. Saif Sez: Do Not Remove This Tag Under Penalty Of Law
-news-dataset-55 = Tommy B. Saif Sez: Always Mix Thoroughly When So Instructed
-news-dataset-56 = Tommy B. Saif Sez: Try To Keep Six Month's Expenses In Reserve
-news-dataset-57 = Tommy B. Saif Sez: Change Not Given Without Purchase
-news-dataset-58 = Tommy B. Saif Sez: If You Break It, You Buy It
-news-dataset-59 = Tommy B. Saif Sez: Reservations Must Be Cancelled 48 Hours Prior To Event To Obtain Refund
-news-dataset-60 = Doughnuts: Is There Anything They Can't Do
-news-dataset-61 = If Tin Whistles Are Made Of Tin, What Do They Make Foghorns Out Of?
-news-dataset-62 = Broccoli discovered to be colonies of tiny aliens with murder on their minds
-
-## Commented
-# {{AFFECTED}} clerk first person able to pronounce '@*$%!'.
-# {{AFFECTED}} delis serving boiled paperback dictionaries, 'Adjectives chewy' customers declare.
-# {{AFFECTED}} weather deemed 'boring'; meteors and rad storms to be imported.
-# Most {{AFFECTED}} security officers prefer cream over sugar.
-# Palindrome speakers conference in {{AFFECTED}}; 'Wow!' says Otto.
-# Question mark worshipped as deity by ancient {{AFFECTED}} dwellers.
-# Spilled milk causes whole {{AFFECTED}} populace to cry.
-# World largest carp patty at display on {{AFFECTED}}.
-# Guy gets tattoo of Tau Ceti on chest '[pick(CentCom,star,starship,asteroid)] tickles most'.
-# {{AFFECTED}} Baker Wins Pickled Crumpet Toss Three Years Running
-# I Was Framed, jokes {{AFFECTED}} artist
-# Mysterious Loud Rumbling Noises In {{AFFECTED}} Found To Be Mysterious Loud Rumblings
-# Alien ambassador becomes lost on {{AFFECTED}}, refuses to ask for directions
-# Survey: 80% Of People on {{AFFECTED}} Love Clog-Dancing
-# {{AFFECTED}} Phonebooks Print All Wrong Numbers; Results In 15 New Marriages
-# Tajaran Burglar Spotted on {{AFFECTED}}, Mistaken For Dalmatian
-# Esoteric Verbosity Culminates In Communicative Ennui, {{AFFECTED}} Academics Note
-# Boy Saves Tajaran From Tree on {{AFFECTED}}, Thousands Cheer
-# Shipment Of Apples Overturns, {{AFFECTED}} Diner Offers Applesauce Special
-# Spotted Owl Spotted on {{AFFECTED}}
+news-dataset-1 = Дерево застрягло в таярці; пожежники в розгубленості.
+news-dataset-2 = Броненосці вимагають видалити мурахоїдів зі словника: «ми тут перші».
+news-dataset-3 = Ангела, що танцював на головці шпильки, змусили зупинитися; штраф за порушення громадського порядку.
+news-dataset-4 = Літери заявляють, що кращі за цифри: «Так було завжди».
+news-dataset-5 = Ручки проголосили олівці застарілими: «графіт помер».
+news-dataset-6 = Камінь і папір подають на ножиці до суду за дискримінацію.
+news-dataset-7 = Книга-сповідь стейка розкриває: він ніколи не любив сидіти поруч із картошкою.
+news-dataset-8 = Бабак перестав рахувати, скільки разів його жбурляли: «Ніколи знову».
+news-dataset-9 = «Киць-киць» більше не є улюбленим способом повернення таярців.
+news-dataset-10 = Чоловік подолав 7000 світлових років, щоб забути загублену хустинку: «Це була моя улюблена».
+news-dataset-11 = Новий боулінг, що стріляє в гравців міні-метеорами, дуже популярний.
+news-dataset-12 = Скрелл одружився з комп'ютером; на весіллі були 100 модемів.
+news-dataset-13 = Кухар повідомляє про успішне використання губної гармошки як тертки для сиру.
+news-dataset-14 = Nanotrasen винайшов хустинку, яка каже «Будьте здорові» після чхання.
+news-dataset-15 = Клона звинуватили в позуванні для шкільного фото інших клонів.
+news-dataset-16 = Клона звинуватили в крадіжці нагороди «Працівник місяця» інших клонів.
+news-dataset-17 = Жінка пограбувала станцію феном; екіпажу дуже сподобалася нова зачіска.
+news-dataset-18 = Це місце здається в оренду.
+news-dataset-19 = Скрелл-науковець виявив, що рахунки можна використовувати для сушіння рушників
+news-dataset-20 = Опитування: «Cheese Louise» визнано найкращою піцерією в Тау Кіта
+news-dataset-21 = Болотяний газ виявився видихом зірок — кінозірок — що давно згасли
+news-dataset-22 = Зіпсована броколі — зброя вибору синдикатських вбивць
+news-dataset-23 = Кухарі виявили, що броколі — ефективний інструмент для нарізання сиру
+news-dataset-24 = Броколі викликає похмурість у мавп
+news-dataset-25 = Гігантський клубок волосся має бездоганну граматику, але занадто катає «р», кажуть лінгвісти
+news-dataset-26 = Опитування показує: оновлення Gazette від Гібсона часто абсурдні
+news-dataset-27 = Таярці вимагають довших перерв, чистішого наповнювача та повільніших мишей
+news-dataset-28 = Опитування: 3 зі 5 скреллів зневажають сучасне мистецтво
+news-dataset-29 = Скрелл-науковець відкрив гравітацію, падаючи сходами
+news-dataset-30 = Люди всюди погоджуються: мурликаючі таярці — щасливі таярці
+news-dataset-31 = Зі столу розумника Семмі: Одне слово в цій газеті написане навпаки
+news-dataset-32 = Зі столу розумника Семмі: Забагато місця на полицях — це складно
+news-dataset-33 = Зі столу розумника Семмі: Вино і дружба стають кращими з віком
+news-dataset-34 = Зі столу розумника Семмі: Усередині гольф-м'ячів здебільшого гумові гумки
+news-dataset-35 = Зі столу розумника Семмі: Не треба обманювати всіх, лише потрібних
+news-dataset-36 = Зі столу розумника Семмі: Хто намусорив, той і прибирає
+news-dataset-37 = Зі столу розумника Семмі: Пробачити легше, ніж отримати дозвіл
+news-dataset-38 = Зі столу розумника Семмі: Перевіряйте факти, перш ніж ганьбити себе
+news-dataset-39 = Зі столу розумника Семмі: Від бюрократії не відчекаєшся
+news-dataset-40 = Зі столу розумника Семмі: Краще поступитися дорогою, ніж вимагати її
+news-dataset-41 = Зі столу розумника Семмі: Людина, яка любить котів, не може бути зовсім поганою
+news-dataset-42 = Зі столу розумника Семмі: Допомога — це сонячна сторона контролю
+news-dataset-43 = Зі столу розумника Семмі: Дві точки визначають пряму лінію
+news-dataset-44 = Зі столу розумника Семмі: Читання покращує розум і піднімає дух
+news-dataset-45 = Зі столу розумника Семмі: Краще цілитися високо й промахнутися, ніж низько і влучити
+news-dataset-46 = Зі столу розумника Семмі: Метеори часто влучають в одне й те саме місце більше одного разу
+news-dataset-47 = Томмі Б. Сайф каже: Дивіться в обидва боки перед посадкою в шатл
+news-dataset-48 = Томмі Б. Сайф каже: Тримайтеся; раптові зупинки іноді необхідні
+news-dataset-49 = Томмі Б. Сайф каже: Тримайте пальці подалі від рухомих панелей
+news-dataset-50 = Томмі Б. Сайф каже: Поворот ліворуч заборонено, крім шатлів
+news-dataset-51 = Томмі Б. Сайф каже: Поверніть сидіння та столики у вертикальне положення
+news-dataset-52 = Томмі Б. Сайф каже: Їсти й пити в стикувальних доках заборонено
+news-dataset-53 = Томмі Б. Сайф каже: Не погоджуйтесь на замінники і не давайте себе обманути підробкам
+news-dataset-54 = Томмі Б. Сайф каже: Не знімайте цей ярлик під загрозою закону
+news-dataset-55 = Томмі Б. Сайф каже: Завжди ретельно змішуйте, як сказано в інструкції
+news-dataset-56 = Томмі Б. Сайф каже: Намагайтеся тримати витрати на шість місяців у резерві
+news-dataset-57 = Томмі Б. Сайф каже: Здача не видається без покупки
+news-dataset-58 = Томмі Б. Сайф каже: Розбив — купуй
+news-dataset-59 = Томмі Б. Сайф каже: Бронювання треба скасувати щонайменше за 48 годин до події, щоб отримати повернення коштів
+news-dataset-60 = Пончики: чи є щось, чого вони не можуть?
+news-dataset-61 = Якщо свистки роблять із олова, то з чого роблять туманні горни?
+news-dataset-62 = Броколі виявилася колоніями крихітних прибульців із вбивчими намірами

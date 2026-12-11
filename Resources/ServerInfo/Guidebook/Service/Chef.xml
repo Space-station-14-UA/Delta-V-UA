@@ -1,11 +1,11 @@
 <Document>
-# Chef
-A fella has gotta eat, and it's the chef's job to make sure folks have something other than junk to munch on.
+# Кухар
+Людина має їсти, і завдання кухаря — стежити, щоб у людей було що пожувати, окрім сміття.
 
 
-[textlink="Click here to see a list of food recipes." link="FoodRecipes"]
+[textlink="Клацніть тут, щоб побачити список рецептів їжі." link="FoodRecipes"]
 
-First and foremost, you'll need to familiarize yourself with the kitchen, and the tools available to you.
+Перш за все, вам потрібно ознайомитися з кухнею та доступними вам інструментами.
 
 <Box>
 <GuideEntityEmbed Entity="KitchenKnife"/>
@@ -21,51 +21,51 @@ First and foremost, you'll need to familiarize yourself with the kitchen, and th
 <GuideEntityEmbed Entity="VendingMachineDinnerware" Caption="Dinnerware Vend"/>
 </Box>
 
-## Kitchen Prep:
+## Підготовка на кухні:
 
-It's hard to put into words how to play chef without feeling like you're being given orders, but here are some basics.
+Важко словами описати, як грати за кухаря, не почувшись, ніби тобі роздають накази, але ось деякі основи.
 
-- Check what you have on hand when it comes to ingredients, most kitchens have some Flour, Rice, Eggs, Monkey Cubes, and a few other things to get started with.
-- Try your hand at mixing up some dough by putting water and flour together in a beaker. (Use the sinks!)
-- Check the Wiki (or Food Recipes) guidebook for things you can make, and put all the listed ingredients into a microwave to cook it into a meal.
-- Set up mouse traps. Yes, really. It's easy to see all your hard work disappear if you don't take precautions for mice infestations.
+- Перевірте, які інгредієнти у вас є під рукою: у більшості кухонь є борошно, рис, яйця, кубики мавп та ще кілька речей для початку.
+- Спробуйте змішати тісто, з'єднавши воду та борошно у склянці. (Користуйтеся раковинами!)
+- Перегляньте вікі (або довідник «Рецепти їжі») щодо того, що можна приготувати, і покладіть усі перелічені інгредієнти в мікрохвильовку, щоб приготувати страву.
+- Розставте мишоловки. Так, справді. Легко побачити, як уся ваша важка праця зникає, якщо не вжити запобіжних заходів проти нашестя мишей.
 
-Once you're a bit more experienced and familiar with what you can make, it might be best to put together a few menus, or a "cheat sheet" so you can give a list of ingredients to botany.
+Коли ви набудете трохи досвіду та ознайомитеся з тим, що можете приготувати, буде доречно скласти кілька меню чи «шпаргалку», щоб мати змогу передати ботаніці список інгредієнтів.
 
-## Mixing Dough:
-Add Flour and Water together in a beaker. (Use the sink for water!)
+## Замішування тіста:
+З'єднайте борошно та воду у склянці. (Воду беріть з раковини!)
 <Box>
 <GuideEntityEmbed Entity="LargeBeaker"/>
 <GuideEntityEmbed Entity="ReagentContainerFlour"/>
 <GuideEntityEmbed Entity="DrinkWaterBottleFull" Caption="water"/>
 <GuideEntityEmbed Entity="FoodDough"/>
 </Box>
-## Making Flour:
-Place wheat in a grinder (with a beaker placed inside) and grind it up!
+## Виготовлення борошна:
+Покладіть пшеницю в млин (зі склянкою всередині) та змоліть її!
 <Box>
 <GuideEntityEmbed Entity="KitchenReagentGrinder"/>
 <GuideEntityEmbed Entity="LargeBeaker"/>
 <GuideEntityEmbed Entity="WheatBushel"/>
 <GuideEntityEmbed Entity="ReagentContainerFlour"/>
 </Box>
-## Getting Plants:
-Ask Botany for what you need, without a botanist, you may need to grow more plants yourself.
+## Отримання рослин:
+Питайте Ботаніку про те, що вам потрібно; без ботаніка, можливо, доведеться вирощувати більше рослин самому.
 <Box>
 <GuideEntityEmbed Entity="SignHydro1" Caption=" "/>
 <GuideEntityEmbed Entity="hydroponicsTray"/>
 <GuideEntityEmbed Entity="WheatBushel"/>
 </Box>
-## Gathering Milk:
-Alt-Click on a Cow with a container in your hand. (Beakers, Buckets, Milk Jugs, ect.)
+## Збір молока:
+Alt-клацніть на корові, тримаючи в руці ємність. (Склянки, відра, глеки молока тощо)
 <Box>
 <GuideEntityEmbed Entity="Bucket"/>
 <GuideEntityEmbed Entity="MobCow"/>
 <GuideEntityEmbed Entity="DrinkMilkCarton"/>
 </Box>
-## How to Butcher:
-In most cases, you should be able to use a knife directly on a creature that's dead. It's best to do this in the freezer, as the results are... messy.
+## Як різати:
+У більшості випадків можна застосувати ніж безпосередньо до мертвої істоти. Найкраще робити це в морозильнику, бо результати... брудні.
 
-Monkeys, however, (and other humanoids), need to be dragged onto a meatspike to be butchered.
+Мавп, однак (і інших гуманоїдів), потрібно перетягнути на м'ясний шпиль, щоб різати.
 <Box>
 <GuideEntityEmbed Entity="KitchenSpike"/>
 <GuideEntityEmbed Entity="KitchenKnife"/>

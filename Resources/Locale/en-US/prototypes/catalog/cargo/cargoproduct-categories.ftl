@@ -15,5 +15,5 @@ cargoproduct-category-name-security = Безпека
 cargoproduct-category-name-service = Сервіс
 cargoproduct-category-name-shuttle = Шатли
 
-cargoproduct-category-name-epistemics = Epistemics
-cargoproduct-category-name-logistics = Logistics
+cargoproduct-category-name-epistemics = Епістеміка
+cargoproduct-category-name-logistics = Логістика

@@ -1,2 +1,2 @@
-ent-ToySword = toy sword
-    .desc = New Sandy-Cat plastic sword! Comes with squeaky sounds and full color! Looks almost like the real thing!
+ent-ToySword = іграшковий меч
+    .desc = Нова пластикова шабля від Sandy-Cat! З скрипучими звуками та в повний колір! Майже не відрізняється від справжньої!

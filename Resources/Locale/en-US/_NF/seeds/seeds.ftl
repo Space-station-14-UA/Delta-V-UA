@@ -1,5 +1,5 @@
-﻿seeds-pear-name = pear
-seeds-pear-display-name = pear tree
-seeds-coffee-name = coffee
-seeds-coffee-display-name = coffee plant
+﻿seeds-pear-name = груша
+seeds-pear-display-name = грушеве дерево
+seeds-coffee-name = кава
+seeds-coffee-display-name = кавова рослина
 

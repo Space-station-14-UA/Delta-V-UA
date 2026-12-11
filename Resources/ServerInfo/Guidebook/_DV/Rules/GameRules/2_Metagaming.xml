@@ -1,98 +1,97 @@
 <Document>
-  # Rule B2: Follow the Metashield.
-  - Something that is "shielded" cannot be known by your character during a round until the "revealing condition" happens. This also means that your character cannot do things based on "shielded" information. Knowing or acting on something that is shielded before the revealing condition is met is referred to as metagaming.
+  # Правило B2: Дотримуйтесь метащита.
+  - Те, що є «защищеним», не може бути відомим вашому персонажу протягом раунду, доки не станеться «умова розкриття». Це також означає, що ваш персонаж не може діяти на основі «защищеної» інформації. Знання чи використання захищеного до настання умови розкриття називається метагеймінгом.
 
-  - Revealing conditions reveal the shielded information for the round, not for a specific instance. This means that once a revealing condition is met in a round, the shield no longer applies in any case for the remainder of the round.
+  - Умови розкриття розкривають захищену інформацію на весь раунд, а не для конкретного випадку. Це означає, що щойно умова розкриття виконана в раунді, щит більше не застосовується в жодному разі до кінця раунду.
 
-  ## Never Revealed IC
-  Some shields are never revealed IC. This means that your character can never act as if they know about that shielded thing.
+  ## Ніколи не розкривається в грі
+  Деякі щити ніколи не розкриваються в грі. Це означає, що ваш персонаж ніколи не може діяти так, ніби знає про цю захищену річ.
 
-  The following are shielded:
-  - Current game mode and possible antags during the current game mode.
-  - Events you experienced as a different character.
-  - All information related to the player of a character rather than the character itself. (See "Metafriending and Metagrudging" below.)
-  - All information gained while dead or a ghost.
-  - Anything related to Deathsquads.
+  Защищеним є наступне:
+  - Поточний ігровий режим і можливі антагоністи в ньому.
+  - Події, які ви пережили як інший персонаж.
+  - Уся інформація, що стосується гравця персонажа, а не самого персонажа. (Див. «Метафрендство та метагруджинг» нижче.)
+  - Уся інформація, здобута в мертвому стані чи як привид.
+  - Будь-що, що стосується ескадронів смерті.
 
-  This does not prevent knowing that a shift will end, but does prohibit things like preparing to kill people at central command when roleplay rules stop being enforced on LRP.
+  Це не заважає знати, що зміна колись закінчиться, але забороняє такі речі, як підготовка до вбивства людей у Центральному Командуванні, коли правила відігравання перестають діяти на LRP.
 
- ## Previous Rounds
+ ## Попередні раунди
 
-  Events from previous rounds are not shielded, but they should not hold any bearing on the current round. (i.e. you cannot be arrested for crimes in a past round)
+  Події попередніх раундів не є захищеними, але вони не повинні впливати на поточний раунд. (тобто вас не можуть заарештувати за злочини з минулого раунду)
 
-  ## Understanding of Station and Sabotage
+  ## Розуміння станції та саботажу
 
-  For entities lacking crew-level intellect (e.g. a tarantula), the understanding of station functions and how they may be sabotaged is shielded.
+  Для сутностей, що не мають інтелекту рівня екіпажу (наприклад, павук-птахоїд), розуміння роботи станції та способів її саботувати є захищеним.
 
-  The revealing condition for this shield is any of the following:
-   - being a Syndicate reinforcement creature, including but not limited to Mouse Operative, Syndicat, or Ancestor Reinforcement.
-   - being uplifted by the power of Cognizine (i.e. “awakened”)
+  Умовою розкриття цього щита є будь-що з наступного:
+   - бути істотою-підкріпленням Синдикату, зокрема але не обмежуючись: мишею-оперативником, Syndicat або предком-підкріпленням.
+   - бути піднесеним силою Когнізину (тобто «пробудженим»)
 
-  ## High-Risk Items
+  ## Предмети високої цінності
 
-  The idea that certain High-Risk Items are desired specifically by the Syndicate is shielded. Crew should protect High-Risk items due to their status as valuable items, not because they are potential steal objectives.
+  Той факт, що певні предмети високої цінності бажані саме для Синдикату, є захищеним. Екіпаж має захищати ці предмети через їхній статус цінних речей, а не тому, що вони є потенційними цілями крадіжок.
 
-  The revealing condition for this shield is any of the following:
-   - being a traitor
-   - being told of an item's status by a traitor
+  Умовою розкриття цього щита є будь-що з наступного:
+   - бути зрадником
+   - почути про статус предмета від зрадника
 
-  ## Implants
+  ## Імпланти
 
-  The existence of implants used by the Syndicate is shielded. Implant checks cannot be performed unless there is adequate evidence or an authorized warrant, as outlined within Standard Operating Procedures.
+  Існування імплантів, які використовує Синдикат, є захищеним. Перевірки на імпланти не можуть проводитися, якщо немає достатніх доказів або санкціонованого ордера, як зазначено у Стандартних операційних процедурах.
 
-  The revealing condition for this shield is any of the following:
-  - discovering a non-NT implanter, used or unused
-  - discovering a non-NT implant box
-  - discovering use of a non-NT implant by anyone
-  - experiencing a situation where absolutely no other explanation is possible
-  - discovering an unlocked uplink
+  Умовою розкриття цього щита є будь-що з наступного:
+  - виявлення інжектора імплантів не від NT, використаного чи ні
+  - виявлення коробки імплантів не від NT
+  - виявлення використання імпланту не від NT кимось завгодно
+  - потрапляння в ситуацію, коли абсолютно неможливе жодне інше пояснення
+  - виявлення розблокованого ап лінка
 
-  ## Stealth Items
+  ## Предмети-стелси
 
-  The fact that an item can be something other than what its visual appearance and examine description indicate is shielded.
+  Той факт, що предмет може бути чимось іншим, ніж показують його зовнішній вигляд і опис при огляді, є захищеним.
 
-  This shield protects stealth items, including protecting them from being tested.
+  Цей щит захищає предмети-стелси, зокрема захищає їх від перевірок.
 
-  The revealing condition for this shield is any of the following:
-  - seeing the item behave differently than the expected behavior for the item
-  - seeing the item used for its hidden purpose
-  - experiencing a situation where absolutely no other explanation is possible
-  - discovering an unlocked uplink
+  Умовою розкриття цього щита є будь-що з наступного:
+  - побачити, що предмет поводиться інакше, ніж очікувана поведінка для нього
+  - побачити використання предмета за його прихованим призначенням
+  - потрапляння в ситуацію, коли абсолютно неможливе жодне інше пояснення
+  - виявлення розблокованого ап лінка
 
-  ## Uplinks
+  ## Ап лінки
 
-  The fact that Syndicate agents may possess a program, referred to as an Uplink, used to receive equipment from the Syndicate is shielded. You have no way of confirming an Uplink exists within a PDA unless you see it yourself.
+  Той факт, що агенти Синдикату можуть мати програму, яку називають ап лінком, що використовується для отримання спорядження від Синдикату, є захищеним. Ви не можете підтвердити існування ап лінка в КПК, якщо не побачите його власноруч.
 
-  The revealing condition for this shield is any of the following:
-   - being a Security role
-   - being a Command role
-   - being a traitor
+  Умовою розкриття цього щита є будь-що з наступного:
+   - бути роллю служби безпеки
+   - бути роллю командування
+   - бути зрадником
 
 
-  ## Explicitly Not Shielded
-  The following is a list of things that are explicitly not shielded. If something is not on this list, it doesn't mean that it is shielded, but if something is on it then it definitely is not shielded.
-  - The fact that the shift will end. For example, acting upon the knowledge that a crew transfer shuttle is typically sent around the two hour mark of a shift.
-  - The fact that the nuke disk must be protected and could be used by a bad actor to try to destroy the station.
-  - The fact that the Syndicate are enemies of Nanotrasen, and that they regularly attempt to send covert agents to spy on, sabotage, or attack Nanotrasen.
-  - A character's typical appearance. Though you should keep in mind that multiple characters can share the same name.
-  - The fact that that Cultists want to bring about the end of the world.
+  ## Явно не захищене
+  Нижче наведено перелік речей, які явно не є захищеними. Якщо чогось немає в цьому списку, це не означає, що воно захищене, але якщо щось у ньому є — це точно не захищене.
+  - Той факт, що зміна колись закінчиться. Наприклад, діяти на основі знання, що шатл переведення екіпажу зазвичай надсилають близько двогодинної позначки зміни.
+  - Той факт, що ядерний диск треба захищати і що зловмисник може використати його, щоб спробувати знищити станцію.
+  - Той факт, що Синдикат є ворогом Nanotrasen і регулярно намагається надсилати таємних агентів, щоб шпигувати за Nanotrasen, саботувати її чи нападати.
+  - Типовий зовнішній вигляд персонажа. Хоча варто пам'ятати, що кілька персонажів можуть мати однакове ім'я.
+  - Той факт, що культисти прагнуть настання кінця світу.
 
-  ## Metafriending and Metagrudging
-  This section provides additional information on a concept that is prohibited by multiple metashield items that are never revealed IC. Giving a person or character preferential treatment based on something that your character should not know is considered metafriending. Treating a person or character negatively based on something that your character should not know is considered metagrudging.
+  ## Метафрендство та метагруджинг
+  Цей розділ надає додаткову інформацію про поняття, заборонене кількома пунктами метащита, що ніколи не розкриваються в грі. Надання переваги особі чи персонажу на основі того, чого ваш персонаж знати не повинен, вважається метафрендством. Негативне ставлення до особи чи персонажа на основі того, чого ваш персонаж знати не повинен, вважається метагруджингом.
 
-  ## Metafriending Examples
-  These are all examples of things that are prohibited by at least one metashield item that is never revealed IC.
-  - Giving a character additional access or a job because you are friends with the player who is playing that character.
-  - Trusting a character because you are friends with the player who is playing that character.
-  - Not fighting a character because you are friends with the player who is playing that character.
+  ## Приклади метафрендства
+  Усе нижче — приклади дій, заборонених щонайменше одним пунктом метащита, що ніколи не розкривається в грі.
+  - Давати персонажу додатковий доступ чи посадку, тому що ви дружите з гравцем, який відіграє цього персонажа.
+  - Довіряти персонажу, тому що ви дружите з гравцем, який відіграє цього персонажа.
+  - Не воювати з персонажем, тому що ви дружите з гравцем, який відіграє цього персонажа.
 
-  ## Metagrudging Examples
-  These are all examples of things that are prohibited by at least one metashield item that is never revealed IC.
-  - Not giving a character additional access or a job because you are mad at or don't like the player who is playing that character.
-  - Not trusting a character because you are mad at or don't like the player who is playing that character.
-  - Starting a fight with a character because of something that they did last round.
-  - Starting a fight with a character because they killed you while you were playing a different character.
-  - Targeting or harassing a character based on anything which that character did outside the current round.
-  - Targeting or harassing a character based on anything which the character's player did while not playing the character.
-
+  ## Приклади метагруджингу
+  Усе нижче — приклади дій, заборонених щонайменше одним пунктом метащита, що ніколи не розкривається в грі.
+  - Не давати персонажу додатковий доступ чи посадку, тому що ви злитеся на гравця, який відіграє цього персонажа, або він вам не подобається.
+  - Не довіряти персонажу, тому що ви злитеся на гравця, який відіграє цього персонажа, або він вам не подобається.
+  - Починати бійку з персонажем через щось, що він зробив у минулому раунді.
+  - Починати бійку з персонажем, тому що він убив вас, коли ви відігравали іншого персонажа.
+  - Цілитися в персонажа чи переслідувати його через будь-що, що цей персонаж зробив поза поточним раундом.
+  - Цілитися в персонажа чи переслідувати його через будь-що, що зробив гравець цього персонажа, не відіграючи його.
 </Document>

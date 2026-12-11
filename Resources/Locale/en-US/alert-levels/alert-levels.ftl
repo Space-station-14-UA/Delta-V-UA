@@ -1,7 +1,7 @@
 alert-level-announcement = Увага! Рівень тривоги на станції {$name}! {$announcement}
 
-alert-level-unknown = Unknown.
-alert-level-unknown-instructions = Unknown.
+alert-level-unknown = Невідомий.
+alert-level-unknown-instructions = Невідомо.
 
 alert-level-green = Зелений
 alert-level-green-announcement = Наразі безпечно повертатися на свої робочі місця.
@@ -19,9 +19,9 @@ alert-level-violet = Фіолетовий
 alert-level-violet-announcement = На станції існує вірусна загроза. Медичному персоналу рекомендовано ізолювати членів екіпажу з будь-якими симптомами. Членам екіпажу рекомендовано дистанціюватися від оточуючих та дотримуватися заходів безпеки для запобігання подальшого поширення вірусу.
 alert-level-violet-instructions = Членам екіпажу рекомендовано дистанціюватися від інших і дотримуватися заходів безпеки, щоб запобігти подальшому поширенню.
 
-alert-level-white = White
-alert-level-white-announcement = The station is suffering dangerously high levels of glimmer, there are several active psionic threats, or there is another significant epistemic emergency. Turn off all glimmer probers. Seek psionic insulation. Psychics should report for mindwiping.
-alert-level-white-instructions = Crewmembers are advised to seek psionic insulation. Psychics should report for mindwiping.
+alert-level-white = Білий
+alert-level-white-announcement = Станція потерпає від небезпечно високого рівня мерехтіння, діють кілька активних псіонічних загроз або сталася інша суттєва епістемічна надзвичайна ситуація. Вимкніть усі пробники мерехтіння. Знайдіть псіонічну ізоляцію. Псіоніки повинні з'явитися для стирання розуму.
+alert-level-white-instructions = Членам екіпажу рекомендовано знайти псіонічну ізоляцію. Псіоніки повинні з'явитися для стирання розуму.
 
 alert-level-yellow = Жовтий
 alert-level-yellow-announcement = Існує структурна або атмосферна загроза на території станції. Інженерно-технічному персоналу рекомендується негайно відреагувати та вжити заходів безпеки. Членам екіпажу рекомендується триматися подалі від загрози, а в разі необхідності залишатися на своїх робочих місцях.
@@ -36,16 +36,16 @@ alert-level-delta-announcement = Наразі станція знаходить�
 alert-level-delta-instructions = Членам екіпажу рекомендується слухати керівників персоналу для отримання додаткової інформації.
 
 ## DeltaV - Epsilon rewrite
-alert-level-epsilon = Epsilon
-alert-level-epsilon-announcement = Central Command has ordered the Epsilon security level on the station. Only orders from Central Command Officials are to be obeyed by the Station's Crew. Martial Law is now in effect.
-alert-level-epsilon-instructions = Crewmember are advised to await instructions from Central Command Personnel and to follow their orders when given.
+alert-level-epsilon = Епсилон
+alert-level-epsilon-announcement = Центральне командування наказало ввести на станції рівень безпеки «Епсилон». Екіпаж станції має підкорятися лише наказам офіційних осіб Центрального командування. Воєнний стан набув чинності.
+alert-level-epsilon-instructions = Членам екіпажу рекомендовано чекати вказівок від персоналу Центрального командування та виконувати їхні накази, коли вони надійдуть.
 
 ## DeltaV - Cosmic Cult
-alert-level-octarine = Octarine
-alert-level-octarine-announcement = A cataclysmic noospheric event threatens to envelop realspace. Station crew are to contain the event if possible, or else evacuate.
-alert-level-octarine-instructions = Crewmembers are advised to listen to heads of staff for more information.
+alert-level-octarine = Октарин
+alert-level-octarine-announcement = Катаклізмічна ноосферна подія загрожує поглинути реальний простір. Екіпаж станції має локалізувати подію, якщо це можливо, інакше — евакуюватися.
+alert-level-octarine-instructions = Членам екіпажу рекомендовано слухати голів персоналу для отримання додаткової інформації.
 
 ## DeltaV - Zeta
-alert-level-zeta = Zeta
-alert-level-zeta-announcement = The station is unrecoverable, and all important assets and crewmembers are to be evacuated. A distress signal has been sent to all nearby vessels. Security and Engineering staff are advised to minimize hazards and secure the Evacuation Dock. Crewmembers are advised to disembark the station by any means necessary. Godspeed.
-alert-level-zeta-instructions = Avoid hazards and prepare for Evacuation.
+alert-level-zeta = Дзета
+alert-level-zeta-announcement = Станція непоправна, і всі важливі ресурси та члени екіпажу мають бути евакуйовані. Сигнал лиха надіслано всім поблизу суднам. Персоналу служби безпеки та інженерії рекомендовано мінімізувати загрози й захистити причал евакуації. Членам екіпажу рекомендовано покинути станцію будь-якими можливими засобами. Хай щастить.
+alert-level-zeta-instructions = Уникайте загроз і готуйтеся до евакуації.

@@ -1,44 +1,44 @@
-devil-roundend-name = Devil
-objective-issuer-devil = Devil
+devil-roundend-name = Диявол
+objective-issuer-devil = Диявол
 
-roundend-prepend-devil-contracts = Someone has made [color=red]{$number}[/color] successful contracts.
-roundend-prepend-devil-contracts-named = [color=white]{$name}[/color] has made [color=red]{$number}[/color] successful contracts.
+roundend-prepend-devil-contracts = Хтось уклав [color=red]{$number}[/color] успішних контрактів.
+roundend-prepend-devil-contracts-named = [color=white]{$name}[/color] уклав [color=red]{$number}[/color] успішних контрактів.
 
-devil-component-examined = [color=darkred]{CAPITALIZE(POSS-ADJ($target))} eyes glow a faint red.[/color]
-condemned-component-examined = [color=chartreuse]{CAPITALIZE($target)}'s eyes are hollow and soulless.[/color]
+devil-component-examined = [color=darkred]Очі {POSS-ADJ($target)} світяться слабким червоним світлом.[/color]
+condemned-component-examined = [color=chartreuse]Очі {$target} порожні та бездушні.[/color]
 
-devil-role-greeting = You are a devil from the depths of hell,
-  who has possessed the body of {$playerName}
-  Corrupt mortals and collect souls through the use of contracts.
-  It is not in your interest to do tasks unrelated to your deals, they are beneath you.
-  Your true name is {$trueName} - Try to keep it a secret, will you?
+devil-role-greeting = Ви — диявол з глибин пекла,
+  який вселився в тіло {$playerName}
+  Розбещуйте смертних і збирайте душі за допомогою контрактів.
+  У ваших інтересах не робити завдань, не пов'язаних з вашими угодами, вони вам не гідні.
+  Ваше справжнє ім'я — {$trueName} — Намагайтеся зберегти його в таємниці, добре?
 
-devil-true-name-heard = The act of {$speaker} commanding {$target}'s true name compels {POSS-ADJ($target)} to stop.
-devil-true-name-heard-chaplain = The act of {$speaker}'s holy words commanding {$target}'s true name name burns away at {POSS-ADJ($target)} very soul.
+devil-true-name-heard = Те, що {$speaker} наказує {$target}, вимовивши справжнє ім'я, змушує {POSS-ADJ($target)} зупинитися.
+devil-true-name-heard-chaplain = Те, що {$speaker} наказує {$target} святими словами разом зі справжнім ім'ям, випалює саму душу {POSS-ADJ($target)}.
 
-devil-clauses-name = Devil Clauses
+devil-clauses-name = Пункти диявола
 
-objective-condition-contract-title = Collect Souls
-objective-condition-contract-description = Collect as many souls as possible.
+objective-condition-contract-title = Зберіть душі
+objective-condition-contract-description = Зберіть якнайбільше душ.
 
-objective-condition-weight-title = Make profitable deals.
-objective-condition-weight-description = Ensure the deals benefit you as much as possible.
+objective-condition-weight-title = Укладайте вигідні угоди.
+objective-condition-weight-description = Переконайтеся, що угоди приносять вам якнайбільшу користь.
 
-hand-shake-prompt-verb = Offer handshake to {$target}
-hand-shake-accept-verb = Shake {$target}'s hand
+hand-shake-prompt-verb = Запропонувати рукостискання {$target}
+hand-shake-accept-verb = Потиснути руку {$target}
 
-handshake-success = You feel slightly lighter as you shake {$user}'s hand.
-handshake-fail =  You shake {POSS-ADJ($user)} hand, but nothing happens!
+handshake-success = Ви відчуваєте легкість, потискаючи руку {$user}.
+handshake-fail =  Ви потиснули руку {$user}, але нічого не сталося!
 
-handshake-offer-popup = {$user} offers {POSS-ADJ($user)} hand to you, a sly grin on {POSS-ADJ($user)} face.
-handshake-offer-popup-self = You outstretch your hand to {$target}, a sly grin on your face.
+handshake-offer-popup = {$user} простягає вам свою руку, хитро посміхаючись.
+handshake-offer-popup-self = Ви простягаєте руку {$target}, хитро посміхаючись.
 
-weaktoholy-component-bible-sizzle = {$target}'s skin is singed with the {$item}!
-devil-banish-begin = {$user} begins to perform an exorcism on {$target}!
-devil-exorcised = The ground cracks and splinters beneath {$target} as they are forcefully returned to hell!
+weaktoholy-component-bible-sizzle = Шкіра {$target} обпалена {$item}!
+devil-banish-begin = {$user} починає проводити екзорцизм над {$target}!
+devil-exorcised = Земля тріскається та розколюється під {$target}, поки {SUBJECT($target)} силою повертають до пекла!
 
-invalid-possession-target = You cannot possess this target!
+invalid-possession-target = Ви не можете вселитися в цю ціль!
 
-devil-power-level-increase-weak = Bits of flame flare out from your fingertips. Your connection with hell has strengthened.
-devil-power-level-increase-moderate = You feel your power surge. Your connection with hell has strengthened.
-devil-power-level-increase-powerful = You've almost completed your tasks here. Just a few more souls.
+devil-power-level-increase-weak = З кінчиків ваших пальців вириваються язики полум'я. Ваш зв'язок з пеклом зміцнів.
+devil-power-level-increase-moderate = Ви відчуваєте приплив сили. Ваш зв'язок з пеклом зміцнів.
+devil-power-level-increase-powerful = Ви майже завершили свої завдання тут. Щоб ще кілька душ.

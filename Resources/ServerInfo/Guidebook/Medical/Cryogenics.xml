@@ -1,12 +1,12 @@
 <Document>
-# Cryogenics
-Cryogenics can be a bit daunting to understand, but hopefully, quick run through of this diagram, you'll learn how to work it! So, let's go over what each part does:
+# Кріогеніка
+Кріогеніка може видатися трохи заплутаною, але сподіваємося, після швидкого огляду цієї схеми ви навчитеся нею користуватися! Отже, розгляньмо, що робить кожна частина:
 
-- Air in: Air comes in here through the distro or an air tank, giving those inside something to breathe, and the freezer something to chill.
-- Gas pump: Limits the network pressure, so those in the tube aren't crushed.
-- Freezer: Chills the air, and by extension, patients in the tube, so Cryoxadone can activate.
-- Gas filters: Removes waste gas (Carbon Dioxide and Nitrous Oxide) from the loop.
-- Air out: Waste gasses go here, either into a storage tank, or into the waste network.
+- Вхід повітря: сюди надходить повітря через розподільну мережу або повітряний балон — тим, хто всередині, є чим дихати, а морозильнику — що охолоджувати.
+- Газовий насос: обмежує тиск у мережі, щоб тих, хто в капсулі, не роздавило.
+- Морозильник: охолоджує повітря, а отже, і пацієнтів у капсулі, щоб кріоксадон міг подіяти.
+- Газові фільтри: видаляють відпрацьовані гази (діоксид вуглецю та закис азоту) з контуру.
+- Вихід повітря: сюди йдуть відпрацьовані гази — в накопичувальний балон або у мережу викиду.
 <Box>
 <GuideEntityEmbed Entity="GasPipeBend" Rotation="90"/>
 <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
@@ -32,18 +32,18 @@ Cryogenics can be a bit daunting to understand, but hopefully, quick run through
 <GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
 </Box>
 
-Not every network will look like this, but hopefully, it's enough to give you the basic gist of how it's functioning.
+Не кожна мережа виглядатиме саме так, але, сподіваємося, цього досить, щоб зрозуміти базовий принцип роботи.
 
-An important thing to note, winter clothing (and hardsuits) will make cryogenic treatment less, or completely ineffective. Be sure to remove cold preventative clothing before placing people in the pod.
+Важливе зауваження: зимовий одяг (та скафандри) робитиме кріотерапію менш ефективною або взагалі неефективною. Обов'язково знімайте одяг, що захищає від холоду, перед тим як поміщати людей у капсулу.
 
-## Using the Pod
-Once things have been set up, you're going to require a specific medication, Cryochemicals.
-They evenly heal their damage types when a patient is chilled, and can either be pre-administered (with a pill), or loaded into the cell directly with a beaker.
-Do note, patients won't begin to heal until they've chilled to the appropriate temperature, it may be worthwhile to wait a bit before placing a beaker inside.
-Cryochemicals, such as Opporozidone and Netinadone can even reverse rotting on bodies - And Necrosol can heal all damage types on dead bodies.
+## Використання капсули
+Коли все налаштовано, знадобиться специфічне ліки — кріохімікати.
+Вони рівномірно лікують свій тип ушкоджень, коли пацієнт охолоджений, і можуть бути застосовані заздалегідь (у пігулці) або завантажені прямо в капсулу зі стаканом.
+Майте на увазі: пацієнти не почнуть зцілюватися, доки не охолонуть до належної температури, тому варто трохи зачекати, перш ніж класти стакан усередину.
+Кріохімікати, як-от опорозидон і нетинадон, можуть навіть зупинити гниття тіл — а некрозол лікує всі типи ушкоджень на мертвих тілах.
 
-## Additional Information:
-The standard pressure for a gas pump is 100.325 kpa. Cryoxadone works at under 213K body temperature, but it is standard practice to set the freezer to 100K for faster freezing.
+## Додаткова інформація:
+Стандартний тиск газового насоса — 100,325 кПа. Кріоксадон працює при температурі тіла нижче 213 K, але стандартною практикою є виставляти морозильник на 100 K для швидшого охолодження.
 
 <GuideReagentEmbed Reagent="Cryoxadone"/>
 <GuideReagentEmbed Reagent="Doxarubixadone"/>
@@ -56,10 +56,10 @@ The standard pressure for a gas pump is 100.325 kpa. Cryoxadone works at under 2
 <GuideReagentEmbed Reagent="Netinadone"/>
 <GuideReagentEmbed Reagent="Photoxadone"/>
 
-## Pyrogenics:
-Cryogenic's infamous sister, Pyrogenics, works inversely to Cryogenics. They require the body temperature to be raised to 343.3k to work.
-Unlike cold for cryogenics, the cryotubes do not prevent heat damage accumulated due to the raised body temperature. To mitigate this, all pyrogenic chemicals heal an additional amount of heat.
-Some Species heat up easier, some heat up slower.
+## Пірогеніка:
+Пресловута сестра кріогеніки, пірогеніка, діє навпаки до кріогеніки. Вона потребує, щоб температуру тіла було піднято до 343,3 K.
+На відміну від холоду в кріогеніці, кріокапсули не запобігають пошкодженням від спеки, накопиченим через підвищену температуру тіла. Щоб пом'якшити це, усі пірогенні хімікати додатково лікують певну кількість опіків.
+Деякі раси нагріваються швидше, деякі — повільніше.
 
 <GuideReagentEmbed Reagent="Pyroxadone"/>
 <GuideReagentEmbed Reagent="Natusixadone"/>

@@ -1,8 +1,8 @@
-ent-DefibrillatorCabinet = defibrillator cabinet
-    .desc = A small wall mounted cabinet designed to hold a defibrillator. It slowly recharges the battery within.
-ent-DefibrillatorCabinetFilled = defibrillator cabinet
-    .desc = A small wall mounted cabinet designed to hold a defibrillator. It slowly recharges the battery within.
-ent-DefibrillatorCabinetOpen = defibrillator cabinet
-    .desc = A small wall mounted cabinet designed to hold a defibrillator. It slowly recharges the battery within.
-ent-DefibrillatorCabinetFilledOpen = defibrillator cabinet
-    .desc = A small wall mounted cabinet designed to hold a defibrillator. It slowly recharges the battery within.
+ent-DefibrillatorCabinet = шафа для дефібрилятора
+    .desc = Невелика настінна шафа, призначена для зберігання дефібрилятора. Повільно підзаряджає батарею всередині.
+ent-DefibrillatorCabinetFilled = шафа для дефібрилятора
+    .desc = Невелика настінна шафа, призначена для зберігання дефібрилятора. Повільно підзаряджає батарею всередині.
+ent-DefibrillatorCabinetOpen = шафа для дефібрилятора
+    .desc = Невелика настінна шафа, призначена для зберігання дефібрилятора. Повільно підзаряджає батарею всередині.
+ent-DefibrillatorCabinetFilledOpen = шафа для дефібрилятора
+    .desc = Невелика настінна шафа, призначена для зберігання дефібрилятора. Повільно підзаряджає батарею всередині.

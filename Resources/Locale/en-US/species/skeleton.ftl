@@ -1,2 +1,2 @@
-﻿skeleton-healed-by-milk-popup = Calcium restored.
-skeleton-sprayed-by-oat-milk-popup = Feels like fake milk. You feel nothing.
+﻿skeleton-healed-by-milk-popup = Кальцій відновлено.
+skeleton-sprayed-by-oat-milk-popup = Схоже на фальшиве молоко. Ви нічого не відчуваєте.

@@ -1,2 +1,2 @@
-decal-scrubber-popup = {$user} scrubs the floor.
-decal-scrubber-dry-popup = {$user} struggles to scrub the floor without water.
+decal-scrubber-popup = {$user} вичищає підлогу.
+decal-scrubber-dry-popup = {$user} насилу вичищає підлогу без води.

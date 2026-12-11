@@ -1,25 +1,25 @@
 <Document>
-# Rule B7: Leave room for doubt
-During roleplay, drawing conclusions based on meta-knowledge when faced with ambiguous in-character information is not allowed. [italic]“When you hear hoofbeats, think horses, not zebras.”[/italic]
+# Правило B7: Залишайте місце для сумніву
+Під час відіграшки ролі не дозволяється робити висновки на основі метазнань, зіштовхнувшись з неоднозначною внутрішньоігровою інформацією. [italic]«Почуєш цокіт копит — думай про коней, а не про зебр.»[/italic]
 
-- Your character may be suspicious, cautious, and prepared when appropriate.
-- Do not assume or act as though a specific antagonist is present without direct in-character evidence.
-- Do not use meta-information that certain events only happen due to specific antagonists or gamemodes when other reasonable in-universe explanations might exist.
-- When allowed by the [textlink="metashield" link="DeltaVRule2"], your character may be aware of outside entities and factions (the Cosmic Cult, Space Dragons, Syndicate Robo-Neuroticists, …), although they should not be treated as common, everyday occurrences.
-- Do not assume the shift will go badly without reason.
+- Ваш персонаж може бути підозрілим, обережним і готовим, коли це доречно.
+- Не припускайте й не дійте так, ніби присутній конкретний антагоніст, без прямої внутрішньоігрової доказової бази.
+- Не використовуйте метазнання про те, що певні події відбуваються лише через конкретних антагоністів чи ігрові режими, коли можуть існувати інші правдоподібні внутрішньоігрові пояснення.
+- Коли це дозволяє [textlink="метащит" link="DeltaVRule2"], ваш персонаж може знати про зовнішні сили та фракції (Космічний культ, космічні дракони, робо-невротики Синдикату, …), хоча їх не слід вважати повсякденними звичайними подіями.
+- Не припускайте без причини, що зміна скинається погано.
 
-## Examples:
-Allowed:
-- Asking “Do you think there could be a cult?” when an “abnormal Λ-CDM increase” event happens.
-- Increasing security readiness in response to an “Unauthorized Announcement”.
-- Saying “I heard a zombie near logistics.” when a zombie growl is heard.
-- Increasing security readiness/investigating/alerting others when unknown Borgs are visible on the robotics console.
-- Assuming webs on the floor were created by tarantulas.
-- Knowing weaknesses/abilities of a specific antagonist.
+## Приклади:
+Дозволено:
+- Запитувати «Думаєш, міг бути культ?», коли відбувається подія «аномальне зростання Λ-CDM».
+- Підвищувати готовність безпеки у відповідь на «Неавторизоване оголошення».
+- Сказати «Я чув зомбі біля логістики», коли лунає рик зомбі.
+- Підвищувати готовність безпеки/розслідувати/повідомляти інших, коли на консолі робототехніки видно невідомих кіборгів.
+- Припускати, що павутину на підлозі сплели павуки-птахоїди.
+- Знати слабкості/здібності конкретного антагоніста.
 
-Prohibited:
-- Asking “Did anyone see any cultists yet?” when an “abnormal Λ-CDM increase” event happens.
-- Saying “There is a lone operative.” (or "nukie") when a non-threatening “Unauthorized Announcement” is made.
-- Assuming Xenoborgs are on the station or arming because an airlock has Xenoborg access.
-- Saying “There is a SRN.” because unknown Borgs are visible on the robotics console.
+Заборонено:
+- Запитувати «Хтось уже бачив культістів?», коли відбувається подія «аномальне зростання Λ-CDM».
+- Сказати «Тут одинокий оперативник.» (чи «нюка»), коли зроблено не загрозливе «Неавторизоване оголошення».
+- Припускати, що ксеноборги на станції або озброюються, лише тому що шлюз має доступ ксеноборгів.
+- Сказати «Тут SRN.» лише тому що на консолі робототехніки видно невідомих кіборгів.
 </Document>

@@ -1,127 +1,129 @@
 <Document>
-  # Devil
+  # Диявол
 
-  [color=#ac3a0d]A devilish trickster with a silver tongue making deals around the station.[/color]
+  [color=#ac3a0d]Диявольський шахрай зі срібним язиком, який укладає угоди по всій станції.[/color]
 
-  A devil is an entity originating from some ungodly dimension far, far away from our own.
+  Диявол — це сутність, що походить із якогось богопротивного виміру далеко-далеко від нашого.
   <Box>
     <GuideEntityEmbed Entity="PaperDevilContract" Caption="Contract"/>
     <GuideEntityEmbed Entity="ClothingUniformJumpsuitDevil" Caption="Devilish Attire"/>
   </Box>
 
-  Unlike most depictions in media, a devil isn't easy to find at a glance. There's no fire and brimstone, no pitchfork and screaming. The easiest way to tell is that red glow in their eyes, and sometimes the horns or tail.
-  [bold] Not everyone with a tail or horns is a devil, that's just specist! [/bold]
+  На відміну від більшості зображень у медіа, диявола нелегко розпізнати з погляду. Ні вогню та сірки, ні тризуба й крику. Найлегший спосіб визначити — червоний блиск у його очах, а іноді роги чи хвіст.
+  [bold] Не кожен з хвостом чи рогами — диявол, це вже навіть видівництво! [/bold]
 
-  A Devil should make deals carefully, [color=red][bold]as they are not considered crewmembers and may be hunted when discovered![/bold][/color]
+  Диявол має укладати угоди обережно, [color=red][bold]адже він не вважається членом екіпажу і після викриття може бути вполюваний![/bold][/color]
 
-  As a Devil, [color=red][bold]you should not interfere with station affairs unless you are directly asked, or you can make a deal out of it. [/bold][/color]
+  Будучи Дияволом, [color=red][bold]ви не повинні втручатися в справи станції, якщо вас прямо не просять, або якщо ви можете укласти з цього угоду. [/bold][/color]
 
-  Under normal circumstances, [color=red][bold]a crew member making a deal with the Devil should not be considered a crime. [/bold][/color]
+  За звичайних обставин [color=red][bold]укладення членом екіпажу угоди з Дияволом не має вважатися злочином. [/bold][/color]
 
-  ## Contracts
+  ## Контракти
 
-  The bread and butter of a devil is their [color=darkred]contracts[/color]. When signing a contract, various effects can be applied onto an entity.
+  Хліб насущний диявола — це його [color=darkred]контракти[/color]. Під час підписання контракту на сутність можуть застосовуватися різні ефекти.
 
-  Contracts are indestructible once signed, there's no going back once pen touches parchment.
+  Після підписання контракти неруйнівні — шлях назад закрито, щойно перо торкнулося пергаменту.
 
-The particular effect of a contract changes depending on which [bold]clauses[/bold] are written on it.
-  Effects can be applied to the Contractor, the Devil, or the Contractee, the signer.
+Конкретний ефект контракту змінюється залежно від того, які [bold]пункти[/bold] на ньому написані.
+  Ефекти можуть застосовуватися до Підрядника, Диявола або Контрактодавця — того, хто підписує.
 
-  Prefixing a [bold]Clause[/bold] with either "Contractee:" or "Contractor:" will dictate who it applies to.
+  Префікс [bold]Пункту[/bold] у вигляді «Contractee:» чи «Contractor:» визначає, на кого він застосовується.
 
-  A [bold]Clause[/bold] is a concept or thing that one of the parties is giving up, either to the other party or destroying it entirely.
+  [bold]Пункт[/bold] — це поняття чи річ, яку одна зі сторін віддає іншій стороні або знищує цілком.
 
-  Example:\n
+  Приклад:\n
+
   Contractee: Weakness\n
+
   Contractee: Soul
 
-  In the above contract, the contractee is giving up their weakness and the rights to their soul.
-  Giving up your weakness will grant you massive resistance to all damage types, but giving up your soul could have unforeseen consequences.
+  У наведеному вище контракті контрактодавець віддає свою слабкість і права на свою душу.
+  Відмова від слабкості дасть вам величезний опір усім типам шкоди, але відмова від душі може мати непередбачувані наслідки.
 
-  ## Contract Weight
+  ## Вага контракту
 
-  Every contract has a weight associated with it, which can be viewed by inspecting it.
-  Contracts with an uneven weight (below zero) cannot be signed.
+  Кожен контракт має пов'язану з ним вагу, яку можна переглянути, інспектуючи його.
+  Контракти з нерівною вагою (нижче нуля) не можуть бути підписані.
 
-  Each clause has its own weight value.
-  As a general rule of thumb, the better the clause is for the contractee the lower the weight will be.
+  Кожен пункт має власне значення ваги.
+  Загальне правило: що краще пункт для контрактодавця, то меншою буде вага.
 
-  This effectively means you have to balance good clauses with bad clauses.
-  [italic] It's important to note that there is no limit on how many bad clauses you can put on one contract, always read the fine print! [/italic]
+  Це фактично означає, що вам доведеться балансувати хороші пункти з поганими.
+  [italic] Важливо зазначити: немає обмеження на кількість поганих пунктів, які можна вписати в один контракт — завжди читайте дрібний шрифт! [/italic]
 
-  ## Selling your soul?
+  ## Продаєте свою душу?
 
-  Selling your soul is a fickle thing; and usually what most devils are after.
-  As a devil, your main objective is to collect as many souls as possible. The more souls you gain, the more powerful you become.
+  Продаж душі — річ примхлива; і зазвичай саме за нею полюють більшість дияволів.
+  Будучи дияволом, ваша головна ціль — зібрати якомога більше душ. Що більше душ ви здобудете, то могутнішим станете.
 
-  As a contractee, selling your soul has consequences.
-  - Without a soul, you will go [bold][color=red]STRAIGHT[/color][/bold] to hell on death. No more second chances.
-  - You cannot make any more deals after selling your soul.
-  - You will be marked as "Condemned", which could have other consequences.
+  Будучи контрактодавцем, продаж душі має наслідки.
+  - Без душі ви після смерті вирушите [bold][color=red]ПРЯМО[/color][/bold] до пекла. Жодних других шансів.
+  - Ви не можете укладати нові угоди після продажу душі.
+  - Ви будете позначені як «Засуджений», що може мати інші наслідки.
 
-  A Devil may want to be wary of the stations security team after purchasing a soul, [bold]as it can be considered prevention of revival.[/bold]
+  Дияволу варто остерігатися служби безпеки станції після купівлі душі, [bold]адже це може розглядатися як перешкоджання відродженню.[/bold]
 
-  ## No such thing as no second chances.
+  ## Других шансів не буває? Аякже.
 
-  A devil can increase their overall power level by collecting enough souls during the duration of their stay on station.
-  Upon reaching the first level, they unlock the ability to create revival contracts.
+  Диявол може підвищити свій загальний рівень могутності, зібравши достатньо душ протягом перебування на станції.
+  Досягнувши першого рівня, він відкриває можливість створювати контракти відродження.
 
-  These contracts can be used on a corpse to offer that ghost a second chance at life.
-  When accepting, they will lose their soul in exchange for a second chance at life.
+  Ці контракти можна використати на трупі, щоб запропонувати тому привиду другий шанс на життя.
+  Приймаючи, вони втратять свою душу в обмін на другий шанс на життя.
 
-  ## Possession?
+  ## Одержимість?
 
-  A devil unlocks the ability to possess targets at the second level.
-  Possession allows them to temporarily take over a targets body and do practically whatever they want.
+  Диявол відкриває можливість вселятися в цілі на другому рівні.
+  Одержимість дозволяє йому тимчасово взяти під контроль тіло цілі та робити практично все, що завгодно.
 
-However, there are a few things they [italic]cannot[/italic] do:
-  - Harm themselves or others.
-  - Perform actions related to their implants or clothing.
+Втім, є кілька речей, які він [italic]не може[/italic] робити:
+  - Шкодити собі чи іншим.
+  - Виконувати дії, пов'язані з його імплантами чи одягом.
 
-  You may only possess targets that are vulnerable to it, such as people who have sold their soul.
+  Ви можете вселятися лише в цілі, вразливі до цього, як-от люди, які продали свою душу.
 
-  ## Won't you shake a poor sinners hand?
+  ## Чи не стиснете руку бідному грішнику?
 
-  As depicted in many different forms of media, a good old-fashioned handshake is practically unbeatable.
-  Shaking hands with a devil will provide you with a quick and easy reward: Full health, and a second life.
+  Як показано в багатьох формах медіа, добрий старомодний потиск руки практично непереможний.
+  Потиск руки з дияволом дасть вам швидку і легку нагороду: повне здоров'я та друге життя.
 
-  The cost? Well, let's just say it varies.
-  You'll lose your soul immediately, and also gain one random negative clause from the list of clauses.
+  Ціна? Що ж, скажімо так — вона різниться.
+  Ви втратите свою душу негайно, а також отримаєте один випадковий негативний пункт зі списку пунктів.
 
-  ## Dealing with the devil
+  ## Як обійтися з дияволом
 
-  Sometimes, in pursuit of finishing their end of a deal, a devil can become quite troublesome for the station's inhabitants.
-  Whether this be through it stealing items, or offering ungodly power to the stations enemies; it's clear to see why someone might want to get rid of one.
+  Іноді, прагнучи виконати свою частину угоди, диявол може стати доволі проблемним для мешканців станції.
+  Чи то крадіжкою предметів, чи то пропозицією богопротивної могутності ворогам станції — зрозуміло, чому хтось може захотіти позбутися одного з них.
 
-  Luckily for them, there's several ways to deal with a devil.
-  - Pronouncing the true name of a devil will stun them.
-  - Holy water or a bible will burn a devil to the touch.
-  - Chaplains can utilize bibles to banish a devil.
+  На щастя для них, є кілька способів впоратися з дияволом.
+  - Промовляння справжнього імені диявола вразить його паралічем.
+  - Свята вода чи Біблія випалюють диявола при дотику.
+  - Капелани можуть використовувати Біблію, щоб вигнати диявола.
 
-  As one would guess, a chaplain is more effective at facing a devil than most.
-  Chaplains cannot be tricked to give up their soul, as they already pledged it to whatever God(s) they believe in.
+  Як можна здогадатися, капелан ефективніший проти диявола, ніж більшість.
+  Капелана не можна обманути, щоб він віддав свою душу, адже він уже заповідав її тому Богу (Богам), у якого (яких) вірить.
 
-  When a chaplain uses a bible on critical or otherwise incapacitated devil, they can temporarily banish them.
-  For the next couple of minutes or so, that devil will be unable to sustain a material form.
+  Коли капелан використовує Біблію на диявола в критичному стані чи інакше знешкодженого, він може тимчасово вигнати його.
+  Протягом наступних кількох хвилин цей диявол не зможе підтримувати матеріальну форму.
 
-  [bold]When a chaplain speaks a devil's true name, it will harm them [color=red]significantly![/bold][/color]
+  [bold]Коли капелан промовляє справжнє ім'я диявола, це завдає йому [color=red]значної![/color] шкоди[/bold]
 
-  ## True or fake name?
+  ## Справжнє чи фальшиве ім'я?
 
-  When a devil arrives at a station they take the form of a random crew member.
-  Whether they are possessed, shape-shifted, or perhaps just a coincidental twin, they'll replace someone on station.
+  Щойно диявол прибуває на станцію, він приймає форму випадкового члена екіпажу.
+  Чи то вселення, чи то зміна форми, а можливо, просто випадковий двійник — він замінить когось на станції.
 
-  What's important is that devils [bold]cannot replace command staff or security members. [/bold]
+  Важливо те, що дияволи [bold]не можуть замінити керівний склад чи членів служби безпеки. [/bold]
 
-  In all manners but one, a devil will appear with their false name.
-  The only way to view a devil's true name is to read a contract they have signed, or ask them directly.
+  У всьому, крім одного, диявол з'являється зі своїм фальшивим ім'ям.
+  Єдиний спосіб побачити справжнє ім'я диявола — прочитати контракт, який він підписав, або запитати його безпосередньо.
 
-  ## Trickery goes both ways!
+  ## Хитрощі працюють в обидва боки!
 
-  The contractee is not the only person that can be tricked.
-  Contract weight is applied [bold]no matter who the effect applies to[/bold].
+  Контрактодавець — не єдина людина, яку можна обдурити.
+  Вага контракту застосовується [bold]незалежно від того, на кого застосовується ефект[/bold].
 
-  This means if you can trick a devil to sign a paper negatively affecting them, you can get some positive clauses for free!
+  Це означає, що якщо ви зможете обдурити диявола, щоб він підписав папір, що негативно впливає на нього, ви зможете отримати деякі позитивні пункти безкоштовно!
 
-  [textlink="Learn more about each clause." link="DevilClauses"]
+  [textlink="Дізнайтеся більше про кожен пункт." link="DevilClauses"]
 </Document>

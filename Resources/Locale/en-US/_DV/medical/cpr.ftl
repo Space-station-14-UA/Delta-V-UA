@@ -1,12 +1,12 @@
-cpr-verb-start = Perform CPR
-cpr-verb-description = Enable the critical target to breathe.
-cpr-verb-disabled-description = Someone's already performing CPR on them.
+cpr-verb-start = Зробити СЛР
+cpr-verb-description = Дозволити критичному пацієнту дихати.
+cpr-verb-disabled-description = Хтось уже робить їй СЛР.
 
-cpr-popup-start-user = You begin to perform CPR on {THE($patient)}'s chest.
-cpr-popup-start-others = {CAPITALIZE(THE($provider))} begins to perform CPR on {THE($patient)}'s chest.
+cpr-popup-start-user = Ви починаєте робити СЛР, натискаючи на груди {THE($patient)}.
+cpr-popup-start-others = {CAPITALIZE(THE($provider))} починає робити СЛР, натискаючи на груди {THE($patient)}.
 
-cpr-popup-continue-user = You continue to perform CPR on {THE($patient)}'s chest.
-cpr-popup-continue-others = {CAPITALIZE(THE($provider))} continues to perform CPR on {THE($patient)}'s chest.
+cpr-popup-continue-user = Ви продовжуєте робити СЛР, натискаючи на груди {THE($patient)}.
+cpr-popup-continue-others = {CAPITALIZE(THE($provider))} продовжує робити СЛР, натискаючи на груди {THE($patient)}.
 
-cpr-popup-stop-user = You stop performing CPR on {THE($patient)}'s chest.
-cpr-popup-stop-others = {CAPITALIZE(THE($provider))} stops performing CPR on {THE($patient)}'s chest.
+cpr-popup-stop-user = Ви припиняєте робити СЛР {THE($patient)}.
+cpr-popup-stop-others = {CAPITALIZE(THE($provider))} припиняє робити СЛР {THE($patient)}.

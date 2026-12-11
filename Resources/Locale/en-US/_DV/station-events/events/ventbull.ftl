@@ -1,1 +1,1 @@
-station-event-pitbull-start-announcement = Pest control operations are underway. Please keep a wide berth around air vents in case any pests or pest control animals escape from them.
+station-event-pitbull-start-announcement = Тривають операції з боротьби зі шкідниками. Будь ласка, тримайтеся подалі від вентиляційних отворів на випадок, якщо з них вирветься який-небудь шкідник або тварина для боротьби зі шкідниками.

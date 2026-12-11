@@ -1,2 +1,2 @@
-﻿cmd-ooc-desc = Send Out Of Character chat messages.
-cmd-ooc-help = Usage: ooc <text>
+﻿cmd-ooc-desc = Надсилає повідомлення в чат поза роллю (OOC).
+cmd-ooc-help = Використання: ooc <текст>

@@ -1,6 +1,6 @@
-﻿<Document>
+<Document>
   # Tesla Engine
-  The Tesla Engine is a powerful generator that uses a contained ball of lightning to produce energy for the station.
+  Двигун Тесли — потужний генератор, який використовує утриману кулю блискавки для вироблення енергії для станції.
   <Box>
     <GuideEntityEmbed Entity="TeslaGenerator"/>
   </Box>
@@ -8,13 +8,13 @@
     <GuideEntityEmbed Entity="TeslaEnergyBall"/>
   </Box>
 
-  It generates power by harnessing the lightning strikes produced by the lightning ball using Tesla Coils.
+  Він виробляє енергію, збираючи удари блискавки, які створює куля блискавки, за допомогою котушок Тесли.
 
   ## Containment Field
-  The Tesla Engine requires a containment field to prevent the lightning ball from escaping and destroying the station.
+  Двигун Тесли потребує утримувального поля, щоб куля блискавки не втекла і не зруйнувала станцію.
 
-  It is suggested to use the minimum size containment field for the lightning ball.
-  Larger containment fields allow the lightning ball to reach closer to sensitive equipment and potentially strike it, ignoring placed grounding rods and tesla coils.
+  Рекомендується використовувати утримувальне поле мінімального розміру для кулі блискавки.
+  Більші утримувальні поля дозволяють кулі блискавки наблизитися до чутливого обладнання і потенційно влучити в нього, ігноруючи встановлені заземлювачі та котушки Тесли.
 
   <Box>
     <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption="" Margin="0"/>
@@ -33,18 +33,18 @@
   </Box>
 
   ## Lightning Strikes
-  When the Tesla Engine is active, the lightning ball will periodically strike objects surrounding it.
+  Коли двигун Тесли активний, куля блискавки періодично вражає об'єкти навколо себе.
 
-  The Tesla prefers to strike some objects more than others, such as Tesla Coils and Grounding Rods.
+  Тесла воліє вражати одні об'єкти частіше за інші, наприклад котушки Тесли та заземлювачі.
 
-  If the tesla can't find any Tesla Coils or Grounding Rods to strike first, it will strike almost any station object capable of being powered, such as Substations, APCs, and general machinery.
+  Якщо тесла не може знайти жодної котушки Тесли чи заземлювача, які можна вразити, вона влучатиме майже в будь-який об'єкт станції, здатний отримувати живлення, наприклад підстанції, АПЕ та загальне обладнання.
 
-  Certain objects aren't struck by the tesla, such as batteries, lights, PDAs, and other handheld items.
+  Певні об'єкти тесла не вражає, як-от батареї, світильники, КПК та інші переносні речі.
 
-  It will also strike mobs and crew members, shocking them. Make sure to wear insulated gloves before approaching it.
+  Вона також вражає мобів і членів екіпажу, вражаючи їх струмом. Обов'язково одягайте діелектричні рукавички, перш ніж наближатися до неї.
 
   ## Tesla Coils
-  Lightning strikes can be harnessed using Tesla Coils, which convert the lightning strikes into power for the station.
+  Удари блискавки можна збирати за допомогою котушок Тесли, які перетворюють їх на енергію для станції.
 
   <Box>
     <GuideEntityEmbed Entity="TeslaCoil" Caption=""/>
@@ -52,16 +52,16 @@
     <GuideEntityEmbed Entity="TeslaCoil" Caption=""/>
   </Box>
 
-  Tesla Coils should be placed around the lightning ball to capture the energy from lightning strikes, as well as to prevent the lightning from striking sensitive equipment further away.
+  Котушки Тесли слід розміщувати навколо кулі блискавки, щоб захоплювати енергію від ударів блискавки, а також щоб блискавка не вражала чутливе обладнання на відстані.
 
-  Tesla Coils take damage every time they are struck by lightning, and will eventually break if not repaired.
-  Be sure to monitor the condition of the Tesla Coils and repair them as needed.
+  Котушки Тесли пошкоджуються щоразу, коли в них влучає блискавка, і з часом зламаються, якщо їх не лагодити.
+  Обов'язково стежте за станом котушок Тесли та лагодьте їх за потреби.
 
-  When lightning strikes Tesla Coils, they fill an internal battery, which is rapidly discharged to the grid.
-  It will discharge this power even if there is no consumer to take it, so it's a good idea to have an SMES nearby to store the power and discharge it smoothly.
+  Коли блискавка вражає котушку Тесли, вона наповнює внутрішню батарею, яка швидко віддає енергію в мережу.
+  Вона віддасть цю енергію, навіть якщо немає споживача, тому варто мати поблизу СМЕС, щоб накопичувати енергію та віддавати її плавно.
 
   ## Grounding Rods
-  Grounding Rods help protect sensitive equipment from being struck and prevent a loosed tesla (tesloose).
+  Заземлювачі допомагають захистити чутливе обладнання від ударів і запобігають вирванню тесли з-під контролю (теслоскип).
 
   <Box>
     <Box>
@@ -75,31 +75,32 @@
     </Box>
   </Box>
 
-  Grounding rods do not take damage from lightning strikes.
-  This makes them beneficial for forming a saftey net of grounding rods to rely on in case the tesla coils are damaged or destroyed.
+  Заземлювачі не пошкоджуються від ударів блискавки.
+  Це робить їх корисними для формування сітки безпеки із заземлювачів, на яку можна покладатися в разі пошкодження або знищення котушок Тесли.
 
-  Engineers should use grounding rods to protect sensitive equipment from lightning strikes, such as the Emitters powering the containment field generators.
+  Інженери повинні використовувати заземлювачі для захисту чутливого обладнання від ударів блискавки, наприклад емітерів, які живлять генератори утримувального поля.
 
   ## Loosed Tesla (Tesloose)
-  If the lightning ball escapes the containment field, it is referred to as a loosed tesla, or tesloose.
+  Якщо куля блискавки вирветься з утримувального поля, це називають теслою, що вирвалася, або теслоскипом.
 
-  An escaped tesla will randomly walk around the station. On Delta-V it is purely random and not attracted to devices.
-  It will also gladly strike crew members and mobs, shocking them.
+  Тесла, що втекла, хаотично блукає станцією. На Delta-V вона рухається суто випадково і не притягується до пристроїв.
+  Вона також охоче вражає членів екіпажу та мобів, вражаючи їх струмом.
 
-  Wearing insulated gloves will protect you from being shocked by the tesla, but it won't prevent the tesla from striking you.
+  Діелектричні рукавички захистять вас від ураження струмом від тесли, але не завадять тесли влучити в вас.
 
   <Box>
     <GuideEntityEmbed Entity="ClothingHandsGlovesColorYellow"/>
   </Box>
 
-  The tesla can be destroyed by firing antiparticles at it using a Portable Particle Decelerator, however, the Tesla is much more powerful than the Singularity, and it will take a lot of antiparticles to destroy it.
-  A group of people using decelerators is recommended to destroy a tesloose.
+  Теслу можна знищити, вистрілюючи в неї античастинками за допомогою портативного частинкового сповільнювача, однак тесла значно потужніша за сингулярність, і для її знищення знадобиться багато античастинок.
 
-  Portable Particle Decelerators can be either researched and made by the Epistemics Department, or they can be bought from Logistics.
+  Для знищення теслоскипа рекомендується група людей зі сповільнювачами.
+
+  Портативні частинкові сповільнювачі можна або дослідити й виготовити у відділі Епістеміки, або купити в Логістиці.
 
   <Box>
     <GuideEntityEmbed Entity="WeaponParticleDecelerator"/>
   </Box>
 
-  Teslas will run out of energy and decay on Delta-V, so it's not a guaranteed round ender!
+  Тесли на Delta-V виснажують свою енергію та згасають, тож це не гарантований кінець раунду!
 </Document>

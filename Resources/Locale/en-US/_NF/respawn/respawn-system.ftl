@@ -1,18 +1,18 @@
 ## UI
-ghost-respawn-rules-window-title = Ghost Respawn Rules
-ghost-respawn-rules-window-confirm-button = I understand, respawn me
+ghost-respawn-rules-window-title = Правила відродження привидів
+ghost-respawn-rules-window-confirm-button = Я розумію, відродіть мене
 # DeltaV - Added missing ghost-gui-respawn string
-ghost-gui-respawn = Respawn
-ghost-gui-respawn-button-denied = Respawn ({$time}s)
-ghost-gui-respawn-button-allowed = Respawn
+ghost-gui-respawn = Відродитися
+ghost-gui-respawn-button-denied = Відродитися ({$time}с)
+ghost-gui-respawn-button-allowed = Відродитися
 # DeltaV - we have our own rules for respawning
-ghost-respawn-rules-window-rules = Respawning follows our rule B1.3: Follow the new life
+ghost-respawn-rules-window-rules = Відродження підпорядковується нашому правилу B1.3: Дотримуйся нового життя
 
-    You MAY NOT respawn as a character who has died this round. If your character has died, you must return as a different character. This applies to variants of that same character.
+    Ви НЕ МОЖЕТЕ відродитися як персонаж, який загинув у цьому раунді. Якщо ваш персонаж загинув, ви маєте повернутися іншим персонажем. Це стосується і варіантів того самого персонажа.
 
-    If your character left the round via a cryosleep bed, you may come back as the same character.
+    Якщо ваш персонаж покинув раунд через кріоліжку, ви можете повернутися тим самим персонажем.
 
 ## COMMMANDS
-ghost-respawn-command-desc = Respawns you if you're an eligible ghost.
-ghost-respawn-not-a-ghost = You're not currently ghosted.
-ghost-respawn-ineligible = You're not currently eligible
+ghost-respawn-command-desc = Відроджує вас, якщо ви придатний для цього привид.
+ghost-respawn-not-a-ghost = Ви зараз не привид.
+ghost-respawn-ineligible = Ви зараз не маєте права на відродження

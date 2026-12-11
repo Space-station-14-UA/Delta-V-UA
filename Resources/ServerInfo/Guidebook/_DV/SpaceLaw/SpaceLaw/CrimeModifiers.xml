@@ -1,28 +1,28 @@
 <Document>
-# Crime Modifiers
-Sentencing modifiers are to be applied by the sentencing officer, judge, or arbiter. Aggravating modifiers may not extend a sentence beyond the specified limit, while extenuating modifiers may not reduce a sentence below the specified limit.
+# Модифікатори злочинів
+Модифікатори вироку застосовуються офіцером, який виносить вирок, суддею чи арбітром. Обтяжувальні модифікатори не можуть подовжити вирок понад встановлену межу, тоді як пом'якшувальні не можуть скоротити вирок нижче встановленої межі.
 
-## Aggravating
-  [bold]Solicitation[/bold]: Any entity found guilty of encouraging, bribing, requesting, or instructing someone to commit a crime, with the intent that the entity being solicited commit the crime, will receive for the crimes they solicited in full.
+## Обтяжувальні
+  [bold]Підбурювання[/bold]: Будь-яка Сутність, визнана винною в підбурюванні, підкупі, проханні чи вказівці комусь вчинити злочин з наміром, щоб особа, яку підбурюють, вчинила цей злочин, отримає вирок за підбурені злочини у повному обсязі.
 
-  [bold]Accessory[/bold]: Any entity found guilty of assisting in the commission of a crime, without participating in the crime itself, knowing that a crime will be, has been, or is being committed, will receive the sentence for the crimes in which they took part in full.
+  [bold]Пособництво[/bold]: Будь-яка Сутність, визнана винною в допомозі у вчиненні злочину без участі в самому злочині, знаючи, що злочин буде вчинено, вчиняється чи було вчинено, отримає вирок за злочини, в яких вона брала участь, у повному обсязі.
 
-  [bold]Attempts[/bold]: Any entity found guilty of attempting to commit a crime, with the intent to carry out that crime, will receive the sentence for the crimes they attempted in full.
+  [bold]Замахи[/bold]: Будь-яка Сутність, визнана винною в спробі вчинити злочин з наміром його здійснити, отримає вирок за злочини, які вона намагалася вчинити, у повному обсязі.
 
-  [bold]Conspiracy[/bold]: Any entity found guilty of planning to commit a crime, with the intent to carry out that crime eventually, and having committed an overt act pursuant to that end, will receive the sentence for the crimes they conspired towards in full.
+  [bold]Змова[/bold]: Будь-яка Сутність, визнана винною в плануванні вчинення злочину з наміром зрештою його здійснити та вчиненні явної дії задля цієї мети, отримає вирок за злочини, до яких вона змовлялася, у повному обсязі.
 
-  [bold]Deadly weapon[/bold]: Any entity found guilty of committing a crime, utilising any object used offensively for the purpose of inflicting mortal or great bodily harm, will receive an additional modifier of, at most, +50% of the original sentence.
+  [bold]Небезпечна зброя[/bold]: Будь-яка Сутність, визнана винною у вчиненні злочину із застосуванням будь-якого об'єкта, використаного наступально з метою заподіяння смертельної чи тяжкої тілесної шкоди, отримає додатковий модифікатор щонайбільше +50% від початкового вироку.
 
-  [bold]Aggravation[/bold]: Any entity found guilty of committing a crime with reckless abandon, evident signs of lack of regret or remorse, or blatant disregard for potential collateral damage, will receive an additional modifier of, at most, +50% of the original sentence.
+  [bold]Обтяження[/bold]: Будь-яка Сутність, визнана винною у вчиненні злочину з безрозсудною зухвалістю, з очевидними ознаками відсутності жалю чи каяття або з явним нехтуванням потенційними побічними збитками, отримає додатковий модифікатор щонайбільше +50% від початкового вироку.
 
-  [bold]Recidivism[/bold]: Any entity convicted of the same criminal charge multiple times within one shift will receive an additional modifier of, at most, +100% of the original sentence.
+  [bold]Рецидив[/bold]: Будь-яка Сутність, засуджена за одне й те саме кримінальне звинувачення кілька разів протягом однієї зміни, отримає додатковий модифікатор щонайбільше +100% від початкового вироку.
 
-  ## Extenuating
-  [bold]Cooperation[/bold]: Any entity who shares actionable intelligence with the authorities, turns oneself in, testifies against accomplices, confesses to their crime, or otherwise aids the prosecution, may have their sentence reduced to no less than 50% of the original sentence.
+  ## Пом'якшувальні
+  [bold]Співпраця[/bold]: Будь-яка Сутність, яка поділилася зі слідством дієвими відомостями, здалася самостійно, свідчила проти співучасників, зізналася у своєму злочині чи іншим чином сприяла обвинуваченню, може отримати скорочення вироку щонайменше до 50% від початкового вироку.
 
-  [bold]Dire Emergency[/bold]: Any entity found to have committed a crime in the process of absolutely necessary and reasonable actions, taken with the intent to resolve or mitigate the effects of a dire emergency on one’s vessel or habitat, may have their sentence reduced by any amount, or completely waived.
+  [bold]Надзвичайна ситуація[/bold]: Будь-яка Сутність, визнана такою, що вчинила злочин у процесі абсолютно необхідних і розсудливих дій, вжитих з наміром розв'язати чи пом'якшити наслідки надзвичайної ситуації на своєму судні чи в місці проживання, може отримати скорочення вироку на будь-який строк або повне звільнення від покарання.
 
-  [bold]Self-Defence[/bold]: Any entity found to have committed a crime or crimes in protection of oneself or another, and only to the necessary extent to avert a direct and imminent threat to the health and life of innocent persons, may have their sentence reduced by any amount, or completely waived.
+  [bold]Самозахист[/bold]: Будь-яка Сутність, визнана такою, що вчинила злочин чи злочини для захисту себе чи іншого, і лише в тій мірі, яка потрібна, щоб відвернути безпосередню й неминучу загрозу здоров'ю та життю невинних осіб, може отримати скорочення вироку на будь-який строк або повне звільнення від покарання.
 
-  [bold]Good Behavior[/bold]: Any convict who peacefully complies with the authorities, displays clear signs of remorse concerning the committed crime, and/or conducts themselves peacefully while imprisoned, may be paroled as outlined in the Standard Operating Procedures.
+  [bold]Зразкова поведінка[/bold]: Будь-який ув'язнений, який мирно підкоряється слідству, проявляє явні ознаки каяття за вчинений злочин і/или поводиться мирно під час ув'язнення, може бути умовно-достроково звільнений, як викладено в Стандартних операційних процедурах.
 </Document>

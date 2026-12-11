@@ -1,0 +1,42 @@
+# Автогенеровані назви/описи сутностей з Entities/Mobs/Player/silicon.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-AiHeld = ШІ станції
+ent-AiHeld-desc = Компоненти, додані/видалені з сутності, яку вставляють у ядро ШІ.
+ent-Intellicard = інтелікарта
+ent-Intellicard-desc = Пристрій зберігання для ШІ.
+ent-PlayerStationAiEmpty = ядро ШІ
+ent-PlayerStationAiEmpty-desc = Найновіше досягнення штучного інтелекту.
+ent-PlayerStationAiAssembly = ядро ШІ у складанні
+ent-PlayerStationAiAssembly-desc = Незавершене комп'ютерне ядро для розміщення штучного інтелекту.
+ent-StationAiBrain = device-pda-slot-component-slot-name-cartridge
+ent-StationAiHolo = око ШІ
+ent-StationAiHolo-desc = Засіб перегляду ШІ.
+ent-StationAiHoloLocal = голограма ШІ
+ent-StationAiHoloLocal-desc = Голографічне представлення ШІ.
+ent-PlayerBorgBattery = power-cell-slot-component-slot-name-default
+ent-PlayerBorgSyndicateAssaultBattery = power-cell-slot-component-slot-name-default
+ent-PlayerBorgSyndicateAssaultGhostRole = ghost-role-information-syndicate-cyborg-assault-name
+ent-PlayerBorgSyndicateAssaultGhostRole-desc = ghost-role-information-syndicate-cyborg-description
+ent-PlayerBorgSyndicateSaboteurBattery = power-cell-slot-component-slot-name-default
+ent-PlayerBorgSyndicateSaboteurGhostRole = ghost-role-information-syndicate-cyborg-saboteur-name
+ent-PlayerBorgSyndicateSaboteurGhostRole-desc = ghost-role-information-syndicate-cyborg-description
+ent-PlayerBorgSyndicateInvasionGhostRoleSpawner = спавнер кіборгів вторгнення Синдикату
+ent-PlayerEngineeringBorgDerelict = power-cell-slot-component-slot-name-default
+ent-PlayerEngineeringBorgDerelictGhostRole = ghost-role-information-derelict-engineering-cyborg-name
+ent-PlayerEngineeringBorgDerelictGhostRole-desc = ghost-role-information-derelict-engineering-cyborg-description
+ent-PlayerBorgDerelict = power-cell-slot-component-slot-name-default
+ent-PlayerBorgDerelictGhostRole = ghost-role-information-derelict-cyborg-name
+ent-PlayerBorgDerelictGhostRole-desc = ghost-role-information-derelict-cyborg-description
+ent-PlayerJanitorBorgDerelict = power-cell-slot-component-slot-name-default
+ent-PlayerJanitorBorgDerelictGhostRole = ghost-role-information-derelict-janitor-cyborg-name
+ent-PlayerJanitorBorgDerelictGhostRole-desc = ghost-role-information-derelict-janitor-cyborg-description
+ent-PlayerMedicalBorgDerelict = power-cell-slot-component-slot-name-default
+ent-PlayerMedicalBorgDerelictGhostRole = ghost-role-information-derelict-medical-cyborg-name
+ent-PlayerMedicalBorgDerelictGhostRole-desc = ghost-role-information-derelict-medical-cyborg-description
+ent-PlayerMiningBorgDerelict = power-cell-slot-component-slot-name-default
+ent-PlayerMiningBorgDerelictGhostRole = ghost-role-information-derelict-mining-cyborg-name
+ent-PlayerMiningBorgDerelictGhostRole-desc = ghost-role-information-derelict-mining-cyborg-description
+ent-PlayerSyndicateAssaultBorgDerelict = power-cell-slot-component-slot-name-default
+ent-PlayerBorgSyndicateDerelictGhostRole = ghost-role-information-derelict-syndicate-assault-cyborg-name
+ent-PlayerBorgSyndicateDerelictGhostRole-desc = ghost-role-information-derelict-syndicate-assault-cyborg-description

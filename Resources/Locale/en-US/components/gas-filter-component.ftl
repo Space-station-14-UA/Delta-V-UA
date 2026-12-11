@@ -1,9 +1,9 @@
-comp-gas-filter-ui-filter-transfer-rate = Transfer Rate (L/s):
-comp-gas-filter-ui-filter-set-rate = Set
+comp-gas-filter-ui-filter-transfer-rate = Швидкість перенесення (л/с):
+comp-gas-filter-ui-filter-set-rate = Установити
 
-comp-gas-filter-ui-filter-gas-current = Currently Filtering:
-comp-gas-filter-ui-filter-gas-select = Select a gas to filter out:
-comp-gas-filter-ui-filter-gas-confirm = Set Gas
-comp-gas-filter-ui-filter-gas-none = None
+comp-gas-filter-ui-filter-gas-current = Зараз фільтрується:
+comp-gas-filter-ui-filter-gas-select = Виберіть газ для фільтрації:
+comp-gas-filter-ui-filter-gas-confirm = Установити газ
+comp-gas-filter-ui-filter-gas-none = Немає
 
-comp-gas-filter-ui-needs-anchor = Anchor it first!
+comp-gas-filter-ui-needs-anchor = Спершу прикрутіть його!

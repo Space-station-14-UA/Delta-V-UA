@@ -1,26 +1,26 @@
 <Document>
-# Sentences
+# Покарання
 
-  ## Capital
-    [bold]Execution[/bold]: Termination of the convict's life.
-      - Whenever any execution is performed, outside of Martial Law, a general announcement must be made stating who was executed, and for what reason.
-      - The convict may either face execution by firing squad, by lethal electrocution, by being ejected from the station via an airlock (being "spaced"), or by a method of their choosing, at the Judge's sole discretion.
-      - If recoverable, their remains must either be cremated, processed via the biomass reclaimer, or stored in the morgue.
+  ## Тяжкі
+    [bold]Страта[/bold]: Позбавлення засудженого життя.
+      - Щоразу, коли здійснюється будь-яка страта, поза воєнним станом, має робитися загальне оголошення із зазначенням, кого страчено і за якої причини.
+      - Засуджений може зіткнутися зі стратою розстрілом, смертельним ураженням струмом, викидненням зі станції через шлюз («космос») або способом на власний вибір — на одноосібний розсуд судді.
+      - Якщо рештки можна відновити, вони мають бути або спалені в крематорії, перероблені через реклаймер біомаси, або збережені в морзі.
 
-    [bold]Exfiltration[/bold]: Immediate retrieval of the convict via a CentComm or GALPOL prison transport.
-      - The prisoner may be held within the permanent brig until the transport arrives.
+    [bold]Екстракція[/bold]: Негайне вилучення засудженого в'язничним транспортом ЦК чи GALPOL.
+      - В'язень може утримуватися в Пермабризі до прибуття транспорту.
 
-    [bold]Extended Confinement[/bold]: The convict has the same rights as any other prisoner within the Permanent Brig, whether they arrived by transport or were sentenced to Extended Confinement.
-    - The prisoner may be held within the permanent brig until the transport arrives.
+    [bold]Тривале ув'язнення[/bold]: Засуджений має ті самі права, що й будь-який інший в'язень Пермабригу, незалежно від того, чи прибув він транспортом, чи був засуджений до тривалого ув'язнення.
+    - В'язень може утримуватися в Пермабризі до прибуття транспорту.
 
-  ## Standard
-    [bold]Brigging[/bold]: Placing the convict into a temporary holding cell.
+  ## Стандартні
+    [bold]Бризування[/bold]: Поміщення засудженого в тимчасову камеру.
 
-    [bold]Catch & Release[/bold]: Taking the convict to Security, processing them, searching them, and then releasing them.
+    [bold]Затримання та звільнення[/bold]: Доставка засудженого до безпеки, його обробка, обшук, а тоді звільнення.
 
-    [bold]Demotion[/bold]:  Downgrading the convict’s employment contract and revoking their access accordingly, with permission from or when ordered by the convict’s head of department. May be applied when the convict has committed a crime relating to their employment within their department or with NanoTrasen as a whole.
+    [bold]Пониження[/bold]: Пониження трудового контракту засудженого та відповідне відкликання його доступів, за згодою або за наказом голови відділу засудженого. Може застосовуватися, коли засуджений вчинив злочин, пов'язаний з його працевлаштуванням у своєму відділі чи в NanoTrasen загалом.
 
-    [bold]Licence restriction[/bold]: Downgrading or suspending the convict’s armament licence and confiscating possessions accordingly. May be applied when the convict is guilty of possession or a crime involving a weapon they were lawfully permitted to carry.
+    [bold]Обмеження ліцензії[/bold]: Пониження або призупинення ліцензії на озброєння засудженого та відповідна конфіскація володінь. Може застосовуватися, коли засуджений винен у зберіганні чи злочині зі зброєю, яку йому було дозволено законно носити.
 
-    [bold]Licence restriction[/bold]:  Removal of the convict’s noöspheric or other otherworldy connections by use of mindbreaker toxin, ardent censer, or any other means. May be applied when the convict is guilty of a crime in which they use psionics, otherworldy abilities, or similar powers.
+    [bold]Обмеження здібностей[/bold]: Усунення ноосферних чи інших потойбічних зв'язків засудженого за допомогою токсину mindbreaker, палаючої кадильниці чи будь-яких інших засобів. Може застосовуватися, коли засуджений винен у злочині, в якому використовував псіоніку, потойбічні здібності чи подібні сили.
 </Document>

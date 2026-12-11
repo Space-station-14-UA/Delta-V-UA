@@ -1,17 +1,17 @@
-ent-ActionStationAiRgbLighting = RGB Lighting
-  .desc = Adjust a light's color controller to add or remove an RGB effect
+ent-ActionStationAiRgbLighting = RGB-освітлення
+  .desc = Налаштуйте контролер кольору світла, щоб додати або прибрати RGB-ефект
 
-ent-ActionStationAiLightSynthesizer = Light Synthesizer
-  .desc = Send some nanites to synthesize a replacement light bulb in a fixture
+ent-ActionStationAiLightSynthesizer = Синтезатор світла
+  .desc = Надішліть трохи нанітів, щоб синтезувати замінну лампочку у світильнику
 
 ent-ActionStationAiBikeHorn = HONK.mp3
-  .desc = Play an amusing audio clip from a holopad
+  .desc = Відтворіть кумедний аудіокліп з голографічного планшета
 
-ent-ActionStationAiHoloPointer = Holopointer
-  .desc = Circle an area of interest with a hologram
+ent-ActionStationAiHoloPointer = Голопокажчик
+  .desc = Обведіть зону інтересу голограмою
 
-ent-ActionStationAiRepairNanites = Repair Nanites
-  .desc = Send some nanites to give a cyborg some minor repairs
+ent-ActionStationAiRepairNanites = Ремонтні наніти
+  .desc = Надішліть трохи нанітів, щоб зробити кіборгу дрібний ремонт
 
-ent-ActionStationAiEmergencySealant = Emergency Sealant
-  .desc = Deploy some metal foam to seal breaches
+ent-ActionStationAiEmergencySealant = Екстрений герметик
+  .desc = Розгорніть трохи металевої піни, щоб загерметизувати пробоїни

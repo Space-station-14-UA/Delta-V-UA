@@ -1,36 +1,36 @@
 # Chest
 
-marking-bubble = Bubbles
-marking-bubble-bubble = Bubbles
+marking-bubble = Бульбашки
+marking-bubble-bubble = Бульбашки
 
-marking-fishbowl = Fishbowl
-marking-fishbowl-fishbowl1 = Fish
-marking-fishbowl-fishbowl2 = Fish bubbles
+marking-fishbowl = Акваріум
+marking-fishbowl-fishbowl1 = Рибка
+marking-fishbowl-fishbowl2 = Рибка з бульбашками
 
-marking-SlimeBonechest = Floating Ribcage
-marking-SlimeBonechest-bone = Floating Ribcage
+marking-SlimeBonechest = Парюча грудна клітка
+marking-SlimeBonechest-bone = Парюча грудна клітка
 
-marking-SlimeCore = Core
-marking-SlimeCore-core = Core
+marking-SlimeCore = Ядро
+marking-SlimeCore-core = Ядро
 
-marking-SlimeLungs = Lungs
-marking-SlimeLungs-lungs = Lungs
+marking-SlimeLungs = Легені
+marking-SlimeLungs-lungs = Легені
 
 # Head
 
-marking-FadingStars = Fading Starlight
-marking-FadingStars-fadingstars1 = Brightest
-marking-FadingStars-fadingstars2 = Middling
-marking-FadingStars-fadingstars3 = Darkest
+marking-FadingStars = Згасаюче зоряне світло
+marking-FadingStars-fadingstars1 = Найяскравіша
+marking-FadingStars-fadingstars2 = Середня
+marking-FadingStars-fadingstars3 = Найтьмяніша
 
-marking-fizz = Fizz
-marking-fizz-fizz = Fizz
+marking-fizz = Шипіння
+marking-fizz-fizz = Шипіння
 
-marking-SlimeBonehead = Floating Skull
-marking-SlimeBonehead-bone = Floating Skull
+marking-SlimeBonehead = Парючий череп
+marking-SlimeBonehead-bone = Парючий череп
 
-marking-SlimeBrain = Brain
-marking-SlimeBrain-brain = Brain
+marking-SlimeBrain = Мозок
+marking-SlimeBrain-brain = Мозок
 
 # Snout
 
@@ -38,23 +38,23 @@ marking-SlimeBrain-brain = Brain
 
 # RArm
 
-marking-SlimeBonearmright = Floating Bones (Right Arm)
-marking-SlimeBonearmright-bone = Floating Bones (Right Arm)
+marking-SlimeBonearmright = Парючі кістки (права рука)
+marking-SlimeBonearmright-bone = Парючі кістки (права рука)
 
 # LArm
 
-marking-SlimeBonearmleft = Floating Bones (Left Arm)
-marking-SlimeBonearmleft-bone = Floating Bones (Left Arm)
+marking-SlimeBonearmleft = Парючі кістки (ліва рука)
+marking-SlimeBonearmleft-bone = Парючі кістки (ліва рука)
 
 # RLeg
 
-marking-SlimeBonelegright = Floating Bones (Right Leg)
-marking-SlimeBonelegright-bone = Floating Bones (Right Leg)
+marking-SlimeBonelegright = Парючі кістки (права нога)
+marking-SlimeBonelegright-bone = Парючі кістки (права нога)
 
 # LLeg
 
-marking-SlimeBonelegleft = Floating Bones (Left Leg)
-marking-SlimeBonelegleft-bone = Floating Bones (Left Leg)
+marking-SlimeBonelegleft = Парючі кістки (ліва нога)
+marking-SlimeBonelegleft-bone = Парючі кістки (ліва нога)
 
 # UndergarmentBottom
 
@@ -62,23 +62,23 @@ marking-SlimeBonelegleft-bone = Floating Bones (Left Leg)
 
 # LFoot
 
-marking-SlimeBonefootleft = Floating Bones (Left Foot)
-marking-SlimeBonefootleft-bone = Floating Bones (Left Foot)
+marking-SlimeBonefootleft = Парючі кістки (ліва ступня)
+marking-SlimeBonefootleft-bone = Парючі кістки (ліва ступня)
 
 # RFoot
 
-marking-SlimeBonefootright = Floating Bones (Right Foot)
-marking-SlimeBonefootright-bone = Floating Bones (Right Foot)
+marking-SlimeBonefootright = Парючі кістки (права ступня)
+marking-SlimeBonefootright-bone = Парючі кістки (права ступня)
 
 # LHand
 
-marking-SlimeBonehandleft = Floating Bones (Left Hand)
-marking-SlimeBonehandleft-bone = Floating Bones (Left Hand)
+marking-SlimeBonehandleft = Парючі кістки (ліва кисть)
+marking-SlimeBonehandleft-bone = Парючі кістки (ліва кисть)
 
 # RHand
 
-marking-SlimeBonehandright = Floating Bones (Right Hand)
-marking-SlimeBonehandright-bone = Floating Bones (Right Hand)
+marking-SlimeBonehandright = Парючі кістки (права кисть)
+marking-SlimeBonehandright-bone = Парючі кістки (права кисть)
 
 # FacialHair
 

@@ -1,2 +1,2 @@
 command-description-polymorph =
-    Polymorphs the input entity with the given prototype.
+    Поліморфує вхідну сутність за вказаним прототипом.

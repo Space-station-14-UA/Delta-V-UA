@@ -1,31 +1,31 @@
-book-text-gaming1 = Can't stay for the game.
-      Engineering want me to keep a close eye on the singularity SMESes.
-      Leaving this so you know what's up.
-      Sorry.
-       - Alexander
+book-text-gaming1 = Не зможу залишитися на гру.
+      Інженери хочуть, щоб я уважно стежив за СМЕСами сингулярності.
+      Залишаю це, щоб ви знали, до чого справа.
+      Вибачте.
+       - Олександр
 
-book-text-gaming2 = Johny Clowe
-      Class: Druid
-      Alignment: Neutral Good
-      Str: 1,294,139
-      Dex: 4,102,103
-      Con: 9,522,913
-      Int: 528,491
-      Wis: 1
-      Cha: 1
-      Where's the age?
-      Why are those ability scores so ridiculous?
-      What even are you trying to do here, Leah? - Your Friendly DM
+book-text-gaming2 = Джоні Клоу
+      Клас: Друїд
+      Світогляд: Нейтрально-добрий
+      Сил: 1 294 139
+      Спр: 4 102 103
+      Стій: 9 522 913
+      Інт: 528 491
+      Муд: 1
+      Хар: 1
+      А де вік?
+      Чому ці показники здатностей такі смішні?
+      Що взагалі ти намагаєшся зробити, Лія? - Ваш дружній ДМ
 
-book-text-gaming3 = THE GIANT SPACE FLY FROM SPACE
-      Session 1: They should have just learned what's going on with the world and the Giant Space Fly.
-      Session 2: They should know to ask the Wizard's Court about seismic distortions.
-      Session 3: On their way to underground lair.
-      Session 4: Just ran into the Architect Of Flies.
-      Oh dear goodness they just started randomly killing everybody
+book-text-gaming3 = ВЕЛЕТЕНСЬКА КОСМІЧНА МУХА З КОСМОСУ
+      Сесія 1: Вони щойно мають дізнатися, що відбувається зі світом і Гігантською Космічною Мухою.
+      Сесія 2: Вони мають знати, що запитати у Суду Чарівників про сейсмічні збурення.
+      Сесія 3: У дорозі до підземного лігва.
+      Сесія 4: Тільки що натрапили на Архітектора Мух.
+      О боже мій, вони щойно почали безладно вбивати всіх підряд
 
-book-text-gaming4 = Won't be able to come to the meet, chemist blew up the hospital again.
-      Fifth time this shift.
-      It's amazing.
-      But not in a good way.
-      Cheers, - Arielle
+book-text-gaming4 = Не зможу прийти на зустріч, хімік знову підірвав лікарню.
+      Уже в п'яте за зміну.
+      Це вражає.
+      Але не в доброму сенсі.
+      Усього найкращого, - Аріель

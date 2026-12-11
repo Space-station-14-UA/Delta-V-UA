@@ -27,8 +27,8 @@ trait-paracusia-desc = Ви чуєте звуки яких насправді н
 trait-unrevivable-name = Невідроджуваний
 trait-unrevivable-desc = Вас не можна оживити за допомогою дефібриляторів.
 
-trait-pirate-accent-name = Pirate accent
-trait-pirate-accent-desc = You can't stop speaking like a pirate!
+trait-pirate-accent-name = Піратський акцент
+trait-pirate-accent-desc = Ви не можете перестати говорити як пірат!
 
 trait-accentless-name = Без акцентів
 trait-accentless-desc = У вас немає акценту, який зазвичай притаманний вашому виду
@@ -48,8 +48,8 @@ trait-snoring-desc = Ви будете хропіти під час сну.
 trait-liar-name = Патологічний брехун
 trait-liar-desc = Вам важко змусити себе сказати правду. Іноді ти все одно брешеш.
 
-trait-cowboy-name = Cowboy accent
-trait-cowboy-desc = You speak with a distinct cowboy accent!
+trait-cowboy-name = Ковбойський акцент
+trait-cowboy-desc = Ви говорите з виразним ковбойським акцентом!
 
 trait-italian-name = Одеський акцент
 trait-italian-desc = Таки так, з легким присмаком Чорного моря та нотками «йо-майо».

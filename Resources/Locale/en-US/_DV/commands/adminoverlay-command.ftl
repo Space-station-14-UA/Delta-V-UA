@@ -1,2 +1,2 @@
-cmd-adminoverlay-desc = Activate or deactivate the admin overlay
+cmd-adminoverlay-desc = Активує або деактивує адмінський оверлей
 cmd-adminoverlay-help = adminoverlay <true|false>

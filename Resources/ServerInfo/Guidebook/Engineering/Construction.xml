@@ -1,5 +1,5 @@
 <Document>
-  # Construction
+  # Будівництво
 
   <Box>
     <GuideEntityEmbed Entity="Bed" Caption=""/>
@@ -9,17 +9,17 @@
   </Box>
 
 
-  The Construction Menu is how you build and craft objects in the game.
-  It can be accessed by pressing [color=yellow][bold][keybind="OpenCraftingMenu"][/bold][/color].
+  Меню будівництва — це те, як ви будуєте та виготовляєте об'єкти в грі.
+  Відкрити його можна, натиснувши [color=yellow][bold][keybind="OpenCraftingMenu"][/bold][/color].
 
-  When placing objects that "snap" to the grid, you can hold [color=yellow][bold][keybind="EditorLinePlace"][/bold][/color] to place an entire line at a time, and [color=yellow][bold][keybind="EditorGridPlace"][/bold][/color] to place an entire grid at a time.
+  Коли ви розміщуєте об'єкти, що «прив'язуються» до сітки, ви можете утримувати [color=yellow][bold][keybind="EditorLinePlace"][/bold][/color], щоб розмістити цілу лінію за раз, і [color=yellow][bold][keybind="EditorGridPlace"][/bold][/color], щоб розмістити цілу сітку за раз.
 
-  When crafting objects with a lot of ingredients, keep in mind you don't have to hold everything at once; you can simply place the ingredients on the floor, in your backpack or on a table near you, and they'll be used up during crafting like normal.
+  Виготовляючи об'єкти з багатьох інгредієнтів, пам'ятайте, що не обов'язково тримати все на собі; можна просто розкласти інгредієнти на підлозі, у рюкзаку чи на столі поруч, і вони будуть витрачені під час виготовлення, як завжди.
 
-  When placing a "building ghost" somewhere in the world, press [color=yellow][bold][keybind="EditorRotateObject"][/bold][/color] to rotate the ghost clockwise.
-  If you are building a mirrorable component (think: Gas Mixers/Filters), you can press [color=yellow][bold][keybind="EditorFlipObject"][/bold][/color] to flip the ghost.
+  Розміщуючи «привид будівлі» десь у світі, натисніть [color=yellow][bold][keybind="EditorRotateObject"][/bold][/color], щоб обертати привид за годинниковою стрілкою.
+  Якщо ви будуєте дзеркальний компонент (наприклад: газові змішувачі/фільтри), можна натиснути [color=yellow][bold][keybind="EditorFlipObject"][/bold][/color], щоб віддзеркалити привид.
 
-  You can also use [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] and [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color] to rotate an object clockwise or counterclockwise if it's already built, as long as it is unanchored (unwrenched).
+  Також можна використовувати [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] та [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color], щоб обертати вже збудований об'єкт за чи проти годинникової стрілки, якщо він не закріплений (не прикручений ключем).
 
 
 

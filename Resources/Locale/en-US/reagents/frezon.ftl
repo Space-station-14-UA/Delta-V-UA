@@ -1,2 +1,2 @@
-﻿frezon-lungs-cold = Your lungs feel colder..
-frezon-euphoric = You feel chilly, but euphoric..
+﻿frezon-lungs-cold = Ви відчуваєте холод у легенях..
+frezon-euphoric = Вам холодно, але ви відчуваєте ейфорію..

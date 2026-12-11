@@ -1,20 +1,20 @@
-health-analyzer-window-entity-unborgable-text = [color=red]Patient's brain signatures are incompatible with MMI technology![/color]
-health-analyzer-window-entity-redshirt-text = [color=red]Patient lacks recoverable critical state; damage must be under 100 points for defibrillation.[/color]
-health-analyzer-window-entity-uncloneable-text = [color=orange]Patient has an abnormal molecular body structure; cloning is impossible.[/color]
-health-analyzer-window-triage-claim = Claim Patient
-health-analyzer-window-triage-unclaim = Claimed by: {$claimedBy}
-health-analyzer-window-triage-status-None = None
-    .ToolTip = Patient with no injuries
-health-analyzer-window-triage-status-Minor = Minor
-    .ToolTip = Victim with relatively minor injuries.
-health-analyzer-window-triage-status-Delayed = Delayed
-    .ToolTip = Victim's transport can be delayed. Potentially life threatening, but not immediately.
-health-analyzer-window-triage-status-Immediate = Immediate
-    .ToolTip = Victim can be helped by immediate intervention and transport. Requires medical attention for survival.
-health-analyzer-window-triage-status-Expectant = Expectant
-    .ToolTip = Victim unlikely to survive, or is already dead.
+health-analyzer-window-entity-unborgable-text = [color=red]Сигнатури мозку пацієнта несумісні з технологією ММІ![/color]
+health-analyzer-window-entity-redshirt-text = [color=red]У пацієнта немає відновлюваного критичного стану; для дефібриляції пошкодження мають бути меншими за 100 балів.[/color]
+health-analyzer-window-entity-uncloneable-text = [color=orange]Пацієнт має аномальну молекулярну структуру тіла; клонування неможливе.[/color]
+health-analyzer-window-triage-claim = Взяти пацієнта
+health-analyzer-window-triage-unclaim = Узяв: {$claimedBy}
+health-analyzer-window-triage-status-None = Немає
+    .ToolTip = Пацієнт без травм
+health-analyzer-window-triage-status-Minor = Легкі
+    .ToolTip = Постраждалий з відносно легкими травмами.
+health-analyzer-window-triage-status-Delayed = Відкладена
+    .ToolTip = Транспортування постраждалого можна відкласти. Потенційно загрожує життю, але не негайно.
+health-analyzer-window-triage-status-Immediate = Термінова
+    .ToolTip = Постраждалому допоможе негайне втручання та транспортування. Для виживання потрібна медична допомога.
+health-analyzer-window-triage-status-Expectant = Безнадійний
+    .ToolTip = Постраждалий навряд чи виживе або вже мертвий.
 
 # MedTek Printouts
-health-analyzer-printout-damage-none = [italic]None[/italic]
+health-analyzer-printout-damage-none = [italic]Немає[/italic]
 health-analyzer-printout-damage-group-text = [bold]{$damageGroup}: {$amount}[/bold]
 health-analyzer-printout-damage-type-text = [bullet/]{$damageType}: {$amount}

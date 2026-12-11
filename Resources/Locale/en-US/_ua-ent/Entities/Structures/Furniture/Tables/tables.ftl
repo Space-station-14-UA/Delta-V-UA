@@ -1,0 +1,39 @@
+# Автогенеровані назви/описи сутностей з Entities/Structures/Furniture/Tables/tables.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-TableFrame = Каркас столу
+ent-TableFrame-desc = Шматки металу, що утворюють каркас столу.
+ent-CounterWoodFrame = Каркас дерев'яної стільниці
+ent-CounterWoodFrame-desc = Шматки дерева, що утворюють каркас столу.
+ent-CounterMetalFrame = Каркас металевої стільниці
+ent-CounterMetalFrame-desc = Шматки металу, що утворюють каркас столу.
+ent-Table = Стіл
+ent-Table-desc = Квадратний шматок металу на чотирьох металевих ногах.
+ent-TableReinforced = Зміцнений стіл
+ent-TableReinforced-desc = Квадратний шматок металу на чотирьох металевих ногах. Додатково міцний.
+ent-TableGlass = Скляний стіл
+ent-TableGlass-desc = Квадратний шматок скла на чотирьох металевих ногах.
+ent-TableCard = Картонний стіл
+ent-TableCard-desc = Листи картону, обгорнуті навколо металевого каркаса столу.
+ent-TableReinforcedGlass = Стіл зі зміцненого скла
+ent-TableReinforcedGlass-desc = Квадратний шматок скла на чотирьох металевих ногах. Додатково міцний.
+ent-TablePlasmaGlass = Стіл з плазмового скла
+ent-TablePlasmaGlass-desc = Квадратний шматок плазмового скла на чотирьох металевих ногах. Гарний!
+ent-TableBrass = Латунний стіл
+ent-TableBrass-desc = Блискучий, стійкий до корозії латунний стіл. Стімпанк!
+ent-TableWood = Дерев'яний стіл
+ent-TableWood-desc = Не застосовуйте до нього вогонь. Плітки кажуть, що він легко горить.
+ent-TableCarpet = Гральний стіл
+ent-TableCarpet-desc = Грайте, ковбой.
+ent-TableStone = Кам'яний стіл
+ent-TableStone-desc = Дослівно найміцніша річ, яку ви будь-коли бачили.
+ent-TableWeb = Павутинний стіл
+ent-TableWeb-desc = Дуже гладкий і несподівано міцний.
+ent-TableXeno = Ксено-стіл
+ent-TableXeno-desc = Я б не ставив на нього столові прибори.
+ent-TableDebug = Стіл
+ent-TableDebug-desc = НАДІНЬТЕ КОДЕРСЬКІ ШКАРПУТКИ!!
+ent-TableCounterWood = Дерев'яна стільниця
+ent-TableCounterWood-desc = Не застосовуйте до неї вогонь. Плітки кажуть, що вона легко горить.
+ent-TableCounterMetal = Металева стільниця
+ent-TableCounterMetal-desc = Виглядає як хороше місце, щоб поставити напій.

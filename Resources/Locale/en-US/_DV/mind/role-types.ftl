@@ -1,1 +1,1 @@
-role-subtype-ratking = Rat King
+role-subtype-ratking = Щурячий король

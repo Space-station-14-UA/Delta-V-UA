@@ -1,24 +1,24 @@
 <Document>
-  # Deconversion
+  # Повернення з віри
   <Box>
     <GuideEntityEmbed Entity="CosmicCenser" Caption=""/>
   </Box>
 
-  When mounting an effort to thwart the [color=#4cabb3]Cosmic Cult[/color], there are several methods the crew might employ to ensure their survival and safety. One of these methods is [color=Yellow]Deconversion[/color].
+  Коли екіпаж береться за суттєву справу протидії [color=#4cabb3]Космічному культу[/color], існує кілька методів, які він може застосувати, щоб забезпечити своє виживання та безпеку. Один із них — [color=Yellow]повернення з віри[/color].
 
-  To [color=Yellow]Deconvert[/color] a cosmic cultist, an [bold]Ardent Censer[/bold] must be used.
+  Щоб [color=Yellow]повернути з віри[/color] космічного культовика, потрібно використати [bold]гарячу кадильницю[/bold] (Ardent Censer).
 
-  ## Suppression Methods
+  ## Методи придушення
   <Box>
     <GuideEntityEmbed Entity="Bible" Caption=""/>
     <GuideEntityEmbed Entity="MindShieldImplanter" Caption=""/>
     <GuideEntityEmbed Entity="CosmicCenser" Caption=""/>
   </Box>
 
-  Deconversion is but one method for dealing with an encroaching cult. Crew aboard the station may alternatively wish to invest in [color=Green]Mindshield[/color] implanters.
+  Повернення з віри — лише один із методів протидії насувному культу. Члени екіпажу на станції можуть натомість вкластися в імплантери [color=Green]щита розуму[/color].
 
-  These state-of-the-art devices can prevent outside influences from brainwashing crewmembers, providing a powerful utility against the cult's influence.
+  Ці передові пристрої можуть запобігти промиванню мізків членів екіпажу зовнішніми впливами, надаючи потужний інструмент проти впливу культу.
 
-  The [color=Yellow]Chaplain[/color] and [color=Yellow]Mystagogue[/color]'s noospheric attuning renders them immune to nearly all of the cosmic cult's powers.
+  Природна настройка [color=Yellow]капелана[/color] та [color=Yellow]містагога[/color] на ноосферу робить їх майже несприйнятливими до всіх сил космічного культу.
 
 </Document>

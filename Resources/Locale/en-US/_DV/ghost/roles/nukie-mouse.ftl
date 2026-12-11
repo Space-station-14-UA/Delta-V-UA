@@ -1,5 +1,5 @@
-ghost-role-information-nukie-mouse-name = Nuclear Operative Mouse
-ghost-role-information-nukie-mouse-description = A Nuclear Operative reinforcement for the Syndicate.
-ghost-role-information-nukie-mouse-rules = Normal syndicate antagonist rules apply. Work with whoever called you in, and don't harm them.
-                                           The crew is allowed to kill you without warning.
-                                           You are allowed to attack the crew and destroy the station without provocation.
+ghost-role-information-nukie-mouse-name = Миша ядерного оперативника
+ghost-role-information-nukie-mouse-description = Підкріплення ядерних оперативників для Синдикату.
+ghost-role-information-nukie-mouse-rules = Застосовуються звичайні правила синдикатських антагоністів. Працюйте з тим, хто вас прикликав, і не шкодьте йому.
+                                           Екіпажу дозволено вбити вас без попередження.
+                                           Вам дозволено нападати на екіпаж і руйнувати станцію без провокації.

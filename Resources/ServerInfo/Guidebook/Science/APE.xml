@@ -1,21 +1,21 @@
 <Document>
 # A.P.E.
 
-The Anomalous Particle Emitter is a machine used to interface with anomalies. It is the primary way of manipulating the stats of an anomaly.
+Аномальний випромінювач частинок — це машина для взаємодії з аномаліями. Це основний спосіб маніпулювання характеристиками аномалії.
 
 <Box>
 <GuideEntityEmbed Entity="MachineAPE"/>
 </Box>
 
-The A.P.E. can shoot four different kinds of anomalous particles: Delta, Epsilon, Sigma and Zeta. Each particle type has certain effects:
+A.P.E. може вистрілювати чотири різні типи аномальних частинок: Delta, Epsilon, Sigma та Zeta. Кожен тип частинок має певні ефекти:
 
-- [color=crimson]Danger:[/color] Increases the severity of an anomaly.
-- [color=plum]Unstable:[/color] Increases the instability of an anomaly.
-- [color=goldenrod]Containment:[/color] Increases anomaly stability at the cost of its health - if an anomaly is struck by too many containment particles, it will collapse, leaving behind an anomaly core.
-- [color=#6b75fa]Transformation:[/color] Increases anomaly severity with a chance of changing its behavior.
+- [color=crimson]Небезпека:[/color] підвищує тяжкість аномалії.
+- [color=plum]Нестабільність:[/color] підвищує нестабільність аномалії.
+- [color=goldenrod]Стримування:[/color] підвищує стабільність аномалії за рахунок її здоров'я — якщо в аномалію влучить забагато частинок стримування, вона колапсує, залишаючи по собі ядро аномалії.
+- [color=#6b75fa]Трансформація:[/color] підвищує тяжкість аномалії з шансом змінити її поведінку.
 
-Which particle type corresponds to each effect is unique and can be learned by scanning the anomaly.
+Який тип частинок відповідає якому ефекту, унікально для кожної аномалії і можна довідатися, скануючи її.
 
-The A.P.E. can also be locked by anyone with epistemics access, which prevents it from being deconstructed, turned on or off, or having the particle type switched.
+A.P.E. також може бути заблокований будь-яким користувачем з доступом до епістеміки — це унеможливлює його розбирання, увімкнення чи вимкнення та зміну типу частинок.
 
 </Document>

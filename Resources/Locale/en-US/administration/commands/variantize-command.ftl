@@ -1,2 +1,2 @@
-﻿variantize-command-description = Randomizes all tile variants on a given grid.
+﻿variantize-command-description = Рандомізує всі варіанти плиток на заданій сітці.
 variantize-command-help-text = variantize <grid id>

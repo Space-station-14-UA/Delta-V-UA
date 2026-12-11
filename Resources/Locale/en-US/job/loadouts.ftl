@@ -1,3 +1,3 @@
-loadout-window = Loadout
-loadout-none = None
-loadout-window-title-loadout = { $job } loadout
+loadout-window = Екіпірування
+loadout-none = Нічого
+loadout-window-title-loadout = { $job } — екіпірування

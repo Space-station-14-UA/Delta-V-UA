@@ -1,2 +1,2 @@
-ent-FoodBagelPoppy = poppy seed bagel
-    .desc = A delicious bagel topped with poppy seeds.
+ent-FoodBagelPoppy = бейгл з маком
+    .desc = Смачний бейгл, посипаний маком.

@@ -1,23 +1,23 @@
-﻿<Document>
-  # Spacing
-  Spacing is the most common form of atmospheric upset that can occur on the station.
+<Document>
+  # Розгерметизація
+  Розгерметизація — найпоширеніша форма порушення атмосфери, яка може статися на станції.
 
-  While the damage that caused the spacing is often time-consuming to [textlink="fix" link="ExpandingRepairingStation"], the actual spacing problem can be quickly resolved by simply repressurizing the area.
+  Хоча усунення пошкодження, що спричинило розгерметизацію, часто вимагає чимало часу, саму проблему розгерметизації можна швидко вирішити, просто знову надавивши область.
 
-  Fixing spacing generally follows two simple steps:
+  Усунення розгерметизації зазвичай складається з двох простих кроків:
 
-  1. Identify the area that has been spaced and [textlink="seal the hole." link="ExpandingRepairingStation"]
+  1. Визначте область, що розгерметизувалася, та [textlink="заділайте пробоїну." link="ExpandingRepairingStation"]
 
-  - If you're having trouble finding the hole, you can carefully listen for the flow of air rushing by you, if air is currently leaking to space.
-  - Look for any holes underneath girders that may be hard to see.
+  - Якщо вам важко знайти пробоїну, можна уважно прислухатися до потоку повітря, що проноситься повз вас, якщо повітря зараз витікає в космос.
+  - Шукайте отвори під каркасами, які можуть бути важко помітні.
 
-  2. Repressurize the area.
+  2. Знову надавіть область.
 
-  - [textlink="Air vents" link="AirVent"] enter pressure lockout in order not to lose more air to spacing, so you'll need to override the vents to repressurize the area. You can do this by setting the connected [textlink="air alarm" link="AirAlarms"] to fill, or by right-clicking on the vent and selecting 'Release pressure lock out' to manually override it temporarily.
+  - [textlink="Повітряні вентилі" link="AirVent"] переходять у блокування тиску, щоб не втратити більше повітря через розгерметизацію, тож щоб знову надавити область, вам доведеться обійти вентилі. Це можна зробити, налаштувавши підключену [textlink="повітряну тривогу" link="AirAlarms"] на режим заповнення, або клацнувши правою кнопкою по вентилю та обравши «Release pressure lock out», щоб тимчасово обійти блокування вручну.
 
-  ## Things to Avoid
-  - Keep in mind that while you have an infinite supply of [textlink="mined gas" link="GasMiningAndStorage"], it is not quick enough to fill up multiple rooms at once. Setting [textlink="air alarms" link="AirAlarms"] to fill first [italic]before[/italic] fixing the root problem will often lead to wasted time and gas.
+  ## Чого слід уникати
+  - Пам'ятайте, що хоча ви маєте нескінченний запас [textlink="видобутого газу" link="GasMiningAndStorage"], його не вистачає швидко, щоб заповнити кілька приміщень одночасно. Налаштування [textlink="повітряних тривог" link="AirAlarms"] на заповнення [italic]до[/italic] усунення першопричини часто призводить до марнування часу та газу.
 
-  - Leaving [textlink="air alarms" link="AirAlarms"] on the Fill mode unsupervised may lead to overpressuring a room, which can potentially harm crew if it gets out of hand.
+  - Залишення [textlink="повітряних тривог" link="AirAlarms"] у режимі Fill без нагляду може призвести до перенадлишкового тиску в приміщенні, що в разі виходу з-під контролю може зашкодити екіпажу.
 
 </Document>

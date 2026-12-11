@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Structures/Wallmounts/Signs/paintings.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-PaintingEmpty = порожня рама
+ent-PaintingEmpty-desc = Порожня рама, що чекає, щоб її заповнили мистецтвом.
+ent-PaintingMoony = Абстракція №1
+ent-PaintingMoony-desc = Вражаюча абстрактна картина. Здається, вона тисне на вас, щоб ви добре працювали.
+ent-PaintingPersistenceOfMemory = Тривкість пам'яті
+ent-PaintingPersistenceOfMemory-desc = Ця картина зображує спустілий пейзаж. Вона заповнена різноманітними сюрреалістичними об'єктами.
+ent-PaintingTheSonOfMan = Син людський
+ent-PaintingTheSonOfMan-desc = Ця картина зображує солідно вбраного чоловіка. Його обличчя закрите яблуком.
+ent-PaintingTheKiss = Поцілунок
+ent-PaintingTheKiss-desc = Ця картина зображує пару в ніжних обіймах. Вона вкрита блискучою золотою оздобою.
+ent-PaintingTheScream = Крик
+ent-PaintingTheScream-desc = Ця картина зображує стражденного чоловіка, що стоїть на мосту.
+ent-PaintingTheGreatWave = Велика хвиля в Канаґаві
+ent-PaintingTheGreatWave-desc = Ця картина зображує величну хвилю. Вона розкидає декілька маленьких рибальських човнів.
+ent-PaintingCafeTerraceAtNight = Нічна тераса кафе
+ent-PaintingCafeTerraceAtNight-desc = Ця картина зображує жваву нічну сценку в кафе.
+ent-PaintingNightHawks = Нічожери
+ent-PaintingNightHawks-desc = Ця картина зображує самотню закусочну. Відвідувачі сумно сидять за стійкою.
+ent-PaintingSkeletonCigarette = Череп скелета з палаючою цигаркою
+ent-PaintingSkeletonCigarette-desc = Ця картина зображує імпресіоністичний портрет скелета. У його зубах затиснута запалена цигарка.
+ent-PaintingSkeletonBoof = Череп MLG-скелета з жирним боофом
+ent-PaintingSkeletonBoof-desc = Картина — просто вогонь. Скриншотте на здоров'я.
+ent-PaintingPrayerHands = Етюд рук апостола
+ent-PaintingPrayerHands-desc = Ця картина зображує пару рук, складених у молитві.
+ent-PaintingOldGuitarist = Старий гітарист
+ent-PaintingOldGuitarist-desc = Ця картина зображує старого, худого чоловіка, що стискає гітару. Його обличчя здається змученим і хворобливим.
+ent-PaintingOlympia = Олімпія
+ent-PaintingOlympia-desc = Ця картина зображує оголену жінку, що лежить на ліжку. Слуга доглядає за нею.
+ent-PaintingSaturn = Сатурн, що пожирає свого сина
+ent-PaintingSaturn-desc = Ця картина зображує велета, що пожирає людський труп. У його очах жахливий погляд.
+ent-PaintingSleepingGypsy = Сплячий циган
+ent-PaintingSleepingGypsy-desc = Ця картина зображує цигана, що спить серед своїх речей у пустелі. Позаду нього стоїть лев.
+ent-PaintingRedBlueYellow = Композиція з червоного, синього і жовтого
+ent-PaintingRedBlueYellow-desc = Ця картина складається з декількох прямокутників. Вони заповнені площинними відтінками кольору.
+ent-PaintingAmogusTriptych = Триптих «Амогус» (Без назви.)
+ent-PaintingAmogusTriptych-desc = Ця картина складається з 3 окремих частин. Кожна зображує релігійну постать.
+ent-PaintingHelloWorld = Hello World
+ent-PaintingHelloWorld-desc = Ця картина складається з безлічі різнокольорових квадратів, розташованих у дивному візерунку. Може, вона щось означає?
+ent-PaintingSadClown = Сумний клоун
+ent-PaintingSadClown-desc = Ця картина — сумний клоун! Вона викликає радість.

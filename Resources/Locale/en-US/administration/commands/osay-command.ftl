@@ -1,9 +1,9 @@
-cmd-osay-desc = Forces another entity to try to send a message
+cmd-osay-desc = Змушує іншу сутність спробувати надіслати повідомлення
 cmd-osay-help = Usage: {$command} <uid> <type> <message>
 
 osay-command-arg-uid = source uid
 osay-command-arg-type = type
 osay-command-arg-message = message
 
-osay-command-error-args = Invalid number of arguments
-osay-command-error-euid = {$arg} is not a valid entity uid.
+osay-command-error-args = Неправильна кількість аргументів
+osay-command-error-euid = {$arg} не є правильним uid сутності.

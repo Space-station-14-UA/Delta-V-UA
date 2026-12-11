@@ -1,0 +1,40 @@
+# Автогенеровані назви/описи сутностей з _DV/Entities/Clothing/Head/hardsuit-helmets.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-ClothingHeadHelmetHardsuitCombatStandard = Бойовий шолом скафандра
+ent-ClothingHeadHelmetHardsuitCombatStandard-desc = Броньований шолом із жовтим візором і подвійними налобними ліхтариками.
+ent-ClothingHeadHelmetHardsuitCombatOfficer = Бойовий шолом скафандра служби безпеки
+ent-ClothingHeadHelmetHardsuitCombatMedical = Медичний бойовий шолом скафандра
+ent-ClothingHeadHelmetHardsuitCombatMedical-desc = Легкий броньований шолом із суцільнолицевим синім візором і налобним ліхтариком.
+ent-ClothingHeadHelmetHardsuitCombatCorpsman = Бойовий шолом скафандра санітара
+ent-ClothingHeadHelmetHardsuitCombatRiot = Протимітинговий бойовий шолом скафандра
+ent-ClothingHeadHelmetHardsuitCombatRiot-desc = Важкий броньований шолом із герметичним візором із жовтими щілинами та подвійними налобними ліхтариками.
+ent-ClothingHeadHelmetHardsuitCombatWarden = Протимітинговий бойовий шолом скафандра доглядача
+ent-ClothingHeadHelmetHardsuitCombatArmorer = Протимітинговий бойовий шолом скафандра зброяра
+ent-ClothingHeadHelmetHardsuitCombatAdvanced = Покращений бойовий шолом скафандра
+ent-ClothingHeadHelmetHardsuitCombatAdvanced-desc = Легкий, але міцний шолом із суцільнолицевим захистом і чотирма налобними ліхтариками.
+ent-ClothingHeadHelmetHardsuitCombatHoS = Покращений бойовий шолом скафандра голови служби безпеки
+ent-ClothingHeadHelmetRoboNeuroticist = М'який шолом робо-невротика
+ent-ClothingHeadHelmetRoboNeuroticist-desc = Ефектний, стильний шолом. Створений для максимальної космічної крутості, яку можуть дати кіборги.
+ent-ClothingHeadHelmetSyndicateNullifier = Шолом скафандра з псіонічним гасником
+ent-ClothingHeadHelmetSyndicateNullifier-desc = Ефектний, стильний шолом. Псіонічно ізолює голову всередині та захищає її від вакууму космосу.
+ent-ClothingHeadHelmetHardsuitERTLeaderElite = Шолом скафандра елітного командира ГШР
+ent-ClothingHeadHelmetHardsuitERTLeaderElite-desc = Спеціальний шолом скафандра, який носять члени групи швидкого реагування.
+ent-ClothingHeadHelmetHardsuitERTChaplainElite = Шолом скафандра елітного капелана ГШР
+ent-ClothingHeadHelmetHardsuitERTChaplainElite-desc = Спеціальний шолом скафандра, який носять члени групи швидкого реагування.
+ent-ClothingHeadHelmetHardsuitERTEngineerElite = Шолом скафандра елітного інженера ГШР
+ent-ClothingHeadHelmetHardsuitERTEngineerElite-desc = Спеціальний шолом скафандра, який носять члени групи швидкого реагування.
+ent-ClothingHeadHelmetHardsuitERTMedicalElite = Шолом скафандра елітного медика ГШР
+ent-ClothingHeadHelmetHardsuitERTMedicalElite-desc = Спеціальний шолом скафандра, який носять члени групи швидкого реагування.
+ent-ClothingHeadHelmetHardsuitERTSecurityElite = Шолом скафандра елітного бійця ГШР
+ent-ClothingHeadHelmetHardsuitERTSecurityElite-desc = Спеціальний шолом скафандра, який носять члени групи швидкого реагування.
+ent-ClothingHeadHelmetHardsuitERTJanitorElite = Шолом скафандра елітного прибиральника ГШР
+ent-ClothingHeadHelmetHardsuitERTJanitorElite-desc = Спеціальний шолом скафандра, який носять члени групи швидкого реагування.
+ent-ClothingHeadHelmetVoidsuitEngineering = Шолом вакуумного костюма інженера
+ent-ClothingHeadHelmetVoidsuitEngineering-desc = Шолом скафандра інженера, створений для роботи в середовищах низького тиску та високої радіації. Він набагато легший і крихкіший, ніж здається...
+ent-ClothingHeadHelmetHardsuitSyndieReverseEngineered = Бойовий шолом скафандра SA-123
+ent-ClothingHeadHelmetHardsuitSyndieReverseEngineered-desc = Покращений шолом скафандра, створений для роботи в спеціальних операціях.
+ent-ClothingHeadHelmetHardsuitJuggernautReverseEngineered = Бойовий шолом скафандра SA-127
+ent-ClothingHeadHelmetHardsuitJuggernautReverseEngineered-desc = Штурмовий шолом скафандра з майже непробивною бронеплитиною.
+ent-ClothingHeadHelmetHardsuitSRT = Шолом скафандра SRT
+ent-ClothingHeadHelmetHardsuitSRT-desc = Спеціальний шолом скафандра, який носять члени оперативної групи NanoTrasen.

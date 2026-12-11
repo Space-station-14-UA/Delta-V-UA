@@ -1,5 +1,5 @@
-job-description-gladiator = Put on a combat spectacle for the crew. Fight for your freedom, glory, and honor. Currently available on Arena.
-job-description-guard = Keep track of prisoners and make sure they have their basic needs.
-job-description-martialartist = Be honorable and disciplined, spar in the dojo, challenge security to CQC. Currently available on Shōkō.
-job-description-prisoner = Sit in prison. Gamble with your cellmates. Talk to the warden. Write your memoirs.
-job-description-mantis = Solve mysteries from the nature of the universe to the meaning of life. Be the main person to deal with Psionic beings.
+job-description-gladiator = Приборяйте видовищні бої для екіпажу. Бийтеся за свободу, славу та честь. Наразі доступно на Arena.
+job-description-guard = Слідкуйте за в'язнями та стежте, щоб їхні базові потреби були задоволені.
+job-description-martialartist = Будьте чесним і дисциплінованим, спарингуйте в додзьо, кидайте виклик службі безпеки в рукопашному бою. Наразі доступно на Shōkō.
+job-description-prisoner = Сидіть у в'язниці. Грайте в азартні ігри з сусідами по камері. Розмовляйте з наглядачем. Пишіть мемуари.
+job-description-mantis = Розплутуйте таємниці — від природи всесвіту до сенсу життя. Будьте головним фахівцем у справах псіоніків.

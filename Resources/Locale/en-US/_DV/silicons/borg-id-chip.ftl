@@ -1,2 +1,2 @@
-borg-id-chip-missing = ID chip missing
-borg-id-chip-installed = ID chip: {$name}
+borg-id-chip-missing = Ідентифікаційний чіп відсутній
+borg-id-chip-installed = Ідентифікаційний чіп: {$name}

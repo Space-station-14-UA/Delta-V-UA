@@ -1,13 +1,13 @@
 changeling-role-greeting =
-    You are a changeling, a highly intelligent predator.
-    Your primary goal is to escape the station alive via assuming the identities of the denizens of this station.
-    You are hungry and will not make it long without sustenance...
-    Kill. Consume. Hide. Survive.
+    Ви генокрад — високоінтелектуальний хижак.
+    Ваша головна мета — утекти зі станції живим, привласнюючи собі особи мешканців цієї станції.
+    Ви голодні й не протримаєтеся довго без їжі...
+    Вбивай. Поглинай. Ховайся. Виживай.
 
 changeling-briefing =
-    You are a changeling.
-    You are able to utilize and assume the identities of those you consume to evade a grim fate.
+    Ви генокрад.
+    Ви можете використовувати та привласнювати собі особи тих, кого поглинаєте, щоб уникнути сумної долі.
 
-objective-issuer-changeling = [color=#FA2A55]The Hivemind[/color]
+objective-issuer-changeling = [color=#FA2A55]Роєвий розум[/color]
 
-changeling-round-end-agent-name = changeling
+changeling-round-end-agent-name = генокрад

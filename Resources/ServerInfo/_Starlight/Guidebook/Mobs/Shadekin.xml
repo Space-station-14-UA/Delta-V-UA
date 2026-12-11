@@ -1,65 +1,65 @@
 <Document>
-  # Shadekin
+  # Шейдкіни
 
   <Box>
     <GuideEntityEmbed Entity="MobShadekin" Caption=""/>
   </Box>
-  Shadekin are a species whom originally dwell and are from another dimension called “The Dark”.
-  Most if not all Shadekin that are employed or under contract from NT are afflicted with a condition they call “Black-eye” and or as the Shadekin themselves refer to as being “Burnt”.
-  This affliction and condition supposedly is the cause of them being incapable of returning to the aforementioned “The Dark”.
-  Adapted to their home dimension of which is one absent of light, their vision is highly reactive to light levels.
-  Dim lights being a source of passive annoyance or discomfort, bright lights ail them much more noticeably, being a source of pain and harm to them.
+  Шейдкіни — раса, що споконвіку мешкає й походить з іншого виміру, званого «Темрява».
+  Більшість, а можливо й усі шейдкіни, найняті NT або працюють за контрактом, уражені станом, який називають «Чорне око», або, як кажуть самі шейдкіни, «Обгорілі».
+  Вважається, що саме це ураження є причиною їхньої нездатності повернутися до згаданої «Темряви».
+  Оскільки вони пристосовані до батьківщини, позбавленої світла, їхній зір надзвичайно чутливо реагує на рівень освітленості.
+  Притлумлене світло для них — джерело пасивного роздратування чи дискомфорту, а яскраве шкодить їм набагато помітніше, будучи джерелом болю та шкоди.
 
-  ## Racial Features
+  ## Расові особливості
 
-  - Receive [color=#ffa500]20% more heat damage[/color]
-  - Receive [color=#1e90ff]25% less cold damage[/color]
-  - Receive [color=#ffa500]170% more bloodloss damage[/color]
-  - Receive [color=#ffa500]30% more radiation damage[/color]
-  - Receive [color=#ffa500]25% more shock damage[/color].
-  - Heal [color=#ffa500]bloodloss damage 75% slower[/color]
-  - They do not breathe and thus require no air.
-  - Flash stun times are doubled.
-  - Deal [color=red]5[/color] slashing damage with claws.
+  - Отримують на [color=#ffa500]20% більше ушкоджень від спеки[/color]
+  - Отримують на [color=#1e90ff]25% менше ушкоджень від холоду[/color]
+  - Отримують на [color=#ffa500]170% більше ушкоджень від втрати крові[/color]
+  - Отримують на [color=#ffa500]30% більше радіаційних ушкоджень[/color]
+  - Отримують на [color=#ffa500]25% більше ушкоджень від струму[/color].
+  - Загоюють [color=#ffa500]ушкодження від втрати крові на 75% повільніше[/color]
+  - Вони не дихають, а отже, не потребують повітря.
+  - Час оглушення спалаху подвоюється.
+  - Завдають [color=red]5[/color] ушкоджень ріжучою атакою кігтями.
 
-  ## Marish
-  Shadekin have a language shared amongst them all, composed of only a singular word: “Mar”, whilst it can be altered in length and or composition, from potential additional A’s or R’s in the pronunciation. With this one and simple word however, Shadekin can convey and provide complex thought, and deep emotion alike.
-  Simplistic but endlessly deep for the Shadekin.
+  ## Маріш
+  У шейдкінів є спільна для всіх мова, що складається лише з одного слова: «Мар», яке можна змінювати за довжиною та/або складом, наприклад додаванням A чи R у вимові. Проте цим одним простим словом шейдкіни можуть передавати складні думки та глибокі емоції.
+  Проста, але безмежно глибока для шейдкінів.
 
-  ## Age & Names
-  Shadekin are an example of a very slow biological aging process.
-  Whilst maturity and eligible employment are known to standard to be 18.
-  Often Shadekin are considered young up until the age range of around 100, the ranges of 100-200 are what would be considered middle-aged, 200-300 being the instance of them starting to enter a elderly state.
-  Names are of great significance to Shadekin. Often these names are considered titles and bear them upon entering the physical from their home of “The Dark”.
-  These titles are often provided and or given to them by the attributes or qualities they exhibit, however there are other cases where it can be even items, passions, or ideas they are fond of.
-  There are instances as well of some Shadekin whom have become acclimated to provide their own titles, replacing previous ones.
-  This is not an aspect taken lightly by them nor other Shadekin, such a decision is akin to throwing away their previous selves.
+  ## Вік та імена
+  Шейдкіни — приклад дуже повільного біологічного старіння.
+  Стандартною нормою вважається, що повноліття та право на найм настають у 18 років.
+  Однак шейдкінів часто вважають молодими приблизно до віку близько 100 років; діапазон 100–200 — це те, що вважалося б середнім віком, а 200–300 — початком похилого віку.
+  Імена мають для шейдкінів величезне значення. Часто ці імена вважаються титулами, які вони беруть, входячи у фізичний світ зі своєї домівки — «Темряви».
+  Ці титули зазвичай походять від їхніх атрибутів чи якостей, які вони виявляють, проте бувають випадки, коли це навіть предмети, захоплення чи ідеї, до яких вони схильні.
+  Трапляються також шейдкіни, які звикають давати собі власні титули, замінюючи попередні.
+  Вони, як і інші шейдкіни, не ставляться до цього легковажно: таке рішення рівноцінне відмові від свого колишнього «я».
 
-  ## Nightvision
-  Shadekin due to their natural adaptation to their home dimension have innate Night-vision.
-  Capable of seeing and viewing things even in the most abyss-like darknesses, not needing any form of light providing device.
-  When wearing flash resistant equipment their vision will be normal.
-  This can be easily sorted by the Shadekin wearing a HUD variant, no longer having flash resistance, but keeping the utility that their nightvision and the HUD provide.
+  ## Нічний зір
+  Завдяки природній пристосованості до рідного виміру шейдкіни мають вроджений нічний зір.
+  Вони здатні бачити й роздивлятися речі навіть у найбезоднійнішій темряві, не потребуючи жодних пристроїв освітлення.
+  Коли на них надягнуто спалахостійке обладнання, їхній зір стає звичайним.
+  Це легко вирішується: шейдкін носить варіант HUD, не маючи спалахостійкості, але зберігаючи зручність, яку дають нічний зір і HUD.
   <Box>
     <GuideEntityEmbed Entity="ClothingEyesGlassesSecurity" Scale="5" Caption="Security Glasses\nNo Nightvision\nHas flash immunity"/>
     <GuideEntityEmbed Entity="ClothingEyesHudSecurity" Scale="5" Caption="Security Hud\nNightvision\nNo flash immunity"/>
   </Box>
 
-  ## LIGHT SENSITIVITY
-  [color=yellow]Light Exposure: Dark[/color]
-  - Passive Regeneration is increased.
-  - Nightvision.
+  ## ЧУТЛИВІСТЬ ДО СВІТЛА
+  [color=yellow]Освітленість: темрява[/color]
+  - Пасивна регенерація збільшена.
+  - Нічний зір.
 
-  [color=yellow]Light Exposure: Low[/color]
-  - No changes.
+  [color=yellow]Освітленість: низька[/color]
+  - Без змін.
 
-  [color=yellow]Light Exposure: Annoying[/color]
-  - Passive Regeneration is disabled.
+  [color=yellow]Освітленість: дратівлива[/color]
+  - Пасивна регенерація вимкнена.
 
-  [color=yellow]Light Exposure: High[/color]
-  - Heavy Slowdown.
+  [color=yellow]Освітленість: висока[/color]
+  - Значне сповільнення.
 
-  [color=yellow]Light Exposure:[/color] [color=red]EXTREME[/color]
-  - Get burned [color=red]1[/color] heat damage per second.
+  [color=yellow]Освітленість:[/color] [color=red]ЕКСТРЕМАЛЬНА[/color]
+  - Отримує [color=red]1[/color] ушкодження від спеки за секунду.
 
 </Document>

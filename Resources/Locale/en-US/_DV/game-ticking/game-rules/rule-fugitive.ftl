@@ -1,57 +1,57 @@
-fugitive-round-end-agent-name = Fugitive
+fugitive-round-end-agent-name = Утікач
 
-fugitive-spawn = You fall from the ceiling!
+fugitive-spawn = Ви падаєте зі стелі!
 
-station-event-fugitive-hunt-announcement = Please check communications consoles for a sensitive message.
-fugitive-announcement-GALPOL = GALPOL
+station-event-fugitive-hunt-announcement = Будь ласка, перевірте консолі зв'язку на предмет важливого повідомлення.
+fugitive-announcement-GALPOL = ГАЛПОЛ
 
-fugitive-report-title = WANTED FUGITIVE!
-fugitive-report-first-line = An escaped fugitive has been spotted in the sector and disguised their identity. They may be a stowaway on a station somewhere.
-fugitive-report-inhuman = {CAPITALIZE(THE($name))} {CONJUGATE-BE($name)} inhuman. We have no further details.
-fugitive-report-morphotype = MORPHOTYPE: {$species}
-fugitive-report-age = AGE: {$age}
-fugitive-report-sex = SEX: {$sex ->
-    [Male] M
-    [Female] F
-    *[none] N/A
+fugitive-report-title = РОЗШУКУЄТЬСЯ УТІКАЧ!
+fugitive-report-first-line = Утікач був помічений у секторі та приховав свою ідентичність. Можливо, він ховається на якійсь станції.
+fugitive-report-inhuman = {CAPITALIZE(THE($name))} {CONJUGATE-BE($name)} нелюдом. Подробиць більше немає.
+fugitive-report-morphotype = МОРФОТИП: {$species}
+fugitive-report-age = ВІК: {$age}
+fugitive-report-sex = СТАТЬ: {$sex ->
+    [Male] Ч
+    [Female] Ж
+    *[none] Н/Д
 }
-fugitive-report-weight = WEIGHT: {$weight} kg
+fugitive-report-weight = ВАГА: {$weight} кг
 
 # Random details
-fugitive-report-detail-dna = DNA: {$dna}
-fugitive-report-detail-prints = FINGERPRINT: {$prints}
+fugitive-report-detail-dna = ДНК: {$dna}
+fugitive-report-detail-prints = ВІДБИТОК ПАЛЬЦЯ: {$prints}
 
-fugitive-report-crimes-header = The above individual is wanted across the sector for the following:
+fugitive-report-crimes-header = Ця особа розшукується по всьому сектору за наступні злочини:
 fugitive-report-crime = - {$count ->
-    [1] One count
-    *[other] {$count} counts
-} of {$crime}
-fugitive-report-last-line = GALPOL are entrusting Nanotrasen with securing this individual and conducting a trial at Central Command.  Please ensure they are kept alive and brought to Central Command.
+    [1] Один епізод
+    *[other] {$count} епізодів
+} {$crime}
+fugitive-report-last-line = ГАЛПОЛ доручає Nanotrasen затримати цю особу та провести суд над нею в Центральному командуванні. Будь ласка, переконайтеся, що її тримають живою і доставляють до ЦК.
 
 # All (non erp) felonies and capital crimes in Space Law as of August 2025
-fugitive-crime-1 = Murder
-fugitive-crime-2 = Terrorism
-fugitive-crime-3 = Grand Sabotage
-fugitive-crime-4 = Prevention of Revival
-fugitive-crime-5 = Sedition
-fugitive-crime-6 = Breach of Custody
+fugitive-crime-1 = Вбивство
+fugitive-crime-2 = Тероризм
+fugitive-crime-3 = Великий саботаж
+fugitive-crime-4 = Перешкоджання відродженню
+fugitive-crime-5 = Заколот
+fugitive-crime-6 = Порушення правил тримання під вартою
 
-fugitive-crime-7 = Manslaughter
-fugitive-crime-8 = Kidnapping
-fugitive-crime-9 = Grand Possession
-fugitive-crime-10 = Noöspheric Tampering
-fugitive-crime-11 = Sabotage
-fugitive-crime-12 = Abuse of Power
-fugitive-crime-13 = Grand Larceny
-fugitive-crime-14 = Black Marketeering
+fugitive-crime-7 = Мимовільне вбивство
+fugitive-crime-8 = Викрадення людини
+fugitive-crime-9 = Велике зберігання забороненого
+fugitive-crime-10 = Втручання в ноосферу
+fugitive-crime-11 = Саботаж
+fugitive-crime-12 = Зловживання владою
+fugitive-crime-13 = Велике розкрадання
+fugitive-crime-14 = Чорний ринок
 
-fugitive-crime-15 = Assault
-fugitive-crime-16 = Breaking and Entering
-fugitive-crime-17 = Rioting
-fugitive-crime-18 = Endangerment
-fugitive-crime-19 = Possession
-fugitive-crime-20 = Obstruction of Justice
-fugitive-crime-21 = Perjury
-fugitive-crime-22 = False Report
-fugitive-crime-23 = Contempt of Court
-fugitive-crime-24 = Identity Theft
+fugitive-crime-15 = Напад
+fugitive-crime-16 = Проникнення
+fugitive-crime-17 = Участь у заворушеннях
+fugitive-crime-18 = Створення небезпеки
+fugitive-crime-19 = Зберігання забороненого
+fugitive-crime-20 = Перешкоджання правосуддю
+fugitive-crime-21 = Лжесвідчення
+fugitive-crime-22 = Хибне повідомлення
+fugitive-crime-23 = Неповага до суду
+fugitive-crime-24 = Крадіжка ідентичності

@@ -1,14 +1,14 @@
-uplink-speedloader-magnum-regular-name = Speedloader (.45 magnum)
-uplink-speedloader-magnum-regular-desc = Revolver speedloader with 6 regular cartridges. Compatible with the Python.
+uplink-speedloader-magnum-regular-name = Барабан (.45 магнум)
+uplink-speedloader-magnum-regular-desc = Барабан для револьвера з 6 звичайними набоями. Сумісний з Python.
 
-uplink-pistol-magazine-delta-name = Machine pistol magazine (.35 auto)
-uplink-pistol-magazine-delta-desc = Machine pistol magazine with 20 cartridges. Compatible with the Viper.
+uplink-pistol-magazine-delta-name = Магазин автоматичного пістолета (.35 авто)
+uplink-pistol-magazine-delta-desc = Магазин автоматичного пістолета з 20 набоями. Сумісний з Viper.
 
-uplink-caseless-pistol-tranq-name = pistol magazine (.25 caseless tranq)
-uplink-caseless-pistol-tranq-desc = A magazine with 10 rounds of tranquilizer ammunition loaded with Nocturine and Mute Toxin. Four rapid shots are needed to sedate. For use with the Cobra.
+uplink-caseless-pistol-tranq-name = Магазин пістолета (.25 безгільзовий транквілізатор)
+uplink-caseless-pistol-tranq-desc = Магазин з 10 набоями транквілізатора, зарядженого Ноктурином та Мут-токсином. Щоб приспати, потрібно чотири швидкі постріли. Для Cobra.
 
-uplink-caseless-pistol-poison-name = pistol magazine (.25 caseless toxin)
-uplink-caseless-pistol-poison-desc = A magazine with 10 rounds of poisonous ammunition loaded with Lexorin. Takes four shots and a short time to kill. For use with the Cobra.
+uplink-caseless-pistol-poison-name = Магазин пістолета (.25 безгільзовий токсин)
+uplink-caseless-pistol-poison-desc = Магазин з 10 набоями отруйних набоїв з Лексорином. Потрібно чотири постріли та трохи часу, щоб убити. Для Cobra.
 
-uplink-30-rifle-name = Rifle magazine (.30 rifle)
-uplink-30-rifle-desc = a magazine made to hold .30 rifle rounds, with a 30 round capacity.
+uplink-30-rifle-name = Магазин гвинтівки (.30 гвинтівковий)
+uplink-30-rifle-desc = Магазин, розрахований на набої .30 гвинтівкові, місткістю 30 набоїв.

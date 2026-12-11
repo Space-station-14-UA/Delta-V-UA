@@ -1,12 +1,12 @@
 command-description-jobs-jobs =
-    Returns all jobs on a station.
+    Повертає всі професії на станції.
 command-description-jobs-job =
-    Returns a given job on a station.
+    Повертає вказану професію на станції.
 command-description-jobs-isinfinite =
-    Returns true if the input job is infinite, otherwise false.
+    Повертає true, якщо вхідна професія нескінченна, інакше false.
 command-description-jobs-adjust =
-    Adjusts the number of slots for the given job.
+    Змінює кількість слотів для вказаної професії.
 command-description-jobs-set =
-    Sets the number of slots for the given job.
+    Установлює кількість слотів для вказаної професії.
 command-description-jobs-amount =
-    Returns the number of slots for the given job.
+    Повертає кількість слотів для вказаної професії.

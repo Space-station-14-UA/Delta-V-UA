@@ -1,3 +1,3 @@
-﻿cmd-readmin-desc = Re-admins you if you previously de-adminned.
-cmd-readmin-help = Usage: readmin
-cmd-readmin-not-an-admin = You're not an admin.
+﻿cmd-readmin-desc = Повертає вам права адміністратора, якщо ви раніше від них відмовилися.
+cmd-readmin-help = Використання: readmin
+cmd-readmin-not-an-admin = Ви не адміністратор.

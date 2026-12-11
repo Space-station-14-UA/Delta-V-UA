@@ -1,6 +1,6 @@
 # When an admin adds a game rule
-add-gamerule-admin = Game rule({$rule}) added - {$admin}
-list-gamerule-admin-header = | Time       | Rule added
-list-gamerule-admin-no-rules = No game rules have been added.
-starting-rule-selected-preset = Current gamerules in use: {$preset}
-listgamerules-command-help = Lists all rules that have been added for the round so far.
+add-gamerule-admin = Ігрове правило({$rule}) додано - {$admin}
+list-gamerule-admin-header = | Час        | Додане правило
+list-gamerule-admin-no-rules = Жодних ігрових правил не було додано.
+starting-rule-selected-preset = Поточні ігрові правила: {$preset}
+listgamerules-command-help = Виводить список усіх правил, доданих за цей раунд.

@@ -1,3 +1,3 @@
-humanoid-profile-editor-height-label = Size - Height:
-humanoid-profile-editor-height-pull-speed-penalty-label = Size - Pull Speed Reduction:
-humanoid-profile-editor-reset-height-button = Reset
+humanoid-profile-editor-height-label = Розмір — Зріст:
+humanoid-profile-editor-height-pull-speed-penalty-label = Розмір — Зменшення швидкості перетягування:
+humanoid-profile-editor-reset-height-button = Скинути

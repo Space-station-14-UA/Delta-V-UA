@@ -1,104 +1,104 @@
-ert-amber-gun-name-patos = Patos bundle
-ert-amber-gun-desc-patos = A one-handed submachinegun that punches above its weight. Keep your small magazine capacity in mind.
+ert-amber-gun-name-patos = Набір «Патос»
+ert-amber-gun-desc-patos = Одноручний пістолет-кулемет, що б'є сильніше, ніж можна сподіватися від його класу. Пам'ятайте про малу місткість магазину.
 
-ert-amber-gun-name-aegun = Advanced energy gun
-ert-amber-gun-desc-aegun = One advanced energy gun, for both lethal and non-lethal engagments.
+ert-amber-gun-name-aegun = Просунутий енергопістолет
+ert-amber-gun-desc-aegun = Один просунутий енергопістолет — і для летальних, і для нелетальних сутичок.
 
-ert-amber-gun-name-mixlaser = Mixed Laser bundle
-ert-amber-gun-desc-mixlaser = A disabler SMG together with a Laser Carbine, bundled with a portable recharger.
+ert-amber-gun-name-mixlaser = Змішаний лазерний набір
+ert-amber-gun-desc-mixlaser = Пістолет-кулемет-дезаблер разом із лазерним карабіном, у комплекті з портативною зарядною станцією.
 
-ert-amber-gun-name-kammerer = Kammerer
-ert-amber-gun-desc-kammerer = Do not be afraid Captain.
+ert-amber-gun-name-kammerer = «Камерер»
+ert-amber-gun-desc-kammerer = Не бійтеся, капітане.
 
-ert-medkit-name = First aid kit
-ert-medkit-desc = A simple first aid kit, dont get shoot too hard.
+ert-medkit-name = Аптечка першої допомоги
+ert-medkit-desc = Проста аптечка першої допомоги, не ловіть надто багато куль.
 
-ert-brutekit-name = Brute kit
-ert-brutekit-desc = A brute kit, dont get shot with lasers.
+ert-brutekit-name = Набір від механічних травм
+ert-brutekit-desc = Набір від механічних травм, не ловіть лазерних пострілів.
 
-ert-drozdkit-name = Drozd bundle
-ert-drozdkit-desc = A heavy submachinegun bundled with different ammo types, a NanoTrasen armaments classic.
+ert-drozdkit-name = Набір «Дрозд»
+ert-drozdkit-desc = Важкий пістолет-кулемет у комплекті з різними типами набоїв, класика озброєння Nanotrasen.
 
-ert-lecterkit-name = Lecter bundle
-ert-lecterbundle-desc = A high-grade assault rifle packaged with a handful of magazines, precise and packs a punch, but quite bulky.
+ert-lecterkit-name = Набір «Лектор»
+ert-lecterbundle-desc = Штурмова гвинтівка високого класу з жменькою магазинів: точна і б'є боляче, але досить громіздка.
 
-ert-IK30kit-name = IK-30 bundle
-ert-IK30kit-desc = A magazine fed energy weapon packaged with a handful of magazines, for when recharging your energy gun is not an option.
+ert-IK30kit-name = Набір IK-30
+ert-IK30kit-desc = Енергетична зброя з магазинним живленням у комплекті з жменькою магазинів — на випадок, коли перезаряджати енергопістолет — не варіант.
 
-ert-AutoInjectorLight-name = Auto Injectors
-ert-AutoInjectorLight-desc = A handful of Autoinjectors and a roll of Gauze for bad days.
+ert-AutoInjectorLight-name = Автоін'єктори
+ert-AutoInjectorLight-desc = Жменька автоін'єкторів і рулон марлі на чорні дні.
 
-ert-AdvancedTopicals-name = Advanced Topicals
-ert-AdvancedTopicals-desc = Sutures, Mesh and Bloodbags. A lot of Sutures, Mesh and Bloodbags.
+ert-AdvancedTopicals-name = Просунуті зовнішні засоби
+ert-AdvancedTopicals-desc = Шви, бинти-сітка і пакети з кров'ю. Багато швів, бинтів-сітки і пакетів з кров'ю.
 
-ert-CombatMedkit-name = Combat Medkit
-ert-CombatMedkit-desc = A combat medkit, should get you through a gunfight or two.
+ert-CombatMedkit-name = Бойова аптечка
+ert-CombatMedkit-desc = Бойова аптечка, має вистачити на одну-дві перестрілки.
 
-ert-LeaderRedOfficer-name = Officers Bundle
-ert-LeaderRedOfficer-desc = A kit containing a Universal Handgun, a Advanced Laser Pistol and a trench whistle. AVANTI!
+ert-LeaderRedOfficer-name = Набір офіцера
+ert-LeaderRedOfficer-desc = Набір з універсального пістолета, просунутого лазерного пістолета та окопного свистка. AVANTI!
 
-ert-LeaderRedColdCannon-name = I.C.E.E bundle
-ert-LeaderRedColdCannon-desc = A I.C.E.E cannon bundled together with a portable recharger.
+ert-LeaderRedColdCannon-name = Набір I.C.E.E
+ert-LeaderRedColdCannon-desc = Гармата I.C.E.E у комплекті з портативною зарядною станцією.
 
-ert-LeaderRedWT-name = WT550 bundle
-ert-LeaderRedWT-desc = The classic WT550 submachinegun, bundled together with a few magazines and two telescopic shields.
+ert-LeaderRedWT-name = Набір WT550
+ert-LeaderRedWT-desc = Класичний пістолет-кулемет WT550 у комплекті з кількома магазинами та двома телескопічними щитами.
 
-ert-enforcerkit-name = Enforcer bundle
-ert-enforcerkit-desc = A Enforcer bundled with 3 boxes of buckshot.
+ert-enforcerkit-name = Набір «Інфорсер»
+ert-enforcerkit-desc = «Інфорсер» у комплекті з 3 коробками картечі.
 
-ert-GammaOfficer-name = Officers Bundle
-ert-GammaOfficer-desc = A kit containing a N1984 and a trench whistle. "Retreat? We just got here"
+ert-GammaOfficer-name = Набір офіцера
+ert-GammaOfficer-desc = Набір з N1984 та окопного свистка. «Відступ? Та ми щойно прибули»
 
-ert-GammaLeaderAntelope-name = Antelope bundle
-ert-GammaLeaderAntelope-desc = A bundle containing a Antelope automatic shotgun and 5 drums to feed it with. Ration your ammo carefully.
+ert-GammaLeaderAntelope-name = Набір «Антилопа»
+ert-GammaLeaderAntelope-desc = Набір з автоматичною дробовою рушницею «Антилопа» та 5 барабанами до неї. Раціонуйте набої обережно.
 
-ert-LeaderAtrides-name = Atreides Bundle
-ert-LeaderAtrides-desc = A Atreides bundled together with two telescopic shields and 5 magazines.
+ert-LeaderAtrides-name = Набір «Атрейд»
+ert-LeaderAtrides-desc = «Атрейд» у комплекті з двома телескопічними щитами та 5 магазинами.
 
-ert-GammaPulseRifle-name = Pulse Rifle
-ert-GammaPulseRifle-desc = A singular pulse rifle. Corporate asks you to not take this option.
+ert-GammaPulseRifle-name = Імпульсна гвинтівка
+ert-GammaPulseRifle-desc = Одна-єдина імпульсна гвинтівка. Корпорація просить вас не обирати цей варіант.
 
-ert-GammaSecCombatkit-name = Combat Medkit bundle
-ert-GammaSecCombatkit-desc = A Combat Medkit bundled together with some additional auto-injectors.
+ert-GammaSecCombatkit-name = Бойовий набір медикаментів
+ert-GammaSecCombatkit-desc = Бойова аптечка у комплекті з кількома додатковими автоін'єкторами.
 
-ert-GammaSecStimkit-name = Stimulant bundle
-ert-GammaSecStimkit-desc = A jetinjector bundled together with 2 bottles of Ephedrine and one bottle of Omnizine. Dont ask about the legality
+ert-GammaSecStimkit-name = Набір стимуляторів
+ert-GammaSecStimkit-desc = Інжектор у комплекті з 2 флаконами ефедрину та одним флаконом омнізину. Не питайте про законність
 
-ert-GammaSecliquidkit-name = Liquid medicine bundle
-ert-GammaSecliquidkit-desc = A jetinjector bundled together with a box full of highly fragile medicine bottles.
+ert-GammaSecliquidkit-name = Набір рідких медикаментів
+ert-GammaSecliquidkit-desc = Інжектор у комплекті з коробкою надзвичайно крихких флаконів з ліками.
 
-ert-GammaWTkit-name = WT550 bundle
-ert-GammaWTkit-desc = The classic WT550 bundled together with 5 magazines and 2 telescopic shields.
+ert-GammaWTkit-name = Набір WT550
+ert-GammaWTkit-desc = Класичний WT550 у комплекті з 5 магазинами та 2 телескопічними щитами.
 
-ert-enforcerkitspecial-name = Enforcer bundle
-ert-enforcerkitspecial-desc = An Enforcer bundled together with buckshot, incendiary shells and uranium ammunition.
+ert-enforcerkitspecial-name = Набір «Інфорсер»
+ert-enforcerkitspecial-desc = «Інфорсер» у комплекті з картеччю, запальними набоями та урановими набоями.
 
-ert-Immolatorkit-name = Immolator bundle
-ert-Immolatorkit-desc = The original firestarter bundled together with a portable recharger and an energy gun.
+ert-Immolatorkit-name = Набір «Спалювач»
+ert-Immolatorkit-desc = Перший підпалювач у комплекті з портативною зарядною станцією та енергопістолетом.
 
-ert-IK60kit-name = IK-60 bundle
-ert-IK60kit-desc = IK-60-M bundled together with 4 Laser magazines. Watch your ammo consumption.
+ert-IK60kit-name = Набір IK-60
+ert-IK60kit-desc = IK-60-M у комплекті з 4 лазерними магазинами. Слідкуйте за витратою набоїв.
 
-ert-jackdawkit-name = Jackdaw bundle
-ert-jackdawkit-desc = A caseless rifle, paired with 20 round magazines. Property of Internal Affairs.
+ert-jackdawkit-name = Набір «Галка»
+ert-jackdawkit-desc = Безгільзова гвинтівка в парі з магазинами на 20 набоїв. Власність внутрішніх справ.
 
-ert-GammaC4-name = C4 box
-ert-GammaC4-desc = 4 timed charges of plastic breaching explosives.
+ert-GammaC4-name = Коробка C4
+ert-GammaC4-desc = 4 заряди пластикових підривних пакунків із таймером.
 
-ert-GammaThermals-name = Special Forces gasmask
-ert-GammaThermals-desc = A gasmask with both a thermal and a nightvision lense.
+ert-GammaThermals-name = Протигаз спецпризначенця
+ert-GammaThermals-desc = Протигаз з тепловізійною лінзою та лінзою нічного бачення.
 
-ert-GammaJets-name = Jetpack bundle
-ert-GammaJets-desc = A jetpack bundle containing a handheld mass scanner, a better cell for it and a pair of pocket breathinggastanks.
+ert-GammaJets-name = Набір реактивних ранців
+ert-GammaJets-desc = Набір реактивних ранців, що містить ручний мас-сканер, кращу батарею для нього та пару кишенькових дихальних балонів.
 
-ert-GammaNadesHE-name = Explosive grenades
-ert-GammaNadesHE-desc = Three explosive grenades for the usage against soft targets.
+ert-GammaNadesHE-name = Осколкові гранати
+ert-GammaNadesHE-desc = Три осколкові гранати для застосування проти м'яких цілей.
 
-ert-GammaSmokes-name = Smoke grenades
-ert-GammaSmokes-desc = Three smoke grenades to obscure vision.
+ert-GammaSmokes-name = Димові гранати
+ert-GammaSmokes-desc = Три димові гранати, щоб сховатися від чужих очей.
 
-ert-GammaIncend-name = Incendiary grenades
-ert-GammaIncend-desc = Two Incendiary grenades. Keep in mind your suit protects less against these.
+ert-GammaIncend-name = Запальні гранати
+ert-GammaIncend-desc = Дві запальні гранати. Майте на увазі, ваш скафандр від них захищає гірше.
 
-ert-GammaEMP-name = Electro Magnetic Pulse Grenades
-ert-GammaEMP-desc = A pair of EMP grenades, incase you have to disable Cyborgs or Lasers.
+ert-GammaEMP-name = Електромагнітні імпульсні гранати
+ert-GammaEMP-desc = Пара ЕМІ-гранат, на випадок, якщо треба вимкнути кіборгів чи лазери.

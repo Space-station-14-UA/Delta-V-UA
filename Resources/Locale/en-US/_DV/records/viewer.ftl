@@ -1,1 +1,1 @@
-cd-character-records-viewer-title-generic = Crew Records
+cd-character-records-viewer-title-generic = Записи екіпажу

@@ -1,9 +1,9 @@
 <Document>
-# Janitorial
+# Прибирання
 
-You keep things clean, it's a rough job sometimes, but someone's gotta do it. This will walk you through the tools of the trade, and how they're used.
+Ви тримаєте станцію в чистоті — робота часом важка, але хтось же має її робити. Цей посібник ознайомить вас з інструментами фаху та тим, як ними користуватися.
 
-## Basic Equipment
+## Базове обладнання
 <Box>
 <GuideEntityEmbed Entity="MopItem"/>
 <GuideEntityEmbed Entity="JanitorialTrolley"/>
@@ -18,40 +18,40 @@ You keep things clean, it's a rough job sometimes, but someone's gotta do it. Th
 <GuideEntityEmbed Entity="Mousetrap"/>
 </Box>
 
-## Additional Equipment
+## Додаткове обладнання
 <Box>
 <GuideEntityEmbed Entity="WetFloorSign"/>
-<GuideEntityEmbed Entity="Holoprojector" Caption="holosign projector"/>
+<GuideEntityEmbed Entity="Holoprojector" Caption="голопроєктор"/>
 <GuideEntityEmbed Entity="LightReplacer"/>
 <GuideEntityEmbed Entity="WireBrush"/>
 </Box>
 <Box>
-<GuideEntityEmbed Entity="AdvMopItem" Caption="Advanced mop, ask in R&D"/>
+<GuideEntityEmbed Entity="AdvMopItem" Caption="Просунута швабра, питайте у відділі НДОКР"/>
 </Box>
 
-## Fluid Acquisition and Disposal
+## Здобуття та утилізація рідин
 <Box>
 <GuideEntityEmbed Entity="WaterTankFull"/>
 <GuideEntityEmbed Entity="Sink"/>
 <GuideEntityEmbed Entity="FloorDrain"/>
 </Box>
 
-## Tidying up.
-Now, onto the (figurative) meat and potatoes. We're here to clean, right? Lets keep it simple. The main tools you'll be putting to use are the trusty mop, a trash bag, space cleaner, and one of the three different buckets.
+## Наведення ладу.
+Ну що, переходимо до (в переносному сенсі) суті справи. Ми тут для того, щоб прибирати, правда? Тож нехай буде просто. Основні інструменти, які вам знадобляться — це надійна швабра, сміттєвий мішок, космічний миючий засіб та один із трьох видів відер.
 
-Mopping: Fill your cart up with water, then, find some puddles! Wet your mop, and wipe them up, the resulting water puddle will dry after a short time. Don't forget the wet floor signs!
-- To drain your cart, drag it (with your cursor) onto a floor drain. This will dump all the fluids inside! Floor drains can usually be found somewhere in medical, the kitchen freezer, and of course, the janitor closet.
+Витирання підлоги: Наповніть візок водою, а потім шукайте калюжі! Змочіть швабру й витріть їх — вода, що зібралась, висохне за короткий час. Не забувайте про таблички «Обережно, мокра підлога»!
+- Щоб злити воду з візка, перетягніть його (курсором) на злив. Це виллє всю рідину всередині! Зливи зазвичай можна знайти десь у медичному відділенні, морозильнику кухні та, звісно ж, у коморі прибиральника.
 
-Trash: Place it in the bag directly, or hold it in your hand. Click -near- trash to scoop -all- nearby junk up, or click on each piece individually. Using the bag on a disposal will empty it.
-- Logistics might want some of your trash, it might be worthwhile to check in from time to time!
+Сміття: Кладіть його просто в мішок або тримайте в руці. Клацніть -поруч- зі сміттям, щоб підібрати -усе- сміття поблизу, або клацайте на кожен предмет окремо. Використання мішка на сміттєпроводі спорожнить його.
+- Логістика може захотіти частину вашого сміття, тож час від часу варто з ними звірятися!
 
-Space Cleaner: This miracle spray can do two things, clean graffiti, and in a pinch, clean up puddles!
-- You might be able to get more of this from chemistry.
+Космічний миючий засіб: Цей чудовий спрей вміє дві речі — змивати графіті, а за потреби й прибирати калюжі!
+- Більше цього засобу можна роздобути в хімії.
 
-## Extra Duties
-A good janitor is always on the lookout for a bit more to do, and there are plenty of tools at your disposal. Keep an eye out for broken lights, help the chef take care of mice in the kitchen, and if you're feeling -really- generous, try to restock the vending machines and emergency closets around the station!
+## Додаткові обов'язки
+Хороший прибиральник завжди шукає, чим ще зайнятися, а інструментів у вас вдосталь. Слідкуйте за перегорілими лампами, допоможіть кухареві впоратися з мишами на кухні, а якщо відчуваєте -особливу- щедрість — спробуйте поповнити торгові автомати та аварійні шафи по всій станції!
 
-##Additional Information:
+##Додаткова інформація:
 <GuideReagentEmbed Reagent="SpaceCleaner"/>
 <GuideReagentEmbed Reagent="Ammonia"/>
 

@@ -14,38 +14,38 @@ steal-target-groups-nuke-disk = ядерний диск автентифікац
 steal-target-groups-weapon-energy-magnum = енергетичний магнум
 
 # Thief Collection
-steal-target-groups-figurines = figurine
-steal-target-groups-heads-cloaks = head's cloak
-steal-target-groups-heads-bedsheets = head's bedsheet
-steal-target-groups-stamps = stamp
-steal-target-groups-door-remotes = door remote
-steal-target-groups-encryption-keys = encryption key
-steal-target-groups-technology-disks = technology disk
-steal-target-groups-mail = mail
-steal-target-groups-id-cards = ID Card
-steal-target-groups-officer-handguns = security officer's handgun
-steal-target-groups-lamps = LAMP
+steal-target-groups-figurines = фігурка
+steal-target-groups-heads-cloaks = плащ голови
+steal-target-groups-heads-bedsheets = простирадло голови
+steal-target-groups-stamps = печатка
+steal-target-groups-door-remotes = пульт від дверей
+steal-target-groups-encryption-keys = ключ шифрування
+steal-target-groups-technology-disks = технологічний диск
+steal-target-groups-mail = пошта
+steal-target-groups-id-cards = ID карта
+steal-target-groups-officer-handguns = пістолет офіцера безпеки
+steal-target-groups-lamps = ЛАМПА
 steal-target-groups-huds = HUD
 
 # Thief single item
-steal-target-groups-forensic-scanner = forensic scanner
-steal-target-groups-flippo-engraved-lighter = detective's Flippo engraved lighter
-steal-target-groups-ammo-tech-fab-circuitboard = ammo techfab circuit board
-steal-target-groups-clothing-head-hat-warden = warden's cap
-steal-target-groups-clothing-outer-hardsuit-void-paramed = paramedic void suit
-steal-target-groups-medical-tech-fab-circuitboard = medical techfab machine board
-steal-target-groups-clothing-headset-alt-medical = chief medical officer's over-ear headset
-steal-target-groups-research-and-development-server-machine-circuitboard = R&D server machine board
-steal-target-groups-fire-axe = fireaxe
-steal-target-groups-ame-part-flatpack =  AME flatpack
-steal-target-groups-salvage-expeditions-computer-circuitboard = salvage expeditions computer board
-steal-target-groups-cargo-shuttle-console-circuitboard = cargo shuttle console board
-steal-target-groups-bible = bible
-steal-target-groups-clothing-neck-goldmedal = gold medal of crewmanship
-steal-target-groups-clothing-neck-clownmedal = clown medal
-steal-target-groups-wanted-list-cartridge = wanted list cartridge
-steal-target-groups-belt-ce = chief engineer's toolbelt
-steal-target-groups-captain-sword = captain's sabre
+steal-target-groups-forensic-scanner = криміналістичний сканер
+steal-target-groups-flippo-engraved-lighter = гравійована запальничка детектива Flippo
+steal-target-groups-ammo-tech-fab-circuitboard = плата техфабрики боєприпасів
+steal-target-groups-clothing-head-hat-warden = кашкет наглядача
+steal-target-groups-clothing-outer-hardsuit-void-paramed = скафандр-пустотник параметрика
+steal-target-groups-medical-tech-fab-circuitboard = плата техфабрики медицини
+steal-target-groups-clothing-headset-alt-medical = повнорозмірна гарнітура головного лікаря
+steal-target-groups-research-and-development-server-machine-circuitboard = плата сервера НДДКР
+steal-target-groups-fire-axe = пожежна сокира
+steal-target-groups-ame-part-flatpack =  плоский пакет АМЕ
+steal-target-groups-salvage-expeditions-computer-circuitboard = плата комп'ютера мисливських експедицій
+steal-target-groups-cargo-shuttle-console-circuitboard = плата консолі карго-шатла
+steal-target-groups-bible = біблія
+steal-target-groups-clothing-neck-goldmedal = золота медаль членства в екіпажі
+steal-target-groups-clothing-neck-clownmedal = медаль клоуна
+steal-target-groups-wanted-list-cartridge = картридж розшукуваних
+steal-target-groups-belt-ce = пояс з інструментами головного інженера
+steal-target-groups-captain-sword = шабля капітана
 
 # Злодійські структури
 steal-target-groups-teg = деталь генератора ТЕГ

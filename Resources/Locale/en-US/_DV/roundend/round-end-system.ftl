@@ -1,4 +1,4 @@
-round-end-system-vote-title = Should the shift end?
-round-end-system-vote-end = Initiate Crew Transfer
-round-end-system-vote-continue = Continue Round
-round-end-system-vote-shuttle-called-announcement = An automatic crew shift change shuttle has been sent. ETA: {$time} {$units}.
+round-end-system-vote-title = Чи слід завершувати зміну?
+round-end-system-vote-end = Ініціювати трансфер екіпажу
+round-end-system-vote-continue = Продовжити раунд
+round-end-system-vote-shuttle-called-announcement = Автоматичний шатл зміни екіпажу відправлено. Очікуваний час прибуття: {$time} {$units}.

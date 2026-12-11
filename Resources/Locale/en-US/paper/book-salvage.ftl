@@ -1,90 +1,90 @@
-book-text-demonomicon1 = How To Summon a Demon
-          - by J.G. Wizgerald
+book-text-demonomicon1 = Як Прикликати Демона
+          - автор J.G. Wizgerald
 
-          1. todo finish writing demon summoning guide
+          1. todo домалювати посібник із прикликання демонів
 
-book-text-demonomicon2 = How To Summon a Lemon
-          - by J.G. Wizgerald
+book-text-demonomicon2 = Як Прикликати Лимон
+          - автор J.G. Wizgerald
 
-          1. todo finish writing lemon summoning guide
-          2. WAit. Typo. Oh shit. Sorry guys
+          1. todo домалювати посібник із прикликання лимонів
+          2. ГЕЙ. Описка. Ой біда. Вибачте, хлопці
 
-book-text-demonomicon3 = Cool Demon Names I Found
-      - by Ms. Mossrock
+book-text-demonomicon3 = Круті Імена Демонів, Які Я Знайшла
+      - авторка Ms. Mossrock
 
-      Abraxas
-      Nephilim
-      Baal
-      Leviathan
-      Gary
-      Moloch
-      Scylla
-      Phenex
+      Абраксас
+      Нефілім
+      Ваал
+      Левіафан
+      Гарі
+      Молох
+      Сцілла
+      Фенікс
 
-book-text-chemistry-insane = IGOR CHEMISTRY GUIDE TO CHEMISTRY
+book-text-chemistry-insane = ХІМІЧНИЙ ГАЙД ІГОРА ХІМІЯ З ХІМІЇ
 
-      TITLE: GUIDE TO CHEMISTRY
+      НАЗВА: ГАЙД З ХІМІЇ
 
-      ABSTRACT: GUIDE TO CHEMISTRY
+      АНОТАЦІЯ: ГАЙД З ХІМІЇ
 
-      SECTION: WISE WORDS OF IGOR CHEMISTRY
+      РОЗДІЛ: МУДРІ СЛОВА ІГОРА ХІМІЯ
 
-      MY NUMBER ONE TIP. IS TO ALWAYS HAVE FUN. YOU NEVER KNOW WHEN IT'LL ALL END.
-      SO JUST KEEP AT IT!!
+      МОЯ РАДА НОМЕР ОДИН. ЗАВЖДИ ВЕСЕЛІТЬСЯ. НІКОЛИ НЕ ЗНАЄШ, КОЛИ ВСЕ ЦЕ СКІНЧИТЬСЯ.
+      ТОЖ ПРОСТО НЕ ЗДАВАЙТЕСЯ!!
 
-      MY NUMBER TWO TIP. I JUST CAN'T STOP FUCKING GRINDING UP JUMPSUITS. MY "COLLEAGUES" (agents) KEEP YELLING AT ME
-      TO STOP AND THAT 'itll come out of our paychecks' BUT THE STUFF IS SO GOOD. I'M LIKE AN INTERIOR DECORATION GENIUS.
-      SAXOPHONES AND BATTERIES TAKE MY MIND OFF OF IT BUT I'M ALWAYS BACK TO THE JUMPSUITS. HOO WEE.
+      МОЯ РАДА НОМЕР ДВА. Я ПРОСТО НЕ МОЖУ ПЕРЕСТАТИ МЕЛЕЧИ КОСТЮМИ. МОЇ "КОЛЕГИ" (агенти) ПОСТІЙНО КРИЧАТЬ НА МЕНЕ,
+      ЩОБ Я ПЕРЕСТАВ, І ЩО 'це вирахують з нашої зарплатні', АЛЕ ЦЕ ТАКА КРУТА РЕЧОВИНА. Я НІБИТО ГЕНІЙ ІНТЕР'ЄРНОГО ДИЗАЙНУ.
+      САКСОФОНИ ТА БАТАРЕЇ ВІДВОДЯТЬ МІЙ РОЗУМ ВІД ЦЬОГО, АЛЕ Я ЗАВЖДИ ПОВЕРТАЮСЯ ДО КОСТЮМІВ. У-ХУ.
 
-      MY NUMBER THREE TIP. THANK YOU FOR READING!! IGOR CHEMISTRY
+      МОЯ РАДА НОМЕР ТРИ. ДЯКУЮ, ЩО ЧИТАЛИ!! ІГОР ХІМІЯ
 
-      CONCLUSION: IGOR CHEMISTRY
+      ВИСНОВОК: ІГОР ХІМІЯ
 
-book-text-botanics = ** Applications of Botanical Specimens Found In Nanotrasen Territories **
+book-text-botanics = ** Застосування ботанічних зразків, знайдених на територіях Нанотрейзен **
 
-      Many plants, when ground, yield useful chemicals. S. (spessmens) papaver and S. aloe vera
-      are known for their basic healing properties.
+      Багато рослин під час подрібнення дають корисні хімікати. S. (спесмени) papaver та S. aloe vera
+      відомі своїми базовими цілющими властивостями.
 
-      S. lucidum, or lingzhi, is known for its potent ability to save those near death from toxins. Eating too much
-      is known to cause adverse effects.
+      S. lucidum, або лінчжі, відома своєю могутньою здатністю рятувати тих, хто при смерті, від токсинів. Відомо, що
+      з'їдені в надлишку, вони спричиняють побічні ефекти.
 
-      S. amanita, a powerfully poisonous specimen (Rest In Peace Sir Alacaster), and S. galactica, a
-      seemingly ordinary antitoxin, appear to have some sort of relation to eachother.
+      S. amanita, потужно отруйний зразок (Спочивай з Миром, Сер Алкастер), та S. galactica, на перший погляд
+      звичайний протиотрута, схоже, мають між собою певний зв'язок.
 
-      Some research is being done on combinations of the medicinal plants discussed, and they may prove fruitful.
+      Провадяться певні дослідження комбінацій обговорюваних лікарських рослин, і вони можуть виявитися плідними.
 
       ----
 
-      - penned by James Alacaster and Golzuk Amaranth
+      - написано Джеймсом Алкастером та Голзуком Амарантовим
 
-book-text-gnome = All Hail Our Gnome King
+book-text-gnome = Слава Нашому Королю Гномів
 
-      He who is the grand cartographer who placed our kind into the world of the Island!
+      Тому, хто є великим картографом, що розмістив наш вид у світі Острова!
 
-      He who loves those with the largest of Hats!
+      Тому, хто любить тих, хто носить найбільші Капелюхи!
 
-      Struck down by the evildoers who cannot appreciate our kind!
+      Скинутому злочинцями, які не здатні оцінити наш вид!
 
-      Our revenge will be dealt in full! He will Rise once more! hee Hoo!
+      Наша помста здійсниться сповна! Він Повстане знову! хі Ху!
 
-book-text-fishing = When I grow up, I want to be one of the harvesters of the space sea!
+book-text-fishing = Коли я виросту, я хочу стати одним із збирачів урожаю космічного моря!
 
-      I think before my days are done I want to catch the fabled space fish!
+      Думаю, перш ніж мої дні минуть, я хочу спіймати легендарну космічну рибу!
 
-      I'm like a little rat sailing the seas of cheese! The bastards come to end me but I am as sly as a cat and as lucky as they come!
+      Я як маленький пацюк, що плаває морем сиру! Негідники приходять, щоб скінчити мене, але я хитрий, як кіт, і вдалий, як ніхто!
 
-      Press the <L BUMPER> and <R TRIGGER> to activate the fishing minigame.
+      Натисніть <Л БАМПЕР> та <П КУРКОВИЙ> для активації рибальської мінігри.
 
-      - Sgt. John Baker Aclopoly
+      - Серж. Джон Бейкер Аклополі
 
-book-text-detective = CHAPTER 1: SMALL ADVENTURES IN A BIG STATION
+book-text-detective = РОЗДІЛ 1: МАЛІ ПРИГОДИ НА ВЕЛИКІЙ СТАНЦІЇ
 
-      This station is filled with crime and grime...
+      Ця станція повна злочинності та бруду...
 
-      I was shooting hoops down on Bagel when I heard a cry and a laser shot. I walked under the table nearby to hide, but there wasn't a second shot.
+      Я грав у баскетбол на Бейглі, коли почув крик і постріл з лазера. Я підповз під сусідній стіл, щоб сховатися, але другого пострілу не було.
 
-      Outside, the engineerin chief got blasted by two Syndies hooked up with some fierce contraband. There wasn't enough of him for an open casket funeral.
+      Надворі начальника інженерів розніс двоє Синдикатчиків, озброєних лютим контрабандним товаром. Його не вистачило б на відкриту труну.
 
-      Things always go wild here.. I'll never look at clowns the same.
+      Тут усе завжди сходить з розуму.. Я вже ніколи не дивитимусь на клоунів як раніше.
 
-      The question is.. Who did it?
+      Питання лише в тому.. Хто це зробив?

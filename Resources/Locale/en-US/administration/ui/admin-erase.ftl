@@ -1,1 +1,1 @@
-﻿admin-erase-popup = {$user} disappears without a trace. You should keep playing as if they never existed.
+﻿admin-erase-popup = {$user} зникає без сліду. Вам слід продовжувати гру, ніби він ніколи не існував.

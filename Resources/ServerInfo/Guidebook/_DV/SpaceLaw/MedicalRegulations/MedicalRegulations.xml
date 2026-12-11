@@ -1,17 +1,17 @@
 <Document>
 
-# Medical Regulations
+# Медичні правила
 
-Medical Regulations are laws that medical personnel must follow, this also includes security's Corpsman.
+Медичні правила — це закони, яких має дотримуватися медичний персонал; це стосується й корпусного санітара служби безпеки.
 
-[textlink="DNRs" link="DNRs"] stand for Do Not Resuscitate. This can only be done by paperwork.
+[textlink="DNRs" link="DNRs"] розшифровується як «Do Not Resuscitate» («Не реанімувати»). Це можна оформити лише документально.
 
-[textlink="Medical Evaluation" link="MedicalEvaluation"] is the ability for the Chief Medical Officer [bold]to declare someone on-duty unfit for their position. This also includes the Commanding Officer, considering there is good medical reasoning and documentation.
+[textlink="Медична оцінка" link="MedicalEvaluation"] — це можливість головного лікаря [bold]оголосити когось на зміні непридатним до виконання своєї посади. Це стосується також командира (CO), за умови що є вагоме медичне обґрунтування й документація.
 
-Medical personnel have the ability to [textlink="prescribe medicine" link="PrescribingMedicine"] to patients in cases where short-term treatment within medbay is not feasible. All prescriptions given out by medical require a valid prescription document, signed and stamped by a medical professional.
+Медичний персонал має можливість [textlink="виписувати ліки" link="PrescribingMedicine"] пацієнтам у випадках, коли короткострокове лікування в медвідділенні неможливе. Усі рецепти, видані медиками, вимагають дійсного документа-рецепту, підписаного та засіченого медичним фахівцем.
 
-[textlink="Quarantine" link="Quarantine"] is the right of Medical personnel to put someone under Quarantine if there is a viral outbreak.
+[textlink="Карантин" link="Quarantine"] — це право медичного персоналу помістити когось під карантин у разі спалаху вірусу.
 
-[textlink="Standard Of Care" link="StandardOfCare"] is the Medical personnels morals to provide the best medical care that they can. This also means they need a [textlink="Warrant" link="Warrants"] for any invasive procedures and surgeries.
+[textlink="Стандарт лікування" link="StandardOfCare"] — це моральні зобов'язання медичного персоналу надавати найкращу медичну допомогу, яку вони можуть. Це також означає, що їм потрібен [textlink="ордер" link="Warrants"] на будь-які інвазивні процедури та операції.
 
 </Document>

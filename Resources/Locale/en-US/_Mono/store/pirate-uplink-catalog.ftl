@@ -1,4 +1,4 @@
 # MARK: Utility
 
-uplink-syndicate-applicator-name = Advanced Nanite Applicator
-uplink-syndicate-applicator-desc = Advanced nanite applicator with a heavily upgraded nanite capacity capable of self-nanite generation.
+uplink-syndicate-applicator-name = Передовий нанітовий аплікатор
+uplink-syndicate-applicator-desc = Передовий нанітовий аплікатор зі значно покращеною нанітовою ємністю, здатний до самогенерації нанітів.

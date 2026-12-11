@@ -1,6 +1,6 @@
-marking-MothWingsClassicSelene = Wings (Selene, Classic)
+marking-MothWingsClassicSelene = Крила (Селена, класичні)
 
-marking-MothWingsSelene-selene_primary = Primary
-marking-MothWingsSelene-selene_secondary = Secondary
-marking-MothWingsSelene-selene_tertiary = Tertiary
-marking-MothWingsSelene = Wings (Selene)
+marking-MothWingsSelene-selene_primary = Основний
+marking-MothWingsSelene-selene_secondary = Вторинний
+marking-MothWingsSelene-selene_tertiary = Третинний
+marking-MothWingsSelene = Крила (Селена)

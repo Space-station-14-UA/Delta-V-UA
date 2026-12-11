@@ -1,7 +1,7 @@
 <Document>
-  # Species
+  # Види
 
-  Nanotrasen employs a variety of sapient species.
+  Nanotrasen наймає різноманітні розумні види.
 
   <Box>
   <GuideEntityEmbed Entity="AppearanceArachnid" Caption="Arachnid"/>
@@ -15,7 +15,7 @@
   <GuideEntityEmbed Entity="AppearanceVox" Caption="Vox"/>
   </Box>
 
-  # Delta-V specific species
+  # Види, специфічні для Delta-V
   <Box>
     <GuideEntityEmbed Entity="AppearanceVulpkanin" Caption="Vulpkanin"/>
     <GuideEntityEmbed Entity="AppearanceFelinid" Caption="Felinid"/>

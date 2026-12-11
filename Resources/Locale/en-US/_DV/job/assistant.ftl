@@ -1,7 +1,7 @@
-ent-ClothingHeadsetGrey = assistant headset
-ent-ClothingHeadsetChameleon = assistant headset
-ent-PassengerIDCard = assistant ID card
-ent-PassengerPDA = assistant PDA
-ent-BoxHeadset = headset box
-    .desc = A box of spare assistant headsets.
-ent-BoxEncryptionKeyPassenger = assistant encryption key box
+ent-ClothingHeadsetGrey = навушники асистента
+ent-ClothingHeadsetChameleon = навушники асистента
+ent-PassengerIDCard = ідентифікаційна картка асистента
+ent-PassengerPDA = КПК асистента
+ent-BoxHeadset = коробка навушників
+    .desc = Коробка запасних навушників асистента.
+ent-BoxEncryptionKeyPassenger = коробка ключів шифрування асистента

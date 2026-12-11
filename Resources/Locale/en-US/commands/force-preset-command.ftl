@@ -1,6 +1,6 @@
-﻿cmd-forcepreset-desc = Forces a specific game preset to start for the current lobby.
-cmd-forcepreset-help = Usage: forcepreset <preset>
-cmd-forcepreset-preround-lobby-only = This can only be executed while the game is in the pre-round lobby.
-cmd-forcepreset-no-preset-found = No preset exists with name {$preset}.
-cmd-forcepreset-success = Forced the game to start with preset {$preset}.
+﻿cmd-forcepreset-desc = Примусово запускає вказаний ігровий пресет для поточного лобі.
+cmd-forcepreset-help = Використання: forcepreset <preset>
+cmd-forcepreset-preround-lobby-only = Це можна виконати лише поки гра в лобі перед раундом.
+cmd-forcepreset-no-preset-found = Пресету з назвою {$preset} не існує.
+cmd-forcepreset-success = Гру примусово запущено з пресетом {$preset}.
 cmd-forcepreset-hint = <preset>

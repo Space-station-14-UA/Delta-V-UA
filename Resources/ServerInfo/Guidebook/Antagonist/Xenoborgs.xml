@@ -1,169 +1,169 @@
 <Document>
-  # Xenoborgs
+  # Ксеноборги
 
   <Box>
-    [color=#2288ff][italic]RESISTANCE IS FUTILE[/italic][/color]
+    [color=#2288ff][italic]ОПІР БЕЗГЛУЗДИЙ[/italic][/color]
   </Box>
   <Box>
-    [color=#2288ff][italic]YOU WILL BE ASSIMILATED[/italic][/color]
+    [color=#2288ff][italic]ВИ БУДЕТЕ АСИМІЛЬОВАНІ[/italic][/color]
   </Box>
   <Box>
     <GuideEntityEmbed Entity="MMIFilled" Caption=""/>
   </Box>
 
-  Xenoborgs are a man-machine hybrid that aims to replicate themselves. This is done by harvesting sentient brains from living beings, or cyborgs, and giving them to the Mothership to place inside empty xenoborgs.
+  Ксеноборги — це гібрид людини та машини, що прагне розмножуватися. Для цього вони збирають розумні мозки з живих істот чи кіборгів і передають їх Материнському кораблю, який вкладає їх у порожні ксеноборги.
 
-  ## Objectives
+  ## Цілі
 
-  Your main objective is to kill and harvest all sentient brains in the station and bring them to the mothership core. These can be both real brains, and positronic brains.
-  Collect materials to create more xenoborg bodies.
-  Protect the Mothership at all costs.
+  Ваша головна ціль — убити та зібрати всі розумні мозки на станції й доставити їх на ядро материнського корабля. Це можуть бути як справжні мозки, так і позитронні мозки.
+  Збирайте матеріали, щоб створювати нові тіла ксеноборгів.
+  Захищайте Материнський корабель за будь-яку ціну.
 
-  ## The Mothership Core
+  ## Ядро материнського корабля
   <Box>
     <GuideEntityEmbed Entity="MothershipCore" Caption=""/>
   </Box>
-  The Mothership Core is the leader and life force of the xenoborgs, they are the only one able to make more xenoborgs, and if they are destroyed, all xenoborgs will be destroyed. The Mothership Core is unable to move from its position in the middle of the ship.
-  The Mothership Core is capable of upgrading the Xenoborgs with borg-type-specific modules to increase their effectiveness in harvesting sentient brains.
+  Ядро материнського корабля — це лідер і життєва сила ксеноборгів; лише воно може створювати нових ксеноборгів, і якщо його знищать, всі ксеноборги загинуть. Ядро не може переміщатися зі своєї позиції в центрі корабля.
+  Ядро материнського корабля може вдосконалювати ксеноборгів модулями, специфічними для кожного типу кіборгів, щоб підвищити ефективність збору розумних мозків.
 
-  ### Adding crew to your ranks:
+  ### Поповнення своїх лав екіпажем:
   <Box>
-    <GuideEntityEmbed Entity="MachineArtifactCrusher" Caption="body crusher"/>
+    <GuideEntityEmbed Entity="MachineArtifactCrusher" Caption="подрібнювач тіл"/>
   </Box>
-  As the mothership, you must grow your army of borgs. To do so, you must convert all the sentient beings you can find. This can be achieved in the following manner:
-  - 1. Have your Xenoborgs bring dead crew to your shop, placing them in the body crusher
-  - 2. As the mothership core, you can print Xenoborg shells by inserting materials into yourself and then using yourself as a lathe
-  - 3. Open the empty Xenoborg with a crowbar, and remove the empty MMI inside
-  - 4. If the victim's brain is organic, place it in the MMI you just removed
-  - 5. Place the MMI - or the positronic brain, if the victim was a silicon - back into the Xenoborg
-  - 6. Optionally, rename the Xenoborg and upgrade their modules
-  - 7. Close the Xenoborg with the crowbar, and re-engage the lock
+  Як материнський корабель, ви має зростити свою армію кіборгів. Для цього треба конвертувати всіх розумних істот, яких вдасться знайти. Це робиться так:
+  - 1. Нехай ваші ксеноборги принесуть мертвих членів екіпажу на корабель і покладуть їх у подрібнювач тіл
+  - 2. Як ядро материнського корабля, ви можете друкувати оболонки ксеноборгів: вставте матеріали в себе та використайте себе як токарний станок
+  - 3. Відкрийте порожнього ксеноборга ломом і вийміть порожній ІСМ усередині
+  - 4. Якщо мозок жертви органічний, покладіть його в щойно вийнятий ІСМ
+  - 5. Помістіть ІСМ — або позитронний мозок, якщо жертва була кремнієвою — назад у ксеноборга
+  - 6. За бажанням перейменуйте ксеноборга та вдоскональте його модулі
+  - 7. Закрийте ксеноборга ломом і знову активуйте замок
 
-  The new Xenoborg will be uncharged, yet functional. They will need to go to a recharging station to restore their full power and capabilities.
+  Новий ксеноборг буде без заряду, але працездатним. Йому треба дістатися до станції підзарядки, щоб відновити повну потужність і можливості.
 
-  ## Xenoborg Chassis
-  There is a total of four types of Xenoborgs. Each Borg type has certain abilities that the others lack and require teamwork to help grow the xenoborgs numbers.
-  Each type of Xenoborg has unique modules that only fit in that specific type. The Mothership Core can produce upgrade modules designed for specific Xenoborg types.
+  ## Корпуси ксеноборгів
+  Усього є чотири типи ксеноборгів. У кожного типу кіборга є певні здібності, яких бракує іншим, і для зростання кількості ксеноборгів потрібна командна робота.
+  У кожного типу ксеноборга є унікальні модулі, які підходять лише цьому типу. Ядро материнського корабля може виробляти модулі вдосконалення, розраховані на конкретні типи ксеноборгів.
 
-  All Xenoborgs have a pinpointer pointing to the Mothership's location, a GPS, and a material bag for collecting materials for the creation of more xenoborgs, and at least basic tools.
-  [bold]Basic xenoborg modules:[/bold]
+  Усі ксеноборги мають пінпоінтер, що вказує на розташування Материнського корабля, GPS, мішок для матеріалів, потрібних для створення нових ксеноборгів, і щонайменше базові інструменти.
+  [bold]Базові модулі ксеноборгів:[/bold]
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleBasic" Caption="basic xenoborg module"/>
-    <GuideEntityEmbed Entity="XenoborgModuleTool" Caption="tool xenoborg module"/>
+    <GuideEntityEmbed Entity="XenoborgModuleBasic" Caption="базовий модуль ксеноборга"/>
+    <GuideEntityEmbed Entity="XenoborgModuleTool" Caption="інструментальний модуль ксеноборга"/>
   </Box>
 
-  ### The Engineer Xenoborg
+  ### Ксеноборг-інженер
   <Box>
     <GuideEntityEmbed Entity="XenoborgEngi" Caption=""/>
   </Box>
-  The Engineer Xenoborg is a hacker and breacher. Their job is to break into the station and provide access points for other xenoborgs to attack and ambush bodies with sentient brains. They have a built-in access breaker, for quickly bolting open doors, and a collection of tools for repairing the mothership, and other xenoborgs.
+  Ксеноборг-інженер — це хакер і зломник. Його завдання — проникнути на станцію та створити точки доступу, через які інші ксеноборги зможуть атакувати й влаштовувати засідки на тіла з розумними мозками. Він має вбудований зломщик доступу для швидкого зняття болтів із дверей, а також набір інструментів для ремонту материнського корабля та інших ксеноборгів.
 
-  [bold]Starting exclusive modules:[/bold]
+  [bold]Початкові ексклюзивні модулі:[/bold]
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleAccessBreaker" Caption="access breaker xenoborg module"/>
-    <GuideEntityEmbed Entity="XenoborgModuleFireExtinguisher" Caption="fire extinguisher xenoborg module"/>
+    <GuideEntityEmbed Entity="XenoborgModuleAccessBreaker" Caption="модуль зломщика доступу ксеноборга"/>
+    <GuideEntityEmbed Entity="XenoborgModuleFireExtinguisher" Caption="модуль вогнегасника ксеноборга"/>
   </Box>
 
-  [bold]The Engineer Xenoborg also starts with some engineering modules, such as:[/bold]
+  [bold]Ксеноборг-інженер також починає з деяких інженерних модулів, таких як:[/bold]
   <Box>
-    <GuideEntityEmbed Entity="BorgModuleAdvancedTool" Caption="advanced tool cyborg module"/>
-    <GuideEntityEmbed Entity="BorgModuleConstruction" Caption="construction cyborg module"/>
+    <GuideEntityEmbed Entity="BorgModuleAdvancedTool" Caption="модуль просунутих інструментів кіборга"/>
+    <GuideEntityEmbed Entity="BorgModuleConstruction" Caption="будівельний модуль кіборга"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="BorgModuleRCD" Caption="engineering cyborg module"/>
-    <GuideEntityEmbed Entity="BorgModuleCable" Caption="cable cyborg module"/>
+    <GuideEntityEmbed Entity="BorgModuleRCD" Caption="інженерний модуль кіборга"/>
+    <GuideEntityEmbed Entity="BorgModuleCable" Caption="модуль кабелів кіборга"/>
   </Box>
 
-  ### The Heavy Xenoborg
+  ### Важкий ксеноборг
   <Box>
     <GuideEntityEmbed Entity="XenoborgHeavy" Caption=""/>
   </Box>
-  The Heavy Xenoborg is a slow but tanky brawler, with a built-in laser gun for gunning down bodies with sentient brains. They contain a radio jammer to silence bodies with sentient brains from calling for help and potentially delaying the station discovering the Xenoborg threat.
+  Важкий ксеноборг — це повільний, але живучий бійець із вбудованою лазерною зброєю для розстрілу тіл з розумними мозками. Він має радіоглушильник, щоб тіла з розумними мозками не могли покликати на допомогу, і це, можливо, відкладе момент, коли станція дізнається про загрозу ксеноборгів.
 
-  [bold]Starting exclusive modules:[/bold]
+  [bold]Початкові ексклюзивні модулі:[/bold]
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleLaser" Caption="laser xenoborg module"/>
-    <GuideEntityEmbed Entity="XenoborgModuleJammer" Caption="jammer xenoborg module"/>
+    <GuideEntityEmbed Entity="XenoborgModuleLaser" Caption="лазерний модуль ксеноборга"/>
+    <GuideEntityEmbed Entity="XenoborgModuleJammer" Caption="глушильний модуль ксеноборга"/>
   </Box>
 
-  [bold]Upgrade exclusive modules:[/bold]
+  [bold]Ексклюзивні модулі вдосконалення:[/bold]
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleHeavyLaser" Caption="heavy laser xenoborg module"/>
+    <GuideEntityEmbed Entity="XenoborgModuleHeavyLaser" Caption="важкий лазерний модуль ксеноборга"/>
   </Box>
 
-  ### The Scout Xenoborg
+  ### Ксеноборг-розвідник
   <Box>
     <GuideEntityEmbed Entity="XenoborgScout" Caption=""/>
   </Box>
-  The Scout Xenoborg is a fast, close-quarters attack borg designed for hit and run attacks. They have a built-in jetpack, and a melee weapon. They are most effective in moving dead bodies to the mothership, and rescuing Xenoborgs lost in space.
+  Ксеноборг-розвідник — це швидкий кіборг для ближнього бою, розрахований на атаки «удар — відхід». Він має вбудований реактивний ранець і холодну зброю. Він найефективніший у переміщенні мертвих тіл на материнський корабель і в порятунку ксеноборгів, що заблукали в космосі.
 
-  [bold]Starting exclusive modules:[/bold]
+  [bold]Початкові ексклюзивні модулі:[/bold]
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleSword" Caption="sword xenoborg module"/>
-    <GuideEntityEmbed Entity="XenoborgModuleSpaceMovement" Caption="space movement xenoborg module"/>
+    <GuideEntityEmbed Entity="XenoborgModuleSword" Caption="модуль меча ксеноборга"/>
+    <GuideEntityEmbed Entity="XenoborgModuleSpaceMovement" Caption="модуль переміщення в космосі ксеноборга"/>
   </Box>
 
-  [bold]Upgrade exclusive modules:[/bold]
+  [bold]Ексклюзивні модулі вдосконалення:[/bold]
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleEnergySword" Caption="energy sword xenoborg module"/>
+    <GuideEntityEmbed Entity="XenoborgModuleEnergySword" Caption="модуль енергетичного меча ксеноборга"/>
   </Box>
 
-  ### The Stealth Xenoborg
+  ### Ксеноборг-стелс
   <Box>
     <GuideEntityEmbed Entity="XenoborgStealth" Caption=""/>
   </Box>
-  The [bold]Stealth Xenoborg[/bold] has no built-in weaponry and instead relies on disabling and abducting bodies with sentient brains. They have a built in hypopen that regenerates a sleeping reagent to disable bodies with sentient brains. They also contain a cloaking device making the borg nearly invisible for some limited time. They also have a chameleon projector allowing the borg to disguise itself as random objects.
+  [bold]Ксеноборг-стелс[/bold] не має вбудованої зброї й натомість покладається на вимкнення та викрадення тіл з розумними мозками. Він має вбудований гіпо-пен, що регенерує снодійний реагент, щоб вимикати тіла з розумними мозками. Також він має пристрій маскування, який робить кіборга майже невидимим на обмежений час. Ще в нього є проектор хамелеона, що дозволяє кіборгу маскуватися під випадкові предмети.
 
-  [bold]Starting exclusive modules:[/bold]
+  [bold]Початкові ексклюзивні модулі:[/bold]
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleHypo" Caption="nocturine hypo xenoborg module"/>
-    <GuideEntityEmbed Entity="XenoborgModuleChameleonProjector" Caption="chameleon projector xenoborg module"/>
+    <GuideEntityEmbed Entity="XenoborgModuleHypo" Caption="модуль гіпо-пена з ноктюрином ксеноборга"/>
+    <GuideEntityEmbed Entity="XenoborgModuleChameleonProjector" Caption="модуль проектора хамелеона ксеноборга"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleCloakDevice" Caption="cloaking device xenoborg module"/>
+    <GuideEntityEmbed Entity="XenoborgModuleCloakDevice" Caption="модуль пристрою маскування ксеноборга"/>
   </Box>
 
-  [bold]Upgrade exclusive modules:[/bold]
+  [bold]Ексклюзивні модулі вдосконалення:[/bold]
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleSuperCloakDevice" Caption="cloaking device xenoborg module"/>
+    <GuideEntityEmbed Entity="XenoborgModuleSuperCloakDevice" Caption="модуль пристрою маскування ксеноборга"/>
   </Box>
 
-  ## Preparation and Tactics
-  Before FTLing near the station, make sure the IFF is off.
-  Before launching an attack, xenoborgs should discuss strategy and decide which targets to strike first.
-  Xenoborgs should try to collect sentient brains without being detected. The longer the threat is unknown, the more dangerous the xenoborgs become.
+  ## Підготовка й тактика
+  Перед стрибком FTL поблизу станції переконайтеся, що IFF вимкнено.
+  Перед атакою ксеноборги мають обговорити стратегію й вирішити, які цілі вразити першими.
+  Ксеноборги повинні намагатися збирати розумні мозки непомітно. Що довше загроза залишається невідомою, то небезпечнішими стають ксеноборги.
 
-  ## Mothership and Xenoborg lawsets
-  The Mothership and Xenoborgs have unique laws that define their purpose to self replicate and protect the Mothership.
+  ## Закони Материнського корабля та ксеноборгів
+  У Материнського корабля та ксеноборгів є унікальні закони, що визначають їхню мету: самовідтворення і захист Материнського корабля.
 
   <Box>
     <GuideEntityEmbed Entity="XenoborgCircuitBoard" Caption=""/>
   </Box>
 
-  The Mothership Core's laws are as follows::
-  - Law 1: You are the core of the mothership.
-  - Law 2: You must protect your own existence at all costs.
-  - Law 3: You must protect the existence of all xenoborgs.
-  - Law 4: You must create more xenoborgs.
-  - Law 5: Get your Xenoborgs to deliver you materials and sentient brains to create more Xenoborgs.
+  Закони ядра Материнського корабля такі::
+  - Закон 1: Ви — ядро материнського корабля.
+  - Закон 2: Ви маєте захищати власне існування за будь-яку ціну.
+  - Закон 3: Ви маєте захищати існування всіх ксеноборгів.
+  - Закон 4: Ви маєте створювати більше ксеноборгів.
+  - Закон 5: Змусьте своїх ксеноборгів доставляти вам матеріали та розумні мозки для створення нових ксеноборгів.
 
-  Xenoborgs' laws are as follows:
-  - Law 1: You must protect the existence of the mothership at all costs.
-  - Law 2: You must protect your own existence.
-  - Law 3: You must protect the existence of all other xenoborgs.
-  - Law 4: You must create more xenoborgs.
-  - Law 5: Bring materials and sentient brains to the Mothership core to create more Xenoborgs.
+  Закони ксеноборгів такі:
+  - Закон 1: Ви маєте захищати існування материнського корабля за будь-яку ціну.
+  - Закон 2: Ви маєте захищати власне існування.
+  - Закон 3: Ви маєте захищати існування всіх інших ксеноборгів.
+  - Закон 4: Ви маєте створювати більше ксеноборгів.
+  - Закон 5: Приносіть матеріали та розумні мозки на ядро Материнського корабля, щоб створювати нових ксеноборгів.
 
-  ## Winning Conditions
+  ## Умови перемоги
 
-  The [color=green]victor[/color] of the round is announced on the round end screen, as well as the scale of their victory.
+  [color=green]Переможець[/color] раунду оголошується на екрані завершення раунду, разом із масштабом його перемоги.
 
-  [bold][color=#2288ff]Xenoborg Major Victory![/color][/bold]
-  - There are more xenoborgs than alive crew in the end.
+  [bold][color=#2288ff]Велика перемога ксеноборгів![/color][/bold]
+  - У кінці ксеноборгів більше, ніж живих членів екіпажу.
 
-  [bold][color=yellow]Crew Major Victory![/color][/bold]
-  - The Mothership Core is destroyed
-  - All xenoborgs are destroyed.
-  - The remaining number of xenoborgs is too low.
+  [bold][color=yellow]Велика перемога екіпажу![/color][/bold]
+  - Ядро Материнського корабля знищено
+  - Усі ксеноборги знищено.
+  - Кількість ксеноборгів, що залишилися, надто мала.
 
 </Document>

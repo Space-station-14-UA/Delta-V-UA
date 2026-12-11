@@ -1,35 +1,35 @@
-reverse-engineering-machine-menu-title = reverse engineering machine
-reverse-engineering-machine-server-list-button = Server List
-reverse-engineering-machine-scan-button = Analyze
-reverse-engineering-machine-scan-tooltip-info = Analyze the inserted item to attempt to reverse engineer it.
-reverse-engineering-machine-safety-button = Safety
-reverse-engineering-machine-safety-tooltip-info = Toggle safety protocols. Safety off will use stronger but possibly destructive methods of analysis.
-reverse-engineering-machine-autoscan-button = AutoProbe
-reverse-engineering-machine-autoscan-tooltip-info = Toggle whether to automatically start a new probe when the previous one finishes.
-reverse-engineering-machine-stop-button = Stop
-reverse-engineering-machine-stop-tooltip-info = Stop the current probe.
-reverse-engineering-machine-eject-button = Eject
-reverse-engineering-machine-eject-tooltip-info = Eject the current item.
+reverse-engineering-machine-menu-title = машина зворотної розробки
+reverse-engineering-machine-server-list-button = Список серверів
+reverse-engineering-machine-scan-button = Аналізувати
+reverse-engineering-machine-scan-tooltip-info = Проаналізуйте вставлений предмет, щоб спробувати зробити його зворотну розробку.
+reverse-engineering-machine-safety-button = Безпека
+reverse-engineering-machine-safety-tooltip-info = Перемкніть протоколи безпеки. Вимкнена безпека використовуватиме сильніші, але потенційно руйнівні методи аналізу.
+reverse-engineering-machine-autoscan-button = Автозонд
+reverse-engineering-machine-autoscan-tooltip-info = Перемкніть автоматичний запуск нового зонда після завершення попереднього.
+reverse-engineering-machine-stop-button = Стоп
+reverse-engineering-machine-stop-tooltip-info = Зупиніть поточний зонд.
+reverse-engineering-machine-eject-button = Витягнути
+reverse-engineering-machine-eject-tooltip-info = Витягніть поточний предмет.
 
-reverse-engineering-status-ready = Insert item to reverse engineer.
-reverse-engineering-current-item = Current item: {$item}
-reverse-engineering-analysis-score = Analysis power: {$score}
-reverse-engineering-item-difficulty = Difficulty: {$difficulty}
-reverse-engineering-progress = Progress: {$progress}%
-reverse-engineering-last-attempt-result = Last probe result: {$result}
+reverse-engineering-status-ready = Вставте предмет для зворотної розробки.
+reverse-engineering-current-item = Поточний предмет: {$item}
+reverse-engineering-analysis-score = Потужність аналізу: {$score}
+reverse-engineering-item-difficulty = Складність: {$difficulty}
+reverse-engineering-progress = Прогрес: {$progress}%
+reverse-engineering-last-attempt-result = Результат останнього зонда: {$result}
 
-reverse-engineering-total-progress-label = Total
+reverse-engineering-total-progress-label = Загалом
 
-reverse-engineering-result-Destruction = CRITICAL FAILURE
-reverse-engineering-result-Stagnation = Minimal Progress
-reverse-engineering-result-SuccessMinor = Minor progress
-reverse-engineering-result-SuccessAverage = Acceptable progress
-reverse-engineering-result-SuccessMajor = Major progress
-reverse-engineering-result-InstantSuccess = Breakthrough
+reverse-engineering-result-Destruction = КРИТИЧНА НЕВДАЧА
+reverse-engineering-result-Stagnation = Мінімальний прогрес
+reverse-engineering-result-SuccessMinor = Незначний прогрес
+reverse-engineering-result-SuccessAverage = Прийнятний прогрес
+reverse-engineering-result-SuccessMajor = Значний прогрес
+reverse-engineering-result-InstantSuccess = Прорив
 
-reverse-engineering-machine-bonus-upgrade = Analysis power
-reverse-engineering-machine-aversion-upgrade = Destruction aversion bonus
+reverse-engineering-machine-bonus-upgrade = Потужність аналізу
+reverse-engineering-machine-aversion-upgrade = Бонус уникнення руйнування
 
-reverse-engineering-popup-failure = {CAPITALIZE(THE($machine))} blows smoke and debris everywhere!
+reverse-engineering-popup-failure = {CAPITALIZE(THE($machine))} розкидає дим і уламки скрізь!
 
-reverse-engineering-examine = [color=yellow]This item can be reverse engineered. Difficulty: {$diff}[/color]
+reverse-engineering-examine = [color=yellow]Цей предмет можна піддати зворотній розробці. Складність: {$diff}[/color]

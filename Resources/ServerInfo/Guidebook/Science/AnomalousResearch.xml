@@ -1,45 +1,45 @@
 <Document>
-# Anomalous Research
+# Аномальні дослідження
 
-Anomalous Research is a subdepartment of Epistemics focused around the containment and manipulation of various unique anomalies.
+Аномальні дослідження — це підрозділ епистеміки, зосереджений на стримуванні та маніпулюванні різноманітними унікальними аномаліями.
 
-## Equipment
+## Обладнання
 <Box>
 <GuideEntityEmbed Entity="AnomalyScanner"/>
 <GuideEntityEmbed Entity="MachineAnomalyVessel"/>
 <GuideEntityEmbed Entity="MachineAPE"/>
 </Box>
 
-Scanners, vessels, and A.P.E.s are all used in the containment and observation of anomalies.
+Сканери, посудини та АПЕ використовуються для стримування та спостереження за аномаліями.
 
 <Box>
 <GuideEntityEmbed Entity="MachineAnomalyGenerator"/>
 </Box>
 
-The anomaly generator can produce a random anomaly somewhere on the station at the cost of plasma.
+Генератор аномалій може створити випадкову аномалію десь на станції за ціною плазми.
 
-## Anomalies
-Anomalies are static objects that appear on the station. They cannot be moved, and must be worked around, no matter their location.
+## Аномалії
+Аномалії — це нерухомі об'єкти, що з'являються на станції. Їх не можна перемістити, і доводиться будувати роботу з огляду на них, де б вони не були.
 <!--Delta V: Added the information that anomalies can affect people instead of being stationary.-->
-However, this is not the case all anomalies. You may find an anomaly on a person! These anomalies can be moved as they hijack their hosts body instead!
+Однак це стосується не всіх аномалій. Ви можете знайти аномалію на людині! Такі аномалії можна переміщувати, адже вони замість цього захоплюють тіло свого носія!
 
 <Box>
 <GuideEntityEmbed Entity="AnomalyPyroclastic"/>
 </Box>
 
-Each anomaly has three main stats, two of which can be seen in anomaly scans:
+Кожна аномалія має три основні характеристики, дві з яких видно під час сканування аномалії:
 
-- [color=#a4885c]Severity:[/color] This is a numerical value corresponding to the danger of an anomaly.
-- [color=#a4885c]Stability:[/color] Shown as either decaying, stable, or growing; this is how frequently and widespread the effects will be.
-- [color=#a4885c]Health:[/color] Health is a hidden stat. It decreases when you use [color=#a4885c]containment particles[/color] on an anomaly. If you use too many, the anomaly will disappear.
+- [color=#a4885c]Серйозність:[/color] Числове значення, що відповідає небезпечності аномалії.
+- [color=#a4885c]Стабільність:[/color] Показується як спадна, стабільна або зростаюча; це визначає, як часто й наскільки широко проявляються ефекти.
+- [color=#a4885c]Здоров'я:[/color] Здоров'я — прихована характеристика. Воно зменшується, коли ви використовуєте на аномалії [color=#a4885c]стримувальні частинки[/color]. Якщо використати їх занадто багато, аномалія зникне.
 
-## Pulses and Supercritical Events
-The most dangerous effects of anomalies are seen during [color=#a4885c]pulses[/color] and [color=#a4885c]supercritical events[/color].
+## Імпульси та надкритичні події
+Найнебезпечніші ефекти аномалій проявляються під час [color=#a4885c]імпульсів[/color] та [color=#a4885c]надкритичних подій[/color].
 
-Pulses are semi-regular bursts of anomalous effects. They're moderately dangerous, scaling with both the severity and stability of an anomaly.
+Імпульси — це напіврегулярні викиди аномальних ефектів. Вони помірно небезпечні, їхня сила масштабується як із серйозністю, так і зі стабільністю аномалії.
 
-Supercritical events are only seen if an anomaly reaches 100% severity. If this happens, the anomaly will swell before disappearing into a catastrophic event. These should be avoided at all costs!
+Надкритичні події відбуваються лише тоді, коли аномалія досягає 100% серйозності. Якщо це станеться, аномалія роздується перед тим, як зникнути в катастрофічній події. Цього слід уникати за будь-яку ціну!
 
-If, however...An anomaly on a person goes critical, [color=red]they will explode and be gibbed.[/color] Along with a catastrophic event occuring.
+Проте якщо... аномалія на людині стає критичною, [color=red]вона вибухне і буде розчленована.[/color] А разом із тим станеться й катастрофічна подія.
 
 </Document>

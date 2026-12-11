@@ -1,2 +1,2 @@
-insulated-examinable-verb-text = Insulated
-insulated-examinable-verb-text-message = This item appears to be electrically insulated. It should protect the wearer from shocks.
+insulated-examinable-verb-text = Ізоляція
+insulated-examinable-verb-text-message = Цей предмет виглядає електроізольованим. Він має захистити носія від ударів струмом.

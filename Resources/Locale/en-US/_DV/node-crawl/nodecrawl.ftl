@@ -1,1 +1,1 @@
-node-crawl-enter = Enter {$target}
+node-crawl-enter = Увійти в {$target}

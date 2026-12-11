@@ -1,54 +1,54 @@
 <Document>
-  # Rule C3: Antagonism
-By picking an antagonist role you are accepting that you will be expected to be a driving force in the round’s narrative . This means that you should generally try to stick to the expectations of your antagonist role. Deviations are allowed with sufficient roleplay and in-character justification, especially when done to make your impact and role more interesting to the greater narrative.
+  # Правило C3: Антагонізм
+Обираючи роль антагоніста, ви приймаєте те, що від вас очікується бути рушійною силою наративу раунду. Це означає, що вам варто загалом намагатися дотримуватися очікувань вашої антагоністської ролі. Відхилення дозволені за умови достатнього відігравання ролі та внутрішньоігрового обґрунтування, особливо якщо вони роблять ваш вплив і роль цікавішими для спільного наративу.
 
 
-Players are free to aHelp and request other players to receive an antagonist status when they have rolled an antagonist role by accident.
+Гравці вільні писати aHelp і просити, щоб іншим гравцям, які випадково отримали роль антагоніста, надали статус антагоніста.
 
 
-Given objectives are never mandatory to follow, and act as more of a general suggestion and guideline to your role. Antagonists should aim to complete objectives prior to evacuation.
+Отримані цілі ніколи не є обов'язковими до виконання і радше слугують загальною підказкою та орієнтиром для вашої ролі. Антагоністи мають прагнути завершити цілі до евакуації.
 
-Players have the freedom to come up with, and modify their own objectives. Modified or replaced objectives must:
-
-
--Follow proper escalation (Review B1.4).
+Гравці мають свободу придумувати власні цілі та змінювати їх. Змінені чи замінені цілі мають:
 
 
--Be within what would reasonably be expected of your role.
+-Дотримуватися належної ескалації (див. B1.4).
 
 
--Aim to create an interesting story, and engage with the crew.
+-Бути в межах того, що розумно очікується від вашої ролі.
 
 
--Be sufficiently backed by roleplay justification.
+-Мати на меті створити цікаву історію та взаємодіяти з екіпажем.
 
 
- ## Rule C3.1: Team antagonists
+-Мати достатнє обґрунтування відіграванням ролі.
 
-When playing a team antagonist you must assist your team if possible through gameplay, roleplay, or other methods. Completely disengaging from the team antagonist on both a gameplay and roleplay level is prohibited. Leaving the game via cryosleep or disconnecting is explicitly allowed, as long as an attempt to reduce the negative impact on your team is made, such as handing over important gear, aHelping, etc.
 
- ## Rule C3.2: Round-ending antagonists
-Round-ending antagonists are the only antagonists that should be damaging the station or crew extensively enough to cause an early evacuation.
+ ## Правило C3.1: Командні антагоністи
 
-The following antagonists are considered round-ending:
+Граючи за командного антагоніста, ви маєте допомагати своїй команді, якщо це можливо, через ігролад, відігравання ролі чи іншими методами. Повне усунення від командного антагоніста як на рівні ігроладу, так і на рівні відігравання ролі заборонене. Полишення гри через кріосон чи від'єднання прямо дозволені, за умови що зроблено спробу зменшити негативний вплив на вашу команду, як-от передавши важливе спорядження, написавши в aHelp тощо.
 
-- Cosmic Cultist
-- Entropic Colossus
-- Initial Infected and their Zombies
-- Nuclear Operative
-- Revenant
-- Space Dragon
-- Syndicate Robo-Neuroticist
-- Xenoborg Core and their Borgs
+ ## Правило C3.2: Антагоністи, що завершують раунд
+Антагоністи, що завершують раунд, — єдині антагоністи, які мають завдавати станції чи екіпажу настільки масштабної шкоди, щоб спричинити ранню евакуацію.
 
-A Traitor who receives the “Die a glorious death” (DAGD) objective is [color=#ff0000]not round-ending by default[/color]. Their primary goal should be to die in a spectacular fashion rather than ending the round. Evacuation is an acceptable consequence to a DAGD traitor carrying out their plan, if they substantially involved other players in roleplay.
+До антагоністів, що завершують раунд, належать:
 
-If you are uncertain whether your plan violates this rule, please aHelp for approval.
+- Космічний культист
+- Ентропічний колос
+- Первинно заражені та їхні зомбі
+- Ядерний оперативник
+- Ревенант
+- Космічний дракон
+- Синдикатний робо-невролог
+- Ядро ксено-кіборга та його кіборги
 
-## Rule C3.3: Round-removal (RR)
-Making sure a dead character can’t be revived is considered “round-removal”. Round-removed players are encouraged to make use of the Respawn button and rejoin the round as a different character.
+Зрадник, який отримав ціль «Загинь славною смертю» (DAGD), [color=#ff0000]за замовчуванням не завершує раунд[/color]. Його основною метою має бути смерть ефектним чином, а не завершення раунду. Евакуація є прийнятним наслідком здійснення плану зрадника з DAGD, якщо він суттєво залучив інших гравців до відігравання ролі.
 
-You are under no obligation to ensure the revival of characters you kill in pursuit of an objective or following escalation. With a sound in-character reason and following escalation, you may intentionally round-remove other characters even if they were not your kill target. Bear in mind that characters who died will not remember who killed them (see [textlink="B1.3" link="DeltaVRule1"]).
+Якщо ви не впевнені, чи порушує ваш план це правило, будь ласка, напишіть у aHelp для схвалення.
 
-This rule is intended to allow you to roleplay as an antagonist without having to act against your character’s own interests after hurting someone. It should not be abused to round-remove characters based on sweeping criteria such as employment in a certain department. You should be able to point out a specific current-round action each round-removed character took to justify their round-removal.
+## Правило C3.3: Вилучення з раунду (RR)
+Переконатися, що мертвого персонажа неможливо оживити, вважається «вилученням з раунду». Гравцям, вилученим із раунду, рекомендується скористатися кнопкою Відродження та приєднатися до раунду знову вже іншим персонажем.
+
+Ви не зобов'язані забезпечувати відродження персонажів, яких ви вбили в переслідуванні цілі чи в межах ескалації. За наявності слушної внутрішньоігрової причини та дотримання ескалації ви можете навмисно вилучити з раунду й інших персонажів, навіть якщо вони не були вашою ціллю. Пам'ятайте, що персонажі, які загинули, не пам'ятатимуть, хто їх убив (див. [textlink="B1.3" link="DeltaVRule1"]).
+
+Це правило має дозволити вам відігравати роль антагоніста, не діючи всупереч власним інтересам персонажа після заподіяння шкоди комусь. Його не слід зловживати, щоб вилучати персонажів із раунду за розмитими критеріями, як-от працевлаштування в певному відділі. Ви маєте бути в змозі вказати конкретну дію в поточному раунді, яку вчинив кожен вилучений із раунду персонаж, щоб виправдати його вилучення.
 </Document>

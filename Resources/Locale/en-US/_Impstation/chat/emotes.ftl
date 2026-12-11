@@ -1,7 +1,7 @@
 # Names
-chat-emote-name-blink = Blink
-chat-emote-name-coo = Coo
+chat-emote-name-blink = Кльопати
+chat-emote-name-coo = Воркувати
 
 # Message
-chat-emote-msg-blink = blinks
-chat-emote-msg-coo = coos.
+chat-emote-msg-blink = кльопає
+chat-emote-msg-coo = воркує.

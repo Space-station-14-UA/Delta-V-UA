@@ -1,7 +1,7 @@
-uplink-observation-kit-desc-deltav = Includes a syndicate crew monitor, high-capacity power cell and security hud disguised as sunglasses.
+uplink-observation-kit-desc-deltav = Містить синдикатський монітор екіпажу, високомісткий елемент живлення та HUD служби безпеки, замаскований під сонцезахисні окуляри.
 
-uplink-ai-detector-name = AI Detector
-uplink-ai-detector-desc = This multitool has a custom display that changes color depending on how close the AI's camera is to you. Use it to stay clear of snooping eyes!
+uplink-ai-detector-name = Детектор ШІ
+uplink-ai-detector-desc = Цей мультитул має власний дисплей, який змінює колір залежно від того, наскільки близько до вас камера ШІ. Використовуйте його, щоб триматися подалі від стеження!
 
-uplink-records-tablet-name = Records Tablet
-uplink-records-tablet-desc = A tablet that lets you view the station records of any crewmember, handily disguised as a station map. One per agent.
+uplink-records-tablet-name = Планшет записів
+uplink-records-tablet-desc = Планшет, що дозволяє переглядати записи станції про будь-якого члена екіпажу, зручно замаскований під мапу станції. Один на агента.

@@ -1,0 +1,40 @@
+# Автогенеровані назви/описи сутностей з _DV/Entities/Objects/Weapons/Guns/Battery/battery_guns.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-WeaponEnergyGun = енергетична зброя
+ent-WeaponEnergyGun-desc = Базова гібридна енергетична зброя з двома режимами: знешкодження та вбивство.
+ent-WeaponEnergyGunMultiphase = мультифазна енергетична зброя x-01
+ent-WeaponEnergyGunMultiphase-desc = Це дорога, сучасна копія старовинної лазерної зброї. Ця зброя має кілька унікальних режимів вогню, але позбавлена здатності заряджатися з часом.
+ent-WeaponEnergyGunMini = мініатюрна енергетична зброя
+ent-WeaponEnergyGunMini-desc = Полегшена версія енергетичної зброї з меншою ємністю.
+ent-WeaponEnergyGunPistol = енергетичний пістолет PDW-9
+ent-WeaponEnergyGunPistol-desc = Військовий пістолет, який використовують багато міліційних сил по всьому місцевому сектору.
+ent-WeaponGunLaserCarbineAutomatic = IK-60
+ent-WeaponGunLaserCarbineAutomatic-desc = Енергетичний карабін на 30 пострілів зі змішаним режимом вогню.
+ent-WeaponColdCannon = I.C.E.E.
+ent-WeaponColdCannon-desc = Він крутіший за звичайну зброю.
+ent-WeaponBeamCannon = променева гармата
+ent-WeaponBeamCannon-desc = Для випадків, коли одного пострілу просто недостатньо.
+ent-WeaponBeamDevastator = променевий спустошувач
+ent-WeaponBeamDevastator-desc = Потужна енергетична зброя, що вистрілює кілька швидких лазерних променів на секунду.
+ent-WeaponEnergyGunAdvanced = покращена енергетична зброя
+ent-WeaponEnergyGunAdvanced-desc = Лазерна зброя, що самозаряджається, живиться мініатюрним урановим реактором. Режим вогню можна перемикати між знешкодженням і смертельним.
+ent-WeaponImmolator = гармата-іммолатор
+ent-WeaponImmolator-desc = Модифікована лазерна зброя, що стріляє висококонцентрованими променями з більшою інтенсивністю, які підпалюють ціль, за рахунок більшого споживання енергії на постріл.
+ent-WeaponImmolatorMulti = багатолінзова гармата-іммолатор
+ent-WeaponImmolatorMulti-desc = Велика лазерна гармата, схожа на лазер «Іммолатор», з кількома режимами вогню, що перемикаються. Її часто використовують воєнізовані сили Nanotrasen.
+ent-WeaponSniperGamblagator = Gamblagator
+ent-WeaponSniperGamblagator-desc = Монструозно потужна лазерна гвинтівка. Обладнана прицілом, для стрільби потребує спеціальних конденсаторів.
+ent-WeaponBorgBuccaneersRevolver = револьвер корсара
+ent-WeaponBorgBuccaneersRevolver-desc = Базова зброя синтетичних рейдерів, з малою ємністю, але більшою потужністю.
+ent-WeaponLaserTagGun = лазертаговий пістолет
+ent-WeaponLaserTagGun-desc = Дещо громіздка іграшкова лазерна зброя для лазертагу, що стріляє майже нешкідливим лазером.
+ent-WeaponRiggedLaserTagGun = знешкодження
+ent-WeaponMicrowaveEmitter = мікрохвильовий випромінювач
+ent-WeaponMicrowaveEmitter-desc = Ручний пристрій, що випромінює концентроване, низькоінтенсивне випромінювання. Вашу їжу не приготує.
+ent-WeaponLaserSvalinnSecurity = лазерний пістолет SV-213
+ent-WeaponLaserSvalinnSecurity-desc = Дещо сильніший варіант лазерного пістолета Svalinn, створений для служби безпеки та військових операцій.
+ent-WeaponUnstableCoreRefractor = рефрактор нестабільного ядра
+ent-WeaponUnstableCoreRefractor-desc = Озброєний ядерний керуючий стрижень. Здатен перетворювати вихідну енергію нестабільного реакторного ядра на радіоактивні промені.
+ent-WeaponPulseGunIntegrity = EPU-001 Integrity
+ent-WeaponPulseGunIntegrity-desc = Громіздка і невибаглива — обидва слова, якими можна описати цього красеня-пістолета. Він важчий за більшість лазерних пістолетів, але має кращу ергономіку, ніж зазвичай. Це сильно модифікований пістолет шаблону Pulse, що використовує технологію, засекречену на найвищому рівні. Міцну металеву раму в кількох місцях прикрашено гравіюванням: на передній кришці прочитується «EPU-001», а на руків'ї — блискучий логотип NT з чистого терранського золота. Єдине, що можна сказати напевно, — це майже точно зброя особи високого статусу. А вам вона взагалі належати має..?

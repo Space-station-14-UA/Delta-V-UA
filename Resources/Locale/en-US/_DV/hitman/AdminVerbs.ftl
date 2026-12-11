@@ -1,3 +1,3 @@
-admin-verb-make-hitman = Make Hitman
+admin-verb-make-hitman = Зробити найманим убивцею
 
-admin-verb-text-make-hitman = Make the target into a Hitman.
+admin-verb-text-make-hitman = Перетворити ціль на найманого вбивцю.

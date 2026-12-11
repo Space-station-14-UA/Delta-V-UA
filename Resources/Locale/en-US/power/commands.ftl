@@ -1,4 +1,4 @@
-﻿cmd-power_validate-desc = Validate power network state integrity
+﻿cmd-power_validate-desc = Перевірити цілісність стану енергомережі
 cmd-power_validate-help = Usage: power_validate
-cmd-power_validate-error = Error while validating: { $err }
-cmd-power_validate-success = Validation succeeded without error
+cmd-power_validate-error = Помилка під час перевірки: { $err }
+cmd-power_validate-success = Перевірку успішно завершено без помилок

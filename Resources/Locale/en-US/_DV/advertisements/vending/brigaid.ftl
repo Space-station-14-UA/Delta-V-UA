@@ -1,11 +1,11 @@
-advertisement-brigaid-1 = If they're running away from your help, just disable them!
-advertisement-brigaid-2 = For when your prisoners punch a lightbulb.
-advertisement-brigaid-3 = Proven to treat 85% of friendly fire incidents!
-advertisement-brigaid-4 = What's a Grani?
-advertisement-brigaid-5 = So the HoS got a booboo, and now it's your problem?
-advertisement-brigaid-6 = Won't be any battle scars with you around!
+advertisement-brigaid-1 = Якщо вони тікають від вашої допомоги — просто вимкніть їх!
+advertisement-brigaid-2 = На випадок, коли ваші в'язні розбили лампочку.
+advertisement-brigaid-3 = Доведено лікує 85% інцидентів вогню по своїх!
+advertisement-brigaid-4 = А що таке Грані?
+advertisement-brigaid-5 = У Начальника безпеки бо-бо, і тепер це ваша проблема?
+advertisement-brigaid-6 = З вами бойових шрамів не буде!
 
-thankyou-brigaid-1 = Steal all the chemicals from medical... I know you want to...
-thankyou-brigaid-2 = Remember, YOU didn't swear to do no harm!
-thankyou-brigaid-3 = Patch 'em up good!
-thankyou-brigaid-4 = Go earn your stories!
+thankyou-brigaid-1 = Викрасти всі хімічні речовини в медиків... Я знаю, ви хочете...
+thankyou-brigaid-2 = Пам'ятайте: саме ВИ не клялися не нашкодити!
+thankyou-brigaid-3 = Залатайте їх як слід!
+thankyou-brigaid-4 = Ідіть заробляти свої історії!

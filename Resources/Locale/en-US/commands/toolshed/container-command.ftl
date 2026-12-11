@@ -1,14 +1,14 @@
 command-description-container-contents =
-    Gets all entities inside a container on an entity via the container's ID.
+    Отримує всі сутності в контейнері сутності за ID контейнера.
 command-description-container-get =
-    Gets a container on an entity via the container's ID.
+    Отримує контейнер сутності за ID контейнера.
 command-description-container-insert =
-    Puts an entity inside the piped container.
+    Кладе сутність у вхідний контейнер.
 command-description-container-insertmultiple =
-    Put multiple entities inside the piped container.
+    Кладе кілька сутностей у вхідний контейнер.
 command-description-container-list =
-    Gets the IDs of all containers in an entity.
+    Отримує ID всіх контейнерів сутності.
 command-description-container-getall =
-    Gets all containers in an entity.
+    Отримує всі контейнери сутності.
 command-description-container-id =
-    Gets the string id of the piped in containers.
+    Отримує строковий id вхідних контейнерів.

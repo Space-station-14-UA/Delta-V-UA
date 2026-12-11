@@ -1,2 +1,2 @@
-fleeting-clothing-component-default-popup = {CAPITALIZE(THE($item))} crumbles into dust.
-fleeting-clothing-component-default-examine = This is a fleeting item. It will diseappear when unequipped.
+fleeting-clothing-component-default-popup = {CAPITALIZE(THE($item))} розсипається в порох.
+fleeting-clothing-component-default-examine = Це швидкоплинний предмет. Він зникне, коли його знімуть.

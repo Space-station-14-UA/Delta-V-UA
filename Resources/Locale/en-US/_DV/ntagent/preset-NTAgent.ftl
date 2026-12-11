@@ -1,19 +1,19 @@
 NTAgent-role-greeting-human =
-    You're an Internal Affairs Agent for NanoTrasen.
-    Perform tasks delivered by your handler.
-    Keep crew and property damage to a minimum.
-    Don't reveal your new promotion. You're not above station's Command.
-    If you're caught, Central Command will deny everything.
+    Ви агент внутрішніх справ NanoTrasen.
+    Виконуйте завдання, надіслані вашим куратором.
+    Тримайте шкоду екіпажу та майну на мінімумі.
+    Не розголошуйте своє нове підвищення. Ви не вищі за командування станції.
+    Якщо вас спіймають, Центральне командування заперечить усе.
 
 NTAgent-briefing =
-    You've been implanted with a CentComm Radio Implanter, alongside NanoLink.
-    Use :y to talk through CentComm channels.
+    Вам імплантували радіоімплант CentComm разом із NanoLink.
+    Використовуйте :y, щоб говорити через канали ЦК.
 
 objective-issuer-NTAgent = [color=#204cc7]NanoTrasen[/color]
 
-NTAgent-round-end-name = Internal Affairs Agent
+NTAgent-round-end-name = Агент внутрішніх справ
 
-objective-condition-frame-person-title = Frame {$targetName}, {CAPITALIZE($job)}.
-objective-condition-fired-person-title = Get {$targetName}, {CAPITALIZE($job)} fired.
+objective-condition-frame-person-title = Підставити {$targetName}, {CAPITALIZE($job)}.
+objective-condition-fired-person-title = Домогтися звільнення {$targetName}, {CAPITALIZE($job)}.
 
-roles-antag-NT-agent-objective = Do dirty work for NanoTrasen.
+roles-antag-NT-agent-objective = Робити брудну роботу для NanoTrasen.

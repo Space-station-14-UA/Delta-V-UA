@@ -1,2 +1,2 @@
-synd-positronic-brain-role-name = Syndicate Neuroling
-synd-positronic-brain-role-description = Serve your Robo-Neuroticist in false-life
+synd-positronic-brain-role-name = Синдикатський нейролінг
+synd-positronic-brain-role-description = Служіть своєму Робоневротику в не-житті

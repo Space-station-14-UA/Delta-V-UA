@@ -1,38 +1,38 @@
-reagent-name-carpetium = carpetium
-reagent-desc-carpetium = A mystical chemical, usually outsourced from the Clown Planet, that covers everything it touches in carpet. Somehow filters out carpotoxin from the blood stream.
+reagent-name-carpetium = карпетіум
+reagent-desc-carpetium = Містерійна хімічна речовина, зазвичай привозиться з Планети Клоунів, що вкриває килимом усе, чого торкається. Якимось чином фільтрує карпотоксин з кровообігу.
 
-reagent-name-fiber = fiber
-reagent-desc-fiber = A raw material, usually extracted from wool or other fabric products.
+reagent-name-fiber = волокно
+reagent-desc-fiber = Сировина, зазвичай добута з вовни або інших тканинних виробів.
 
-reagent-name-buzzochloric-bees = buzzochloric bees
-reagent-desc-buzzochloric-bees = Liquid bees. Oh god it's LIQUID BEES NO-
+reagent-name-buzzochloric-bees = бузохлорні бджоли
+reagent-desc-buzzochloric-bees = Рідкі бджоли. О боже, це РІДКІ БДЖОЛИ НІ-
 
-reagent-name-ground-bee = ground Bee
-reagent-desc-ground-bee = Bee grounds. Gross.
+reagent-name-ground-bee = мелена бджола
+reagent-desc-ground-bee = Мелені бджоли. Огидно.
 
-reagent-name-brass = brass
-reagent-desc-brass = Smells like clockwork.
+reagent-name-brass = латунь
+reagent-desc-brass = Пахне годинниковим механізмом.
 
-reagent-name-licoxide = licoxide
-reagent-desc-licoxide = A synthetic battery acid. It looks... electrifying.
+reagent-name-licoxide = лікоксид
+reagent-desc-licoxide = Синтетична акумуляторна кислота. Виглядає... електризуюче.
 
-reagent-name-razorium = razorium
-reagent-desc-razorium = A strange, non-newtonian chemical. It is produced when two conflicting brute medications are combined. When force is applied to it, it temporarily hardens creating millions of tiny, sharp edges. Very painful.
+reagent-name-razorium = разоріум
+reagent-desc-razorium = Дивна неньютонівська хімічна речовина. Утворюється при поєднанні двох конфліктуючих препаратів від фізичних пошкоджень. Коли до неї докладається сила, вона тимчасово твердне, створюючи мільйони крихітних гострих країв. Дуже боляче.
 
-reagent-name-fresium = Fresium
-reagent-desc-fresium = A mysterious compound that slows the vibration of atoms and molecules... somehow. In layman's terms, it makes things cold... REALLY cold. Can cause long-lasting movement issues if ingested.
+reagent-name-fresium = фрезіум
+reagent-desc-fresium = Загадкова сполука, що уповільнює вібрацію атомів і молекул... якимось чином. Простими словами, вона робить речі холодними... ДУЖЕ холодними. При вживанні може спричинити тривалі проблеми з рухом.
 
-reagent-name-laughter = laughter
-reagent-desc-laughter = Some say that this is the best medicine, but recent studies have proven that to be untrue.
+reagent-name-laughter = сміх
+reagent-desc-laughter = Дехто каже, що це найкращі ліки, але нещодавні дослідження спростували це.
 
-reagent-name-weh = juice that makes you Weh
-reagent-desc-weh = Pure essence of lizard plush. Makes you Weh!
+reagent-name-weh = сік, що змушує сказати Weh
+reagent-desc-weh = Чиста суть ящіркової плюшевої іграшки. Змушує сказати Weh!
 
-reagent-name-hew = juice that makes you Hew
-reagent-desc-hew = Pure essence of inversed lizard plush. Makes you Hew!
+reagent-name-hew = сік, що змушує сказати Hew
+reagent-desc-hew = Чиста суть оберненої ящіркової плюшевої іграшки. Змушує сказати Hew!
 
-reagent-name-catessence = felinase
-reagent-desc-catessence = A type of carcinogenic enzyme known to break down proteins found within the vocal cords of most animals. Mixing is NOT recommended.
+reagent-name-catessence = феліназа
+reagent-desc-catessence = Різновид канцерогенного ферменту, відомого розщепленням білків, що містяться у голосових зв'язках більшості тварин. Змішувати НЕ рекомендується.
 
-reagent-name-canidessence = caninase
-reagent-desc-canidessence = A type of carcinogenic enzyme known to break down proteins found within the vocal cords of most animals. Mixing is NOT recommended.
+reagent-name-canidessence = каніназа
+reagent-desc-canidessence = Різновид канцерогенного ферменту, відомого розщепленням білків, що містяться у голосових зв'язках більшості тварин. Змішувати НЕ рекомендується.

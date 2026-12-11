@@ -1,10 +1,10 @@
-﻿<Document>
+<Document>
   # Gasses
-  Gasses are a critical part of the station's operation.
-  You may know them as the stuff you breathe, but they are also used in many other ways.
+  Гази — критично важлива частина роботи станції.
+  Ви можете знати їх як те, чим дихаєте, але вони також використовуються багатьма іншими способами.
 
-  Gasses have certain properties that make them useful for different tasks.
-  Atmospherics can also synthesize exotic gasses from other gasses, which can be used for special purposes.
+  Гази мають певні властивості, які роблять їх корисними для різних завдань.
+  Атмосферика також може синтезувати екзотичні гази з інших газів, які можна використовувати для особливих цілей.
 
   ## Oxygen
   <Box>
@@ -15,10 +15,10 @@
     <GuideEntityEmbed Entity="EmergencyOxygenTank" Caption=""/>
   </Box>
 
-  A common gas, used by most species on the station to breathe.
+  Поширений газ, який більшість видів на станції використовує для дихання.
 
-  Oxygen is an oxidizer, which means it supports combustion.
-  This makes it both useful when fusing gasses in a burn chamber, and dangerous when mixed with flammable gasses.
+  Кисень — це окислювач, тобто він підтримує горіння.
+  Це робить його корисним під час змішування газів у камері згорання, і небезпечним у суміші з горючими газами.
 
   ## Nitrogen
   <Box>
@@ -29,11 +29,11 @@
     <GuideEntityEmbed Entity="EmergencyNitrogenTank" Caption=""/>
   </Box>
 
-  An inert gas, used in part with oxygen to create a breathable atmosphere.
+  Інертний газ, який разом із киснем використовується для створення придатної для дихання атмосфери.
 
-  Nitrogen is very stable and comprises most of a standard breathable atmosphere.
+  Азот дуже стабільний і становить більшу частину стандартної придатної для дихання атмосфери.
 
-  Some species like Slimes breathe nitrogen, with the Vox species requiring strictly nitrogen to breathe.
+  Деякі види, як-от слизні, дихають азотом, натомість вокам для дихання потрібен строго азот.
 
   ## Air Mix
   <Box>
@@ -41,8 +41,8 @@
     <GuideEntityEmbed Entity="AirTank" Caption=""/>
   </Box>
 
-  A mixture of gasses that is breathable to most species on the station.
-  It consists of 21% oxygen and 79% nitrogen.
+  Суміш газів, придатна для дихання більшості видів на станції.
+  Вона складається з 21% кисню та 79% азоту.
 
 
   ## Carbon Dioxide
@@ -50,73 +50,73 @@
     <GuideEntityEmbed Entity="CarbonDioxideCanister" Caption=""/>
   </Box>
 
-  A waste gas produced by most species on the station. A common byproduct of combustion.
+  Відпрацьований газ, який виробляє більшість видів на станції. Поширений побічний продукт згорання.
 
-  Despite seeming useless, some departments use it in their line of work.
+  Попри те, що він здається марним, деякі відділи використовують його у своїй роботі.
 
   ## Water Vapor
   <Box>
     <GuideEntityEmbed Entity="WaterVaporCanister" Caption=""/>
   </Box>
-  A common gas, produced by the burning of plasma and other processes.
+  Поширений газ, що утворюється під час горіння плазми та в інших процесах.
 
-  Water vapor has a good specific heat capacity compared to other gasses, making it useful for moving heat around.
+  Водяна пара має хорошу питому теплоємність порівняно з іншими газами, що робить її корисною для перенесення тепла.
 
   ## Plasma
   <Box>
     <GuideEntityEmbed Entity="PlasmaCanister" Caption=""/>
   </Box>
-  A highly flammable gas that is used in many processes on the station.
+  Високо горючий газ, який використовується в багатьох процесах на станції.
 
-  Engineering uses this gas to generate power and create exotic gasses.
+  Інженерія використовує цей газ для вироблення енергії та створення екзотичних газів.
 
-  Burning it generates a lot of heat, as well as gas byproducts such as carbon dioxide, water vapor, and tritium, depending on the efficiency of the burn.
+  Його згорання виділяє багато тепла, а також газоподібні побічні продукти, як-от вуглекислий газ, водяну пару та тритій, залежно від ефективності згорання.
 
-  Plasma gas also has a good specific heat capacity, making it useful for moving heat around.
+  Плазма також має хорошу питому теплоємність, що робить її корисною для перенесення тепла.
 
   ## Tritium
   <Box>
     <GuideEntityEmbed Entity="TritiumCanister" Caption=""/>
   </Box>
-  An extremely flammable radioactive gas that is used in the creation of frezon.
+  Надзвичайно горючий радіоактивний газ, який використовується для створення фрезону.
 
-  Tritium is produced when burning plasma in a burn chamber, and can be used to create frezon gas in a complicated mixing process.
+  Тритій утворюється під час згорання плазми в камері згорання та може використовуватися для створення газу фрезону в складному процесі змішування.
 
-  The efficiency of tritium fusion depends on various factors such as burn richness and temperature.
+  Ефективність синтезу тритію залежить від різних чинників, як-от насиченість суміші та температура.
 
   ## Frezon
   <Box>
     <GuideEntityEmbed Entity="FrezonCanister" Caption=""/>
   </Box>
 
-  A highly sought after gas, due to the difficulty in creating it and its many properties.
+  Дуже бажаний газ, через складність його створення та численні властивості.
 
-  It has an extremely high specific heat capacity, making it excellent for moving large amounts of heat around.
+  Він має надзвичайно високу питому теплоємність, що робить його чудовим для перенесення великих кількостей тепла.
 
-  Frezon can combine in the air with nitrogen to create nitrous oxide, alongside cooling down the air significantly to below freezing temperatures.
+  Фрезон може поєднуватися в повітрі з азотом, утворюючи закис азоту, одночасно значно охолоджуючи повітря до температур нижче точки замерзання.
 
-  Frezon is very complicated to create, requiring a mix of tritium, oxygen, and nitrogen, all tuned precisely to create the gas.
-  If you're looking to create this gas yourself, here's what you need to know:
-  - Frezon is produced by the combination of oxygen, tritium, and nitrogen.
-  - Tritium and oxygen are mixed at a ratio of around 1:50.
-  - Nitrogen is required as a catalyst for the reaction. The amount of nitrogen consumed is dependent on the efficiency of the reaction.
-  - The frezon reaction only occurs at cryogenic temperatures, below 73.15 K. The efficency of the reaction (how much frezon is produced) is dependent on the temperature. The closer to 73.15 K, the more frezon is produced, and the less nitrogen is consumed.
+  Створення фрезону — дуже складний процес, що потребує суміші тритію, кисню та азоту, які мають бути точно налаштовані для створення газу.
+  Якщо ви хочете створити цей газ самостійно, ось що вам потрібно знати:
+  - Фрезон утворюється шляхом поєднання кисню, тритію та азоту.
+  - Тритій і кисень змішуються у співвідношенні приблизно 1:50.
+  - Азот потрібен як каталізатор реакції. Кількість спожитого азоту залежить від ефективності реакції.
+  - Реакція фрезону відбувається лише за кріогенних температур, нижче 73.15 K. Ефективність реакції (скільки фрезону утворюється) залежить від температури. Що ближче до 73.15 K, то більше фрезону утворюється і то менше азоту споживається.
 
-  Remember, atmospherics is all about experimentation and process optimization. Try it until you get it right!
+  Пам'ятайте, атмосферика — це все про експерименти та оптимізацію процесів. Пробуйте, доки не досягнете результату!
 
   ## Nitrous Oxide
   <Box>
     <GuideEntityEmbed Entity="NitrousOxideCanister" Caption=""/>
     <GuideEntityEmbed Entity="EmergencyFunnyOxygenTank" Caption=""/>
   </Box>
-  A recreational and waste gas, produced by slimes and the combination of frezon and nitrogen.
+  Рекреаційний та відпрацьований газ, який виробляють слизні, а також утворюється з поєднання фрезону та азоту.
 
   ## Ammonia
   <Box>
     <GuideEntityEmbed Entity="AmmoniaCanister" Caption=""/>
   </Box>
-  A gas produced by the decomposition of bodies.
+  Газ, що утворюється під час розкладання тіл.
 
-  Can be condensed to create ammonia, which can be used to make space cleaner.
+  Може бути конденсований для створення аміаку, який можна використовувати для виготовлення засобу для прибирання.
 
 </Document>

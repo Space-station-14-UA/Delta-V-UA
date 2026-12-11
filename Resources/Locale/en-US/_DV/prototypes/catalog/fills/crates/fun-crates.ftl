@@ -1,2 +1,2 @@
-ent-CrateFunBBGun = BB gun crate
-    .desc = Contains 1 BB gun and 2 boxes of BBs.
+ent-CrateFunBBGun = Ящик з пневматичною гвинтівкою
+    .desc = Містить 1 пневматичну гвинтівку та 2 коробки кульок.

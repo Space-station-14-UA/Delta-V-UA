@@ -1,1 +1,1 @@
-command-description-ionlaw-generate = Generates the specified number of ion laws.
+command-description-ionlaw-generate = Генерує вказану кількість іонних законів.

@@ -1,26 +1,26 @@
 reagent-name-serenitol = serenitol
-reagent-desc-serenitol = A fairly unreactive chemical that has mild antidepressant properties. Originally used to help patients overcome the loss of a pet or family friend, it is fairly safe to administer.
+reagent-desc-serenitol = Досить інертний хімікат із м'якими антидепресивними властивостями. Спочатку використовувався, щоб допомогти пацієнтам пережити втрату улюбленого улюбленця чи друга родини; його застосування доволі безпечне.
 
 reagent-name-neurozenium = neurozenium
-reagent-desc-neurozenium = Once considered child-safe shoe polish, neurozenium was found to be a fairly effective antidepressant in an impressive zero-to-hero story. Do not take it with alcohol in your system. Consult a doctor before combining with other medications.
+reagent-desc-neurozenium = Колись вважався дитячим кремом для взуття, але neurozenium виявився доволі ефективним антидепресантом у вражаючій історії з нуля до героя. Не приймайте його з алкоголем у крові. Проконсультуйтеся з лікарем перед поєднанням з іншими ліками.
 
 reagent-name-blissifylovene = blissifylovene
-reagent-desc-blissifylovene = A military-grade antidepressant with a very low dosage. Very powerful, though it is often considered a last resort due to its interactions with other medications and psychosis-inducing overdoses. Addictive in all but the smallest of doses.
+reagent-desc-blissifylovene = Військовий антидепресант із дуже низьким дозуванням. Дуже потужний, але його часто вважають крайнім заходом через взаємодію з іншими ліками та передозування, що викликають психоз. Викликає залежність у всіх, крім найменших доз.
 
 reagent-name-calmafluxine = calmafluxine
-reagent-desc-calmafluxine = A mild, over-the-counter anxiety medication. Commonly prescribed to children as the body naturally flushes out any excess medication, making overdose functionally impossible.
+reagent-desc-calmafluxine = М'який безрецептурний засіб від тривоги. Часто прописують дітям, оскільки організм природно виводить надлишки препарату, що робить передозування практично неможливим.
 
 reagent-name-tranquinase = tranquinase
-reagent-desc-tranquinase = Run-of-the-mill anxiety medication. Derived from an old recipe for space bear tranquilizer, it causes tranquility and motivation. Causes intense grogginess during overdose. Do not take with alcohol.
+reagent-desc-tranquinase = Звичайний засіб від тривоги. Походить зі старого рецепту заспокійливого для космічних ведмедів, викликає спокій і мотивацію. При передозуванні спричиняє сильну млявість. Не приймайте з алкоголем.
 
 reagent-name-equilibrazine = equilibrazine
-reagent-desc-equilibrazine = A Nanotrasen engineered chemical recipe designed to keep workers working with only small doses. It didn't make the cut, but it functions as a potent treatment for anxiety and panic attacks. Can be taken fine with alcohol, but is wildly incompatible with most antidepressants.
+reagent-desc-equilibrazine = Хімічний рецепт, розроблений Nanotrasen, щоб утримувати робітників за роботою малими дозами. Він не пройшов відбір, але функціонує як потужний засіб від тривоги та панічних атак. Добре поєднується з алкоголем, але дико несумісний із більшістю антидепресантів.
 
 reagent-name-stubantazine = stubantazine
-reagent-desc-stubantazine = A mild painkiller commonly used to treat brief stents of pain, though it lasts a little while for good measure. Overdose or consumption of alcohol may cause vomiting and digestion inefficiency.
+reagent-desc-stubantazine = М'який знеболювальник, який зазвичай використовують для короткочасного полегшення болю, хоча він діє ще деякий час про запас. Передозування або вживання алкоголю можуть спричинити блювання й погіршити травлення.
 
 reagent-name-soretizone = soretizone
-reagent-desc-soretizone = A fairly effective painkiller developed to treat chronic pain. It works for cases that stubantazine won't solve. Overdoses will knock you right out. High doses may cause addiction. Does not conflict with reasonable amounts of alcohol.
+reagent-desc-soretizone = Досить ефективний знеболювальник, розроблений для лікування хронічного болю. Працює у випадках, які не вирішує stubantazine. Передозування миттю вимкне вас. Високі дози можуть викликати залежність. Не конфліктує з помірними кількостями алкоголю.
 
 reagent-name-agonolexyne = agonolexyne
-reagent-desc-agonolexyne = An incredibly potent and fast acting opioid invented to speed up the application of painkillers during surgery. Stops you from feeling pain (or really anything at all). Interacts poorly with alcohol. Known to be very addictive. Overdose may relax the lungs to the point of non-function.
+reagent-desc-agonolexyne = Надзвичайно потужний і швидкодіючий опіоїд, винайдений для пришвидшення знеболення під час операцій. Позбавляє вас відчуття болю (та взагалі будь-чого). Погано поєднується з алкоголем. Він відомий тим, що викликає сильну залежність. Передозування може розслабити легені до повної відмови.

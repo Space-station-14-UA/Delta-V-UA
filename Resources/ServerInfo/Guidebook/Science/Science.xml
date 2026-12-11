@@ -1,46 +1,46 @@
 <Document>
-# Epistemics
+# Епістеміка
 
-[color=#c96dbf]Epistemics[/color], often called Research and Development, is a job made up of both generating research points to unlock new technologies as well as using said technologies to produce new items at lathes to help out the station.
+[color=#c96dbf]Епістеміка[/color], яку часто називають дослідженнями та розробкою, — це робота, що поєднує заробляння дослідницьких балів для розблокування нових технологій і використання цих технологій для виробництва нових предметів на токарях на користь станції.
 
-## Personnel
-[color=#c96dbf]Epistemics[/color]' staff is made up of Research Assistants, Scientists, the chaplain, the archivist, and the Psionic Mantis. [color=#c96dbf]Epistemics[/color] is run by the Mystagogue.
+## Персонал
+Штат [color=#c96dbf]Епістеміки[/color] складається з асистентів-дослідників, науковців, капелана, архіваріуса та Псіонічного богомола. [color=#c96dbf]Епістемікою[/color] керує Містагог.
 
 <!--Delta V: Renamed Research Director to Mystagouge-->
   <Box>
-   <GuideEntityEmbed Entity="ToyFigurineScientist" Caption="Scientist"/>
-   <GuideEntityEmbed Entity="ToyFigurineResearchDirector" Caption="Mystagouge"/>
-   <GuideEntityEmbed Entity="ToyFigurineChaplain" Caption="Chaplain"/>
-   <GuideEntityEmbed Entity="ToyFigurineLibrarian" Caption="Archivist"/>
+   <GuideEntityEmbed Entity="ToyFigurineScientist" Caption="Науковець"/>
+   <GuideEntityEmbed Entity="ToyFigurineResearchDirector" Caption="Містагог"/>
+   <GuideEntityEmbed Entity="ToyFigurineChaplain" Caption="Капелан"/>
+   <GuideEntityEmbed Entity="ToyFigurineLibrarian" Caption="Архіваріус"/>
   </Box>
-## Technologies
+## Технології
   <Box>
     <GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/>
     <GuideEntityEmbed Entity="ResearchAndDevelopmentServer"/>
   </Box>
-The most important thing inside your department is the R&D server, which stores unlocked technologies, and the R&D computer, which allows you to unlock [color=#a4885c]technologies[/color].
+Найважливіше у вашому відділі — сервер НДДКР, що зберігає розблоковані технології, і комп'ютер НДДКР, який дозволяє розблоковувати [color=#a4885c]технології[/color].
 
-Each technology costs [color=#a4885c]Research Points[/color] and unlocks recipes at lathes. Some technologies will also have prerequisites you have to unlock before you can research them.
+Кожна технологія коштує [color=#a4885c]дослідницьких балів[/color] і розблоковує рецепти на токарях. У деяких технологій є передумови, які треба розблокувати, перш ніж дослідити їх.
 
-[textlink="Click here to see a list of technologies." link="Technologies"].
+[textlink="Натисніть тут, щоб побачити список технологій." link="Technologies"].
 
-## Disciplines
-Technologies are spread over 4 different Disciplines:
+## Напрямки
+Технології розподілені між 4 різними напрямками:
   <Box>
-    <GuideEntityEmbed Entity="Wrench" Caption="Industrial"/>
-    <GuideEntityEmbed Entity="WeaponTetherGun" Caption="Experimental"/>
-    <GuideEntityEmbed Entity="ComputerTelevision" Caption="Civil Services"/>
-    <GuideEntityEmbed Entity="WeaponXrayCannon" Caption="Arsenal"/>
+    <GuideEntityEmbed Entity="Wrench" Caption="Промисловість"/>
+    <GuideEntityEmbed Entity="WeaponTetherGun" Caption="Експериментальний"/>
+    <GuideEntityEmbed Entity="ComputerTelevision" Caption="Цивільні послуги"/>
+    <GuideEntityEmbed Entity="WeaponXrayCannon" Caption="Арсенал"/>
   </Box>
 
-<GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/> Use your nearest R&D console to take note of which kind of research is locked behind each Discipline tree.
+<GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/> Скористайтеся найближчою консоллю НДДКР, щоб подивитися, які дослідження закрито за кожним деревом напрямку.
 
-## Tiers
-Each Discipline tree has up to 3 tiers of technologies. At the start the only tier that is open and available for you is tier 1.
+## Рівні
+У кожного дерева напрямку є до 3 рівнів технологій. На початку відкритий і доступний лише 1-й рівень.
 
-In order to progress further, you have to research [color=brown]all[/color] of the current tier to move to the next one. So in order to unlock T2 researches you need to research the entirety of T1.
+Щоб просунутися далі, треба дослідити [color=brown]всі[/color] технології поточного рівня, щоб перейти до наступного. Тобто щоб розблокувати дослідження 2-го рівня, треба дослідити весь 1-й.
 
-## Lathes
+## Токарі
   <Box>
     <GuideEntityEmbed Entity="EpistemicsTechFab"/>
     <GuideEntityEmbed Entity="CircuitImprinter"/>
@@ -50,6 +50,6 @@ In order to progress further, you have to research [color=brown]all[/color] of t
     <GuideEntityEmbed Entity="MedicalTechFab"/>
     <GuideEntityEmbed Entity="SecurityTechFab"/>
   </Box>
-At a lathe, you can choose a server to allow it print whatever recipes you have unlocked. Recipes require various materials (steel, glass, plastic, gold, plasma) which can be acquired at Logistics or Salvage.
+На токарі можна вибрати сервер, щоб він друкував усі рецепти, які ви розблокували. Рецепти потребують різних матеріалів (сталь, скло, пластик, золото, плазма), які можна придбати в Логістиці або в утилізаторів.
 
 </Document>

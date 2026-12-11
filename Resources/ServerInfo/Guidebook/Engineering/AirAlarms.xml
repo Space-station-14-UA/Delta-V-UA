@@ -1,65 +1,65 @@
-﻿<Document>
+<Document>
   # Air Alarms
-  The Air Alarm is a device that enables central monitoring and control over all relevant Atmos devices linked to it.
+  Повітряний датчик — це пристрій, який уможливлює централізований моніторинг і керування всіма пов'язаними пристроями Атмосфери, під'єднаними до нього.
 
   <Box>
     <GuideEntityEmbed Entity="AirAlarm"/>
   </Box>
 
-  Using the Air Alarm, Atmos can quickly and efficiently manage the atmosphere in a given area.
+  За допомогою повітряного датчика Атмосферика може швидко й ефективно керувати атмосферою в заданій області.
 
-  A room will often have an Air Alarm mounted on the wall, for quick control over multiple devices in that room.
+  У кімнаті часто на стіні встановлено повітряний датчик для швидкого керування кількома пристроями в цій кімнаті.
 
-  You can see how to link devices in the [textlink="Link" link="Networking"] guide.
+  Як під'єднати пристрої, ви можете побачити в гайді [textlink="«Під'єднання»" link="Networking"].
 
   ## User Interface
-  Interacting with an Air Alarm will bring up a menu with 3 sections:
-  - Top: The current status of the air alarm. This includes the current pressure and temperature of the area the air alarm is monitoring.
-  - Middle: Lists of linked [textlink="Air Vents" link="AirVent"] and [textlink="Air Scrubbers" link="AirScrubber"], as well as all sensors reporting back to the air alarm.
-  - Bottom: Buttons to control air alarm operating modes, as well as the ability to toggle the automatic changing of modes.
+  Взаємодія з повітряним датчиком відкриє меню з 3 розділами:
+  - Верх: поточний стан повітряного датчика. Це включає поточний тиск і температуру області, яку моніторить датчик.
+  - Середина: списки під'єднаних [textlink="повітряних клапанів" link="AirVent"] і [textlink="скруберів" link="AirScrubber"], а також усі сенсори, які передають дані до датчика.
+  - Низ: кнопки для керування режимами роботи повітряного датчика, а також можливість увімкнути автоматичну зміну режимів.
 
   ## Alarm Status
-  Air alarms quickly communicate the status of the area they are monitoring through the color of the light on the device:
-  - [color=green]Normal[/color]: The area is safe to breathe in.
-  - [color=yellow]Warning[/color]: The area is starting to deviate from the desired atmosphere, and is becoming unsafe.
-  - [color=red]Danger[/color]: The area is no longer safe, internals and/or hardsuits are required.
+  Повітряні датчики швидко передають стан області, яку моніторять, через колір індикатора на пристрої:
+  - [color=green]Норма[/color]: область безпечна для дихання.
+  - [color=yellow]Попередження[/color]: область починає відхилятися від бажаної атмосфери і стає небезпечною.
+  - [color=red]Небезпека[/color]: область більше не безпечна, потрібні внутрішнє живлення та/або скафандри.
 
-  Air alarms will automatically drop (close) linked [textlink="firelocks" link="FireAndGasControl"] when the [color=Red]Danger[/color] status is reached.
-  These [textlink="firelocks" link="FireAndGasControl"] will automatically raise (open) when the status returns to [color=green]Normal[/color].
+  Повітряні датчики автоматично опускають (закривають) під'єднані [textlink="протипожежні шлюзи" link="FireAndGasControl"] при досягненні статусу [color=Red]Небезпека[/color].
+  Ці [textlink="протипожежні шлюзи" link="FireAndGasControl"] автоматично піднімаються (відкриваються), коли статус повертається до [color=green]Норми[/color].
 
-  Air alarms have [textlink="signal" link="Networking"] outputs for each of the three statuses, which can be used to trigger other [textlink="signal" link="Networking"] devices when the status changes.
+  Повітряні датчики мають [textlink="сигнальні" link="Networking"] виходи для кожного з трьох статусів, які можна використовувати для запуску інших [textlink="сигнальних" link="Networking"] пристроїв при зміні статусу.
 
   ## Sensors
-  All [textlink="Air Vents" link="AirVent"] and [textlink="Air Scrubbers" link="AirScrubber"] have a built-in sensor, which reports back to the air alarm.
-  These sensors can be adjusted in the [bold]Sensors[/bold] tab of the air alarm menu.
+  Усі [textlink="повітряні клапани" link="AirVent"] і [textlink="скрубери" link="AirScrubber"] мають вбудований сенсор, який передає дані до повітряного датчика.
+  Ці сенсори можна налаштувати у вкладці [bold]Sensors[/bold] меню повітряного датчика.
 
-  An air alarm's status is directly determined by the thresholds on each sensor.
-  If a sensor reports a pressure, temperature, or gas composition outside the set thresholds, the air alarm will change its status accordingly.
+  Стан повітряного датчика безпосередньо визначається порогами на кожному сенсорі.
+  Якщо сенсор повідомляє тиск, температуру чи склад газу поза встановленими порогами, повітряний датчик відповідно змінить свій статус.
 
-  These thresholds can be adjusted and disabled as needed.
-  For example, if you are monitoring a room that naturally has a low temperature (such as a freezer) or a high temperature (such as a burn chamber), you can adjust the temperature thresholds to match the expected values.
+  Ці пороги можна налаштовувати та вимикати за потреби.
+  Наприклад, якщо ви моніторите кімнату, яка природно має низьку температуру (наприклад, морозильник) або високу температуру (наприклад, камеру згорання), ви можете налаштувати температурні пороги відповідно до очікуваних значень.
 
-  An air sensor can also be constructed and [textlink="linked" link="Networking"] to an air alarm.
+  Повітряний сенсор також можна сконструювати та [textlink="під'єднати" link="Networking"] до повітряного датчика.
 
   <Box>
     <GuideEntityEmbed Entity="AirSensor"/>
   </Box>
 
-  This is useful for monitoring areas that you don't have an air vent or scrubber in already.
+  Це корисно для моніторингу областей, у яких у вас ще немає повітряного клапана чи скрубера.
 
   ## Operating Modes
-  To control connected devices quickly, air alarms feature operating modes, which quickly changes the behavior of all linked devices to achieve a desired effect.
-  - None: Disables all devices linked to the air alarm.
-  - Filtering: [textlink="Air Vents" link="AirVent"] will be enabled with their external bound set to standard atmospheric pressure. [textlink="Air Scrubbers" link="AirScrubber"] will be enabled and scrub all waste gasses normally.
-  - Filtering (Wide): Same as Filtering, but all linked [textlink="Air Scrubbers" link="AirScrubber"] will enable their WideNet mode.
-  - Fill: [textlink="Air Vents" link="AirVent"] will be enabled with their external bound set to max pressure, [color=orange][protodata="GasVentPump" comp="GasVentPump" member="MaxPressure"/] kPa[/color]. [textlink="Air Scrubbers" link="AirScrubber"] will be disabled.
-  - Panic: [textlink="Air Vents" link="AirVent"] will be disabled, and [textlink="Air Scrubbers" link="AirScrubber"] will be set to siphon mode.
+  Для швидкого керування під'єднаними пристроями повітряні датчики мають режими роботи, які швидко змінюють поведінку всіх під'єднаних пристроїв для досягнення бажаного ефекту.
+  - None: вимикає всі пристрої, під'єднані до повітряного датчика.
+  - Filtering: [textlink="повітряні клапани" link="AirVent"] вмикаються із зовнішньою межею, встановленою на стандартний атмосферний тиск. [textlink="Скрубери" link="AirScrubber"] вмикаються та зазвичай очищають усі відпрацьовані гази.
+  - Filtering (Wide): те саме, що й Filtering, але всі під'єднані [textlink="скрубери" link="AirScrubber"] вмикають свій режим WideNet.
+  - Fill: [textlink="повітряні клапани" link="AirVent"] вмикаються із зовнішньою межею, встановленою на максимальний тиск, [color=orange][protodata="GasVentPump" comp="GasVentPump" member="MaxPressure"/] кПа[/color]. [textlink="Скрубери" link="AirScrubber"] вимикаються.
+  - Panic: [textlink="повітряні клапани" link="AirVent"] вимикаються, а [textlink="скрубери" link="AirScrubber"] переводяться в режим сифона.
 
-  Air alarms will automatically switch between the Filtering and Filtering (Wide) modes based on the current status of the area they are monitoring.
-  - If the area reaches [color=red]Danger[/color] status or above, the air alarm will switch to Filtering (Wide) mode.
-  - If the area reaches [color=green]Normal[/color] or [color=yellow]Warning[/color] status, the air alarm will switch to Filtering mode.
+  Повітряні датчики автоматично перемикаються між режимами Filtering і Filtering (Wide) залежно від поточного стану області, яку моніторять.
+  - Якщо область досягає статусу [color=red]Небезпека[/color] або вище, повітряний датчик перемкнеться в режим Filtering (Wide).
+  - Якщо область досягає статусу [color=green]Норма[/color] або [color=yellow]Попередження[/color], повітряний датчик перемкнеться в режим Filtering.
 
-  This behavior can be disabled by toggling the "Auto" box in the bottom section of the air alarm menu.
+  Цю поведінку можна вимкнути перемикачем «Auto» у нижньому розділі меню повітряного датчика.
 
-  Relevant tips on how to fix [textlink="spacing" link="Spacing"] and [textlink="fires" link="Fires"] can be found in the relevant guides.
+  Відповідні поради щодо усунення [textlink="розгерметизації" link="Spacing"] і [textlink="пожеж" link="Fires"] можна знайти у відповідних гайдах.
 </Document>

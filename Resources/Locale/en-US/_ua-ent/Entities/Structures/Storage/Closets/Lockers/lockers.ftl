@@ -1,0 +1,47 @@
+# Автогенеровані назви/описи сутностей з Entities/Structures/Storage/Closets/Lockers/lockers.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-LockerBooze = Сховище алкоголю
+ent-LockerBooze-desc = Саме тут бармен тримає алкоголь.
+ent-LockerSteel = Надійна шафка
+ent-LockerQuarterMaster = Шафка офіцера логістики # DeltaV - Logistics Department replacing Cargo
+ent-LockerSalvageSpecialist = Спорядження salvage-фахівця
+ent-LockerSalvageSpecialist-desc = А кайло то нехай.
+ent-LockerCaptain = Шафка капітана
+ent-LockerHeadOfPersonnel = Шафка начальника персоналу
+ent-LockerChiefEngineer = Шафка головного інженера
+ent-LockerElectricalSupplies = Шафка електричних припасів
+ent-LockerWeldingSupplies = Шафка зварювальних припасів
+ent-LockerAtmospherics = Шафка атмосферного інженера
+ent-LockerEngineer = Шафка інженера
+ent-LockerEvacRepair = Аварійна шафка аварійного шатла
+ent-LockerEvacRepair-desc = Аварії, аварії звідусіль.
+ent-LockerFreezerBase = Морозильник
+ent-LockerFreezer = Морозильник
+ent-LockerBotanist = Шафка ботаніка
+ent-LockerMedicine = Шафка медикаментів
+ent-LockerMedicine-desc = Наповнена до вінців медичним мотлохом.
+ent-LockerMedical = Шафка лікаря
+ent-LockerParamedic = Шафка парамедика
+ent-LockerChemistry = Хімічна шафка
+ent-LockerChiefMedicalOfficer = Шафка головного лікаря
+ent-LockerChiefMedicalOfficer-desc = Стандартна сховна одиниця Nanotrasen. Придивившись, можна побачити літери, витравлені на боці шафки: A.G., S.H., S.D., M.N. та A.N. # DeltaV - Honoring Quanteey. I hope you're well.
+ent-LockerResearchDirector = Шафка містигога # DeltaV - Epistemics Department replacing Science
+ent-LockerScientist = Шафка науковця
+ent-LockerHeadOfSecurity = Шафка голови служби безпеки
+ent-LockerWarden = Шафка наглядача
+ent-LockerBrigmedic = Шафка санітара # DeltaV - rename brigmedic to corpsman
+ent-LockerSecurity = Шафка офіцера безпеки
+ent-GunSafe = Зброярська шафа
+ent-LockerPrisoner = В'язнична шафка
+ent-LockerPrisoner-desc = Це надійна шафка для особистих речей ув'язненого на час його перебування у в'язниці.
+ent-LockerDetective = Шафка детектива # DeltaV - rename from detective's cabinet
+ent-LockerEvidence = Шафка доказів
+ent-LockerEvidence-desc = Для зберігання мішечків із гільзами та речей затриманих.
+ent-LockerSyndicatePersonal = Криваво-червона шафка
+ent-LockerSyndicatePersonal-desc = Це особисте сховище з криваво-червоним дизайном.
+ent-LockerBluespaceStation = Блуспейс-шафка
+ent-LockerBluespaceStation-desc = Просунута технологія шафок.
+ent-LockerClown = Шафка клоуна
+ent-LockerMime = Шафка міма
+ent-LockerRepresentative = Шафка представника

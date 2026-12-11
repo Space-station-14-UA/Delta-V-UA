@@ -1,22 +1,22 @@
-﻿<Document>
-  # Gas Mining and Storage
-  Gasses are often permanently used. Whether they are lost to [textlink="space" link="Spacing"] or used in a burn chamber, the station needs to be able to produce more gas to replace what is lost.
-  It also needs to store this gas in a safe and efficient manner.
+<Document>
+  # Добування та зберігання газів
+  Гази часто витрачаються остаточно. Чи то втрачені в [textlink="космос" link="Spacing"], чи використані в камері згоряння, станція має вміти виробляти більше газу, щоб замінити втрачене.
+  Також потрібно зберігати цей газ безпечним і ефективним способом.
 
-  ## Gas Miners
-  Gas miners are used to replenish the station's gas supply. They are found in the gas storage tanks in Atmospherics.
+  ## Газові видобувачі
+  Газові видобувачі використовуються для поповнення запасів газу станції. Їх можна знайти в газових сховищах Атмосферики.
 
   <Box>
     <GuideEntityEmbed Entity="GasMinerOxygenStation"/>
     <GuideEntityEmbed Entity="GasMinerNitrogenStation"/>
   </Box>
 
-  Gas miners constantly produce room temperature gas and push it into the exposed atmosphere. They require no power to function, and never stop working unless they have reached the defined [bold]cutoff pressure[/bold].
+  Газові видобувачі постійно виробляють газ кімнатної температури та виштовхують його у відкриту атмосферу. Для роботи їм не потрібне живлення, і вони ніколи не зупиняються, якщо не досягли заданого [bold]тиску відсічення[/bold].
 
-  You can see more information about the gas miners by inspecting them using [color=yellow][bold][keybind="ExamineEntity"][/bold][/color].
-  Try inspecting the gas miners presented above.
+  Більше інформації про газові видобувачі можна побачити, оглянувши їх за допомогою [color=yellow][bold][keybind="ExamineEntity"][/bold][/color].
+  Спробуйте оглянути наведені вище газові видобувачі.
 
-  Gas miners come in tiers, with the larger versions having a higher pressure cutoff than the smaller versions.
+  Газові видобувачі бувають різних рівнів, причому великі версії мають вищий тиск відсічення, ніж менші.
 
   <Box>
     <GuideEntityEmbed Entity="GasMinerNitrogen" Caption="300 kPa"/>
@@ -24,10 +24,10 @@
     <GuideEntityEmbed Entity="GasMinerNitrogenStationLarge" Caption="4500 kPa"/>
   </Box>
 
-  If gas miners are ever unanchored from the station, they can be reanchored using a regular wrench.
+  Якщо газові видобувачі колись відкріпляться від станції, їх можна закріпити знову звичайним гайковим ключем.
 
-  ## Gas Storage
-  Gas storage tanks are used to store gas produced by the gas miners, and to make it available to other processes. They are found in Atmospherics.
+  ## Сховище газу
+  Газові сховища використовуються для зберігання газу, виробленого газовими видобувачами, та для того, щоб зробити його доступним для інших процесів. Їх можна знайти в Атмосфериці.
 
   <Box>
     <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
@@ -52,15 +52,15 @@
   </Box>
 
   <Box>
-    [color=#999999][italic]An example of a small gas holding tank[italic][/color]
+    [color=#999999][italic]Приклад невеликого газового сховища[italic][/color]
   </Box>
 
-  Various atmos processes insert and remove gasses from the gas storage tanks.
-  For example:
-  - The gas miner provides fresh gasses to the gas storage tanks, if there is room.
-  - The recyclernet injects reclaimed gasses into the gas storage tanks for reuse.
-  - Setups like the distronet and burn chamber remove gasses from the gas storage tanks.
+  Різні атмосферні процеси додають і вилучають гази зі сховищ газу.
+  Наприклад:
+  - Газовий видобувач постачає свіжі гази до сховищ газу, якщо там є місце.
+  - Recyclernet впорскує рекультивовані гази до сховищ газу для повторного використання.
+  - Системи на кшталт distronet і камери згоряння вилучають гази зі сховищ газу.
 
-  Gas storage tanks are designed to be able to be measured using a [textlink="Gas Analyzer" link="AtmosTools"].
-  Because the outflow vent is a [textlink="passive vent" link="PassiveVent"], you can use a [textlink="gas analyzer" link="AtmosTools"] to measure the gas content of the [textlink="pump's" link="Pumps"] input, which is drawing from the gas storage tank.
+  Сховища газу спроектовані так, щоб їх можна було вимірювати за допомогою [textlink="газоаналізатора" link="AtmosTools"].
+  Оскільки випускний отвір є [textlink="пасивним вентиляційним отвором" link="PassiveVent"], ви можете скористатися [textlink="газоаналізатором" link="AtmosTools"], щоб виміряти вміст газу на вході [textlink="насоса" link="Pumps"], який черпає газ зі сховища.
 </Document>

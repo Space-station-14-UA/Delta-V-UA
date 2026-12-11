@@ -1,14 +1,14 @@
 ## Entity
 
-microwave-component-interact-using-no-power = It has no power!
-microwave-component-interact-using-broken = It's broken!
-microwave-component-interact-using-container-full = Container is full
-microwave-component-interact-using-transfer-success = Transferred {$amount}u
-microwave-component-interact-using-transfer-fail = That won't work!
-microwave-component-suicide-others-message = {$victim} is trying to cook their head!
-microwave-component-suicide-message = You cook your head!
-microwave-component-interact-full = It's full.
-microwave-component-interact-item-too-big = { CAPITALIZE(THE($item)) } is too big to fit in the microwave!
+microwave-component-interact-using-no-power = Немає живлення!
+microwave-component-interact-using-broken = Він зламаний!
+microwave-component-interact-using-container-full = Ємність повна
+microwave-component-interact-using-transfer-success = Перенесено {$amount}u
+microwave-component-interact-using-transfer-fail = Так не спрацює!
+microwave-component-suicide-others-message = {$victim} намагається приготувати свою голову!
+microwave-component-suicide-message = Ви готуєте свою голову!
+microwave-component-interact-full = Він повний.
+microwave-component-interact-item-too-big = { CAPITALIZE(THE($item)) } надто великий, щоб влізти в мікрохвильовку!
 
 ## Bound UI
 

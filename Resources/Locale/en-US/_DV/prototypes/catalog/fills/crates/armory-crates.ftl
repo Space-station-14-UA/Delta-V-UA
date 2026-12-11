@@ -1,14 +1,14 @@
-ent-CrateArmoryGrand = Rifles crate
-    .desc = Contains two Mark 1 Rifles and a box of speed-loaders. Requires Armory access to open.
+ent-CrateArmoryGrand = Ящик гвинтівок
+    .desc = Містить дві гвинтівки Mark 1 та коробку швидкозарядів. Для відкриття потрібен доступ до Зброярні.
 
-ent-CrateArmoryUniversal = Universal crate
-    .desc = Contains two Mk32 Universal handguns with four mags. Requires Armory access to open.
+ent-CrateArmoryUniversal = Ящик універсальних пістолетів
+    .desc = Містить два універсальні пістолети Mk32 із чотирма магазинами. Для відкриття потрібен доступ до Зброярні.
 
-ent-CrateArmoryAdjutant = Adjutant crate
-    .desc = Contains two Adjutant shotguns with 3 ammo boxes. Requires Armory access to open.
+ent-CrateArmoryAdjutant = Ящик дробовиків Adjutant
+    .desc = Містить два дробовики Adjutant та 3 коробки набоїв. Для відкриття потрібен доступ до Зброярні.
 
-ent-CrateArmoryEnergyGun = Energy Gun Crate
-    .desc = Contains three Energy Guns. Requires Armory access to open.
+ent-CrateArmoryEnergyGun = Ящик енергетичних пістолетів
+    .desc = Містить три енергетичні пістолети. Для відкриття потрібен доступ до Зброярні.
 
-ent-CrateArmoryEnergyGunMini = Miniature Energy Gun Crate
-    .desc = Contains three Miniature Energy Guns. Requires Armory access to open.
+ent-CrateArmoryEnergyGunMini = Ящик мініатюрних енергетичних пістолетів
+    .desc = Містить три мініатюрні енергетичні пістолети. Для відкриття потрібен доступ до Зброярні.

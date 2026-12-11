@@ -1,28 +1,28 @@
 <Document>
-  # Vulpkanin
+  # Вульпканіни
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceVulpkanin" Caption=""/>
   </Box>
 
-  The Vulpkanin (vulp-ka-nin) are a race of humanoid canine-like beings.
+  Вульпканіни — раса гуманоїдних істот, схожих на собак.
 
-  ## Diet
+  ## Раціон
 
-  - Can eat raw meat.
-  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic).
+  - Можуть їсти сирове м'ясо.
+  - Отруюються теоброміном (шоколад, чай, кава) та аліцином (цибуля, часник).
 
-  ## Benefits
+  ## Переваги
 
-  - Their claws do Slash and Blunt damage.
-  - Their fur makes them able to withstand cold environments better than other species.
+  - Їхні кігті завдають колючої та тупої шкоди.
+  - Завдяки хутру переносять холодні середовища краще за інші раси.
 
-  ## Special
+  ## Особливості
 
-  - Comes with the Deuteranopia trait by default. This can be disabled via accessibility options.
+  - Типово мають рису дейтеранопії. Її можна вимкнути в налаштуваннях доступності.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - They take [color=#ffa500]15% more Heat damage[/color].
+  - Вони отримують [color=#ffa500]на 15% більше шкоди від тепла[/color].
 
 </Document>

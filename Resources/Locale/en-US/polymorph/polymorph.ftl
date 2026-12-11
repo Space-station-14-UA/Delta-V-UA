@@ -1,7 +1,7 @@
-polymorph-self-action-name = Polymorph ({CAPITALIZE($target)})
-polymorph-self-action-description = Instantly polymorph yourself into {$target}.
+polymorph-self-action-name = Поліморф ({CAPITALIZE($target)})
+polymorph-self-action-description = Миттєво перетворіть себе на {$target}.
 
-polymorph-popup-generic = {CAPITALIZE(THE($parent))} turned into {$child}.
-polymorph-revert-popup-generic = {CAPITALIZE(THE($parent))} reverted back into {$child}.
+polymorph-popup-generic = {CAPITALIZE(THE($parent))} перетворився на {$child}.
+polymorph-revert-popup-generic = {CAPITALIZE(THE($parent))} повернувся до {$child}.
 
-polymorph-paused-map-name = Polymorph body storage map
+polymorph-paused-map-name = Мапа зберігання тіл поліморфа

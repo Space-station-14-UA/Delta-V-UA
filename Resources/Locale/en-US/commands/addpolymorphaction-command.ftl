@@ -1,2 +1,2 @@
-﻿cmd-addpolymorphaction-desc = Takes an entity and gives them a voluntary polymorph.
-cmd-addpolymorphaction-help = Usage: addpolymorphaction <id> <polymorph prototype>
+﻿cmd-addpolymorphaction-desc = Бере сутність і дає їй добровільний поліморф.
+cmd-addpolymorphaction-help = Використання: addpolymorphaction <id> <prototype поліморфу>

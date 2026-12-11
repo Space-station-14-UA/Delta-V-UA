@@ -1,4 +1,4 @@
-ent-SeniorEngineerIDCard = engineer mentor ID card
-ent-SeniorResearcherIDCard = researcher mentor ID card
-ent-SeniorPhysicianIDCard = physician mentor ID card
-ent-SeniorOfficerIDCard = security officer mentor ID card
+ent-SeniorEngineerIDCard = посвідчення старшого інженера
+ent-SeniorResearcherIDCard = посвідчення старшого науковця
+ent-SeniorPhysicianIDCard = посвідчення старшого лікаря
+ent-SeniorOfficerIDCard = посвідчення старшого офіцера служби безпеки

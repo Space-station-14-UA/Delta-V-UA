@@ -1,24 +1,24 @@
 <Document>
 
-# Prescribing Medicine
+# Виписування ліків
 
-In the event that a patient requires stronger medication outside of medbay, Medical personnel have the ability to prescribe medicine to a patient. Prescriptions must be written on valid prescription paper, as well as signed and stamped with a valid medical personnel's stamp and signature. Any such document must state the substance(s) being prescribed as well as the amount(s) where applicable. The chief medical officer also has the right to revoke any prescription with valid medical reasoning.
+Якщо пацієнтові потрібні сильніші ліки за межами медвідділення, медичний персонал має можливість виписати пацієнтові рецепт. Рецепти мають бути написані на чинному бланку рецептів, а також підписані та засвідчені печаткою чинного медичного працівника. У такому документі має бути вказано речовину(и), що виписуються, та їхню кількість, де це застосовно. Головний лікар також має право анулювати будь-який рецепт за вагомої медичної підстави.
 
-Prescriptions are not valid if they are both intended for and signed and stamped by the same person (e.g. You cannot prescribe something to yourself as a doctor).
+Рецепти недійсні, якщо їх виписано, підписано та засвідчено печаткою однією й тією ж особою для себе самої (напр. ви не можете виписати щось собі як лікар).
 
 <Box>
-    <GuideEntityEmbed Entity="PrescriptionFolder" Caption="Prescription Folder"/>
-    <GuideEntityEmbed Entity="RubberStampCMO" Caption="Chief Medical Officer's Stamp"/>
+    <GuideEntityEmbed Entity="PrescriptionFolder" Caption="Папка рецептів"/>
+    <GuideEntityEmbed Entity="RubberStampCMO" Caption="Печатка головного лікаря"/>
 </Box>
 <Box>
-    <GuideEntityEmbed Entity="RubberStampDoctor" Caption="Doctor's Stamp"/>
-    <GuideEntityEmbed Entity="RubberStampPsychologist" Caption="Psychologist's Stamp"/>
-    <GuideEntityEmbed Entity="RubberStampChemist" Caption="Chemist's Stamp"/>
+    <GuideEntityEmbed Entity="RubberStampDoctor" Caption="Печатка лікаря"/>
+    <GuideEntityEmbed Entity="RubberStampPsychologist" Caption="Печатка психолога"/>
+    <GuideEntityEmbed Entity="RubberStampChemist" Caption="Печатка хіміка"/>
 </Box>
 
-## Prescription Medications
+## Ліки за рецептом
 
-Prescriptions that are valid with any medical personnel's stamp and signature are as follows:
+Рецепти, чинні з печаткою та підписом будь-якого медичного працівника, такі:
 - diphenylmethylamine
 - equilibrazine
 - tranquinase
@@ -26,23 +26,23 @@ Prescriptions that are valid with any medical personnel's stamp and signature ar
 - serenitol
 - soretizone
 
-Highly-addictive mental health prescriptions that are [bold]only[/bold] valid with the chief medical officer's or psychologist's stamp and signature are as follows:
+Сильнозалежні рецепти для психічного здоров'я, чинні [bold]лише[/bold] з печаткою та підписом головного лікаря чи психолога, такі:
 - blissifylovene
 - happiness
 
-Highly-addictive or potentially-harmful that are [bold]only[/bold] valid with the chief medical officer's stamp and signature are as follows:
+Сильнозалежні або потенційно шкідливі речовини, чинні [bold]лише[/bold] з печаткою та підписом головного лікаря, такі:
 - agonolexyne
 - desoxyephedrine
 - nocturine
 
-## Dangerous Chemical Authorizations
+## Дозволи на небезпечні хімікати
 
-Other dangerous chemicals that may be authorized and given out [bold]ONLY[/bold] with valid written permission with the chief medical officer's stamp are as follows:
-- mindbreaker, heartbreaker, and mute toxins
-- amatoxin and other dangerous poisons
-- phlogiston, napalm, and chlorine trifluoride
-- vestine and romerol
-- Any other [textlink="controlled substances" link="ControlledSub"] not listed here
+Інші небезпечні хімікати, які можуть бути дозволені та видані [bold]ЛИШЕ[/bold] за чинним письмовим дозволом із печаткою головного лікаря, такі:
+- токсини mindbreaker, heartbreaker і mute
+- аматоксин та інші небезпечні отрути
+- флогістон, напалм і трифторид хлору
+- вестин і ромерол
+- Будь-які інші [textlink="контрольовані речовини" link="ControlledSub"], не перелічені тут
 
-The chief medical officer is also required to inform and/or forward authorization of any dangerous chemical to Security.
+Головний лікар також зобов'язаний поінформувати безпеку та/або передати їй дозвіл на будь-який небезпечний хімікат.
 </Document>

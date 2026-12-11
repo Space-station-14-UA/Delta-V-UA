@@ -1,3 +1,2 @@
-﻿flavor-complex-pear = like pears
-flavor-base-basic = basic
-
+﻿flavor-complex-pear = Як груші
+flavor-base-basic = базово

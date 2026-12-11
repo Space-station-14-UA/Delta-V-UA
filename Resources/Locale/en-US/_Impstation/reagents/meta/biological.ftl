@@ -1,2 +1,2 @@
-reagent-name-bloodallulalo = methylated blood
-reagent-desc-bloodallulalo = An ancient alkylate form of blood. Known to rapidly evaporate if spilled.
+reagent-name-bloodallulalo = метилована кров
+reagent-desc-bloodallulalo = Давня алкілатна форма крові. Відомо, що швидко випаровується після розливу.

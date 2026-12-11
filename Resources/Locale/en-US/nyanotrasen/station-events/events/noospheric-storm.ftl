@@ -1,1 +1,1 @@
-station-event-noospheric-storm-announcement = Noöspheric storm detected. Psionic registries may need updating, and mantes should be on high alert.
+station-event-noospheric-storm-announcement = Виявлено ноосферну бурю. Псіонічні реєстри може бути потрібно оновити, а богомолам варто бути напоготові.

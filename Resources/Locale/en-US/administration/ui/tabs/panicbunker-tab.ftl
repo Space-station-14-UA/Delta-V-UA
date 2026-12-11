@@ -1,24 +1,24 @@
 ﻿admin-ui-panic-bunker-window-title = Panic Bunker
 
-admin-ui-panic-bunker-enabled = Panic Bunker Enabled
-admin-ui-panic-bunker-disabled = Panic Bunker Disabled
-admin-ui-panic-bunker-tooltip = The panic bunker restricts players from joining if their account is too new or they do not have enough overall playtime on this server.
+admin-ui-panic-bunker-enabled = Panic Bunker увімкнено
+admin-ui-panic-bunker-disabled = Panic Bunker вимкнено
+admin-ui-panic-bunker-tooltip = Panic Bunker обмежує вхід гравцям, чий обліковий запис надто новий або в кого замало загального часу гри на цьому сервері.
 
-admin-ui-panic-bunker-disable-automatically = Disable Automatically
-admin-ui-panic-bunker-disable-automatically-tooltip = Disables the panic bunker automatically when an admin connects.
-admin-ui-panic-bunker-enable-automatically = Enable Automatically
-admin-ui-panic-bunker-enable-automatically-tooltip = Enables the panic bunker automatically when no admins are online.
+admin-ui-panic-bunker-disable-automatically = Вимикати автоматично
+admin-ui-panic-bunker-disable-automatically-tooltip = Автоматично вимикає panic bunker, коли підключається адміністратор.
+admin-ui-panic-bunker-enable-automatically = Увімкнювати автоматично
+admin-ui-panic-bunker-enable-automatically-tooltip = Автоматично вмикає panic bunker, коли немає адміністраторів у мережі.
 
-admin-ui-panic-bunker-count-deadminned-admins = Count Deadmins
-admin-ui-panic-bunker-count-deadminned-admins-tooltip = Count deadminned admins when automatically enabling and disabling the panic bunker.
+admin-ui-panic-bunker-count-deadminned-admins = Враховувати деадмінів
+admin-ui-panic-bunker-count-deadminned-admins-tooltip = Враховувати адміністраторів, що зняли з себе права, під час автоматичного вмикання та вимикання panic bunker.
 
-admin-ui-panic-bunker-show-reason = Show Reason
-admin-ui-panic-bunker-show-reason-tooltip = Show the user why they were blocked from connecting by the panic bunker.
+admin-ui-panic-bunker-show-reason = Показувати причину
+admin-ui-panic-bunker-show-reason-tooltip = Показувати користувачу, чому panic bunker заблокував йому підключення.
 
-admin-ui-panic-bunker-min-account-age = Min. Account Age
-admin-ui-panic-bunker-min-overall-minutes = Min. Overall Playtime
+admin-ui-panic-bunker-min-account-age = Мін. вік облікового запису
+admin-ui-panic-bunker-min-overall-minutes = Мін. загальний час гри
 
-admin-ui-panic-bunker-is-enabled = The panic bunker is currently enabled.
+admin-ui-panic-bunker-is-enabled = Panic Bunker зараз увімкнено.
 
-admin-ui-panic-bunker-enabled-admin-alert = The panic bunker has been enabled.
-admin-ui-panic-bunker-disabled-admin-alert = The panic bunker has been disabled.
+admin-ui-panic-bunker-enabled-admin-alert = Panic Bunker було увімкнено.
+admin-ui-panic-bunker-disabled-admin-alert = Panic Bunker було вимкнено.

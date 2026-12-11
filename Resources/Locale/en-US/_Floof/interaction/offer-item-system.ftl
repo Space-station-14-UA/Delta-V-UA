@@ -1,19 +1,19 @@
-ui-options-function-offer-item = Offer Item
+ui-options-function-offer-item = Запропонувати предмет
 
-offer-item-empty-hand = You don't have anything in your hand to give!
+offer-item-empty-hand = У вашій руці немає нічого, що можна дати!
 
-offer-item-full-hand = Your hand isn't free to receive the item.
+offer-item-full-hand = Ваша рука не вільна, щоб взяти предмет.
 
-offer-item-try-give = You offer {THE($item)} to {$target}.
-offer-item-try-give-target = {CAPITALIZE(THE($user))} offers you {THE($item)}.
+offer-item-try-give = Ви пропонуєте {THE($item)} гравцю {$target}.
+offer-item-try-give-target = {CAPITALIZE(THE($user))} пропонує вам {THE($item)}.
 
-offer-item-give = You handed {THE($item)} to {$target}.
-offer-item-give-other = {CAPITALIZE(THE($user))} handed {THE($item)} to {$target}.
-offer-item-give-target = {CAPITALIZE(THE($user))} handed you {THE($item)}.
+offer-item-give = Ви передали {THE($item)} гравцю {$target}.
+offer-item-give-other = {CAPITALIZE(THE($user))} передав {THE($item)} гравцю {$target}.
+offer-item-give-target = {CAPITALIZE(THE($user))} передав вам {THE($item)}.
 
-offer-item-no-give = You stop offering {THE($item)} to {$target}.
-offer-item-no-give-target = {CAPITALIZE(THE($user))} is no longer offering {THE($item)} to you.
+offer-item-no-give = Ви припиняєте пропонувати {THE($item)} гравцю {$target}.
+offer-item-no-give-target = {CAPITALIZE(THE($user))} більше не пропонує вам {THE($item)}.
 
 
-alerts-offer-name = Accept Offer
-alerts-offer-desc = Click this alert to accept the item offered to you.
+alerts-offer-name = Прийняти пропозицію
+alerts-offer-desc = Натисніть на це сповіщення, щоб прийняти запропонований вам предмет.

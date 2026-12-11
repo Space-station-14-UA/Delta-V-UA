@@ -7,7 +7,7 @@ comp-gas-canister-ui-port-connected = З'єднано
 comp-gas-canister-ui-port-disconnected = Не з'єднано
 
 comp-gas-canister-ui-holding-tank-status = Мобільний балон
-comp-gas-canister-ui-holding-tank-label = Tank Label:
+comp-gas-canister-ui-holding-tank-label = Назва балона:
 comp-gas-canister-ui-holding-tank-label-empty = Порожній
 comp-gas-canister-ui-holding-tank-pressure = Тиск:
 comp-gas-canister-ui-holding-tank-eject = Вийняти

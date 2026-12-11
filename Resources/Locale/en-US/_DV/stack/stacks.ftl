@@ -1,16 +1,16 @@
-stack-sharkminnow-chitin = sharkminnow chitin
-stack-bluespace = bluespace
-stack-normality-crystal = normality crystal
-stack-entropy = mote of entropy
+stack-sharkminnow-chitin = хітин акули-минноу
+stack-bluespace = блеспейс
+stack-normality-crystal = кристал нормальності
+stack-entropy = крупинка ентропії
 
-stack-rough-bluespace = rough bluespace
-stack-treatcoin = treatcoin
+stack-rough-bluespace = необроблений блеспейс
+stack-treatcoin = монетка-ласощі
 
 ## Biogenerator plastic
-stack-biogenerator-plastic1 = plastic (single)
-stack-biogenerator-plastic10 = plastic (10)
-stack-biogenerator-plastic30 = plastic (30)
+stack-biogenerator-plastic1 = пластик (один)
+stack-biogenerator-plastic10 = пластик (10)
+stack-biogenerator-plastic30 = пластик (30)
 
-stack-frosting = frosting
+stack-frosting = глазур
 
-stack-mowed-astro-snow-floor = mowed astro-snow floor
+stack-mowed-astro-snow-floor = скошена астро-сніжна підлога

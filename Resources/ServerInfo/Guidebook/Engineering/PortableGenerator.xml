@@ -1,8 +1,8 @@
 <Document>
-  # Portable Generators
+  # Портативні генератори
 
-  The "P.A.C.M.A.N." line of portable generators are used to provide emergency or supplemental power to key rooms, areas, or even departments.
-  They are easy to set up and maintain, and can be used to power critical systems and areas in the event of a power outage.
+  Лінійка портативних генераторів «P.A.C.M.A.N.» використовується для аварійного або додаткового живлення ключових кімнат, зон чи навіть цілих відділів.
+  Їх легко встановити й обслуговувати, і вони можуть живити критичні системи та зони в разі відключення енергії.
 
   <Box>
     <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N." />
@@ -10,21 +10,21 @@
     <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="S.U.P.E.R.P.A.C.M.A.N." />
   </Box>
 
-  # The Junior
+  # Молодший
 
   <Box>
     <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N." />
     <GuideEntityEmbed Entity="WeldingFuelTank" />
   </Box>
 
-  The J.R.P.A.C.M.A.N. can be found across the station in maintenance shafts, and is ideal for crew to set up themselves whenever there are power issues.
-  Its output of up to [color=orange][protodata="PortableGeneratorJrPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] W[/color] is enough to power a room or two, which can prove invaluable in a place like Medbay or Chemistry in the Medical Department.
+  J.R.P.A.C.M.A.N. можна знайти по всій станції в технічних шахтах, і він ідеально підходить для того, щоб екіпаж самостійно його встановив, коли виникають проблеми з енергією.
+  Його потужність до [color=orange][protodata="PortableGeneratorJrPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вт[/color] вистачає на одну-дві кімнати, що може виявитися безцінним у таких місцях, як медвідділ або хімія в медичному відділі.
 
-  Setup is incredibly easy: wrench it down above an [color=green]LV[/color] power cable, give it some welding fuel, and start it up.
+  Встановлення надзвичайно просте: закрутіть його гайковим ключем над [color=green]кабелем НН[/color], залийте трохи пального для зварювання і запускайте.
 
-  Welding fuel is the only fuel source the J.R.P.A.C.M.A.N. can use and it can be found in welding fuel tanks across the station, commonly in maintenance areas.
+  Пальне для зварювання — єдине паливо, яке може використовувати J.R.P.A.C.M.A.N.; його можна знайти в баках пальнего по всій станції, здебільшого в технічних зонах.
 
-  # The Big Ones
+  # Великі
 
   <Box>
     <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
@@ -36,12 +36,12 @@
     <GuideEntityEmbed Entity="SheetUranium" />
   </Box>
 
-  The P.A.C.M.A.N. and S.U.P.E.R.P.A.C.M.A.N. is intended for usage by engineering for larger power outages and supplementing power in the event of a deficit.
-  Bootstrapping larger [textlink="engines" link="SingularityTeslaEngine"], powering departments, and so on.
+  P.A.C.M.A.N. та S.U.P.E.R.P.A.C.M.A.N. призначені для використання інженерами під час більших відключень енергії та для підживлення мережі в разі дефіциту.
+  Розкрутка більших [textlink="двигунів" link="SingularityTeslaEngine"], живлення відділів тощо.
 
-  The S.U.P.E.R.P.A.C.M.A.N. boasts a larger power output (up to [color=orange][protodata="PortableGeneratorSuperPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] W[/color]) and longer runtime at maximum output, but scales down to lower outputs less efficiently.
+  S.U.P.E.R.P.A.C.M.A.N. може похвалитися більшою потужністю (до [color=orange][protodata="PortableGeneratorSuperPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вт[/color]) та довшою роботою на максимальній видачі, але менш ефективно знижується до нижчих рівнів видачі.
 
-  They connect directly to [color=yellow]MV[/color] or [color=orange]HV[/color] [textlink="power cables" link="VoltageNetworks"] and are able to switch between them for flexibility.
+  Вони під'єднуються прямо до [color=yellow]СН[/color] або [color=orange]ВН[/color] [textlink="силових кабелів" link="VoltageNetworks"] і можуть перемикатися між ними для гнучкості.
 
-  The S.U.P.E.R.P.A.C.M.A.N and P.A.C.M.A.N require uranium sheets and plasma sheets as fuel, respectively.
+  S.U.P.E.R.P.A.C.M.A.N і P.A.C.M.A.N потребують як палива відповідно листів урану та плазми.
 </Document>

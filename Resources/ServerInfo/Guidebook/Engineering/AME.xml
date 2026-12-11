@@ -1,26 +1,26 @@
 <Document>
-  # Antimatter Engine (AME)
-  The Antimatter Engine is a short-term support generator for the station, providing a sizable chunk of power for a limited time.
+  # Антиматеріальний двигун (AME)
+  Антиматеріальний двигун — це генератор короткочасної підтримки станції, який протягом обмеженого часу дає чималу частку енергії.
 
-  It's mainly used to assist engineers in starting up bigger engines like the [textlink="Singularity Engine" link="SingularityEngine"] or [textlink="Tesla Engine" link="TeslaEngine"], by supplementing the station's [textlink="batteries" link="PowerStorage"] with partial power to extend their runtime.
+  Він використовується головно щоб допомогти інженерам запустити більші двигуни, як-от [textlink="двигун сингулярності" link="SingularityEngine"] або [textlink="двигун Тесли" link="TeslaEngine"], підживлюючи [textlink="батареї" link="PowerStorage"] станції частковою потужністю, щоб продовжити час їхньої роботи.
 
-  ## Construction
-  <Box>Required parts:</Box>
+  ## Будівництво
+  <Box>Необхідні частини:</Box>
   <Box>
   <GuideEntityEmbed Entity="AmeController"/>
   <GuideEntityEmbed Entity="AmePartFlatpack"/>
   <GuideEntityEmbed Entity="AmeJar"/>
   </Box>
 
-  The AME Controller is the part of the AME that outputs power to the station's grid through an [textlink="HV connection" link="VoltageNetworks"].
-  Because of this, you'll want to start your AME construction with the controller on top of an [color=orange]HV wire[/color].
+  Контролер AME — це частина двигуна, яка видає енергію в енергомережу станції через [textlink="з'єднання високої напруги" link="VoltageNetworks"].
+  Тому починати будівництво AME варто з контролера, встановленого на [color=orange]кабель високої напруги[/color].
 
-  Most stations have exposed [color=orange]HV wiring[/color] or designated spots to wrench an AME controller, so that it connects to the grid.
+  На більшості станцій є відкрита [color=orange]проводка високої напруги[/color] або відведені місця для кріплення контролера AME гайковим ключем, щоб він з'єднався з мережею.
 
-  AME shielding is the physical structure that makes the antimatter engine. It's made by converting AME flatpacks into shielding using a multitool.
+  Захисне обшивання AME — це фізична конструкція, з якої складається антиматеріальний двигун. Його роблять, перетворюючи пакети AME на обшивання за допомогою мультитула.
 
-  To construct an AME, start putting down a 3x3 or larger square of AME flatpacks in preparation for construction, making sure to maximize the number of "center" pieces that are surrounded on all eight sides.
-  The greater amount of center pieces, the more cores your AME will have, and the more power it will be able to output safely.
+  Щоб збудувати AME, почніть розкладати квадрат 3×3 або більший із пакетів AME у підготовці до будівництва, намагаючись максимізувати кількість «центральних» частин, оточених з усіх восьми сторін.
+  Чим більше центральних частин, тим більше ядер матиме ваш AME і тим більше енергії він зможе безпечно видавати.
 
   <Box>
     <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
@@ -38,7 +38,7 @@
     <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
   </Box>
 
-  Once this is done, you can use a multitool to convert each AME flatpack into shielding, which should form a finished AME configuration.
+  Коли це зроблено, за допомогою мультитула перетворіть кожен пакет AME на обшивання — має сформуватися завершена конфігурація AME.
 
   <GuideEntityEmbed Entity="AmeController" Caption=""/>
   <Box>
@@ -57,20 +57,20 @@
     <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
   </Box>
   <Box>
-    [color=#999999][italic]An example of a one core setup[italic][/color]
+    [color=#999999][italic]Приклад конфігурації з одним ядром[italic][/color]
   </Box>
 
-  ## Operation
-  To start the AME, insert a fuel jar into the AME controller, and set the safe injection rate.
+  ## Експлуатація
+  Щоб запустити AME, вставте паливну банку в контролер AME та задайте безпечний рівень впорскування.
 
-  The safe injection rate is the point where the AME can safely run without overheating, while maximizing power output.
+  Безпечний рівень впорскування — це значення, за якого AME може стабільно працювати без перегрівання, максимізуючи видачу енергії.
 
-  This rate is always twice the core count.
+  Це значення завжди вдвічі більше за кількість ядер.
 
-  For example, an AME with one core will have a safe injection rate of 2. With two cores, the safe injection rate would be 4, and so on.
+  Наприклад, AME з одним ядром має безпечний рівень впорскування 2. З двома ядрами він дорівнюватиме 4, і так далі.
 
-  Any more than this ratio will eventually result in the engine [color=#ff0000]overheating[/color] and, shortly afterwards, [color=#ff0000]exploding[/color].
+  Будь-яке значення понад це співвідношення згодом призведе до [color=#ff0000]перегрівання[/color] двигуна, а незабаром після цього — до [color=#ff0000]вибуху[/color].
 
-  The AME controller will [textlink="report" link="InspectingPower"] on both the amount of power it is providing to the grid, and the theoretical maximum power it could provide if demanded.
+  Контролер AME [textlink="повідомляє" link="InspectingPower"] як кількість енергії, яку він дає в мережу, так і теоретичну максимальну потужність, яку може видати за потреби.
 
 </Document>

@@ -1,2 +1,2 @@
 # other
-construction-graph-tag-glowstick = a glowstick
+construction-graph-tag-glowstick = світлячок

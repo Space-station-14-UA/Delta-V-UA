@@ -1,11 +1,11 @@
 <Document>
-  # Humans
+  # Люди
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceHuman" Caption=""/>
   </Box>
 
-  Depending on who you ask, humans are either unremarkable or the universal standard to which everything else is compared.
-  They have no special mechanics or notable attributes.
+  Залежно від того, кого питати, люди або непримітні, або є загальним еталоном, з яким порівнюють усе інше.
+  У них немає особливих механік чи помітних якостей.
 
 </Document>

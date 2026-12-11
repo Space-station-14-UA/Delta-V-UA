@@ -1,0 +1,46 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Consumable/Food/Baked/pie.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-FoodPieApple = Яблучний пиріг
+ent-FoodPieApple-desc = Пиріг, наповнений солодкою-пресолодкою любов'ю... або яблуком.
+ent-FoodPieAppleSlice = Шматочок яблучного пирога
+ent-FoodPieBaklava = Пахлава
+ent-FoodPieBaklava-desc = Чудові корисні ласощі з шарів горіхів із тонким тістом.
+ent-FoodPieBaklavaSlice = Шматочок пахлави
+ent-FoodPieBaklavaSlice-desc = Порція чудових корисних ласощів з шарів горіхів із тонким тістом.
+ent-FoodPieBananaCream = Банановий пиріг з кремом
+ent-FoodPieBananaCream-desc = Так само, як удома, на планеті клоунів! ХОНК!
+ent-FoodPieBananaCreamSlice = Шматочок бананового пирога з кремом
+ent-FoodPieBananaCreamSlice-desc = Так само, як удома, на планеті клоунів! ХОНК!
+ent-FoodPieClafoutis = Ягідний клафуті
+ent-FoodPieClafoutis-desc = Жодних чорних птахів — це добрий знак.
+ent-FoodPieClafoutisSlice = Шматочок ягідного клафуті
+ent-FoodPieCherry = Вишневий пиріг
+ent-FoodPieCherry-desc = Смакує настільки добре, що дорослий чоловік розплаче.
+ent-FoodPieCherrySlice = Шматочок вишневого пирога
+ent-FoodPieMeat = М'ясний пиріг
+ent-FoodPieMeat-desc = Старий рецепт перукаря, дуже смачно!
+ent-FoodPieMeatSlice = Шматочок м'ясного пирога
+ent-FoodPiePumpkin = Гарбузовий пиріг
+ent-FoodPiePumpkin-desc = Комусь варто зробити з цього лате!
+ent-FoodPiePumpkinSlice = Шматочок гарбузового пирога
+ent-FoodPieXeno = Пиріг з ксено
+ent-FoodPieXenoSlice = Шматочок пирога з ксено
+ent-FoodPieFrosty = Морозний пиріг
+ent-FoodPieFrosty-desc = Смакує синім і холодним.
+ent-FoodPieFrostySlice = Шматочок морозного пирога
+ent-FoodTartMime = Відкритий пиріг міма
+ent-FoodTartMime-desc = \" \"
+ent-FoodTartMimeSlice = Шматочок відкритого пирога міма
+ent-FoodPieAmanita = Пиріг з мухомором
+ent-FoodPieAmanita-desc = Солодкий і смачний отруйний пиріг.
+ent-FoodPieAmanitaSlice = Шматочок пирога з мухомором
+ent-FoodPiePlump = Пиріг з грибів-шоломів
+ent-FoodPiePlump-desc = Б'юся об заклад, ви обожнюєте страви з грибів-шоломів!
+ent-FoodPiePlumpSlice = Шматочок пирога з грибів-шоломів
+ent-FoodTartGrape = Виноградний відкритий пиріг
+ent-FoodTartGrape-desc = Смачний десерт, який нагадує вам про вино, що ви його так і не зробили.
+ent-FoodTartGapple = Відкритий пиріг із золотим яблуком
+ent-FoodTartGapple-desc = Смачний десерт, який не пройде через металошукач.
+ent-FoodTartCoco = Шоколадний лавовий тарт
+ent-FoodTartCoco-desc = Смачний шоколадний десерт з рідкою серцевиною.

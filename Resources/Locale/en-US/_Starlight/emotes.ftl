@@ -1,5 +1,5 @@
-chat-emote-name-marr = Marr
-chat-emote-name-wurble = Wurble
+chat-emote-name-marr = Марр
+chat-emote-name-wurble = Ворбл
 
-chat-emote-msg-marr = marrs!
-chat-emote-msg-wurble = wurbles!
+chat-emote-msg-marr = маррить!
+chat-emote-msg-wurble = вурблить!

@@ -2,4 +2,4 @@ rat-king-domain-popup = Хмара аміаку випущена в повітр
 
 rat-king-too-hungry = Ти занадто голодний, щоб використати цю здібність.
 
-rat-king-rummage-text = Rummage
+rat-king-rummage-text = Порпатися

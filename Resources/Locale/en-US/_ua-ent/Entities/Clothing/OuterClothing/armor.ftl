@@ -1,0 +1,45 @@
+# Автогенеровані назви/описи сутностей з Entities/Clothing/OuterClothing/armor.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-ClothingOuterArmorBasicSlim = бронежилет
+ent-ClothingOuterArmorBasicSlim-desc = Стрункий бронежилет Типу I, який дає гідний захист від більшості видів пошкоджень.
+ent-ClothingOuterArmorBulletproof = кулестійкий жилет
+ent-ClothingOuterArmorBulletproof-desc = Важкий кулестійкий жилет Типу III, який найкраще захищає того, хто його носить, від традиційної стрілецької зброї та частково від вибухівки.
+ent-ClothingOuterArmorReflective = відбивний жилет
+ent-ClothingOuterArmorReflective-desc = Бронежилет із досконалим захистом від енергетичної зброї.
+ent-ClothingOuterVestDetective = жилет детектива
+ent-ClothingOuterVestDetective-desc = Бронежилет загартованого приватного сищика.
+ent-ClothingOuterArmorCaptainCarapace = панцир капітана
+ent-ClothingOuterArmorCaptainCarapace-desc = Броньований нагрудник, який дає захист, при цьому пропонуючи максимальну мобільність і гнучкість. Виданий лише найкращим зі станції.
+ent-ClothingOuterArmorCentcommCarapace = панцир ЦК
+ent-ClothingOuterArmorCentcommCarapace-desc = Броньований нагрудник, який дає захист, при цьому пропонуючи максимальну мобільність і гнучкість. Виданий лише офіцерам і агентам ЦК.
+ent-ClothingOuterVestWeb = сітчастий жилет
+ent-ClothingOuterVestWeb-desc = Синтетичний бронежилет. Цей має додаткове підвісне спорядження та балістичні пластини.
+ent-ClothingOuterVestWebElite = елітний сітчастий жилет
+ent-ClothingOuterVestWebElite-desc = Синтетичний бронежилет. Цей має додаткове підвісне спорядження та термостійкі волокна.
+ent-ClothingOuterVestWebMerc = сітчастий жилет найманця
+ent-ClothingOuterVestWebMerc-desc = Якісний бронежилет із твердого синтетичного матеріалу. Дивно гнучкий і легкий, попри солідні броньовані пластини.
+ent-ClothingOuterArmorRaid = костюм рейду синдикату
+ent-ClothingOuterArmorRaid-desc = Досить гнучкий і добре броньований костюм із потужним наплічним ліхтариком, виготовлений у культовій криваво-червоній кольоровій схемі «Горлекс Мародер»; він не захищає того, хто його носить, від космосу.
+ent-ClothingOuterArmorRiot = протиударний костюм
+ent-ClothingOuterArmorRiot-desc = Костюм із напівгнучкої полікарбонатної броні з товстою прокладкою для захисту від атак у ближньому бою. Ідеальний для боротьби з хуліганами по всій станції.
+ent-ClothingOuterArmorCult = броня послушника
+ent-ClothingOuterArmorCult-desc = Злий на вигляд шматок броні культу, зроблений з кісток.
+ent-ClothingOuterArmorHeavy = важка броня
+ent-ClothingOuterArmorHeavy-desc = Важкоброньований костюм, який захищає від надмірних пошкоджень.
+ent-ClothingOuterArmorHeavyGreen = важка броня із зеленими акцентами
+ent-ClothingOuterArmorHeavyGreen-desc = Важкоброньований костюм із зеленими акцентами, який захищає від надмірних пошкоджень.
+ent-ClothingOuterArmorHeavyRed = важка броня із червоними акцентами
+ent-ClothingOuterArmorHeavyRed-desc = Важкоброньований костюм із червоними акцентами, який захищає від надмірних пошкоджень.
+ent-ClothingOuterArmorMagusblue = синя броня мага
+ent-ClothingOuterArmorMagusblue-desc = Синій броньований костюм, який дає гарний захист.
+ent-ClothingOuterArmorMagusred = червона броня мага
+ent-ClothingOuterArmorMagusred-desc = Червоний броньований костюм, який дає гарний захист.
+ent-ClothingOuterArmorChangeling = хітинова броня
+ent-ClothingOuterArmorChangeling-desc = Роздуває тіло перевертня в усепоглинаючу хітинову масу броні.
+ent-ClothingOuterArmorBone = кістяна броня
+ent-ClothingOuterArmorBone-desc = Сідає на вас, як друга шкіра.
+ent-ClothingOuterArmorPodWars = броня «Айронклед II»
+ent-ClothingOuterArmorPodWars-desc = Перероблений костюм броні «Айронклед II» — реліквія подових воєн.
+ent-CardArmour = картонна броня
+ent-CardArmour-desc = Середньовічний нагрудник, зроблений з картону.

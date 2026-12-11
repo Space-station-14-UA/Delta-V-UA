@@ -1,3 +1,3 @@
-prayer-verbs-fountainwish = Wish
-prayer-chat-notify-fountainwish = FOUNTAIN WISH
-prayer-popup-notify-fountainwish-sent = You tossed a coin in the fountain, and made a wish...
+prayer-verbs-fountainwish = Загадати
+prayer-chat-notify-fountainwish = БАЖАННЯ ФОНТАНА
+prayer-popup-notify-fountainwish-sent = Ви кинули монетку в фонтан і загадали бажання...

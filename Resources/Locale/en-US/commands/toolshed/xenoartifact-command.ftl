@@ -1,10 +1,10 @@
 command-description-xenoartifact-list =
-    List all EntityUids of spawned artifacts.
+    Показує всі EntityUids створених артефактів.
 command-description-xenoartifact-printMatrix =
-    Prints out matrix that displays all edges between nodes.
+    Виводить матрицю, що показує всі зв'язки між вузлами.
 command-description-xenoartifact-totalResearch =
-    Gets all research points that can be extracted from artifact currently.
+    Повертає всі дослідницькі бали, які зараз можна видобути з артефакту.
 command-description-xenoartifact-averageResearch =
-    Calculates amount of research points average generated xeno artifact will output when fully activated.
+    Обчислює кількість дослідницьких балів, яку в середньому видасть повністю активований ксено-артефакт.
 command-description-xenoartifact-unlockAllNodes =
-    Unlocks all nodes of artifact.
+    Розблоковує всі вузли артефакту.

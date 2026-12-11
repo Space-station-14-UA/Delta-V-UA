@@ -1,16 +1,16 @@
-possession-fail-changeling = There's no soul to tamper with!
-possession-fail-heretic = The power of the mansus prevents you from possessing them!
-possession-fail-ghoul = There's no mind for you to possess!
-possession-fail-devil = You cannot possess another devil!
-possession-fail-ghost = There's no mind for you to possess!
-possession-fail-temporary = There's no mind for you to possess!
-possession-fail-target-dead = There's no mind for you to possess!
-possession-fail-target-shielded = A pesky shield prevents you from prying at their mind!
-possession-fail-target-already-possessed = Someone else has already taken over this mind...
-possession-fail-target-chaplain = A holy force prevents you from possessing this target!
+possession-fail-changeling = Тут немає душі, яку можна чіпати!
+possession-fail-heretic = Сила мансуса не дає вам вселитися в них!
+possession-fail-ghoul = Тут немає розуму, який ви могли б захопити!
+possession-fail-devil = Ви не можете вселитися в іншого диявола!
+possession-fail-ghost = Тут немає розуму, який ви могли б захопити!
+possession-fail-temporary = Тут немає розуму, який ви могли б захопити!
+possession-fail-target-dead = Тут немає розуму, який ви могли б захопити!
+possession-fail-target-shielded = Дратівливий захист не дає вам зазирнути в їхній розум!
+possession-fail-target-already-possessed = Хтось інший уже захопив цей розум...
+possession-fail-target-chaplain = Свята сила не дає вам вселитися в цю ціль!
 
-possession-popup-others = {$target}'s limbs contort in a strange way, {POSS-ADJ($target)} eyes rolling back in {POSS-ADJ($target)} head.
-possession-popup-self = Your soul is forced out of your body!
-possession-end-popup = {$target} seizes up and falls limp to the ground.
+possession-popup-others = Кінцівки {$target} дивно викручуються, а очі закочуються вгору.
+possession-popup-self = Вашу душу силою витискають із тіла!
+possession-end-popup = {$target} сіпається й безсило падає на землю.
 
-possessed-component-examined = You have {$timeremaining} seconds left in this body.
+possessed-component-examined = У цьому тілі вам залишилося {$timeremaining} секунд.

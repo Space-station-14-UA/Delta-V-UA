@@ -1,2 +1,2 @@
-cmd-showradiation-desc = Toggle visibility of radiation rays coming from rad sources
-cmd-showradiation-help = Usage: showradiation
+cmd-showradiation-desc = Перемикає видимість променів радіації від джерел радіації
+cmd-showradiation-help = Використання: showradiation

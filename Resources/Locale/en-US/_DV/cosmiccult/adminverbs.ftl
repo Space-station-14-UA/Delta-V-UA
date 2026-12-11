@@ -1,3 +1,3 @@
-admin-verb-make-cosmiccultist = Make the target into a cosmic cultist.
+admin-verb-make-cosmiccultist = Зробити з цілі культіста Космічного культу.
 
-admin-verb-text-make-cosmiccultist = Make Cosmic Cultist
+admin-verb-text-make-cosmiccultist = Зробити культістом Космічного культу

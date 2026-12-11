@@ -1,8 +1,8 @@
-docking-console-no-shuttle = No Shuttle Detected
+docking-console-no-shuttle = Шатл не виявлено
 docking-console-ftl = FTL
 
-mining-console-window-title = Mining Shuttle Console
-surface-console-window-title = Surface Shuttle Console
+mining-console-window-title = Консоль шахтарського шатла
+surface-console-window-title = Консоль поверхневого шатла
 
-shuttle-destination-lavaland = Lavaland
-shuttle-destination-glacier-surface = Glacier Surface
+shuttle-destination-lavaland = Лаваленд
+shuttle-destination-glacier-surface = Льодовикова поверхня

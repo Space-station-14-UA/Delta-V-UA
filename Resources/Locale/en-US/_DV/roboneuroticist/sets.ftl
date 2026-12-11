@@ -1,39 +1,39 @@
-roboneuroticist-set-commander-name = Drone Commander
+roboneuroticist-set-commander-name = Командир дронів
 roboneuroticist-set-commander-description =
-    You have always led borgs with your own voice, and speak their language.
-    Comes with an additional Weapons Module, a common key, and a Voice Mask
+    Ви завжди керували кіборгами власним голосом і знаєте їхню мову.
+    Містить додатковий модуль зброї, спільний ключ і маску голосу
 
-roboneuroticist-set-saboteur-name = Remote Saboteur
+roboneuroticist-set-saboteur-name = Дистанційний диверсант
 roboneuroticist-set-saboteur-description =
-    Making engineers miserable is your life's mission.
-    Comes with an additional two RCD Modules, and a Powersink.
+    Зробити життя інженерів нещасним — місія вашого життя.
+    Містить додаткові два модулі RCD і поглинач енергії.
 
-roboneuroticist-set-mechanic-name = Field Mechanic
+roboneuroticist-set-mechanic-name = Польовий механік
 roboneuroticist-set-mechanic-description =
-    Leading from the front is your calling, repairing your borgs is your goal.
-    Comes with an Syndicate Thermal Hardsuit, and a set of Advanced Tools
+    Керувати з передової — ваше покликання, лагодити своїх кіборгів — ваша мета.
+    Містить термальний скафандр Синдикату та набір просунутих інструментів
 
-roboneuroticist-set-infiltrator-name = Obfuscation Specialist
+roboneuroticist-set-infiltrator-name = Спеціаліст із маскування
 roboneuroticist-set-infiltrator-description =
-    Subterfuge is the name of the game, and you know that better than anyone.
-    Comes with a Saboteur Cyborg, a RCD Module, and an Energy Sword Module.
+    Таємність — назва цієї гри, і ви знаєте це краще за будь-кого.
+    Містить кіборга-диверсанта, модуль RCD і модуль енергетичного меча.
 
-roboneuroticist-set-warmonger-name = Mechanical Rage
+roboneuroticist-set-warmonger-name = Механічна лють
 roboneuroticist-set-warmonger-description =
-    Sometimes you just need a little more gun.
-    Comes with a fully equipped Syndicate Assault Cyborg.
+    Іноді вам просто потрібно трохи більше зброї.
+    Містить повністю обладнаного штурмового кіборга Синдикату.
 
-roboneuroticist-set-clown-name = Robotic Humor
+roboneuroticist-set-clown-name = Роботизований гумор
 roboneuroticist-set-clown-description =
-    Madness and recklessness define you, you have no grip on reality.
-    Comes with Clown gear, a service borg ready for emagging, and a jonkbot.
+    Божевілля й безрозсудність визначають вас, ви не маєте жодної хватки над реальністю.
+    Містить клоунське спорядження, сервісного кіборга, готового до емагження, і жонкбота.
 
-roboneuroticist-set-pirate-name = Synthetic Scallywags
+roboneuroticist-set-pirate-name = Синтетичні пирати
 roboneuroticist-set-pirate-description =
-    You are a pirate, and you will take what you want.
-    Comes with a Cannon Module, 2 Buccaneer Modules, A Pirate Capn's Hardsuit, and a pile of pirate hats.
+    Ви пірат і візьмете те, чого забажаєте.
+    Містить модуль гармати, 2 модулі корсара, скафандр піратського капітана та купу піратських капелюхів.
 
-roboneurotocist-set-malpractice-name = Medical Malpractictioner
+roboneurotocist-set-malpractice-name = Медичний шарлатан
 roboneurotocist-set-malpractice-description =
-    Mad science is your game, and you love to play it.
-    Comes with Assorted surgical implements, a Syndicate Medical Cyborg, Interdyne Defib, a borg sleep hypo, and some fancy surgical gloves.
+    Божевільна наука — ваша гра, і ви любите в неї грати.
+    Містить різні хірургічні інструменти, медичного кіборга Синдикату, дефібрилятор Інтердайн, кіборзький сонний гипоспрей і пару модних хірургічних рукавичок.

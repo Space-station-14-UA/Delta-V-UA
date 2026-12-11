@@ -1,35 +1,35 @@
 ﻿guidebook-reagent-effect-description =
     {$quantity ->
         [0] {""}
-        *[other] If there is at least {$quantity}u {$reagent},{" "}
+        *[other] Якщо присутні щонайменше {$quantity}u {$reagent},{" "}
     }{$chance ->
         [1] { $effect }
-        *[other] Has a { NATURALPERCENT($chance, 2) } chance to { $effect }
+        *[other] Має { NATURALPERCENT($chance, 2) } шанс, щоб { $effect }
     }{ $conditionCount ->
         [0] .
-        *[other] {" "}when { $conditions }.
+        *[other] {" "}якщо { $conditions }.
     }
 
 guidebook-reagent-name = [bold][color={$color}]{CAPITALIZE($name)}[/color][/bold]
-guidebook-reagent-recipes-header = Recipe
+guidebook-reagent-recipes-header = Рецепт
 guidebook-reagent-recipes-reagent-display = [bold]{$reagent}[/bold] \[{$ratio}\]
-guidebook-reagent-sources-header = Sources
+guidebook-reagent-sources-header = Джерела
 guidebook-reagent-sources-ent-wrapper = [bold]{$name}[/bold] \[1\]
-guidebook-reagent-sources-gas-wrapper = [bold]{$name} (gas)[/bold] \[1\]
-guidebook-reagent-effects-header = Effects
-guidebook-reagent-effects-metabolism-stage-rate = [bold]{$stage}[/bold] [color=gray]({$rate} units per second)[/color]
-guidebook-reagent-effects-metabolite-item = {$reagent} at a rate of { NATURALPERCENT($rate, 2) }
-guidebook-reagent-effects-metabolites = Metabolizes into { $items }.
-guidebook-reagent-plant-metabolisms-header = Plant Metabolism
-guidebook-reagent-plant-metabolisms-rate = [bold]Plant Metabolism[/bold] [color=gray](1 unit every 3 seconds as base)[/color]
-guidebook-reagent-physical-description = [italic]Seems to be {$description}.[/italic]
+guidebook-reagent-sources-gas-wrapper = [bold]{$name} (газ)[/bold] \[1\]
+guidebook-reagent-effects-header = Ефекти
+guidebook-reagent-effects-metabolism-stage-rate = [bold]{$stage}[/bold] [color=gray]({$rate} одиниць за секунду)[/color]
+guidebook-reagent-effects-metabolite-item = {$reagent} зі швидкістю { NATURALPERCENT($rate, 2) }
+guidebook-reagent-effects-metabolites = Метаболізується в { $items }.
+guidebook-reagent-plant-metabolisms-header = Метаболізм рослин
+guidebook-reagent-plant-metabolisms-rate = [bold]Метаболізм рослин[/bold] [color=gray](1 одиниця кожні 3 секунди за базовою швидкістю)[/color]
+guidebook-reagent-physical-description = [italic]Здається, {$description}.[/italic]
 guidebook-reagent-recipes-mix-info = {$minTemp ->
     [0] {$hasMax ->
-            [true] {CAPITALIZE($verb)} below {NATURALFIXED($maxTemp, 2)}K
+            [true] {CAPITALIZE($verb)} нижче {NATURALFIXED($maxTemp, 2)}K
             *[false] {CAPITALIZE($verb)}
         }
     *[other] {CAPITALIZE($verb)} {$hasMax ->
-            [true] between {NATURALFIXED($minTemp, 2)}K and {NATURALFIXED($maxTemp, 2)}K
-            *[false] above {NATURALFIXED($minTemp, 2)}K
+            [true] між {NATURALFIXED($minTemp, 2)}K і {NATURALFIXED($maxTemp, 2)}K
+            *[false] вище {NATURALFIXED($minTemp, 2)}K
         }
 }

@@ -1,7 +1,7 @@
-﻿<Document>
-  # Pipes
-  Pipes are used to distribute gasses from one place to another.
-  There are a wide variety of pipes available to construct:
+<Document>
+  # Труби
+  Труби використовуються для розподілу газів з одного місця в інше.
+  Для будівництва доступна широка різноманітність труб:
 
   <Box>
     <GuideEntityEmbed Entity="GasPipeStraight" Caption="straight"/>
@@ -11,15 +11,15 @@
     <GuideEntityEmbed Entity="GasPipeFourway" Caption="fourway"/>
   </Box>
 
-  Pipes will [color=#a4885c]automatically connect[/color] to other pipes when anchored (or wrenched) to the hull to form a [textlink="network of pipes." link="PipeNetworks"]
-  A network of pipes is commonly called a [textlink="pipenet" link="PipeNetworks"].
+  Труби [color=#a4885c]автоматично з'єднуються[/color] з іншими трубами, коли закріплені (або прикручені ключем) до корпусу, утворюючи [textlink="мережу труб." link="PipeNetworks"]
+  Мережу труб зазвичай називають [textlink="трубопроводом" link="PipeNetworks"].
 
-  Pipes will [color=red]not connect[/color] to pipes that are already connected to a different pipe.
-  For example, building a bent pipe on top of a straight pipe to form a makeshift T-junction will not work.
+  Труби [color=red]не з'єднуються[/color] з трубами, які вже з'єднані з іншою трубою.
+  Наприклад, побудувати зігнуту трубу поверх прямої, щоб утворити саморобний Т-подібний стик, не вдасться.
 
-  However, two pipes can share a tile as long as one isn't obstructing the other's connection to another pipe.
-  For example, two bend pipes can be placed on the same tile, with one moving gas from north to east, and the other moving gas from west to south.
+  Втім, дві труби можуть займати одну плитку, якщо одна не заважає з'єднанню іншої з третьою трубою.
+  Наприклад, дві зігнуті труби можна розмістити на одній плитці: одна переміщує газ із півночі на схід, а друга — із заходу на південь.
 
-  You can color pipes (and most equipment that handles gasses) using a spray painter.
-  This is commonly done to distinguish the air and waste components of the station's Distro pipenet.
+  Труби (і більшість обладнання, що працює з газами) можна пофарбувати за допомогою аерозольного фарбувальника.
+  Це зазвичай робиться, щоб розрізняти повітряну та відходову частини дистрибуційного трубопроводу станції.
 </Document>

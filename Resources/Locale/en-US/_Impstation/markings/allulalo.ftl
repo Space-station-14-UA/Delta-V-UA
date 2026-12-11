@@ -1,51 +1,51 @@
 # Chest
 
-marking-AllulaloUnderbelly = Underbelly
-marking-AllulaloUnderbelly-allulaloChestUnderbelly = Underbelly
+marking-AllulaloUnderbelly = Черевце
+marking-AllulaloUnderbelly-allulaloChestUnderbelly = Черевце
 
-marking-AllulaloChestHeartMonitor = Heart Monitor
-marking-AllulaloChestHeartMonitor-allulaloChestHeartMonitor = Heart monitor
+marking-AllulaloChestHeartMonitor = Кардіомонітор
+marking-AllulaloChestHeartMonitor-allulaloChestHeartMonitor = Кардіомонітор
 
 # Head
 
-marking-AllulaloHeadUnderbelly = Chin
-marking-AllulaloHeadUnderbelly-allulaloHeadUnderbelly = Chin
+marking-AllulaloHeadUnderbelly = Підборіддя
+marking-AllulaloHeadUnderbelly-allulaloHeadUnderbelly = Підборіддя
 
-marking-AllulaloHeadNeckFluff = Neck Plumage
-marking-AllulaloHeadNeckFluff-allulaloHeadNeckFluff = Plumage
+marking-AllulaloHeadNeckFluff = Шийне оперення
+marking-AllulaloHeadNeckFluff-allulaloHeadNeckFluff = Оперення
 
-marking-AllulaloHeadSpikes = Head Spikes
-marking-AllulaloHeadSpikes-allulaloHeadSpikes = Head spikes
+marking-AllulaloHeadSpikes = Шипи на голові
+marking-AllulaloHeadSpikes-allulaloHeadSpikes = Шипи на голові
 
-marking-AllulaloHeadNeckPlumageOutrageous = Neck Plumage (Outrageous)
-marking-AllulaloHeadNeckPlumageOutrageous-allulaloHeadNeckPlumageOutrageous = Plumage
+marking-AllulaloHeadNeckPlumageOutrageous = Шийне оперення (химерне)
+marking-AllulaloHeadNeckPlumageOutrageous-allulaloHeadNeckPlumageOutrageous = Оперення
 
 # Snout
 
 # Eyes
 
-marking-AllulaloEyesDefault = Eyes (Default)
-marking-AllulaloEyesDefault-allulaloEyesDefaultLeft = Left eye
-marking-AllulaloEyesDefault-allulaloEyesDefaultRight = Right eye
+marking-AllulaloEyesDefault = Очі (стандартні)
+marking-AllulaloEyesDefault-allulaloEyesDefaultLeft = Ліве око
+marking-AllulaloEyesDefault-allulaloEyesDefaultRight = Праве око
 
-marking-AllulaloEyesUnshaded = Eyes (Glowing)
-marking-AllulaloEyesUnshaded-allulaloEyesUnshadedLeft = Left eye
-marking-AllulaloEyesUnshaded-allulaloEyesUnshadedRight = Right eye
+marking-AllulaloEyesUnshaded = Очі (сяючі)
+marking-AllulaloEyesUnshaded-allulaloEyesUnshadedLeft = Ліве око
+marking-AllulaloEyesUnshaded-allulaloEyesUnshadedRight = Праве око
 
 # RArm
 
-marking-AllulaloWingsDefault = Default Wings
-marking-AllulaloWingsDefault-allulaloArmDefaultRight = Wing (Right)
-marking-AllulaloWingsDefault-allulaloArmDefaultLeft = Wing (Left)
+marking-AllulaloWingsDefault = Стандартні крила
+marking-AllulaloWingsDefault-allulaloArmDefaultRight = Крило (праве)
+marking-AllulaloWingsDefault-allulaloArmDefaultLeft = Крило (ліве)
 
-marking-AllulaloWingsSplit = Split Wings
-marking-AllulaloWingsSplit-allulaloArmSplit1 = Lower feathers
-marking-AllulaloWingsSplit-allulaloArmSplit2 = Upper feathers
+marking-AllulaloWingsSplit = Розділені крила
+marking-AllulaloWingsSplit-allulaloArmSplit1 = Нижнє пір'я
+marking-AllulaloWingsSplit-allulaloArmSplit2 = Верхнє пір'я
 
-marking-AllulaloWingsOwl = Diving Wings
-marking-AllulaloWingsOwl-allulaloArmOwl1 = Middle feathers
-marking-AllulaloWingsOwl-allulaloArmOwl2 = Pattern feathers
-marking-AllulaloWingsOwl-allulaloArmOwl3 = Flight feathers
+marking-AllulaloWingsOwl = Пірнаючі крила
+marking-AllulaloWingsOwl-allulaloArmOwl1 = Середнє пір'я
+marking-AllulaloWingsOwl-allulaloArmOwl2 = Візерункове пір'я
+marking-AllulaloWingsOwl-allulaloArmOwl3 = Махове пір'я
 
 # LArm
 
@@ -53,9 +53,9 @@ marking-AllulaloWingsOwl-allulaloArmOwl3 = Flight feathers
 
 # LLeg
 
-marking-AllulaloLegUnderbellyDefault= Underbelly 
-marking-AllulaloLegUnderbellyDefault-allulaloLegUnderbellyDefaultLeft = left leg underbelly
-marking-AllulaloLegUnderbellyDefault-allulaloLegUnderbellyDefaultRight = right leg underbelly
+marking-AllulaloLegUnderbellyDefault= Черевце 
+marking-AllulaloLegUnderbellyDefault-allulaloLegUnderbellyDefaultLeft = черевце лівої ноги
+marking-AllulaloLegUnderbellyDefault-allulaloLegUnderbellyDefaultRight = черевце правої ноги
 
 # UndergarmentBottom
 
@@ -63,8 +63,8 @@ marking-AllulaloLegUnderbellyDefault-allulaloLegUnderbellyDefaultRight = right l
 
 # LFoot
 
-marking-AllulaloLegPlumage= Excessive Feathers
-marking-AllulaloLegPlumage-allulaloLegPlumage = plumage
+marking-AllulaloLegPlumage= Надмірне пір'я
+marking-AllulaloLegPlumage-allulaloLegPlumage = оперення
 
 # RFoot
 
@@ -80,47 +80,47 @@ marking-AllulaloLegPlumage-allulaloLegPlumage = plumage
 
 # HeadTop
 
-marking-AllulaloHeadTopHorn = Horn
-marking-AllulaloHeadTopHorn-allulaloHeadTopHorn = Horn
+marking-AllulaloHeadTopHorn = Ріг
+marking-AllulaloHeadTopHorn-allulaloHeadTopHorn = Ріг
 
-marking-AllulaloHeadTopFeathers = Fancy Feathers
-marking-AllulaloHeadTopFeathers-allulaloHeadTopFeathers = Feathers
+marking-AllulaloHeadTopFeathers = Розкішне пір'я
+marking-AllulaloHeadTopFeathers-allulaloHeadTopFeathers = Пір'я
 
-marking-AllulaloHeadTopCurvedHorns = Curved Horns
-marking-AllulaloHeadTopCurvedHorns-allulaloHeadTopCurvedHorns = Horns
+marking-AllulaloHeadTopCurvedHorns = Загнуті роги
+marking-AllulaloHeadTopCurvedHorns-allulaloHeadTopCurvedHorns = Роги
 
-marking-AllulaloHeadTopSweptHorns = Swept horns
-marking-AllulaloHeadTopSweptHorns-allulaloHeadTopSweptHorns = Horns
+marking-AllulaloHeadTopSweptHorns = Відкинуті роги
+marking-AllulaloHeadTopSweptHorns-allulaloHeadTopSweptHorns = Роги
 
-marking-AllulaloHeadTopStubHorns = Stub Horns
-marking-AllulaloHeadTopStubHorns-allulaloHeadTopStubHorns = Horns
+marking-AllulaloHeadTopStubHorns = Обрубані роги
+marking-AllulaloHeadTopStubHorns-allulaloHeadTopStubHorns = Роги
 
-marking-AllulaloHeadTopPlumage1 = Plumage (Bold)
-marking-AllulaloHeadTopPlumage1-allulaloHeadTopPlumage1 = feathers
+marking-AllulaloHeadTopPlumage1 = Оперення (виразне)
+marking-AllulaloHeadTopPlumage1-allulaloHeadTopPlumage1 = пір'я
 
-marking-AllulaloHeadTopPlumage2 = Plumage (Brash)
-marking-AllulaloHeadTopPlumage2-allulaloHeadTopPlumage2 = feathers
+marking-AllulaloHeadTopPlumage2 = Оперення (зухвале)
+marking-AllulaloHeadTopPlumage2-allulaloHeadTopPlumage2 = пір'я
 
 # Tail
 
-marking-AllulaloTailDefault = Tail (default)
-marking-AllulaloTailDefault-allulaloTailDefault = Tail
-marking-AllulaloTailDefault-allulaloTailDefault2 = Feathers
-marking-AllulaloTailDefault-allulaloTailDefault3 = Underbelly
+marking-AllulaloTailDefault = Хвіст (стандартний)
+marking-AllulaloTailDefault-allulaloTailDefault = Хвіст
+marking-AllulaloTailDefault-allulaloTailDefault2 = Пір'я
+marking-AllulaloTailDefault-allulaloTailDefault3 = Черевце
 
-marking-AllulaloTailThick = Thick Tail
-marking-AllulaloTailThick-allulaloTailLarge = Tail
-marking-AllulaloTailThick-allulaloTailLarge2 = Underbelly
-marking-AllulaloTailThick-allulaloTailLarge3 = Spikes
+marking-AllulaloTailThick = Товстий хвіст
+marking-AllulaloTailThick-allulaloTailLarge = Хвіст
+marking-AllulaloTailThick-allulaloTailLarge2 = Черевце
+marking-AllulaloTailThick-allulaloTailLarge3 = Шипи
 
-marking-AllulaloTailThickSpikes = Thick Tail with Spikes
-marking-AllulaloTailThickSpikes-allulaloTailLarge = Tail
-marking-AllulaloTailThickSpikes-allulaloTailLarge2 = Underbelly
-marking-AllulaloTailThickSpikes-allulaloTailLarge3 = Spikes
+marking-AllulaloTailThickSpikes = Товстий хвіст із шипами
+marking-AllulaloTailThickSpikes-allulaloTailLarge = Хвіст
+marking-AllulaloTailThickSpikes-allulaloTailLarge2 = Черевце
+marking-AllulaloTailThickSpikes-allulaloTailLarge3 = Шипи
 
-marking-AllulaloTailTuft = Tuft Tail
-marking-AllulaloTailTuft-allulaloTailTuft = Tail
-marking-AllulaloTailTuft-allulaloTailTuft2 = Underbelly
-marking-AllulaloTailTuft-allulaloTailTuft3 = Feathers
+marking-AllulaloTailTuft = Хвіст з пучком
+marking-AllulaloTailTuft-allulaloTailTuft = Хвіст
+marking-AllulaloTailTuft-allulaloTailTuft2 = Черевце
+marking-AllulaloTailTuft-allulaloTailTuft3 = Пір'я
 
 # RArmExtension

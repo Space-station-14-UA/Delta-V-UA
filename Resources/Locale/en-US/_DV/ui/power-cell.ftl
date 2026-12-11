@@ -1,1 +1,1 @@
-power-cell-disabled = Power cell disabled
+power-cell-disabled = Елемент живлення вимкнено

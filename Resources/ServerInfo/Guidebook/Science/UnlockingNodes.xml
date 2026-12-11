@@ -1,48 +1,48 @@
 <Document>
-  # Unlocking Nodes
+  # Розблокування вузлів
   <Box>
     <GuideEntityEmbed Entity="ComplexXenoArtifact" Caption=""/>
     <GuideEntityEmbed Entity="ComplexXenoArtifactItem" Caption=""/>
   </Box>
 
-  To activate and unlock nodes on an artifact, you should:
-  - Check a node on the [bold]Analysis Console[/bold] to check its triggers and effects.
-  - Perform the [bold]triggers[/bold] listed in the console. Some require direct interaction with the artifact, while others may only need the correct environment or a specific action performed nearby.
-  - Once a trigger is successfully performed, the artifact will respond with the message: [italic]"It begins to shift in strange ways..."[/italic]. The [bold]Node Scanner[/bold] will then indicate which specific nodes are being triggered.
+  Щоб активувати та розблокувати вузли на артефакті, слід:
+  - Перевірити вузол на [bold]Консолі аналізу[/bold], щоб дізнатися його тригери та ефекти.
+  - Виконати [bold]тригери[/bold], наведені в консолі. Деякі потребують прямої взаємодії з артефактом, тоді як іншим може бути достатньо правильного середовища чи конкретної дії поблизу.
+  - Коли тригер успішно виконано, артефакт відповість повідомленням: [italic]"It begins to shift in strange ways..."[/italic]. Після цього [bold]Сканер вузлів[/bold] вкаже, які саме вузли активуються.
 
-  Artifacts enter an unlocking state after the first trigger is met. During this state, any remaining triggers must be completed. The unlocking window initially lasts a few seconds and resets each time a new trigger is activated. This window grows longer with each additional node unlocked, giving more time to complete further triggers.
+  Артефакти переходять у стан розблокування після виконання першого тригера. У цьому стані мають бути виконані всі решта тригери. Вікно розблокування спочатку триває кілька секунд і скидається щоразу, коли активується новий тригер. Це вікно подовжується з кожним розблокованим вузлом, даючи більше часу на виконання подальших тригерів.
 
-  Once all required triggers are completed successfully, the artifact will trigger it's effect and a popup will appear saying: [italic]"It slows down, visibly changed."[/italic], and the node will appear as [bold][color=plum]Active[/color][/bold] on the Console.
+  Коли всі потрібні тригери успішно виконано, артефакт запустить свій ефект, і з'явиться спливе повідомлення: [italic]"It slows down, visibly changed."[/italic], а вузол буде позначено на консолі як [bold][color=plum]Активний[/color][/bold].
 
-  If an artifact fails to activate, it will stop resonating and display the message: [italic]"It slows down before uneventfully stopping."[/italic] After this, it enters a cooldown period before it can be activated again.
+  Якщо артефакту не вдається активуватися, він припинить резонувати та покаже повідомлення: [italic]"It slows down before uneventfully stopping."[/italic] Після цього він перейде в період перезарядки, перш ніж його можна буде активувати знову.
 
-  The order of trigger activation [bold]does not matter[/bold] for individual nodes. [italic]However[/italic], some triggers affect multiple nodes. As a rule of thumb, start with a trigger that is unique to the node you want to unlock. Activating a trigger for a different node during this phase prevents the target node from unlocking until the artifact’s cooldown ends.
+  Порядок активації тригерів [bold]не має значення[/bold] для окремих вузлів. [italic]Проте[/italic] деякі тригери впливають на кілька вузлів. Загальне правило: починайте з тригера, унікального для вузла, який ви хочете розблокувати. Активація тригера іншого вузла в цій фазі не дає цільовому вузлу розблокуватися, доки не завершиться перезарядка артефакту.
 
   <GuideReagentEmbed Reagent="Artifexium"/>
 
-  ## Active Nodes
-  Once unlocked, a node is considered active. Only the highest unlocked nodes in a tree’s layer are activatable, lower nodes in the same tree cannot be triggered anymore once a higher node has been activated.
+  ## Активні вузли
+  Після розблокування вузол вважається активним. Активованими можуть бути лише найвищі розблоковані вузли в шарі дерева; нижчі вузли того ж дерева більше не можна активувати після активації вищого вузла.
 
-  Artifacts often have multiple trees. Layer precedence applies within each tree, but different trees operate independently. This means nodes in different trees can be activated simultaneously as long as they are the highest unlocked nodes in their respective trees.
+  Артефакти часто мають кілька дерев. Пріоритет шарів діє в межах кожного дерева, але різні дерева працюють незалежно. Це означає, що вузли в різних деревах можуть активуватися одночасно, якщо вони є найвищими розблокованими вузлами у своїх деревах.
 
-  [bold]Manual activation triggers all unlocked nodes at once and consumes durability.[/bold]
+  [bold]Ручна активація запускає всі розблоковані вузли водночас і витрачає міцність.[/bold]
 
   <GuideReagentEmbed Reagent="ArtifactGlue"/>
 
-  ## Triggers
-  Examples include:
-  - Examining the artifact
-  - Playing an instrument
-  - Damaging or throwing it
-  - Exposing it to gases (plasma, tritium, etc.)
-  - Changing pressure or temperature
-  - Using tools (screwdriver, multitool, crowbar, wrench)
-  - Splashing reagents (blood, water, ammonia, etc.)
-  - Killing something nearby
+  ## Тригери
+  Приклади:
+  - Огляд артефакта
+  - Гра на інструменті
+  - Пошкодження або жбурляння ним
+  - Впорскування газів (плазма, тритій тощо)
+  - Зміна тиску чи температури
+  - Використання інструментів (викрутка, мультитул, лом, гайковий ключ)
+  - Вбризкування реагентів (кров, вода, аміак тощо)
+  - Убивство чогось поблизу
 
-  ## Effects
-  Effects can be:
-  - [color=green]Harmless:[/color] producing plants, animals, or junk
-  - [color=#00ccff]Helpful:[/color] charging batteries, creating instruments or money
-  - [color=red]Hazardous:[/color] anomalies, radiation, explosions, hostile fauna
+  ## Ефекти
+  Ефекти бувають:
+  - [color=green]Безшкідливими:[/color] виробництво рослин, тварин або мотлоху
+  - [color=#00ccff]Корисними:[/color] заряджання батарей, створення інструментів чи грошей
+  - [color=red]Небезпечними:[/color] аномалії, радіація, вибухи, ворожа фауна
 </Document>

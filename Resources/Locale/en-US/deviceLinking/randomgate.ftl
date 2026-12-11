@@ -1,3 +1,3 @@
-random-gate-menu-settings = Success Probability (%):
-random-gate-menu-setup = Random Gate Setup
-random-gate-menu-apply = Apply
+random-gate-menu-settings = Ймовірність успіху (%):
+random-gate-menu-setup = Налаштування випадкового шлюзу
+random-gate-menu-apply = Застосувати

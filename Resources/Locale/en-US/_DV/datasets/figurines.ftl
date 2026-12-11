@@ -1,70 +1,70 @@
-figurines-secretary-1 = One soy latté, coming up.
-figurines-secretary-2 = Who was I meant to send a fax again?
-figurines-secretary-3 = Wait I have a job?
-figurines-secretary-4 = Wait what did you want me to write?
+figurines-secretary-1 = Одне соєве лате, зараз буде.
+figurines-secretary-2 = Кому я мала надіслати факс?
+figurines-secretary-3 = Стоп, у мене є робота?
+figurines-secretary-4 = Стоп, що ви хотіли, щоб я написала?
 
-figurines-cj-1 = Prisoners must be provided with food, water, clothing, free movement within the brig, adequate medical care, access to the Common and Prison radio channels, and moral, spiritual, or legal counseling if requested and available.
-figurines-cj-2 = Hos, demote the Warden.
-figurines-cj-3 = ORDER!!
+figurines-cj-1 = В’язням мають надавати їжу, воду, одяг, вільне пересування в межах брігу, належну медичну допомогу, доступ до спільного та в’язничного радіоканалів, а також моральну, духовну чи юридичну підтримку на запит, якщо вона доступна.
+figurines-cj-2 = ГБ, знизь Наглядача в посаді.
+figurines-cj-3 = ПОРЯДОК!!
 
-figurines-clerk-1 = HOLY $!?& A TRIAL!
-figurines-clerk-2 = Where's my stamp...
-figurines-clerk-3 = No you can’t raid epi without a warrant.
+figurines-clerk-1 = СВЯТИЙ $!?& ТАКЕ СУДОВЕ ЗАСІДАННЯ!
+figurines-clerk-2 = Де мій штамп...
+figurines-clerk-3 = Ні, без ордера обшук в Епістеміці не можна.
 
-figurines-corpsman-1 = HOLD STILL SO I CAN HEAL YOU
-figurines-corpsman-2 = Another Perma is crit.
+figurines-corpsman-1 = НЕ РУХАЙСЯ, Я ТЕБЕ ПОЛІКУЮ
+figurines-corpsman-2 = Ще один перма-в’язень у критичному стані.
 
-figurines-gladiator-1 = ORDER MORE BEASTS!!
-figurines-gladiator-2 = parole please.
-figurines-gladiator-3 = BLOOD FOR THE BLOOD GOD.
+figurines-gladiator-1 = ЗАМОВИТИ ЩЕ ЗВІРІВ!!
+figurines-gladiator-2 = умовно-дострокове звільнення будь ласка.
+figurines-gladiator-3 = КРОВ ЗА КРОВ БОГА.
 
-figurines-mantis-1 = CODE WHITE!!
-figurines-mantis-2 = please stop using psionics...
-figurines-mantis-3 = I need to mindbreak the mime.
-figurines-mantis-4 = Pulse is useless.
+figurines-mantis-1 = БІЛИЙ КОД!!
+figurines-mantis-2 = будь ласка, припиніть користуватися псіонікою...
+figurines-mantis-3 = Мені треба зламати розум міму.
+figurines-mantis-4 = Пульс марний.
 
-figurines-prisoner-1 = Plushies and weed please.
-figurines-prisoner-2 = Warden is abusing me!
-figurines-prisoner-3 = Hissssss.
+figurines-prisoner-1 = Іграшки та травку, будь ласка.
+figurines-prisoner-2 = Наглядач мене знущається!
+figurines-prisoner-3 = Шшшшшш.
 
-figurines-prisonguard-1 = What do you mean I need to stay in Perma.
-figurines-prisonguard-2 = No you can't have a knife.
+figurines-prisonguard-1 = Чого це я маю сидіти в Пермабрігу.
+figurines-prisonguard-2 = Ні, ножа тобі не буде.
 
-figurines-prosec-1 = HEARSAY!
-figurines-prosec-2 = He shot the clown? Pardoned.
-figurines-prosec-3 = If you would take a look at this updated autopsy report.
+figurines-prosec-1 = ЧУЖІ СВІДЧЕННЯ!
+figurines-prosec-2 = Він застрелив клоуна? Помилувано.
+figurines-prosec-3 = Прошу ознайомитися з оновленим висновком судово-медичної експертизи.
 
-figurines-roboticist-1 = Wanna get borged?
-figurines-roboticist-2 = I wish I had binary...
+figurines-roboticist-1 = Хочеш стати кіборгом?
+figurines-roboticist-2 = Отакої у мене бінарного каналу...
 
-figurines-slimechem-1 = So much cogni...
-figurines-slimechem-2 = WHO BOMBED MY MEDS?
+figurines-slimechem-1 = Стільки когні...
+figurines-slimechem-2 = ХТО ПІДІРВАВ МОЇ ЛІКИ?
 
-figurines-lpo-1 = BLOOD-RED IN BRIDGE (They're really in engi).
-figurines-lpo-2 = Yes you can have all access.
-figurines-lpo-3 = No YOURE not real.
-figurines-lpo-4 = Nobody reads faxes...
+figurines-lpo-1 = КРОВ’ЯНО-ЧЕРВОНИЙ НА МІСТКУ (насправді вони в інженерному).
+figurines-lpo-2 = Так, звісно, тримай повний доступ.
+figurines-lpo-3 = Ні, це ТИ не справжній.
+figurines-lpo-4 = Ніхто не читає факси...
 
-figurines-synthesis-1 = Uranium please.
-figurines-synthesis-2 = Hey kid wanna buy some stims?
-figurines-synthesis-3 = For the health of Hu- I mean Sophontkind.
-figurines-synthesis-4 = Interdynes, the only Cigarette worth smoking.
+figurines-synthesis-1 = Уран, будь ласка.
+figurines-synthesis-2 = Ей, малюк, не хочеш трохи стимуляторів?
+figurines-synthesis-3 = За здоров’я люде- тобто всіх розумних істот.
+figurines-synthesis-4 = Інтердини — єдині цигарки, які варто курити.
 
-figurines-recruiter-1 = Use my pen. why? Its company policy.
-figurines-recruiter-2 = You're not mindshielded, right?
-figurines-recruiter-3 = Give me back my pen!!
-figurines-recruiter-4 = Did I mention the sign-on bonus?
+figurines-recruiter-1 = Пиши моєю ручкою. Чому? Політика компанії.
+figurines-recruiter-2 = У тебе ж немає психощита, так?
+figurines-recruiter-3 = Поверни мені мою ручку!!
+figurines-recruiter-4 = Я вже згадував про підписальний бонус?
 
-figurines-neuroticist-1 = Borgs shall control the station.
-figurines-neuroticist-2 = MUAHAHAHAHAHAHA.
-figurines-neuroticist-3 = I have come to make an announcement.
-figurines-neuroticist-4 = You work for me now.
+figurines-neuroticist-1 = Кіборги мають керувати станцією.
+figurines-neuroticist-2 = МУАХАХАХАХАХА.
+figurines-neuroticist-3 = Я прибув зробити офіційне оголошення.
+figurines-neuroticist-4 = Тепер ти працюєш на мене.
 
-figurines-cosmiccultist-1 = This is the end.
-figurines-cosmiccultist-2 = It's lambda, not delta.
-figurines-cosmiccultist-3 = Nothing to see here.
-figurines-cosmiccultist-4 = I know, I'm simply breathtaking.
-figurines-cosmiccultist-5 = My cult so cosmic!
-figurines-cosmiccultist-6 = Wanna go stargazing?
-figurines-cosmiccultist-7 = No, I don't know where the rift went.
-figurines-cosmiccultist-8 = Join us. We've got lollipops.
+figurines-cosmiccultist-1 = Це і є кінець.
+figurines-cosmiccultist-2 = Це лямбда, а не дельта.
+figurines-cosmiccultist-3 = Тут немає на що дивитися.
+figurines-cosmiccultist-4 = Знаю, я просто зачаровує.
+figurines-cosmiccultist-5 = Мій культ — такий космічний!
+figurines-cosmiccultist-6 = Хочеш піти подивитися на зорі?
+figurines-cosmiccultist-7 = Ні, я не знаю, куди подівся розлом.
+figurines-cosmiccultist-8 = Доєднуйся. У нас є льодяники.

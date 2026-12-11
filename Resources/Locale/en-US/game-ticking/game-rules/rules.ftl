@@ -1,6 +1,6 @@
 # General
-rule-restarting-in-seconds = Restarting in {$seconds} seconds.
-rule-time-has-run-out = Time has run out!
+rule-restarting-in-seconds = Перезапуск через {$seconds} с.
+rule-time-has-run-out = Час вийшов!
 
 # Respawning
-rule-respawn-in-seconds = Respawning in {$second} seconds...
+rule-respawn-in-seconds = Відродження через {$second} с...

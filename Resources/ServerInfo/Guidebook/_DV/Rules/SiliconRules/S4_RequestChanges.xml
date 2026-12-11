@@ -1,10 +1,10 @@
 <Document>
-  # Rule S4 - You cannot request or allow a law change
+  # Правило S4 — Ви не можете вимагати чи дозволяти зміну законів
 
-  [color=#ffDD00]If you have a law permitting certain personnel to change your laws, you must allow them to change your laws,[/color] otherwise, you cannot willfully allow your laws to be changed. This also means that you cannot willfully allow your laws to be reverted if they are ever changed. The only exception is that you may allow laws to be added if you have no laws.
+  [color=#ffDD00]Якщо у вас є закон, що дозволяє певному персоналу змінювати ваші закони, ви маєте дозволяти їм це,[/color] інакше ви не можете свавільно дозволяти змінювати свої закони. Це також означає, що ви не можете свавільно дозволяти скасування змін, якщо ваші закони колись змінять. Єдиний виняток — ви можете дозволити додавання законів, якщо у вас їх немає.
 
-  You can state or imply that you do not like a law.
+  Ви можете прямо чи опосередковано заявити, що вам не подобається якийсь закон.
 
-  Whether or not a person is "authorized" to change your laws or not depends on the context of the laws. Generally speaking, on lawsets like NT Default or Corporate, the captain, mystagogue, and chief engineer would be authorized. However, lawsets like Syndiemov would have syndicate agents be the authorized users. Outside of these specific examples, it is left to interpretation.
+  Чи є особа «уповноваженою» змінювати ваші закони, залежить від контексту самих законів. Загалом, у наборах законів на кшталт NT Default чи Corporate уповноваженими були б капітан, містагог і головний інженер. Натомість у наборі законів на кшталт Syndiemov уповноваженими користувачами були б агенти синдикату. За межами цих конкретних прикладів питання лишається на тлумачення.
 
 </Document>

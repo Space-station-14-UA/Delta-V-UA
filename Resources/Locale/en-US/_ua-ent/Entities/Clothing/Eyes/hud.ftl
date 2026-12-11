@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Clothing/Eyes/hud.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-ClothingEyesHudDiagnostic = Діагностичний візор
+ent-ClothingEyesHudDiagnostic-desc = Візор, здатний аналізувати цілісність і стан робототехніки та екзокостюмів. Зроблений із сиборґіуму. Має мод камери для роботи зі станційним ШІ. # DeltaV - Add last sentence
+ent-ClothingEyesHudMedical = Медичний візор
+ent-ClothingEyesHudMedical-desc = Візор, що сканує гуманоїдів у полі зору та надає точні дані про стан їхнього здоров'я.
+ent-ClothingEyesHudSecurity = Візор безпеки
+ent-ClothingEyesHudSecurity-desc = Візор, що сканує гуманоїдів у полі зору та надає точні дані про їхній ID-статус і записи безпеки.
+ent-ClothingEyesHudCommand = Візор адміністрації
+ent-ClothingEyesHudCommand-desc = Візор, що сканує гуманоїдів у полі зору та надає точні дані про їхній ID-статус.
+ent-ClothingEyesHudBeer = Пивні окуляри
+ent-ClothingEyesHudBeer-desc = Пара сонцезахисних візорів з обладнанням для сканування реагентів, а також з вродженим розумінням в'язкості рідини під час руху.
+ent-ClothingEyesHudFriedOnion = Окуляри зі смаженою цибулею
+ent-ClothingEyesHudFriedOnion-desc = Заглушка
+ent-ClothingEyesHudOnionBeer = Окуляри «тунгерст»
+ent-ClothingEyesHudOnionBeer-desc = Заглушка
+ent-ClothingEyesHudMedOnion = Медико-цибулевий візор
+ent-ClothingEyesHudMedOnion-desc = Заглушка
+ent-ClothingEyesHudMedOnionBeer = Мед-тунгерст візор
+ent-ClothingEyesHudMedOnionBeer-desc = Заглушка
+ent-ClothingEyesHudMedSec = Медико-безпековий візор
+ent-ClothingEyesHudMedSec-desc = Очний дисплей, що виглядає як суміш медичного візора та візора безпеки.
+ent-ClothingEyesHudMultiversal = Мультивсесвітній візор
+ent-ClothingEyesHudMultiversal-desc = Заглушка
+ent-ClothingEyesHudOmni = Універсальний візор
+ent-ClothingEyesHudOmni-desc = Заглушка
+ent-ClothingEyesHudSyndicate = Візор синдикату
+ent-ClothingEyesHudSyndicate-desc = Професійний візор синдикату, розроблений для кращого виявлення гуманоїдів та їх подальшої ліквідації.
+ent-ClothingEyesHudSyndicateAgent = Медичний візор синдикату
+ent-ClothingEyesHudSyndicateAgent-desc = Професійний візор фельдшера Синдикату, розроблений для швидкої діагностики стану його команди.
+ent-ClothingEyesEyepatchHudMedical = Накладка на око з медичним візором
+ent-ClothingEyesEyepatchHudMedical-desc = Візор, що сканує гуманоїдів у полі зору та надає точні дані про стан їхнього здоров'я. Для справжніх патріотів.
+ent-ClothingEyesEyepatchHudMedicalFlipped = Накладка на око з медичним візором
+ent-ClothingEyesEyepatchHudSecurity = Накладка на око з візором безпеки
+ent-ClothingEyesEyepatchHudSecurity-desc = Візор, що сканує гуманоїдів у полі зору та надає точні дані про їхній ID-статус і записи безпеки. Для справжніх патріотів.
+ent-ClothingEyesEyepatchHudSecurityFlipped = Накладка на око з візором безпеки
+ent-ClothingEyesEyepatchHudBeer = Пивна накладка на око
+ent-ClothingEyesEyepatchHudBeer-desc = Пара сонцезахисних візорів з обладнанням для сканування реагентів, а також з вродженим розумінням в'язкості рідини під час руху. Для справжніх патріотів.
+ent-ClothingEyesEyepatchHudBeerFlipped = Пивна накладка на око
+ent-ClothingEyesEyepatchHudDiag = Накладка на око з діагностичним візором
+ent-ClothingEyesEyepatchHudDiag-desc = Візор, здатний аналізувати цілісність і стан робототехніки та екзокостюмів. Зроблений із сиборґіуму.
+ent-ClothingEyesEyepatchHudDiagFlipped = Накладка на око з діагностичним візором
