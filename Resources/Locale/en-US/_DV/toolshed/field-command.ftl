@@ -1,1 +1,1 @@
-command-description-FieldCommand = Reads the value of a field or property (by name) off of the piped input, resolved the same way vvread does.
+command-description-FieldCommand = Зчитує значення поля або властивості (за назвою) з конвеєрного вводу, розв'язуючи його так само, як vvread.

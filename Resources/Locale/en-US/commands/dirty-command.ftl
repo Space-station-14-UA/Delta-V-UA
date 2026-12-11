@@ -1,2 +1,2 @@
-﻿cmd-dirty-desc = Marks all components on an entity as dirty. If not specified, dirties everything.
-cmd-dirty-help = Usage: dirty [entityUid]
+﻿cmd-dirty-desc = Позначає всі компоненти сутності як брудні. Якщо не вказано, позначає все.
+cmd-dirty-help = Використання: dirty [entityUid]

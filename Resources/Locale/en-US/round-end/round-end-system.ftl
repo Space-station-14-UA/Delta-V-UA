@@ -8,10 +8,10 @@ round-end-system-shuttle-sender-announcement = Станція
 round-end-system-round-restart-eta-announcement = Перезапуск через {$time} {$units}...
 
 eta-units-minutes = {$amount ->
-    [one] minute
-    *[other] minutes
+    [one] хвилину
+    *[other] хвилин
 }
 eta-units-seconds = {$amount ->
-    [one] second
-    *[other] seconds
+    [one] секунду
+    *[other] секунд
 }

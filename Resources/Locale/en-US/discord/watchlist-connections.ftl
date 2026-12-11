@@ -1,14 +1,14 @@
 discord-watchlist-connection-header =
     { $players ->
-        [one] {$players} player on a watchlist has
-        *[other] {$players} players on a watchlist have
-    } connected to {$serverName}
+        [one] {$players} гравець зі списку спостереження підключився
+        *[other] {$players} гравців зі списку спостереження підключилися
+    } до {$serverName}
 
-discord-watchlist-connection-entry = - {$playerName} with message "{$message}"{ $expiry ->
+discord-watchlist-connection-entry = - {$playerName} із повідомленням "{$message}"{ $expiry ->
         [0] {""}
-        *[other] {" "}(expires <t:{$expiry}:R>)
+        *[other] {" "}(спливає <t:{$expiry}:R>)
     }{ $otherWatchlists ->
         [0] {""}
-        [one] {" "}and {$otherWatchlists} other watchlist
-        *[other] {" "}and {$otherWatchlists} other watchlists
+        [one] {" "}та {$otherWatchlists} інший список спостереження
+        *[other] {" "}та {$otherWatchlists} інших списків спостереження
     }

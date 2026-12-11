@@ -1,1 +1,1 @@
-metabolizer-type-allulalo = Allulalo
+metabolizer-type-allulalo = Алулало

@@ -1,6 +1,6 @@
-reagent-effect-status-effect-PsionicallyInsulated = psionic insulation
-reagent-effect-status-effect-PsionicsDisabled = inability to use psionic powers
-reagent-effect-status-effect-Anesthesia = surgical anesthesia
-reagent-effect-status-effect-ScrambledSpeech = scrambled speech
-reagent-effect-status-effect-PainNumbness = inability to sense pain
-reagent-effect-status-effect-RepeatingTelepath = to involuntarily repeat telepathic messages
+reagent-effect-status-effect-PsionicallyInsulated = псіонічна ізоляція
+reagent-effect-status-effect-PsionicsDisabled = нездатність використовувати псіонічні сили
+reagent-effect-status-effect-Anesthesia = хірургічна анестезія
+reagent-effect-status-effect-ScrambledSpeech = сплутане мовлення
+reagent-effect-status-effect-PainNumbness = нездатність відчувати біль
+reagent-effect-status-effect-RepeatingTelepath = мимовільне повторення телепатичних повідомлень

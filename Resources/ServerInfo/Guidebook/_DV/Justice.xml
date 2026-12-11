@@ -1,6 +1,6 @@
 <Document>
-# Justice
-The primary goal of the [color=#a4885c]Justice[/color] department is to uphold space law and process trials in a timely manner.
+# Правосуддя
+Головна мета відділу [color=#a4885c]Правосуддя[/color] — дотримуватися космічного закону і проводити судові процеси вчасно.
 <Box>
 <GuideEntityEmbed Entity="BoxFolderYellow"/>
 <GuideEntityEmbed Entity="BriefcaseBrown"/>
@@ -8,23 +8,23 @@ The primary goal of the [color=#a4885c]Justice[/color] department is to uphold s
 <GuideEntityEmbed Entity="ClothingHeadHatPwig"/>
 </Box>
 
-## Roles
-- The [color=#a4885c]Chief Justice[/color] should act as a judge during trials, and coordinating with Security to prepare upcoming trials or to review previous ones.
-- [color=#a4885c]Attorneys[/color] should represent the defense during trials, and should be contacting prisoners in need of defense or legal assistance. They also play a role as the public defender of the crew, also performing the function of [color=#a4885c]suing[/color] on behalf of the crew when needed.
-- [color=#a4885c]Prosecutors[/color] should represent (what else) the prosecution during trials, and should work with the Security department to prepare trials for court. In the case of an arrest, the Prosecutor should get a statement from the arresting officer about the matter, and is, in the case of felonies, [color=#a4885c]responsible for sentencing[/color]. If available, the prosecutor should work with [color=#a4885c]detectives[/color] to request evidence.
-- [color=#a4885c]Clerks[/color] should prepare witnesses and evidence to be presented and assist trial proceedings during an ongoing trial, and otherwise should assist all clerical facets of the Justice department and all crew. They are also the de facto manager of the [color=#a4885c]courtroom timer[/color], and should ensure pending cases be addressed in order of urgency.
-- Security roles, if present during a trial, should act as the bailiff and ensure the defendant is present. Security, while not required to be present during the entirety of the trial, should be present to enact the Judge's ruling once it is given. Outside of trials, the department of Security should communicate with the Justice Department to ensure current prisoners are handled as needed.
+## Ролі
+- [color=#a4885c]Верховний суддя[/color] має бути суддею під час процесів, а також координувати дії зі службою безпеки, готуючи майбутні процеси або переглядаючи попередні.
+- [color=#a4885c]Адвокати[/color] мають представляти захист під час процесів і зв'язуватися з в'язнями, яким потрібні захист або юридична допомога. Вони також виступають публічними захисниками екіпажу та виконують функцію [color=#a4885c]позовів[/color] від імені екіпажу, коли це потрібно.
+- [color=#a4885c]Прокурори[/color] мають представляти (а що ж ще) обвинувачення під час процесів і працювати з відділом безпеки, готуючи справи до суду. У разі арешту прокурор має отримати від арештовуючого офіцера заяву щодо інциденту, а в разі тяжких злочинів — [color=#a4885c]відповідає за вирок[/color]. За можливості прокурор має співпрацювати з [color=#a4885c]детективами[/color] для запиту доказів.
+- [color=#a4885c]Секретарі[/color] мають готувати свідків і докази для подання та допомагати в перебігу процесу під час слухання; в іншому — допомагати в усіх канцелярських справах відділу правосуддя та всього екіпажу. Вони також є фактичними керівниками [color=#a4885c]судового таймера[/color] і мають стежити, щоб розгляди справ відбувалися за терміновістю.
+- Співробітники безпеки, якщо присутні під час процесу, мають виконувати роль приставів і стежити, щоб обвинувачений був на місці. Безпека, хоч і не зобов'язана бути присутньою весь процес, має бути на місці, щоб виконати вирок судді, коли його оголосять. Поза процесами відділ безпеки має підтримувати зв'язок з відділом правосуддя, щоб чинні в'язні отримували належне поводження.
 
-In the event of a trial being needed when [color=#a4885c]one of these roles is unavailable[/color]:
-- A substitute judge should be a member of the Justice department, or less preferably a member of Command or Security.
-- A substitute prosecutor should be either an attorney or clerk.
-- A substitute defense should be either a prosecutor or clerk, however the defendant has the right to represent themselves if they choose.
+Якщо процес потрібен, але [color=#a4885c]одна з цих ролей недоступна[/color]:
+- Замінювати суддю має член відділу правосуддя, або, менш бажано, член командування чи служби безпеки.
+- Замінювати прокурора має адвокат або секретар.
+- Замінювати захисника має прокурор або секретар, проте обвинувачений має право представляти себе сам, якщо забажає.
 
-## Hearing Procedure
-All hearings should follow the [textlink="Hearing Procedure" link="HearingProcedure"]. It states how long a trial should last, and lists the steps on how it should be carried out.
+## Порядок слухання
+Усі слухання мають слідувати [textlink="порядку слухання" link="HearingProcedure"]. У ньому зазначено, як довго має тривати процес, і перелічено кроки його проведення.
 <Box>
 <GuideEntityEmbed Entity="Gavel"/>
 <GuideEntityEmbed Entity="TrialTimer"/>
 </Box>
-It is a recommendation to have Security Personnel within place during a court hearing, as you and the crew attending could be vulnerable.
+Радиться мати персонал безпеки на місці під час судового слухання, адже ви та присутні члени екіпажу можете бути вразливими.
 </Document>

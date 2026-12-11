@@ -1,14 +1,14 @@
 <Document>
 
-# Bartender
-The bartender is the one that listens to the crews stories about their tradegies and gets the perfect excuse to produce a plethora of cocktails and alchoholic beverages. Their job is to handle any drink requests that come their way when requested!
+# Бармен
+Бармен — це той, хто вислуховує історії екіпажу про їхні біди та отримує ідеальний привід приготувати безліч коктейлів і алкогольних напоїв. Його робота — виконувати будь-які запити на напої, що до нього надходять!
 
-[textlink="Click here to see a complete list of drinks." link="Drinks"]
+[textlink="Натисніть тут, щоб побачити повний список напоїв." link="Drinks"]
 
 <!-- Delta V: Rewrote the Bartender section for better info. -->
 
 <Box>
-The materials for these drinks can be found in various places:
+Інгредієнти для цих напоїв можна знайти в різних місцях:
 </Box>
 <Box>
 <GuideEntityEmbed Entity="BoozeDispenser"/>
@@ -17,7 +17,7 @@ The materials for these drinks can be found in various places:
 </Box>
 
 <Box>
-Don't forget containers to serve them in!
+Не забудьте про тару, в якій їх подавати!
 </Box>
 <Box>
 <GuideEntityEmbed Entity="DrinkGlass" Caption="Glass"/>
@@ -27,13 +27,13 @@ Don't forget containers to serve them in!
 <GuideEntityEmbed Entity="DrinkJigger"/>
 </Box>
 
-You can find a list of every drink that can be requested under the Reference Tables entry.
+Список усіх напоїв, які можна замовити, можна знайти в розділі довідкових таблиць.
 
-# Restocking
+# Поповнення запасів
 
-The bartender does not have infinite juice, unlike water. Sometimes your booze-o-mat will no longer have the ingredients you require.
+У бармена не нескінченний запас соків, на відміну від води. Іноді у вашому booze-o-mat більше не буде потрібних вам інгредієнтів.
 
-In this case, head down to [color=#b18644]Logistics[/color] and request for a booze-o-mat restock box!
+У такому разі спускайтеся до [color=#b18644]логістики[/color] і замовляйте ящик поповнення для booze-o-mat!
 <!--Delta V: Added a Restocking Section! You cant dispense booze without the booze! -->
 
 <Box>

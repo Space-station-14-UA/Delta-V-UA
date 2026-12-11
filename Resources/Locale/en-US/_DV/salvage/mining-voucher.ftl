@@ -1,43 +1,45 @@
-mining-voucher-select-first = Select a kit to redeem first!
-mining-voucher-unpowered = {CAPITALIZE(THE($vendor))} is unpowered!
-mining-voucher-selected = Selected {$kit}!
+﻿mining-voucher-select-first = Спочатку оберіть набір для обміну!
+mining-voucher-unpowered = {CAPITALIZE(THE($vendor))} знеструмлений!
+mining-voucher-selected = Обрано {$kit}!
 
-mining-voucher-crusher-name = Crusher Kit
+mining-voucher-crusher-name = Набір подрібнювача
 mining-voucher-crusher-description =
-    Contains a kinetic crusher and a pocket fire extinguisher.
-    The crusher is a versatile melee mining tool capable both of mining and fighting local fauna.
-    However, it is difficult to use effectively for anyone but most skilled and/or suicidal miners.
+    Містить кінетичний подрібнювач і кишеньковий вогнегасник.
+    Подрібнювач — універсальний інструмент ближнього бою для видобутку,
+    придатний як для копання, так і для бою з місцевою фауною.
+    Проте ефективно користуватися ним важко всім, крім найбільш майстерних
+    та/або самогубних шахтарів.
 
-mining-voucher-extraction-name = Extraction and Rescue Kit
+mining-voucher-extraction-name = Набір евакуації та порятунку
 mining-voucher-extraction-description =
-    Contains a fulton beacon and 20 fultons, which allows you to send minerals,
-    items and dead bodies back home without having to use the mining shuttle.
-#And as a bonus, you get 30 marker beacons to help you better mark your path.
+    Містить маяк Фултона та 20 фултонів, що дозволяє відправляти мінерали,
+    предмети та мертві тіла додому без використання шахтарського шатла.
+# And as a bonus, you get 30 marker beacons to help you better mark your path.
 
-mining-voucher-resonator-name = Resonator Kit
+mining-voucher-resonator-name = Набір резонатора
 mining-voucher-resonator-description =
-    Contains a resonator and a pocket fire extinguisher.
-    The resonator is a handheld device that creates small fields
-    of energy that resonate until they detonate, crushing rock.
-    It does increased damage in low pressure.
+    Містить резонатор і кишеньковий вогнегасник.
+    Резонатор — ручний пристрій, який створює малі енергетичні поля,
+    що резонують, доки не вибухнуть, роздавлюючи породу.
+    Завдає збільшеної шкоди при низькому тиску.
 
-mining-voucher-survival-name = Survival Capsule, Explorer's Webbing, and Medical Tracking Implanter
+mining-voucher-survival-name = Капсула виживання, спорядження дослідника та аплікатор медичного стеження
 mining-voucher-survival-description =
-    Contains an explorer's webbing, which allows you to carry even more mining equipment,
-    a spare shelter capsule, a holoflare gun, and a medical tracking implanter to go with it.
+    Містить спорядження дослідника, яке дозволяє носити ще більше шахтарського устаткування,
+    запасну капсулу укриття, пістолет-фальшфейер та аплікатор медичного стеження до нього.
 
-mining-voucher-minebot-name = Minebot Kit
+mining-voucher-minebot-name = Набір шахтарського бота
 mining-voucher-minebot-description =
-    Contains a little minebot companion that helps you in storing ore and hunting wildlife.
-    Also comes with an upgraded industrial welding tool, a welding mask and a KA modkit that allows shots to pass through the minebot.
+    Містить маленького компаньйона — шахтарського бота, який допомагає зберігати руду та полювати на дику природу.
+    Також має покращений промисловий зварювальний інструмент, зварювальну маску і мод-кіт для КА, що дозволяє пострілам проходити крізь шахтарського бота.
 
-mining-voucher-conscription-name = Mining Conscription Kit
+mining-voucher-conscription-name = Набір шахтарського призову
 mining-voucher-conscription-description =
-    Contains a whole new mining starter kit for one crewmember, including
-    a proto-kinetic accelerator, mineral scanner and other useful gear.
+    Містить повністю новий стартовий набір шахтаря для одного члена екіпажу, включно
+    з протокінетичним прискорювачем, сканером мінералів та іншим корисним спорядженням.
 
-mining-voucher-dagger-name = Small Arms Kit
+mining-voucher-dagger-name = Набір легкої зброї
 mining-voucher-dagger-description =
-    Contains a crusher dagger, a mining drill and a fire extinguisher.
-    You may have downsized your weaponry compared to other crusher users, but
-    at least you have enough bag space to carry a bigger fire extinguisher!
+    Містить кинджал подрібнювача, бурову установку та вогнегасник.
+    Можливо, ви зменшили свою зброю порівняно з іншими користувачами подрібнювача, але
+    принаймні у вас достатньо місця в сумці, щоб носити більший вогнегасник!

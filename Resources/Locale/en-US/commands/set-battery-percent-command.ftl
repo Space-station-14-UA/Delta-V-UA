@@ -1,4 +1,4 @@
-﻿cmd-setbatterypercent-desc = Drains or recharges a battery by entity uid and percentage, i.e.: forall with Battery do setbatterypercent $ID 0
-cmd-setbatterypercent-help = Usage: setbatterypercent <id> <percent>
-cmd-setbatterypercent-battery-not-found = No battery found with id {$id}.
-cmd-setbatterypercent-not-valid-percent = {$arg} is not a valid float (percentage).
+﻿cmd-setbatterypercent-desc = Розряджає або заряджає акумулятор за entity uid і відсотком, тобто: forall with Battery do setbatterypercent $ID 0
+cmd-setbatterypercent-help = Використання: setbatterypercent <id> <відсоток>
+cmd-setbatterypercent-battery-not-found = Акумулятор з id {$id} не знайдено.
+cmd-setbatterypercent-not-valid-percent = {$arg} — недійсне число з плаваючою комою (відсоток).

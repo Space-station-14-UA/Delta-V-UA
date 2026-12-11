@@ -1,28 +1,28 @@
 <Document>
-  # Onis
+  # Оні
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceOni" Caption=""/>
   </Box>
 
-  Large, horned people that come in a variety of colors. Their accuracy with guns is terrible, but their physical strength brings them a lot of boons both in and out of combat.
+  Великі рогаті люди найрізноманітніших кольорів. Їхня влучність зі стрілецькою зброєю жахлива, але фізична сила дає їм чимало переваг як у бою, так і поза ним.
 
-  ## Diet
-  - Nothing special.
+  ## Раціон
+  - Нічого особливого.
 
-  ## Benefits
-  - They take [color=#1e90ff]15% less Blunt, Slash, and Piercing damage[/color].
-  - Does more damage in melee; [color=#1e90ff]30% more Blunt, 20% more Slash and Piercing[/color].
-  - They are slowed down [color=#1e90ff]25% less[/color] by clothing.
-  - Due to their big size, they can easily carry, shove, and pull any other species.
-  - They are harder to shove.
-  - Slightly more stamina than Humans.
-  - Deal [color=#1e90ff]25% more stamina damage[/color], excluding truncheons and similar.
-  - They have an easier time prying open doors, taking 50% less time than other species.
+  ## Переваги
+  - Вони отримують [color=#1e90ff]на 15% менше тупої, рубаної та проколювальної шкоди[/color].
+  - Завдають більшої шкоди в ближньому бою: [color=#1e90ff]на 30% більше тупої, на 20% більше рубаної та проколювальної[/color].
+  - Одяг сповільнює їх [color=#1e90ff]на 25% менше[/color].
+  - Завдяки великим розмірам вони легко носять, штовхають і тягнуть будь-який інший вид.
+  - Їх важче штовхнути.
+  - Трохи більше витривалості, ніж у людей.
+  - Завдають [color=#1e90ff]на 25% більше шкоди витривалості[/color], окрім кийків і подібного.
+  - Їм легше відкривати заламуванням двері — на 50% менше часу, ніж іншим видам.
 
-  ## Drawbacks
-  - Their accuracy with precision guns is terrible.
-  - They are harder to carry and pull.
-  - They are bigger than Humans, making them easier to hit.
+  ## Недоліки
+  - Їхня влучність з точною зброєю жахлива.
+  - Їх важче нести й тягнути.
+  - Вони більші за людей, тож у них легше влучити.
 
 </Document>

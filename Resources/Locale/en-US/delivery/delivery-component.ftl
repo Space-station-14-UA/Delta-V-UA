@@ -1,34 +1,34 @@
-delivery-recipient-examine = This one is meant for {$recipient}, {$job}.
-delivery-already-opened-examine = It was already opened.
-delivery-earnings-examine = Delivering this will earn the station [color=yellow]{$spesos}[/color] spesos.
-delivery-recipient-no-name = Unnamed
-delivery-recipient-no-job = Unknown
+delivery-recipient-examine = Цей пакет призначений для {$recipient}, {$job}.
+delivery-already-opened-examine = Його вже було відкрито.
+delivery-earnings-examine = Доставка цього принесе станції [color=yellow]{$spesos}[/color] спесо.
+delivery-recipient-no-name = Безіменний
+delivery-recipient-no-job = Невідомо
 
-delivery-unlocked-self = You unlock the {$delivery} with your fingerprint.
-delivery-opened-self = You open the {$delivery}.
-delivery-unlocked-others = {CAPITALIZE($recipient)} unlocked the {$delivery} with {POSS-ADJ($possadj)} fingerprint.
-delivery-opened-others = {CAPITALIZE($recipient)} opened the {$delivery}.
+delivery-unlocked-self = Ви розблоковуєте {$delivery} своїм відбитком пальця.
+delivery-opened-self = Ви відкриваєте {$delivery}.
+delivery-unlocked-others = {CAPITALIZE($recipient)} розблоковує {$delivery} своїм відбитком пальця.
+delivery-opened-others = {CAPITALIZE($recipient)} відкриває {$delivery}.
 
-delivery-unlock-verb = Unlock
-delivery-open-verb = Open
-delivery-slice-verb = Slice open
+delivery-unlock-verb = Розблокувати
+delivery-open-verb = Відкрити
+delivery-slice-verb = Розрізати
 
 delivery-teleporter-amount-examine =
     { $amount ->
-        [one] It contains [color=yellow]{$amount}[/color] delivery.
-        *[other] It contains [color=yellow]{$amount}[/color] deliveries.
+        [one] Усередині [color=yellow]{$amount}[/color] посилка.
+        *[other] Усередині [color=yellow]{$amount}[/color] посилок.
     }
-delivery-teleporter-empty = The {$entity} is empty.
-delivery-teleporter-empty-verb = Take mail
+delivery-teleporter-empty = {$entity} порожній.
+delivery-teleporter-empty-verb = Забрати пошту
 
 
 # modifiers
-delivery-priority-examine = This is a [color=orange]priority {$type}[/color]. You have [color=orange]{$time}[/color] left to deliver it to get a bonus.
-delivery-priority-delivered-examine = This is a [color=orange]priority {$type}[/color]. It got delivered on time.
-delivery-priority-expired-examine = This is a [color=orange]priority {$type}[/color]. It ran out of time.
+delivery-priority-examine = Це [color=orange]пріоритетна {$type}[/color]. У вас є [color=orange]{$time}[/color], щоб доставити її та отримати бонус.
+delivery-priority-delivered-examine = Це [color=orange]пріоритетна {$type}[/color]. Її доставлено вчасно.
+delivery-priority-expired-examine = Це [color=orange]пріоритетна {$type}[/color]. Час вичерпано.
 
-delivery-fragile-examine = This is a [color=red]fragile {$type}[/color]. Deliver it intact for a bonus.
-delivery-fragile-broken-examine = This is a [color=red]fragile {$type}[/color]. It looks badly damaged.
+delivery-fragile-examine = Це [color=red]крихка {$type}[/color]. Доставте її неушкодженою, щоб отримати бонус.
+delivery-fragile-broken-examine = Це [color=red]крихка {$type}[/color]. Виглядає сильно пошкодженою.
 
-delivery-bomb-examine = This is a [color=purple]bomb {$type}[/color]. Oh no.
-delivery-bomb-primed-examine = This is a [color=purple]bomb {$type}[/color]. Reading this is a bad use of your time.
+delivery-bomb-examine = Це [color=purple]бомба {$type}[/color]. Ой-ой.
+delivery-bomb-primed-examine = Це [color=purple]бомба {$type}[/color]. Читати це — погане використання вашого часу.

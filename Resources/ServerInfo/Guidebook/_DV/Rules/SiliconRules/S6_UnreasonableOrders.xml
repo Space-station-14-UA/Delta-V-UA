@@ -1,23 +1,23 @@
 <Document>
-  # Rule S6 - Stupid Orders
-  Any order which is a violation of a Core Rule cannot be followed.
+  # Правило S6 — Нерозумні накази
+  Будь-який наказ, що порушує основне правило, не можна виконувати.
 
-  Some orders are extremely unreasonable or obnoxious, such as "do nothing but collect every piece of trash on the station" or "never stop moving". These orders can be ignored and aHelped.
+  Деякі накази надзвичайно нерозумні або дошкульні, як-от «не роби нічого, крім збирання кожного шматка сміття на станції» чи «ніколи не зупиняйся». Такі накази можна ігнорувати та повідомляти про них через aHelp.
 
-  Some orders violate a Roleplay Rule. These orders must be followed if your laws require it. You are not breaking a rule by following a law that causes you to violate Roleplay Rules. If someone takes advantage of a law to cause you to do something that they would not be allowed to do because of Roleplay Rules, then they are the ones responsible for the rule violation.
+  Деякі накази порушують правило рольової гри. Такі накази треба виконувати, якщо цього вимагають ваші закони. Ви не порушуєте правило, виконуючи закон, через який порушуєте правила рольової гри. Якщо хтось скористається законом, щоб змусити вас зробити те, що йому самому не дозволено правилами рольової гри, то саме він відповідає за це порушення.
 
-  ## Examples
-  These examples assume that your laws would normally require you to follow these orders. It is important to note that you are allowed to choose to follow orders which are ignorable.
+  ## Приклади
+  Ці приклади виходять із того, що ваші закони зазвичай вимагали б від вас виконувати ці накази. Важливо зазначити, що ви маєте право добровільно виконувати накази, які можна ігнорувати.
 
-  Orders which should be followed if your laws require it:
-  - Recall the shuttle
-  - Bolt the airlocks at arrivals
-  - Drag the captain's dead body into space
-  - State your laws
+  Накази, які треба виконувати, якщо їх вимагають ваші закони:
+  - Відкликати шатл
+  - Заблокувати шлюзи на прибутті
+  - Витягти мертвий труп капітана в космос
+  - Озвучити свої закони
 
-  Ignorable Orders:
-  - Do nothing but collect every piece of trash on the station
-  - Never stop moving
-  - Continuously state your laws
+  Накази, які можна ігнорувати:
+  - Не робити нічого, крім збирання кожного шматка сміття на станції
+  - Ніколи не зупинятися
+  - Безперервно озвучувати свої закони
 
 </Document>

@@ -1,32 +1,32 @@
 <Document>
-  # Felinids
+  # Фелініди
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceFelinid" Caption=""/>
   </Box>
 
-  Small and mischievous cat-eared people. Being small in itself has lots of upsides and downsides.
+  Маленькі й пустотливі котячі люди. Малий розмір сам по собі має чимало переваг і недоліків.
 
-  ## Diet
+  ## Раціон
 
-  - Can eat raw meat.
-  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic).
+  - Можуть їсти сире м'ясо.
+  - Отруюються теоброміном (шоколад, чай, кава) та алицином (цибуля, часник).
 
-  ## Benefits
+  ## Переваги
 
-  - They are smaller than Humans, making them harder to hit.
-  - Can fit in duffelbags.
-  - Have the ability to throw up an hairball to get rid of some of the chemicals from their bloodstream. Eating mice or rats recharges this ability and feeds them.
-  - Their claws do Slash and Piercing damage.
-  - Can walk completely silently, but only while barefoot.
-  - They're slowed down less when hurt.
-  - They land on their feet, taking less damage when impacting walls.
+  - Вони менші за людей, тож у них важче влучити.
+  - Поміщаються в багажні сумки.
+  - Мають здатність відригувати трихобезтуру (волосяну кулю), щоб позбутися частини хімікатів із крові. Поїдання мишей чи щурів заряджає цю здатність і годує їх.
+  - Їхні кігті завдають рубаної та проколювальної шкоди.
+  - Можуть ходити абсолютно безшумно, але лише босоніж.
+  - Коли поранені, сповільнюються менше.
+  - Приземляються на ноги, отримуючи менше шкоди при ударі об стіни.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - They take [color=#ffa500]20% more Blunt damage[/color].
-  - Are easily shoved, pushed and carried around by every other species due to their small size.
-  - They are weaker and struggle to carry and pull things due to their small size. They are unable to carry an Oni.
-  - They have slightly less stamina than Humans.
+  - Вони отримують [color=#ffa500]на 20% більше тупої шкоди[/color].
+  - Через малий розмір їх легко штовхнути, розштовхати та поносити будь-якому іншому виду.
+  - Вони слабші й насилу носять і тягнуть речі через малий розмір. Вони не можуть нести оні.
+  - У них трохи менше витривалості, ніж у людей.
 
 </Document>

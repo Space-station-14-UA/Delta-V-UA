@@ -14,25 +14,25 @@ bounty-console-description-label = [color=gray]{$description}[/color]
 bounty-console-id-label = ID#{$id}
 
 ## Begin DeltaV
-bounty-console-claim-button-text = Claim
-bounty-console-claimed-by-none = None
-bounty-console-claimed-by-unknown = Unknown
-bounty-console-claimed-by = Claimed by: {$claimant}
+bounty-console-claim-button-text = Забрати
+bounty-console-claimed-by-none = Ніхто
+bounty-console-claimed-by-unknown = Невідомо
+bounty-console-claimed-by = Забрав: {$claimant}
 
-bounty-console-status-Undelivered = Undelivered
-bounty-console-status-Waiting = Processing
-bounty-console-status-OnShuttle = On Shuttle
+bounty-console-status-Undelivered = Не доставлено
+bounty-console-status-Waiting = В обробці
+bounty-console-status-OnShuttle = На шатлі
 
-bounty-console-status-formatted-Undelivered = [color=orange]Undelivered[/color]
-bounty-console-status-formatted-Waiting = Processing
-bounty-console-status-formatted-OnShuttle = [color=limegreen]On Shuttle[/color]
+bounty-console-status-formatted-Undelivered = [color=orange]Не доставлено[/color]
+bounty-console-status-formatted-Waiting = В обробці
+bounty-console-status-formatted-OnShuttle = [color=limegreen]На шатлі[/color]
 
-bounty-console-status-tooltip-Undelivered = This bounty has not yet been sent out for fulfilment
-bounty-console-status-tooltip-Waiting = This bounty has been sent out, and is waiting to be fulfilled
-bounty-console-status-tooltip-OnShuttle = This bounty is completed, ready to be delivered to the trade station
+bounty-console-status-tooltip-Undelivered = Це замовлення ще не надіслано на виконання
+bounty-console-status-tooltip-Waiting = Це замовлення надіслано й очікує виконання
+bounty-console-status-tooltip-OnShuttle = Це замовлення виконано й готове до доставки на торговельну станцію
 ## End DeltaV
 
-bounty-console-flavor-left = Bounties sourced from local unscrupulous dealers.
+bounty-console-flavor-left = Замовлення від місцевих несумлінних торговців.
 bounty-console-flavor-right = v1.4
 
 bounty-manifest-header = [font size=14][bold]Офіційний маніфест вантажних винагород[/bold] (ID#{$id})[/font]

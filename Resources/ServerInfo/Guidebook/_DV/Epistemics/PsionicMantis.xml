@@ -1,118 +1,118 @@
 <Document>
-# Psionic Mantis
+# Псіонічний богомол
 
-The Psionic Mantis, more frequently known as the Mantis, is the resident expert on psionics and psionic lifeforms.
-While this role still answers to the Mystagogue in all matters, you're gifted quite a lot of personal authority, something you'll need to learn to use wisely.
+Псіонічний богомол, частіше відомий просто як Богомол, — штатний експерт з псіоніки та псіонічних форм життя.
+Хоча ця роль у всіх питаннях підпорядковується Містагогу, вам подаровано чимало особистої влади — чогось, чому треба навчитися мудро користуватися.
 
-Your job as the Mantis primarily entails keeping a handle on who's running around with powers, safely distributing said powers, and responding to certain psionic threats aboard the station.
-At times, these threats may very well be psionic crewmates, but know that this does not mean psionics are your enemy.
+Ваша робота як Богомола головним чином полягає в тому, щоб стежити, хто бігає зі здібностями, безпечно розподіляти ці здібності та реагувати на певні псіонічні загрози на станції.
+Іноді ці загрози можуть бути псіонічними членами екіпажу, але знайте, що це не означає, що псіоніки — ваші вороги.
 
-You are their guide and teacher, never a tyrant. Befriending, cataloguing, and assisting psionic crewmates is much more so your purview than controlling them, even if a heavy hand is sometimes needed.
+Ви — їхній провідник і вчитель, аніколи не тиран. Дружити, вести каталог і допомагати псіонічним членам екіпажу — це значно більше ваша сфера, ніж контролювати їх, навіть якщо іноді потрібна важка рука.
 
-## Equipment
+## Спорядження
 
 
-[bold]Anti-Psychic Knife[/bold]
+[bold]Антипсіонічний ніж[/bold]
 <Box>
 <GuideEntityEmbed Entity="AntiPsychicKnife"/>
 </Box>
-This ritualistic dagger is the first and most straightforward tool in your arsenal, as your primary means of self-defense. It is uniquely capable of dealing shadow damage, and should not be used without consideration.
-This weapon is for defending yourself and performing your duties, nothing more. Access to it is not an invitation to use it without care or proper judgement, nor to hunt those you have no authority to hunt.
+Цей ритуальний кинджал — перший і найпростіший інструмент у вашому арсеналі, ваш основний засіб самооборони. Він унікально здатен завдавати тіньової шкоди, і його не слід використовувати без роздумів.
+Ця зброя — для захисту себе та виконання обов'язків, і не більше. Доступ до неї — не запрошення використовувати її без обережності чи належного судження, ані полювати на тих, на кого ви не маєте права полювати.
 
-[bold]PsiBreaker[/bold]
+[bold]Псірозривник[/bold]
 <Box>
 <GuideEntityEmbed Entity="WeaponPistolPsiBreaker"/>
 </Box>
-A personalized and specialized hand-held firearm, loaded with Larnaea ammunition. Said ammunition is designed to be entirely non-lethal, with the ability to temporarily disable someone's psionic powers on hit.
-In the event you are needed to hunt down or defend yourself from a rogue psionic crewmember, this should be your very first step, followed by disabling and headcaging them.
-Once more, access to this in your arsenal is not an invitation to abuse it. This is a tool only to be used in circumstances where it is necessary, not as a tool of convenience.
+Персоніалізована та спеціалізована ручна вогнепальна зброя, заряджена боєприпасами Larnaea. Ці боєприпаси розроблені як повністю нелетальні, з можливістю тимчасово вимкнути чиїсь псіонічні здібності при влучанні.
+Якщо вас просять вполювати зухвалого псіонічного члена екіпажу чи захиститися від нього, це має бути ваш самий перший крок, за яким слідує знешкодження та надягання шолома-клітки.
+І знову ж таки: доступ до цього в арсеналі — не запрошення зловживати ним. Це інструмент, який слід використовувати лише за необхідності, а не як інструмент зручності.
 
-[bold]Head Cages[/bold]
+[bold]Шоломи-клітки[/bold]
 <Box>
 <GuideEntityEmbed Entity="ClothingHeadCage"/>
 </Box>
-These are a form of psionic restraint, capable of disabling a psionic crewmember's powers so long as it is on their head. They are designed to be exceedingly difficult to remove without outside assistance, and are your best method for keeping a rogue psionic crewmember subdued after capture.
+Це форма псіонічного обмеження, здатна вимикати здібності псіонічного члена екіпажу, доки вона на його голові. Вони розроблені так, щоб їх було надто важко зняти без сторонньої допомоги, і є вашим найкращим способом утримувати спійманого зухвалого псіонічного члена екіпажу під контролем.
 
-[bold]Claridisol Synth[/bold]
+[bold]Синтезатор Кларидизолу[/bold]
 <Box>
 <GuideEntityEmbed Entity="ClaridisolSynth"/>
 </Box>
-A battery-powered handheld synthesizer capable of passively generating a unique chemical known as Claridisol, information on which you can find in the 'Chemicals and Processes' section. Claridisol can only be sourced from this, so don't lose it.
+Батарейний ручний синтезатор, здатний пасивно генерувати унікальну хімічну речовину, відому як Кларидизол, інформацію про яку можна знайти в розділі «Хімікати та процеси». Кларидизол можна отримати лише звідси, тож не втратьте його.
 
-## Chemicals and Processes
+## Хімікати та процеси
 
-Despite how your arsenal may make it seem, your role aboard the station will generally involve very little hunting of psionic crewmembers, and will actually be quite the opposite.
-You, as the Psionic Mantis, are one of the only two methods for crewmembers aboard the station to willingly acquire psionic powers, and it is part of your duty to distribute them safely at your discretion.
-Unlike the alternative method, that being Lotophagoi Oil from the oracle, your capabilities are far less crude at the cost of requiring a decent amount of processing.
+Незважаючи на те, яким може здаватися ваш арсенал, ваша роль на станції зазвичай передбачає дуже мало полювання на псіонічних членів екіпажу, і насправді буде цілком протилежним.
+Ви, як Псіонічний богомол, — один з лише двох способів, якими члени екіпажу на станції можуть добровільно отримати псіонічні здібності, і частиною вашого обов'язку є безпечно розподіляти їх на власний розсуд.
+На відміну від альтернативного способу — Олії Лотофагів від оракула, — ваші можливості значно менш грубі, ціною чого є потреба в чималій обробці.
 
 <GuideReagentEmbed Reagent="LotophagoiOil"/>
-An oil often generated by the Oracle upon completion of a request, capable of sometimes granting a random psionic powen when imbibed, at the cost of significant (albeit temporary) mind-altering properties.
-The Oracle and this oil are primarily under the Chaplain's purview, and asking them will generally be your best bet for sourcing this oil for your own processing.
+Олія, яку оракул часто створює після виконання прохання, здатна іноді дарувати випадкову псіонічну здібність при вживанні, за ціну значних (хоча й тимчасових) змін свідомості.
+Оракул і ця олія переважно у віданні Капелана, і запит його зазвичай буде найкращим шансом дістати цю олію для власної обробки.
 
 <GuideReagentEmbed Reagent="Claridisol"/>
-As mentioned prior, this chemical is synthesized purely from the Claridisol Synth, and serves as a psionic-inducing chemical of it's own. Though, it has roughly a quarter the efficiency of Loto Oil in franting psionic powers, and is generally best saved for processing into better mediums.
+Як згадано раніше, ця речовина синтезується виключно зі синтезатора Кларидизолу і слугує псіонікувальною речовиною сама по собі. Втім, вона має приблизно чверть ефективності Олії Лотофагів у наданні псіонічних здібностей, і зазвичай найкраще зберігати її для обробки в кращі субстанції.
 
 <GuideReagentEmbed Reagent="PureOil"/>
-The bread and butter of your craft, created by mixing Loto Oil with Claridisol. It is capable of granting random psionic powers to those who drink it like the chemicals that formed it, at half the efficiency of Loto Oil with no negative side effects.
-A useful chemical on it's own, but a gateway into far better.
+Хліб насущний вашого ремесла, створений змішуванням Олії Лотофагів з Кларидизолом. Вона здатна дарувати випадкові псіонічні здібності тим, хто її п'є, як і хімікати, з яких вона утворена, з половинною ефективністю Олії Лотофагів і без негативних побічних ефектів.
+Корисна речовина сама по собі, але передусім — брама до набагато кращого.
 
 <GuideReagentEmbed Reagent="MindbreakerToxin"/>
-A psionically-attuned toxin, often in pill form, that is capable of the permanent removal of someone's current psionic powers. While you should always have some on hand, this toxin comes with severe side effects.
-It is not something you should be using frequently besides when someone directly asks to be mindbroken, or there is no other alternative. For rogue psionics, headcages should be relied on first and foremost with mindbreaker as a last resort.
-You will find some of this in your locker, and Chemists can create more.
+Налаштований на псіоніку токсин, часто у формі пігулок, здатний назавжди позбавити людину її поточних псіонічних здібностей. Хоча ви завжди маєте тримати трохи при собі, цей токсин має серйозні побічні ефекти.
+Це не те, що слід використовувати часто, окрім випадків, коли хтось прямо просить розбити йому розум або іншого виходу немає. Для зухвалих псіоніків насамперед слід покладатися на шоломи-клітки, а розбивання розуму — останній засіб.
+Трохи цього знайдете у своїй шафці, а Хіміки можуть створити більше.
 
-[bold]Psion Crystals[/bold]
+[bold]Кристали Псіона[/bold]
 <Box>
 <GuideEntityEmbed Entity="BasePsionCrystal"/>
 </Box>
-The final goal of your processing, and the most potent by far. These crystals are able to be formed via mixing Pure Oil with very specific reagents, creating a crystal imbued with a psionic power related to the used reagent.
-These crystals can then be inserted into implanters (through the standard crafting menu) to create psionic implanters that can directly grant someone a specific psionic power without needing luck.
+Кінцева ціль вашої обробки і наразі найпотужніша. Ці кристали можна утворити змішуванням Чистої олії з дуже специфічними реагентами, створюючи кристал, наповнений псіонічною здібністю, пов'язаною з використаним реагентом.
+Потім ці кристали можна вставити в імплантери (через стандартне меню крафту), щоб створити псіонічні імплантери, які можуть прямо надати комусь певну псіонічну здібність без потреби в удачі.
 
-## Do's and Dont's
+## Що робити і чого не робити
 
-[bold]Do:[/bold]
+[bold]Робіть:[/bold]
 
-* Keep an up-to-date record of all known psionics and their powers.
+* Ведіть актуальний реєстр усіх відомих псіоніків та їхніх здібностей.
 
-* Present a friendly face to psionic crewmembers and assist them where needed.
+* Показуйте дружнє обличчя псіонічним членам екіпажу та допомагайте їм за потреби.
 
-* Assist Epistemics with psionic-related matters where possible.
+* Допомагайте Епістеміці з псіонічними питаннями де це можливо.
 
-* Keep yourself reasonably available for handling your duties.
+* Тримайте себе в розумній доступності для виконання обов'язків.
 
-* Subdue rogue psionics (with assistance from Security) when necessary.
+* Знешкоджуйте зухвалих псіоніків (за допомогою служби безпеки), коли це необхідно.
 
-[bold]Don't:[/bold]
+[bold]Не робіть:[/bold]
 
-* Distribute psionic powers without caution and/or cataloguing.
+* Розподіляйте псіонічні здібності без обережності та/або каталогізації.
 
-* Actively antagonize or hunt psionic crewmembers who have done no wrong, even if not catalogued.
+* Активно протиставляйте себе чи полюйте на псіонічних членів екіпажу, які нічого поганого не зробили, навіть якщо вони не в каталозі.
 
-* Ignore your duties and/or department for extended periods of time.
+* Ігноруйте свої обов'язки та/або департамент тривалий час.
 
-* Overstep into and take over the duties of the Chaplain or other Epistemics staff without Mystagogue approval.
+* Втручайтеся і перебирайте на себе обов'язки Капелана чи інших співробітників Епістеміки без схвалення Містагога.
 
-* Abuse your authority and/or arsenal to attempt to do Security's job or hunt non-psionic station threats.
+* Зловживайте своєю владою та/або арсеналом, намагаючись виконувати роботу служби безпеки чи полювати на непсіонічні загрози станції.
 
-## Psion Crystal Reagents
+## Реагенти кристалів Псіона
 
-This is a collection of the reagents necessary to create psion crystals and pure oil. Unless stated otherwise, all recipes require 25 units of Pure oil and the respective reagent, and a temperature of 386k.
+Це збірка реагентів, необхідних для створення кристалів Псіона та чистої олії. Якщо не зазначено інше, усі рецепти вимагають 25 одиниць Чистої олії та відповідного реагенту, а також температури 386 К.
 
-5 Lotophagoi oil + 5 Claridisol = 10 pure oil
+5 Олії Лотофагів + 5 Кларидизолу = 10 Чистої олії
 
-Insuzine = Zap Crystal
+Інсузин = Кристал розряду
 
-Oculine = Telegnosis Crystal
+Окулін = Кристал телегнозису
 
-Agonolexyne = Precog Crystal
+Агонолексин = Кристал передбачення
 
-Blissifylovene = Scream Crystal
+Блісифіловен = Кристал крику
 
-Charcoal = Dispel Crystal
+Деревне вугілля = Кристал розсіювання
 
-Mercury = Pulse Crystal
+Меркурій = Кристал пульсу
 
-Arcryox = Regen Crystal
+Аркріокс = Кристал регенерації
 
-Tritium = Pyro Crystal
+Тритій = Кристал пірокінезу
 </Document>

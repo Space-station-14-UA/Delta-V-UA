@@ -1,6 +1,6 @@
 command-description-storage-fasttake =
-    Takes the most recently placed item from the piped storage entity.
+    Бере найнещодавно покладений предмет із вхідного сховища.
 command-description-storage-insert =
-    Inserts the piped entity into the given storage entity.
+    Вставляє вхідну сутність у вказане сховище.
 command-description-storage-contents =
-    Gets the entities in the storagebase of the piped entities and passes them along.
+    Отримує сутності зі сховища (storagebase) вхідних сутностей і передає їх далі.

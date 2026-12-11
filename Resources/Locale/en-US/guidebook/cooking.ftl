@@ -1,10 +1,10 @@
-guidebook-microwave-ingredients-header = Ingredients
-guidebook-microwave-cook-time-header = Cooking Time
+guidebook-microwave-ingredients-header = Інгредієнти
+guidebook-microwave-cook-time-header = Час приготування
 guidebook-microwave-cook-time =
     { $time ->
-        [0] Instant
-        [1] [bold]1[/bold] second
-       *[other] [bold]{$time}[/bold] seconds
+        [0] Миттєво
+        [1] [bold]1[/bold] секунда
+       *[other] [bold]{$time}[/bold] с
     }
 
 guidebook-microwave-reagent-color-display = [color={$color}]■[/color]

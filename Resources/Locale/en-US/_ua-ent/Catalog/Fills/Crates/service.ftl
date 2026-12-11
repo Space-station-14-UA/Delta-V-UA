@@ -1,0 +1,41 @@
+# Автогенеровані назви/описи сутностей з Catalog/Fills/Crates/service.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-CrateServiceJanitorialSupplies = Ящик прибиральних припасів
+ent-CrateServiceJanitorialSupplies-desc = Дайте бій бруду й нальоту з «Прибиральними основами» Nanotrasen(tm)! Містить три відра, попереджувальні знаки та чистильні гранати. Також має одну швабру, мітлу, пульверизатор із чистячим засобом, щітку з дроту, ганчірку та сміттєвий мішок.
+ent-CrateServiceCleanerGrenades = Оптовий ящик чистильних гранат
+ent-CrateServiceCleanerGrenades-desc = Містить дві коробки чистильних гранат — для особливо в'їдливих плям.
+ent-CrateServiceReplacementLights = Ящик запасних ламп
+ent-CrateServiceReplacementLights-desc = Хай світло Ефіру осяє цю станцію! Або принаймні світло дванадцяти люмінесцентних трубок і дванадцяти лампочок розжарення.
+ent-CrateServiceColorfulLights = Ящик різнокольорових ламп
+ent-CrateServiceColorfulLights-desc = Це не вечірка, поки не стає важко бачити, трохи дезорієнтує і болять вуха. Містить дванадцять лампових трубок і дванадцять лампочок різних кольорів.
+ent-CrateServiceHolidayLights = Ящик святкових ламп
+ent-CrateServiceHolidayLights-desc = Прикрасьте зали цими святковими гірляндами! Містить дванадцять червоних і дванадцять зелених лампових трубок.
+ent-CrateMousetrapBoxes = Ящик мишоловок
+ent-CrateMousetrapBoxes-desc = Мишоловки — на випадок, коли всю обслугу відвідує ціла орда пацюків. Використовуйте економно... чи ні.
+ent-CrateServiceSmokeables = Ящик приладдя для куріння
+ent-CrateServiceSmokeables-desc = Втомилися від швидкої смерті на станції? Замовте цей ящик і викурюйте собі шлях до кашльового кінця!
+ent-CrateServiceTheatre = Ящик театральних вистав
+ent-CrateServiceTheatre-desc = Містить мантію метелика, перукарські ножиці, форму покоївки, атрибути клоуна та міма, а також інші виставкові принади.
+ent-CrateServiceCustomSmokable = Ящик для самокруток
+ent-CrateServiceCustomSmokable-desc = Хочете трохи пофантазувати над тим, чим руйнуєте свої легені? Тоді цей ящик для вас! Має все необхідне, щоб скрутити власні цигарки.
+ent-CrateServiceBureaucracy = Ящик бюрократії
+ent-CrateServiceBureaucracy-desc = Кілька пачок паперу, кілька ручок і канцелярська іграшка. Що ще можна побажати?
+ent-CrateServiceFaxMachine = Ящик факсу
+ent-CrateServiceFaxMachine-desc = Факс і викрутка, щоб налаштувати ім'я.
+ent-CrateServicePersonnel = Ящик персоналу
+ent-CrateServicePersonnel-desc = Містить коробку порожніх ID-карток і КПК.
+ent-CrateServiceBooks = Ящик книг
+ent-CrateServiceBooks-desc = Містить 10 порожніх книг випадкового вигляду.
+ent-CrateServiceGuidebooks = Ящик довідників
+ent-CrateServiceGuidebooks-desc = Містить довідники.
+ent-CrateServiceSodaDispenser = Ящик дозаправки содового диспенсера
+ent-CrateServiceSodaDispenser-desc = Містить заправки для содового диспенсера.
+ent-CrateServiceBoozeDispenser = Ящик дозаправки алкогольного диспенсера
+ent-CrateServiceBoozeDispenser-desc = Містить заправки для алкогольних диспенсерів.
+ent-CrateServiceBox = Ящик коробок
+ent-CrateServiceBox-desc = Містить 6 порожніх універсальних коробок.
+ent-CrateJanitorBiosuit = Ящик біокостюмів прибиральника
+ent-CrateJanitorBiosuit-desc = Містить 2 біозахисні костюми, щоб жодна хвороба не відволікала вас від прибирання.
+ent-CrateCandles = Ящик свічок
+ent-CrateCandles-desc = Містить 4 коробки свічок, 2 великі та 2 маленькі. Для атмосфери чи щось таке.

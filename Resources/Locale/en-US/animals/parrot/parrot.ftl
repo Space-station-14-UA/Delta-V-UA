@@ -1,2 +1,2 @@
-parrot-verb-clear-memory = Clear parrot memory
-parrot-popup-memory-cleared = Parrot memory cleared
+parrot-verb-clear-memory = Стерти папугі пам'ять
+parrot-popup-memory-cleared = Пам'ять папуги стерто

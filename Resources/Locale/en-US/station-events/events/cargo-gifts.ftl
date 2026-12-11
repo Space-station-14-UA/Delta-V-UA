@@ -1,5 +1,5 @@
 cargo-gifts-event-announcement = Вітаємо! { $sender } вирішило надіслати { $description } до { $dest }. Карго, не забудьте відвідати трейд пост, та забрати подарунок!
-cargo-gift-default-description = A bundle of gifts
+cargo-gift-default-description = Набір подарунків
 cargo-gift-default-sender = НаноТрейзен
 cargo-gift-default-dest = Карго відділу
 

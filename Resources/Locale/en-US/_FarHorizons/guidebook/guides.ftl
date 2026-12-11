@@ -1,2 +1,2 @@
-guide-entry-nuclear-reactor = Nuclear Reactor
-guide-entry-nuclear-materials = Material Effects
+guide-entry-nuclear-reactor = Ядерний реактор
+guide-entry-nuclear-materials = Вплив матеріалів

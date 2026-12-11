@@ -1,28 +1,28 @@
 <Document>
-  # Vox
+  # Вокси
 
   <Box>
     <GuideEntityEmbed Entity="MobVox" Caption=""/>
   </Box>
 
-  [color=#ffa500]Warning! This species is not recommended for new players due to their fatal allergy to oxygen![/color]
+  [color=#ffa500]Увага! Цей вид не рекомендується новим гравцям через фатальну алергію на кисень![/color]
 
-  Vox breathe nitrogen, and [color=#ffa500] oxygen is toxic to them.[/color]
-  Unfortunately, space stations tend to be full of oxygen,
-  so Vox must use an internal nitrogen supply at almost all times to avoid fatal exposure.
+  Вокси дихають азотом, а [color=#ffa500]кисень для них токсичний.[/color]
+  На жаль, космічні станції зазвичай повні кисню,
+  тож вокси майже завжди мають користуватися внутрішнім запасом азоту, щоб уникнути фатального опромінення.
 
-  Vox always spawn wearing working nitrogen internals equipment.
-  A spare breathing mask and an emergency nitrogen canister is provided in their survival box.
+  Вокси завжди з'являються в робочому спорядженні для дихання азотом.
+  Запасна дихальна маска й аварійний балон азоту надаються в їхній коробці виживання.
 
-  In addition to regular foods, Vox can also eat various snack packaging, banana peels, eggshells, and raw meat without any ill effects. They also like to drink welding fuel.
+  Окрім звичайної їжі, вокси можуть без жодних шкідливих наслідків їсти різну пакувальну тару від закусок, бананові шкірки, яєчну шкаралупу та сире м'ясо. Вони також люблять пити зварювальне пальне.
 
-  Vox [color=#1e90ff]slowly recover from low levels of poison damage[/color] on their own,
-  so long as they are careful not to exceed 20 poison damage.
-  This allows them to endure breathing station air for up to thirty seconds at a time without lasting damage,
-  letting them quickly eat, drink, take oral medication, and so on.
-  A thirty second oxygen exposure takes them two minutes to recover from.
-  If their health does not seem to improve within a minute of oxygen exposure, they should seek medical attention.
+  Вокси [color=#1e90ff]повільно відновлюються самі[/color] від низьких рівнів токсичної шкоди,
+  якщо дбають, щоб вона не перевищувала 20 одиниць.
+  Це дає їм змогу витримувати дихання станційним повітрям до тридцяти секунд за раз без незворотної шкоди,
+  що дозволяє їм швидко поїсти, попити, прийняти пероральні ліки тощо.
+  На відновлення після тридцяти секунд впливу кисню їм потрібно дві хвилини.
+  Якщо їхнє здоров'я, здається, не покращується протягом хвилини після впливу кисню, їм слід звернутися по медичну допомогу.
 
-  Vox deal Slash damage with their unarmed attack.
+  Вокси завдають рубаної шкоди своєю неозброєною атакою.
 
 </Document>

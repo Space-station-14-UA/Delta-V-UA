@@ -44,7 +44,7 @@ anomaly-gorilla-charge-limit = Має [color={$count ->
 }]{$count} {$count ->
     [one]заряд
     *[other]зарядів
-}[/color] remaining.
+}[/color] у запасі.
 anomaly-gorilla-charge-infinite = Має [color=gold]нескінченні заряди[/color]. [italic]Поки що...[/italic]
 
 anomaly-sync-connected = Аномалію успішно прикріплено
@@ -68,7 +68,7 @@ anomaly-generator-charges = {$charges ->
     [one] {$charges} заряд
     *[other] {$charges} зарядів
 }
-anomaly-generator-announcement = Аномалія була сгенерована!
+anomaly-generator-announcement = Аномалію згенеровано!
 
 anomaly-command-pulse = Пульсує цільову аномалію
 anomaly-command-supercritical = Робить цільову аномалію надкритичною

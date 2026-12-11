@@ -1,30 +1,30 @@
-﻿<Document>
-  # The Wizard
+<Document>
+  # Чарівник
 
   <Box>
-    [color=#457573][italic]IT'S WIZARD TIME MOTHERF-...[italic][/color]
+    [color=#457573][italic]ЧАС ЧАРІВНИКА, ДОБІЙ...[italic][/color]
   </Box>
   <Box>
     <GuideEntityEmbed Entity="ToyFigurineWizard" Caption=""/>
   </Box>
-  Wizards are a force of chaos and unpredictability. You never know what one is going to do next.
-  Generally sent by the [color=#40E0D0]Space Wizards Federation[/color] or some schmuck turned into one by rolling a nat 20 on a cursed die.
-  And since a Wizard is highly unpredictable, one may show up when you least expect it!
+  Чарівники — це сила хаосу й непередбачуваності. Ніколи не знаєш, що вони витворять наступного разу.
+  Зазвичай їх надсилає [color=#40E0D0] Федерація космічних чарівників[/color], або ж це якийсь невдаха, що перетворився на чарівника, викинувши нат 20 на проклятому кубику.
+  І оскільки Чарівник надзвичайно непередбачуваний, він може з'явитися тоді, коли ви найменше цього чекаєте!
 
-  ## The Grimoire
+  ## Гримуар
   <Box>
     <GuideEntityEmbed Entity="WizardsGrimoire" Caption="Wizards Grimoire"/>
   </Box>
 
-  [bold]By wizard law of eld your Grimoire is bound to you.[/bold] This means you cannot share your Grimoire with anyone else. The spells and equipment inside are for you and you alone.
-  The Wizard's Grimoire is used to get all sorts of magical spells, equipment, and creatures. What's available to you is [italic]extremely powerful[/italic] so you only have 10 [color=#FF0000]W[/color][color=#FFA500]i[/color][color=#FFFF00]z[/color][color=#00FF00]€[/color][color=#0000FF]o[/color][color=#4B0082]i[/color][color=#8F00FF]n[/color]™ to spend on them.
-  Your only limit, other than the price, is your creativity. Try to find some combinations!
+  [bold]За старовинними законами чарівників ваш Гримуар прив'язаний до вас.[/bold] Це означає, що ви не можете ділитися своїм Гримуаром ні з ким іншим. Заклинання та спорядження в ньому — лише для вас.
+  Гримуар Чарівника використовується для отримання найрізноманітніших магічних заклинань, спорядження та істот. Доступне вам [italic]надзвичайно потужне[/italic], тому у вас є лише 10 [color=#FF0000]Ч[/color][color=#FFA500]а[/color][color=#FFFF00]р[/color][color=#00FF00]о[/color][color=#0000FF]в[/color][color=#4B0082]н[/color][color=#8F00FF]и[/color]™ків, щоб на них витратитися.
+  Ваша єдина межа, окрім ціни, — це ваша креативність. Спробуйте знайти якісь комбінації!
 
   <Box>
     <GuideEntityEmbed Entity="PonderingOrbWizard" Caption="The Pondering Orb"/>
   </Box>
 
-  If you ever find yourself wanting to ponder, look no further! The [bold]Pondering Orb[/bold] allows the Wizard to tap into the Station's camera network to spy on others unsuspectingly.
-  Could be useful if you're trying to plan something out or stay one step ahead of [color=red]Security[/color].
+  Якщо вам раптом захотілося порозмірковувати, ви прийшли за адресою! [bold]Куля роздумів[/bold] дозволяє Чарівнику підключатися до камерної мережі станції та непомітно шпигувати за іншими.
+  Це може стати в пригоді, якщо ви плануєте щось задумати або прагнете тримати [color=red]службу безпеки[/color] на відстані кроку.
 
 </Document>

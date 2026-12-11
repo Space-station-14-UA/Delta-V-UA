@@ -1,3 +1,3 @@
-colossus-buff-popup = You grow stronger. Another space calls for you.
-colossus-buff-final-popup = You have grown strong enough. The curtains must fall.
-colossus-next-target = {$location} calls for you. Beckon your next effigy there.
+colossus-buff-popup = Ви слабшаєте. Інший простір кличе вас.
+colossus-buff-final-popup = Ви достатньо зміцніли. Завіса має впасти.
+colossus-next-target = {$location} кличе вас. Покличте туди свою наступну ефігію.

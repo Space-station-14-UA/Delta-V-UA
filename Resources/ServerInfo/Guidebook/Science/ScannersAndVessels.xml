@@ -1,17 +1,17 @@
 <Document>
-## Anomaly Scanner
+## Сканер аномалій
 
-The Anomaly Scanner is used to gather various information on anomalies. They can be found inside of the lockers in the epistemics department.
+Сканер аномалій використовується для збору різної інформації про аномалії. Їх можна знайти в шафках відділу епістеміки.
 
 <Box>
 <GuideEntityEmbed Entity="AnomalyScanner"/>
 </Box>
 
-Scanning an anomaly shows the severity, general stability, approximate point output, reactions with particle types, and time until the next pulse. The reaction types, specifically, can be used in conjunction with the A.P.E. to manipulate anomalies.
+Сканування аномалії показує її серйозність, загальну стабільність, приблизний вихід балів, реакції з типами частинок і час до наступного імпульсу. Типи реакцій, зокрема, можна використовувати в поєднанні з A.P.E. для керування аномаліями.
 
-## Anomaly Vessel
+## Судно аномалії
 
-The anomaly vessel is a machine that generates points from anomalies. Use the anomaly scanner on an empty vessel, and the anomaly that was last scanned will be synced with the vessel.
+Судно аномалії — це машина, яка генерує бали з аномалій. Скануйте аномалію порожнього судна, і аномалія, яку сканували останньою, буде синхронізована з судном.
 
 <Box>
 <GuideEntityEmbed Entity="MachineAnomalyVessel"/>
@@ -21,10 +21,10 @@ The anomaly vessel is a machine that generates points from anomalies. Use the an
 </Box>
 <!--Delta V: Added the Experimental Anomaly Vessel to the above box, also reworded the below to account for it.  -->
 
-The amount of points a vessel generates per second is based on the severity, stability, and health of an anomaly. The higher each of these values, the higher the point output will be.
+Кількість балів, яку судно генерує за секунду, залежить від серйозності, стабільності та здоров'я аномалії. Що вищим є кожне з цих значень, то більшим буде вихід балів.
 
-It is also increased by a substantial amount if assigned to an Experimental Anomaly Vessel. However, as a cost it will proactivley produce radiation surrounding it.
+Він також суттєво зростає, якщо судно призначено як експериментальне судно аномалії. Проте як ціну за це воно активно вироблятиме радіацію навколо себе.
 
-Be careful: if an anomaly goes [color=#a4885c]supercritical[/color], the vessel it is linked to will explode. This may damage the station and nearby equipment.
+Будьте обережні: якщо аномалія переходить у [color=#a4885c]надкритичний[/color] стан, судно, до якого вона прив'язана, вибухне. Це може пошкодити станцію та обладнання поблизу.
 
 </Document>

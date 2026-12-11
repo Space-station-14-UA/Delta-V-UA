@@ -1,7 +1,7 @@
 ui-vote-type-restart = Перезапуск раунду
 ui-vote-type-gamemode = Вибір режиму
 ui-vote-type-map = Інша карта
-ui-vote-type-votekick = Votekick
+ui-vote-type-votekick = Кік-голосування
 
 # Votekick reasons
 ui-vote-votekick-type-raiding = Рейдерство
@@ -15,7 +15,7 @@ ui-vote-create-title = Голосування
 ui-vote-create-button = Голосування
 
 # Follow button in the vote create menu
-ui-vote-follow-button = Follow User
+ui-vote-follow-button = Стежити за гравцем
 
 # Timeout text if a standard vote type is currently on timeout.
 ui-vote-type-timeout = Це голосування вже нещодавно відбулось. Зачекайте: ({$remaining})
@@ -25,13 +25,13 @@ ui-vote-type-not-available = Цей тип голосування вимкнен
 
 # Vote option only available for specific users.
 ui-vote-trusted-users-notice =
-  This vote option is only available to players who have enough playtime or are whitelisted.
-  In addition, you must have been a ghost for { $timeReq } seconds.
+  Цей варіант голосування доступний лише гравцям, які мають достатньо ігрового часу або перебувають у білому списку.
+  Крім того, ви мусили бути привидом щонайменше { $timeReq } секунд.
 
 # Warning to not abuse a specific vote option.
 ui-vote-abuse-warning =
-  Warning!
-  Abuse of the votekick system may result in an indefinite ban!
+  Увага!
+  Зловживання системою кік-голосування може призвести до безстрокового бану!
 
 # Hue hue hue
 ui-vote-fluff = Технологія «Антиледащо» від компанії Робуста™

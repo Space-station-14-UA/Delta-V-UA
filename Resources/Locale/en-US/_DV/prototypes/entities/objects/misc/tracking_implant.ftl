@@ -1,2 +1,2 @@
-ent-TrackingImplant = tracking implant
-    .desc = This implant has a tracking device attached to the suit sensor network.
+ent-TrackingImplant = стеживний імплант
+    .desc = Цей імплант має пристрій стеження, підключений до мережі датчиків скафандра.

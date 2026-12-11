@@ -1,2 +1,2 @@
-﻿cmd-endround-desc = Ends the round and moves the server to PostRound.
-cmd-endround-help = Usage: endround
+﻿cmd-endround-desc = Завершує раунд і переводить сервер у пост-раунд.
+cmd-endround-help = Використання: endround

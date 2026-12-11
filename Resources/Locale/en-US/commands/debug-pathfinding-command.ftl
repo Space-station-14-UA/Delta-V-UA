@@ -1,4 +1,4 @@
-cmd-pathfinder-desc = Toggles visibility of pathfinding debuggers.
-cmd-pathfinder-help = Usage: {$command} [options]
-cmd-pathfinder-error = Unrecognised pathfinder args {$arg}
-cmd-pathfinder-notify = Toggled {$arg} to {$newMode}
+cmd-pathfinder-desc = Перемикає видимість налагоджувачів пошуку шляху.
+cmd-pathfinder-help = Використання: {$command} [опції]
+cmd-pathfinder-error = Нерозпізнані аргументи пошуку шляху {$arg}
+cmd-pathfinder-notify = {$arg} переключено на {$newMode}

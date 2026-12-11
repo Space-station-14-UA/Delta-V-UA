@@ -1,8 +1,8 @@
 no-eorg-popup-title = Delta-V
-no-eorg-popup-label = Welcome to the End of Round!
-no-eorg-popup-message = [bold]End-of-round grief (EORG)[/bold] is not allowed at Delta-V. Please stay in character until the lobby screen appears to maintain an immersive environment for everyone. Thank you for respecting the community rules!
-no-eorg-popup-rule = [bold][color=#a4885c]Rule B4: Significant end-of-round grief (EORG) is not allowed.[/color][/bold]
-no-eorg-popup-rule-text = This includes attacking, destroying, polluting, and severely injuring without reason both at and on the way to Central Command. Remember that you are playing a character throughout the round.
-no-eorg-popup-close-button = Sounds good!
-no-eorg-popup-close-button-wait = The close button will be enabled after {$time} seconds.
-no-eorg-popup-skip-checkbox = Don't show this again.
+no-eorg-popup-label = Вітаємо в кінці раунду!
+no-eorg-popup-message = [bold]Гріферство в кінці раунду (EORG)[/bold] заборонене на Delta-V. Будь ласка, залишайтеся в ролі, доки не з'явиться екран лобі, щоб підтримати занурення для всіх. Дякуємо за повагу до правил спільноти!
+no-eorg-popup-rule = [bold][color=#a4885c]Правило B4: Значне гріферство в кінці раунду (EORG) заборонене.[/color][/bold]
+no-eorg-popup-rule-text = Це стосується нападів, знищення, забруднення та тяжких тілесних ушкоджень без причини як у ЦК, так і дорогою до нього. Пам'ятайте, що ви граєте персонажа протягом усього раунду.
+no-eorg-popup-close-button = Звучить добре!
+no-eorg-popup-close-button-wait = Кнопка закриття стане активною через {$time} секунд.
+no-eorg-popup-skip-checkbox = Більше не показувати.

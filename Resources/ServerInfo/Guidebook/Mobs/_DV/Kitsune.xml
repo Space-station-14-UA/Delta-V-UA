@@ -1,32 +1,32 @@
 <Document>
-  # Kitsune
+  # Кіцуне
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceKitsune" Caption=""/>
   </Box>
 
-  Graceful and mysterious fox people. They have the ability to shapeshift into a fox, and have a strange connection to the Noösphere.
+  Витончені й загадкові лисячі люди. Вони мають здатність перетворюватися на лисицю та дивний зв'язок з ноосферою.
 
-  ## Diet
+  ## Раціон
 
-  - Can eat raw meat.
-  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic).
+  - Можуть їсти сире м'ясо.
+  - Отруюються теоброміном (шоколад, чай, кава) та алицином (цибуля, часник).
 
-  ## Benefits
+  ## Переваги
 
-  - Can fit in duffelbags.
-  - Have the ability to shapeshift into a fox form, which grants them greater speed at the cost of fragility.
-  - Their claws deal heat damage.
-  - Can summon a small wisp of flame to light up dark places.
-  - Take [color=#1e90ff]15% less Heat and Cold damage.[/color]
-  - Greater chance of obtaining psionics.
+  - Поміщаються в багажні сумки.
+  - Мають здатність перетворюватися на лисицю, що дарує їм більшу швидкість ціною крихкості.
+  - Їхні кігті завдають термічної шкоди.
+  - Можуть прикликати маленький язичок полум'я, щоб освітити темні місця.
+  - Отримують [color=#1e90ff]на 15% менше термічної та холодової шкоди.[/color]
+  - Більший шанс отримати псіоніку.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - Takes [color=#ffa500]20% more Blunt damage, 10% more Slash and Piercing, and 50% more Radiation damage.[/color]
-  - Takes [color=#ffa500]30% more Blunt damage, and 20% Slash and Piercing[/color] in fox form.
-  - [color=#ffa500]Capable of taking holy damage[/color], but at a reduced amount
-  - Get drunk more easily then other species
-  - They are weaker and struggle to carry and pull things due to their small size.
+  - Отримують [color=#ffa500]на 20% більше тупої шкоди, на 10% більше рубаної та проколювальної, і на 50% більше радіаційної шкоди.[/color]
+  - У формі лисиці отримують [color=#ffa500]на 30% більше тупої шкоди та на 20% рубаної й проколювальної[/color].
+  - [color=#ffa500]Піддаються святій шкоді[/color], але в зменшеній кількості
+  - П'яніють легше за інші види
+  - Вони слабші й насилу носять і тягнуть речі через малий розмір.
 
 </Document>

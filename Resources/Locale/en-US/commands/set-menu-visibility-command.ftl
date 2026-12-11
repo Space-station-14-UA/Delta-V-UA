@@ -1,3 +1,3 @@
-cmd-menuvis-desc = Set restrictions about what entities to show on the entity context menu.
-cmd-menuvis-help = Usage: {Command} [NoFoV] [InContainer] [Invisible] [All]
-cmd-menuvis-error = Unknown visibility argument '{$arg}'. Only 'NoFov', 'InContainer', 'Invisible' or 'All' are valid. Provide no arguments to set to default.
+cmd-menuvis-desc = Установлює обмеження щодо того, які сутності показувати в контекстному меню.
+cmd-menuvis-help = Використання: {Command} [NoFoV] [InContainer] [Invisible] [All]
+cmd-menuvis-error = Невідомий аргумент видимості '{$arg}'. Дійсні лише 'NoFov', 'InContainer', 'Invisible' або 'All'. Без аргументів установлюється типове значення.

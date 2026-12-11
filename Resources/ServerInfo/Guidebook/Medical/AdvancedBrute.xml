@@ -1,8 +1,8 @@
 <Document>
   
-  # Specialized Brute Chemicals
+  # Спеціалізовані хімікати від фізичної шкоди
 
-  Nanotrasen's greatest scientists have synthesized three more specific brute chemicals! Each one heals a specific damage subtype.
+  Найвидатніші вчені Nanotrasen синтезували ще три спеціалізовані хімікати від фізичної шкоди! Кожен лікує певний підтип шкоди.
 
   <GuideReagentEmbed Reagent="Bruizine"/>
   <GuideReagentEmbed Reagent="Puncturase"/>
@@ -10,19 +10,19 @@
 
   # Razorium
 
-  [color=red]USE CAUTION[/color] when using the aforementioned specialized brute chemicals. Should one mix together with a different type of brute chemical, the resulting mixture will create a dangerous chemical known as Razorium!
+  [color=red]БУДЬТЕ ОБЕРЕЖНІ[/color] під час використання вищезгаданих спеціалізованих хімікатів від фізичної шкоди. Якщо один із них змішати з іншим типом такого хімікату, утворена суміш створить небезпечний хімікат — Razorium!
   <GuideReagentEmbed Reagent="Razorium"/>
-  To avoid this, make sure the patient is done metabolizing one brute medication before giving them another. Keep an eye on the rate their health is changing.
+  Щоб цього уникнути, переконайтеся, що пацієнт завершив метаболізувати один лікарський засіб від фізичної шкоди, перш ніж давати йому інший. Слідкуйте за швидкістю зміни його здоров'я.
 
-  [bold]Some examples of mixtures that create Razorium are as follows:[/bold]
+  [bold]Ось деякі приклади сумішей, що створюють Razorium:[/bold]
 
-  Bicaridine and Puncturase
+  Bicaridine і Puncturase
 
-  Puncturase and Lacerinol
+  Puncturase і Lacerinol
 
-  Bruizine and Bicaridine
+  Bruizine і Bicaridine
 
-  Lacerinol and Bruizine
+  Lacerinol і Bruizine
 
-  Please note that [bold]any[/bold] combination of these 4 chemicals will likely mix and create Razorium! Be careful when creating these chemicals, as they contain Bicaridine. Any leftover Bicaridine will likely mix to create Razorium!
+  Зверніть увагу, що [bold]будь-яка[/bold] комбінація цих 4 хімікатів, ймовірно, змішається і створить Razorium! Будьте обережні під час виготовлення цих хімікатів, адже вони містять Bicaridine. Залишковий Bicaridine, ймовірно, змішається і створить Razorium!
 </Document>

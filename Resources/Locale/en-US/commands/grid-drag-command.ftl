@@ -1,3 +1,3 @@
-﻿cmd-griddrag-desc = Allows someone with permissions to drag grids around.
-cmd-griddrag-help = Usage: griddrag
-cmd-griddrag-status = Grid dragging set to {$status}.
+﻿cmd-griddrag-desc = Дозволяє користувачам із правами перетягувати сітки (гріди).
+cmd-griddrag-help = Використання: griddrag
+cmd-griddrag-status = Перетягування сіток установлено на {$status}.

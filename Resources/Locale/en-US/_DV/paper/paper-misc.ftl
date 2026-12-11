@@ -1,100 +1,100 @@
-book-text-lunchbox-generic = Hello Honey!
-      I've packed your lunch for this shift, I hope you enjoy it!!
-      Love you so so much,
-       - Mum.
-book-text-lunchbox-healthy = Hello Honey!
-      I've packed you something healthy for this shift! I hope you enjoy it!!
-      Love you so so much,
-       - Mum.
-book-text-lunchbox-unhealthy = Hello Honey!
-      I've packed you something fun for this shift! I hope you enjoy it!!
-      Love you so so much,
-       - Mum.
-book-text-gorlex-girlfriends-subscription-notice = [head=2]Greetings loyal subscriber,[/head]
+﻿book-text-lunchbox-generic = Привіт, сонечко!
+      Я зібрала тобі обід на цю зміну, сподіваюся, тобі сподобається!!
+      Так сильно тебе кохаю,
+       - Мама.
+book-text-lunchbox-healthy = Привіт, сонечко!
+      Я зібрала тобі щось корисне на цю зміну! Сподіваюся, тобі сподобається!!
+      Так сильно тебе кохаю,
+       - Мама.
+book-text-lunchbox-unhealthy = Привіт, сонечко!
+      Я зібрала тобі щось смачненьке на цю зміну! Сподіваюся, тобі сподобається!!
+      Так сильно тебе кохаю,
+       - Мама.
+book-text-gorlex-girlfriends-subscription-notice = [head=2]Вітаємо, вірний передплатнику,[/head]
 
-      We hope you enjoy this month's edition of Gorlex Girlfriends™ sponsored by the Syndicate.
+      Сподіваємося, вам сподобається цей випуск «Дівчат Горлекса™» за цей місяць, спонсорований Синдикатом.
 
-      With this months issue we will be heading behind the scenes with some of our famous actors working on the amazing "[color=#780606]Nukies[/color]" TV show and maybe show some teasers for next season. Read up on the personal interview with beloved Operative November as she explains the troubles of fake blood getting in her hair!
+      У цьому номері ми проникнемо за лаштунки до наших знаменитих акторів, які знімаються в чудовому серіалі «[color=#780606]Нукі[/color]», і, можливо, покажемо кілька тизерів наступного сезону. Прочитайте особисте інтерв'ю з улюбленою оперативницею Листопад, де вона розповідає про муки з фальшивою кров'ю у волоссі!
 
-      All that and more waiting for you inside!
+      Усе це та багато іншого чекає на вас усередині!
 
-      Signing off,
+      До зустрічі,
 
-book-text-centcomm-chads-subscription-notice = [head=2]Greetings loyal subscriber,[/head]
+book-text-centcomm-chads-subscription-notice = [head=2]Вітаємо, вірний передплатнику,[/head]
 
-      We hope you enjoy this month's edition of CentComm Chads™ sponsored by Nanotrasen!
+      Сподіваємося, вам сподобається цей випуск «ЦК-Шисів™» за цей місяць, спонсорований Nanotrasen!
 
-      With this months issue we will be investigating the sheer success of our famous CC Officials and their tips and strategies to climb the career ladder. Read up on the podcast with renowned Commander Chad as he explains how waking up at 3am is a lifehack for productivity!
+      У цьому номері ми дослідимо приголомшливий успіх наших знаменитих чиновників ЦК та їхні поради й стратегії сходження кар'єрними сходами. Прочитайте подкаст зі знаменитим командором Чедом, де він розповідає, чому підйом о 3-й ранку — це лайфхак для продуктивності!
 
-      All that and more waiting for you inside!
+      Усе це та багато іншого чекає на вас усередині!
 
-      Signing off,
+      До зустрічі,
 
-paper-salvage-gun-safe-notice = SALVAGE SPECIALIST SELF DEFENSE ARMAMENT NOTICE
+paper-salvage-gun-safe-notice = ПОВІДОМЛЕННЯ ПРО САМООБОРОННЕ ОЗБРОЄННЯ СПЕЦІАЛІСТА З УЛАМКІВ
 
-      Greetings, salvage specialist!
+      Вітаємо, спеціалісту з уламків!
 
-      With the growing concern for the safety of our brave salvage workers, we have deployed a standard-issue gun safe.
+      Через зростання заклопотаності безпекою наших хоробрих робітників з уламків ми встановили штатну збройову шафку.
 
-      Responsible handing of these firearms is expected. Any use that does not fall under work-related self-defense is strictly prohibited and may result in the removal of firearm privileges and/or termination from the salvage specialist team.
+      Очікується відповідальне поводження з цією зброєю. Будь-яке використання, що не належить до службової самооборони, суворо заборонене і може призвести до позбавлення права на зброю та/або звільнення з команди спеціалістів з уламків.
 
-      Misuse of firearms resulting in endangerment of the station and/or threat or harm to another employee will be prosecuted by the station's justice department.
+      Зловживання зброєю, що призводить до загрози станції та/або погрози чи шкоди іншому працівнику, переслідуватиметься відділом юстиції станції.
 
-      Remember, safety and responsible firearm use in your hands!
+      Пам'ятайте: безпека та відповідальне поводження зі зброєю — у ваших руках!
 
-      Nanotrasen Corporate Salvage Division
+      Корпоративний відділ з уламків Nanotrasen
 
-paper-viral-care-package-manual = [color=#134975]░░██░░ [head=2]Viral Care Package Manual[/head]
-      ██████ [head=3][color=#5b97bc]For when the cough is more than[/color][/head]
-      ░░██░░ [head=3][color=#5b97bc]just a harmless cough.[/color][/head]
+paper-viral-care-package-manual = [color=#134975]░░██░░ [head=2]Посібник до пакета догляду при вірусах[/head]
+      ██████ [head=3][color=#5b97bc]Коли кашель — це більше, ніж[/color][/head]
+      ░░██░░ [head=3][color=#5b97bc]просто нешкідливий кашель.[/color][/head]
       ──────────────────────────────────────────[/color]
-      Thank you for purchasing our viral care package!
-      Due to a recent employee-satisfaction survey organized by our [color=darkblue][bold]Sophont Resources Department[/bold][/color], [color=darkblue][bold]Nanotrasen™[/bold][/color] offers you a quick and easy way to relieve the station from an ongoing [color=purple][bold]viral outbreak[/bold][/color], if the station's [color=#5b97bc][bold]medical facilities[/bold][/color] are failing.
+      Дякуємо за купівлю нашого пакета догляду при вірусах!
+      Через нещодавнє опитування задоволеності працівників, організоване нашим [color=darkblue][bold]Відділом людських ресурсів[/bold][/color], [color=darkblue][bold]Nanotrasen™[/bold][/color] пропонує вам швидкий і простий спосіб позбавити станцію триваючого [color=purple][bold]вірусного спалаху[/bold][/color], якщо [color=#5b97bc][bold]медичні заклади[/bold][/color] станції безсилі.
 
-      ​[head=2][color=#134975]How to mix Ambuzol:[/color][/head]
-      ​[bullet] Pour [bold]15u Hydrogen[/bold] and [bold]5u Nitrogen[/bold] into a bottle to mix [color=#77b58e][bold]Ammonia[/bold][/color].
-      ​[bullet] Pour [bold]5u Silicon[/bold], [bold]5u Potassium[/bold] and [bold]5u Nitrogen[/bold] into a different bottle to mix [color=#3a1d8a][bold]Dylovene[/bold][/color].
-      ​[bullet] Mix [bold][color=#77b58e]5u Ammonia[/color][/bold] and [bold][color=#3a1d8a]5u Dylovene[/color][/bold] with [bold][color=#2b0700]10u Zombie Blood[/color][/bold] to synthesize [bold][color=#86caf7]40u Ambuzol[/color][/bold].
+      ​[head=2][color=#134975]Як змішати Амбузол:[/color][/head]
+      ​[bullet] Влийте [bold]15u Гідрогену[/bold] та [bold]5u Нітрогену[/bold] у пляшку, щоб отримати [color=#77b58e][bold]Аміак[/bold][/color].
+      ​[bullet] Влийте [bold]5u Силікону[/bold], [bold]5u Калію[/bold] та [bold]5u Нітрогену[/bold] в іншу пляшку, щоб отримати [color=#3a1d8a][bold]Диловен[/bold][/color].
+      ​[bullet] Змішайте [bold][color=#77b58e]5u Аміаку[/color][/bold] та [bold][color=#3a1d8a]5u Диловену[/color][/bold] з [bold][color=#2b0700]10u Кров'ю зомбі[/color][/bold], щоб синтезувати [bold][color=#86caf7]40u Амбузолу[/color][/bold].
 
-      ​[head=2][color=#134975]How to use Ambuzol:[/color][/head]
-      It is [bold]imperative[/bold] to [bold]not drink[/bold] it! Neither use Hyposprays!
-      The care package contains sterile syringes, use them.
-      Fill a syringe up with [bold][color=#86caf7]10u Ambuzol[/color][/bold] and administer the whole dosage to the infected patient.
-      The supplied [bold][color=green]BioSuits[/color][/bold] will help prevent catching the infection when dealing with the patients.
+      ​[head=2][color=#134975]Як використовувати Амбузол:[/color][/head]
+      ​[bold]Категорично заборонено[/bold] його [bold]пити[/bold]! Також не використовуйте гіпоспреї!
+      У пакеті догляду є стерильні шприци — користуйтеся ними.
+      Наповніть шприц [bold][color=#86caf7]10u Амбузолу[/color][/bold] і введіть усе дозування зараженому пацієнту.
+      Надані [bold][color=green]БіоКостюми[/color][/bold] допоможуть уникнути зараження під час роботи з пацієнтами.
       ​[color=#134975]──────────────────────────────────────────[/color]
-      ​[color=gray][italic]Due to a recent lawsuit for insufficent healthcare precautions for work-hazards, this qualifies as the bare minimum to comply with current Employee Rights for a safe work-environment.
-      ​[color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color] is unable to supply stations with [bolditalic][color=#86caf7]Ambuzol[/color][/bolditalic], as every viral infection requires the specific virus strain to synthesize the cure.
-      ​[color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color] is not liable to any damages caused by improper usage or administration of chemicals.
-      This instructions pamphlet will be used as "Exhibit A" if you sue [color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color].
+      ​[color=gray][italic]Через нещодавній позов за недостатні заходи охорони здоров'я при робочих небезпеках це вважається мінімумом для дотримання чинних Прав працівника щодо безпечного робочого середовища.
+      ​[color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color] не може постачати станції [bolditalic][color=#86caf7]Амбузол[/color][/bolditalic], адже кожне вірусне зараження потребує конкретного штаму вірусу для синтезу ліків.
+      ​[color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color] не несе відповідальності за будь-яку шкоду, спричинену неправильним використанням або введенням хімікатів.
+      Ця пам'ятка буде використана як «Доказ А», якщо ви подасте в суд на [color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color].
 
-paper-hitman-business-card = [color=#FFFFFF]Its just business[/color]
+paper-hitman-business-card = [color=#FFFFFF]Це просто бізнес[/color]
 
-paper-misc-hydroco-notice = [head=1]HydroCo - Hydrate Tastefully[/head][bold]
-      Consumption Notice[/bold]
-      HydroCo reminds all customers that powdered products blabla
+paper-misc-hydroco-notice = [head=1]HydroCo - Гідратуйте зі смаком[/head][bold]
+      Повідомлення про споживання[/bold]
+      HydroCo нагадує всім клієнтам, що порошкові продукти бла-бла
 
-      Always mix with water according to package instructions before consuming.
+      Завжди змішуйте з водою відповідно до інструкції на пакуванні перед споживанням.
 
-      Thank you for choosing HydroCo!
-      Enjoy your drinks!
+      Дякуємо, що обрали HydroCo!
+      Смачного питва!
 
-paper-misc-hydroco-trial = [head=1]HydroCo - Hydrate Tastefully[/head][bold]
+paper-misc-hydroco-trial = [head=1]HydroCo - Гідратуйте зі смаком[/head][bold]
 
-      Dear Recipient,[/bold]
-      You have been selected among thousands of potential
-      beneficiaries to receive a full-size trial tin of HydroCo
-      powdered juice!
+      Шановний отримувачу,[/bold]
+      Вас обрано серед тисяч потенційних
+      отримувачів для надання повнорозмірної пробної
+      бляшанки сокового порошку HydroCo!
 
-      We think you will enjoy the flavor and hope to see you
-      as a returning customer.[bold]
+      Ми думаємо, що вам сподобається смак, і сподіваємося
+      бачити вас постійним клієнтом.[bold]
 
-      Consumption Notice[/bold]
-      HydroCo reminds all customers that powdered products
-      are NOT meant for direct consumption. Attempting to eat
-      the powder directly is a choking hazard and may result in
-      severe discomfort.
+      Повідомлення про споживання[/bold]
+      HydroCo нагадує всім клієнтам, що порошкові продукти
+      НЕ призначені для безпосереднього споживання. Спроба
+      з'їсти порошок напряму загрожує задухою і може
+      завдати значного дискомфорту.
 
-      Always mix with water according to package instructions
-      before consuming.
+      Завжди змішуйте з водою відповідно до інструкції
+      на пакуванні перед споживанням.
 
-      Enjoy your drinks!
+      Смачного питва!

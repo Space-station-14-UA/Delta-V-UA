@@ -1,25 +1,25 @@
-borg-slot-pill-empty = Pills and pill canisters
-borg-slot-organ-empty = Organs
-borg-slot-medical-transport-empty = Patient transportation
+borg-slot-pill-empty = Пігулки та банки для пігулок
+borg-slot-organ-empty = Органи
+borg-slot-medical-transport-empty = Транспортування пацієнтів
 
-borg-slot-handcuffs-empty = Handcuffs and zipties
+borg-slot-handcuffs-empty = Кайдани та стяжки
 
-borg-slot-spraypaint-empty = Spraypaint supplies
+borg-slot-spraypaint-empty = Запаси фарби в балончиках
 
-borg-slot-pka-upgrade-empty = PKA upgrades
+borg-slot-pka-upgrade-empty = Покращення ПКА
 
-borg-slot-forensic-empty = Forensic reports and bureaucracy supplies
+borg-slot-forensic-empty = Криміналістичні звіти та канцелярські засоби
 
-borg-slot-medals-empty = Medal slot
-borg-slot-produce-empty = Seeds or plants slot
-borg-slot-swabs-empty = Swab slot
-borg-slot-dinnerware-empty = Dinnerware slot
-borg-slot-kitchenware-empty = Kitchenware slot
-borg-slot-ingredients-empty = Ingredients slot
-borg-slot-condiments-empty = Condiments slot
-borg-slot-food-empty = Food slot
-borg-slot-drinkbottle-empty = Drink bottle slot
-borg-slot-rod-empty = Fishing rod slot
-borg-slot-fish-empty = Fish slot
-borg-slot-slip-empty = Slipping slot
-borg-slot-pie-empty = Pie slot
+borg-slot-medals-empty = Слот для медалей
+borg-slot-produce-empty = Слот для насіння або рослин
+borg-slot-swabs-empty = Слот для тампонів
+borg-slot-dinnerware-empty = Слот для столового посуду
+borg-slot-kitchenware-empty = Слот для кухонного посуду
+borg-slot-ingredients-empty = Слот для інгредієнтів
+borg-slot-condiments-empty = Слот для приправ
+borg-slot-food-empty = Слот для їжі
+borg-slot-drinkbottle-empty = Слот для пляшок з напоями
+borg-slot-rod-empty = Слот для вудки
+borg-slot-fish-empty = Слот для риби
+borg-slot-slip-empty = Слот для слизьких предметів
+borg-slot-pie-empty = Слот для пирогів

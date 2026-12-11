@@ -1,38 +1,38 @@
-uplink-recruiter-soda-name = Blood-red Brew 6pack
-uplink-recruiter-soda-desc = A 6pack of stimulating, mildly toxic Blood-red Brew.
+uplink-recruiter-soda-name = Шістка «Багряного зелья»
+uplink-recruiter-soda-desc = Шістка стимулюючого, помірно токсичного «Багряного зелья».
 
-uplink-recruiter-toysword-name = Toy sword
-uplink-recruiter-toysword-desc = New Sandy-Cat plastic sword! Comes with realistic sound and full color! Looks almost like the real thing! You'd know.
+uplink-recruiter-toysword-name = Іграшковий меч
+uplink-recruiter-toysword-desc = Новий пластиковий меч Sandy-Cat! З реалістичним звуком та в повному кольорі! Виглядає майже як справжній! Ви б знали.
 
-uplink-recruiter-figurinebox-name = Syndicate figurine set
-uplink-recruiter-figurinebox-desc = A box containing a full set of Syndicate figurines, depicting what a nuclear operative team might look like!
+uplink-recruiter-figurinebox-name = Набір фігурок Синдикату
+uplink-recruiter-figurinebox-desc = Коробка з повним набором фігурок Синдикату, що зображують, як може виглядати команда ядерних оперативників!
 
-uplink-recruiter-lunchbox-name = Syndicate lunchbox
-uplink-recruiter-lunchbox-desc = A lunchbox for the discerning des(s)erter. Empty.
+uplink-recruiter-lunchbox-name = Синдикатська ланч-бокска
+uplink-recruiter-lunchbox-desc = Ланч-бокска для вимогливого дезертира. Порожня.
 
-uplink-recruiter-toolbox-name = Suspicious toolbox
-uplink-recruiter-toolbox-desc = A black and red toolbox with extra space that packs quite a punch. Does NOT come pre-filled.
+uplink-recruiter-toolbox-name = Підозрілий ящик інструментів
+uplink-recruiter-toolbox-desc = Чорно-червоний ящик інструментів із додатковим місцем, який б'є досить відчутно. НЕ постачається заповненим.
 
-uplink-recruiter-banner-name = Syndicate banner
-uplink-recruiter-banner-desc = Black and red banner scientitifcally proven to cause hatred for NT.
+uplink-recruiter-banner-name = Прапор Синдикату
+uplink-recruiter-banner-desc = Чорно-червоний прапор, науково доведено, що викликає ненависть до NT.
 
-uplink-recruiter-utilitybelt-name = Syndicate utility belt
-uplink-recruiter-utilitybelt-desc = A sleek black toolbelt designed to hold your tools while looking stylish. Comes Empty.
+uplink-recruiter-utilitybelt-name = Синдикатський пояс інструментів
+uplink-recruiter-utilitybelt-desc = Елегантний чорний інструментальний пояс, створений тримати ваші інструменти, виглядаючи стильно. Постачається порожнім.
 
-uplink-recruiter-syndiehat-name = Syndicate hat
-uplink-recruiter-syndiehat-desc = A sleek hat decorated with an S. For Sublety.
+uplink-recruiter-syndiehat-name = Синдикатський капелюх
+uplink-recruiter-syndiehat-desc = Елегантний капелюх, прикрашений літерою «С». Як «Соковитість».
 
-uplink-recruiter-randomdonk-name = Donk pocket grab bag
-uplink-recruiter-randomdonk-desc = We throw a random box of Donk pockets at you, could be limited edition, could be berry.
+uplink-recruiter-randomdonk-name = Мішок із випадковими донк-пайками
+uplink-recruiter-randomdonk-desc = Ми жбурляємо в вас випадкову коробку донк-паєк, може бути обмеженої серії, а може — ягідна.
 
-uplink-recruiter-wintercoat-name = Syndicate's winter coat
-uplink-recruiter-wintercoat-desc = An insulated winter coat.
+uplink-recruiter-wintercoat-name = Зимове пальто Синдикату
+uplink-recruiter-wintercoat-desc = Утеплене зимове пальто.
 
-uplink-recruiter-winterboots-name = Syndicate's winter boots
-uplink-recruiter-winterboots-desc = Durable, heavy boots.
+uplink-recruiter-winterboots-name = Зимові черевики Синдикату
+uplink-recruiter-winterboots-desc = Міцні, важкі черевики.
 
-uplink-recruiter-lingsting-name = Changeling Sting soda
-uplink-recruiter-lingsting-desc = A Stylish soda with an inconsistent appearance.
+uplink-recruiter-lingsting-name = Газована «Жало змінюючого»
+uplink-recruiter-lingsting-desc = Стильна газованка з непостійним виглядом.
 
-uplink-recruiter-nukieplush-name = Nuclear Operative Plush
-uplink-recruiter-nukieplush-desc = A Plushie depicting a 100% fictitious "nuclear operative" in their equally fictional blood-red hardsuit.
+uplink-recruiter-nukieplush-name = Плюшовий ядерний оперативник
+uplink-recruiter-nukieplush-desc = Плюшева іграшка, що зображує на 100% вигаданого «ядерного оперативника» в такому ж вигаданому кроваво-червоному скафандрі.

@@ -1,10 +1,10 @@
 command-description-bank-accounts =
-    Returns all accounts on a station.
+    Повертає всі рахунки на станції.
 command-description-bank-account =
-    Returns a given bank account from a station.
+    Повертає вказаний банківський рахунок зі станції.
 command-description-bank-adjust =
-    Adjusts the money for the given bank account.
+    Змінює гроші вказаного банківського рахунку.
 command-description-bank-set =
-    Sets the money for the given bank account.
+    Установлює гроші вказаного банківського рахунку.
 command-description-bank-amount =
-    Returns the money for the given bank account.
+    Повертає гроші вказаного банківського рахунку.

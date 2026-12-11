@@ -1,24 +1,24 @@
 <Document>
-  # Slime People
+  # Слизові люди
 
   <Box>
     <GuideEntityEmbed Entity="MobSlimePerson" Caption=""/>
   </Box>
 
-  They breathe nitrogen instead of oxygen, which is abundant in the station air, but harder to find compressed into gas tanks. They take significant damage if they are sprayed or splashed with water, but can
-  (and like other species, need to) drink it safely to stay hydrated.
-  They exhale nitrous oxide and are unaffected by it.
-  Their body can process 6 reagents at the same time instead of just 2.
+  Вони дихають азотом замість кисню, якого вдосталь у повітрі станції, але який важче знайти в балонах. Вони зазнають значного пошкодження, якщо їх обприскують чи обливають водою, але можуть
+  (і, як інші види, мусять) безпечно пити її, щоб залишатися зволоженими.
+  Вони видихають закис азоту і не зазнають його впливу.
+  Їхнє тіло може переробляти 6 реагентів одночасно замість лише 2.
 
-  Slimepeople have an [bold]internal 2x3 storage inventory[/bold] inside of their slime membrane. Anyone can see what's inside and take it out of you without asking,
-  so be careful.
+  У слизових людей є [bold]внутрішній схов 2x3[/bold] усередині їхньої слизової мембрани. Кожен може побачити, що всередині, і дістати це з вас, не питаючи,
+  тому будьте обережні.
 
-  Slimepeople have roughly [color=#1e90ff]double[/color] regeneration compared to other humanoids and can regenerate from far greater wounds up to [color=#1e90ff]triple[/color] compared to others.
+  Слизові люди мають приблизно [color=#1e90ff]подвійну[/color] регенерацію порівняно з іншими гуманоїдами і можуть відновлюватися від значно тяжчих ран — до [color=#1e90ff]потрійної[/color] порівняно з іншими.
 
-  Their slime "blood" can not be regenerated from Iron. Slime Blood is technically a source of
-  moderately filling food for other species, although drinking the blood of your coworkers is usually frowned upon.
-  They suffocate 80% slower, but take pressure damage 9% faster. This makes them by far the species most capable to survive in hard vacuum. For a while.
+  Їхню слизову «кров» неможливо відновити залізом. Слизова кров технічно є джерелом
+  помірно поживної їжі для інших видів, хоча пиття крові колег зазвичай не схвалюється.
+  Вони задихаються на 80% повільніше, але отримують пошкодження від тиску на 9% швидше. Це робить їх найздатнішим видом до виживання у важкому вакуумі. Деякий час.
 
-  They take [color=#1e90ff]40% less Blunt damage[/color], but [color=#ffa500]50% more Cold damage, 20% more Slash damage and 20% more Piercing damage[/color].
+  Вони отримують [color=#1e90ff]на 40% менше дробового пошкодження[/color], але [color=#ffa500]на 50% більше холодового, на 20% більше порізного та на 20% більше проколюючого пошкодження[/color].
 
 </Document>

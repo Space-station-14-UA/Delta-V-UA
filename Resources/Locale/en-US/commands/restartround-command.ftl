@@ -1,5 +1,5 @@
-﻿cmd-restartround-desc = Ends the current round and starts the countdown for the next lobby.
-cmd-restartround-help = Usage: restartround
+﻿cmd-restartround-desc = Завершує поточний раунд і запускає відлік до наступного лобі.
+cmd-restartround-help = Використання: restartround
 
-cmd-restartroundnow-desc = Moves the server from PostRound to a new PreRoundLobby.
-cmd-restartroundnow-help = Usage: restartroundnow
+cmd-restartroundnow-desc = Переводить сервер із пост-раунду в нове лобі перед раундом.
+cmd-restartroundnow-help = Використання: restartroundnow

@@ -133,14 +133,14 @@ reagent-desc-insuzine = Швидко відновлює мертві ткани�
 reagent-name-opporozidone = оппорозидон
 reagent-desc-opporozidone= Важко синтезувати кріогенний препарат, який використовується для регенерації гниючої тканини та речовини мозку.
 
-reagent-name-arcryox = arcryox
-reagent-desc-arcryox = A sickeningly blue cryogenics chemical that is able to heal extreme wounds even on the dead. It has trouble stabilizing patients however.
+reagent-name-arcryox = аркріокс
+reagent-desc-arcryox = Огидно блакитний кріогенний хімікат, здатний загоювати екстремальні рани навіть у мертвих. Однак йому важко стабілізувати пацієнтів.
 
-reagent-name-aloxadone = aloxadone
-reagent-desc-aloxadone = A cryogenics chemical. Used to treat severe burns and frostbite via regeneration of the affected tissue. Works regardless of the patient being alive or dead.
+reagent-name-aloxadone = алоксадон
+reagent-desc-aloxadone = Кріогенний хімікат. Використовується для лікування сильних опіків та обморожень шляхом регенерації ураженої тканини. Діє незалежно від того, живий пацієнт чи мертвий.
 
-reagent-name-traumoxadone = traumoxadone
-reagent-desc-traumoxadone = A cryogenics chemical. Used to treat severe trauma to tissues via patching them with tiny particles within the liquid. Works regardless of the patient being alive or dead.
+reagent-name-traumoxadone = травмоксадон
+reagent-desc-traumoxadone = Кріогенний хімікат. Використовується для лікування сильних травм тканин шляхом латання їх крихітними частинками в рідині. Діє незалежно від того, живий пацієнт чи мертвий.
 
 reagent-name-mannitol = маніт
 reagent-desc-mannitol = Ефективно відновлює пошкодження мозку.

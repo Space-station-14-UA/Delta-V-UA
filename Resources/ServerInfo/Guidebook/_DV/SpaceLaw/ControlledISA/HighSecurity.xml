@@ -1,14 +1,14 @@
 <Document>
-  # High Security Areas
-  High Security Areas, or HSAs, should be restricted, and, during standard station operations, secured where applicable or per alert level. They differ from regular secure areas in that they may contain items, technology, or other assets of high importance or value, and must therefore be held safe. Unauthorized persons within HSAs may be guilty of trespass, or of breaking and entering.
+  # Зони високої безпеки
+  Зони високої безпеки (ЗВБ) мають бути обмежені для доступу, а за штатної роботи станції — залежно від випадку або рівня тривоги — ще й охоронювані. Відрізняються вони від звичайних охоронюваних зон тим, що можуть містити предмети, технології чи інші активи високої важливості чи цінності, які тому необхідно надійно оберігати. Неавторизовані особи в ЗВБ можуть бути винні в самовільному проникненні або в крадіжці зі зломом.
 
-  [bold]Common HSAs for commercial and military vessels are as follows:[/bold]
+  [bold]Типові ЗВБ комерційних і військових суден такі:[/bold]
 
-  - Bridge
-  - Armory\Gun Deck
-  - Vault\Strongroom
-  - Station AI Rooms (Upload, Core, etc.)
-  - Gravity Generation\Life Support\Engine Rooms
-  - Telecommunications\Telemetry
-  - Permanent Brig\Holding Cells
+  - Місток
+  - Зброярня\Гарматна палуба
+  - Сховище\Сейфова кімната
+  - Приміщення станційного ШІ (завантажувальна, ядро тощо)
+  - Генератори гравітації\Життєзабезпечення\Машинні відділення
+  - Телекомунікації\Телеметрія
+  - Постійна брига\Карцери
 </Document>

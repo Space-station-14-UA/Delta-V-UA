@@ -1,8 +1,8 @@
-ent-GunSafeDisabler = disabler gun safe
-ent-GunSafePistolMk58 = mk58 gun safe
-ent-GunSafeRifleLecter = lecter gun safe
-ent-GunSafeSubMachineGunDrozd = drozd gun safe
-ent-GunSafeShotgunEnforcer = enforcer gun safe
-ent-GunSafeShotgunKammerer = kammerer gun safe
-ent-GunSafeSubMachineGunWt550 = wt550 gun safe
-ent-GunSafeLaserCarbine = laser gun safe
+ent-GunSafeDisabler = сейф із дезабілерами
+ent-GunSafePistolMk58 = сейф із пістолетами Mk58
+ent-GunSafeRifleLecter = сейф із гвинтівками Lecter
+ent-GunSafeSubMachineGunDrozd = сейф із пістолет-кулеметами Drozd
+ent-GunSafeShotgunEnforcer = сейф із дробовиками Enforcer
+ent-GunSafeShotgunKammerer = сейф із дробовиками Kammerer
+ent-GunSafeSubMachineGunWt550 = сейф із пістолет-кулеметами WT550
+ent-GunSafeLaserCarbine = сейф із лазерними карабінами

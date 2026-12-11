@@ -1,0 +1,41 @@
+# Автогенеровані назви/описи сутностей з _Goobstation/Entities/Objects/Specific/Fishing/fish.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-FishAlien = чужорідна риба
+ent-FishAlien-desc = Виглядає досить... відкидно.
+ent-FishAngler = риба-вудильник
+ent-FishAngler-desc = Найстрашніша річ у всесвіті, після бінглів.
+ent-FishBass = риба окунь
+ent-FishBass-desc = Мабуть, найнормальніша риба у світі. Хіба що використати її як бас-гітару.
+ent-FishBingle = риба бінгл
+ent-FishBingle-desc = бінгл
+ent-FishBlob = риба-крапля
+ent-FishBlob-desc = Нажаль, це не біозагроза 5-го рівня.
+ent-FishBlueFintuna = синій фінтунець
+ent-FishBlueFintuna-desc = Вона дивиться прямо на вас...
+ent-FishBoyFisher = рибчик
+ent-FishBoyFisher-desc = Ви любите цілувати риб, чи не так?
+ent-FishCat = котяча риба
+ent-FishCat-desc = Іронічно, але вона зовсім не схожа на кота. І не нявчить.
+ent-FishTropicalClown = клоунська риба-клоун
+ent-FishTropicalClown-desc = Це майже напевно якась жарт.
+ent-FishNukeDisk = риба-ядерний диск
+ent-FishNukeDisk-desc = Гм, насправді, погана ідея — намагатися впхнути рибу всередину ядерного вибухового пристрою.
+ent-FishGib = риба-розчленовувач
+ent-FishGib-desc = Моє обличчя, коли я відкриваю подарунок і отримую розчленовувач:
+ent-FishMutant = мутантна риба
+ent-FishMutant-desc = Аномальна риба, яка виглядає так, наче з'їла трохи ядерних відходів.
+ent-FishNuker = риба-ядерний оперативник
+ent-FishNuker-desc = Хижак риби-ядерного диска.
+ent-FishPuffer = риба-фугу
+ent-FishPuffer-desc = Вона отруйна... багатьма способами.
+ent-FishSilver = срібна риба
+ent-FishSilver-desc = Насправді містить срібло.
+ent-FishTropicalSun = тропічна сонячна риба
+ent-FishTropicalSun-desc = Ймовірно, вона надто довго дивилася на сонце...?
+ent-FishToxic = риба з токсичних відходів
+ent-FishToxic-desc = Дивлячись на цю рибу, ви розумієте, наскільки поганою ідеєю було дозволяти скидати ядерні відходи в річки.
+ent-FishTropical = риба-клоун
+ent-FishTropical-desc = Ця риба завжди щось шукає... Або, можливо, когось?
+ent-FishIan = риба Ян
+ent-FishIan-desc = Водний Ян із моря.

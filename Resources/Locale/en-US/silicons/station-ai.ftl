@@ -2,17 +2,17 @@
 ai-wire-snipped = Один з проводів ваших систем було перерізано на {$source}.
 wire-name-ai-vision-light = AIV
 wire-name-ai-act-light = AIA
-station-ai-takeover = AI takeover
-station-ai-eye-name = AI eye - {$name}
-station-ai-has-no-power-for-upload = Upload failed - the AI core is unpowered.
-station-ai-is-too-damaged-for-upload = Upload failed - the AI core must be repaired.
-station-ai-core-losing-power = Your AI core is now running on reserve battery power.
-station-ai-core-critical-power = Your AI core is critically low on power. External power must be re-established or severe data corruption may occur!
-station-ai-core-taking-damage = Your AI core is sustaining physical damage.
+station-ai-takeover = Захоплення ШІ
+station-ai-eye-name = Око ШІ - {$name}
+station-ai-has-no-power-for-upload = Завантаження не вдалося — ядро ШІ знеструмлене.
+station-ai-is-too-damaged-for-upload = Завантаження не вдалося — ядро ШІ потрібно відремонтувати.
+station-ai-core-losing-power = Ваше ядро ШІ тепер працює від резервної батареї.
+station-ai-core-critical-power = Ваше ядро ШІ критично розряджене. Необхідно відновити зовнішнє живлення, інакше може статися серйозне пошкодження даних!
+station-ai-core-taking-damage = Ваше ядро ШІ зазнає фізичних пошкоджень.
 
 # Ghost role
-station-ai-ghost-role-name = Station AI
-station-ai-ghost-role-description = Serve the station crew as its ever watchful AI.
+station-ai-ghost-role-name = Станційний ШІ
+station-ai-ghost-role-description = Служіть екіпажу станції як його невсипущий ШІ.
 
 # Radial actions
 ai-open = Відкриті дії
@@ -44,7 +44,7 @@ station-ai-customization-hologram = Голографічні аватари
 # Customizations
 station-ai-icon-ai = Привид у машині
 station-ai-icon-angel = Ангел-охоронець
-station-ai-icon-bliss = Простішi часи
+station-ai-icon-bliss = Простіші часи
 station-ai-icon-clown = Жарти-клоуни
 station-ai-icon-dorf = Пригода чекає
 station-ai-icon-heartline = Рятівна лінія
@@ -55,5 +55,5 @@ station-ai-hologram-male = Чоловічий образ
 station-ai-hologram-face = Відокремлена голова
 station-ai-hologram-cat = Котяча форма
 station-ai-hologram-dog = Форма коргі
-station-ai-hologram-kobold = Kobold form
-station-ai-hologram-monkey = Monkey form
+station-ai-hologram-kobold = Форма кобольда
+station-ai-hologram-monkey = Форма мавпи

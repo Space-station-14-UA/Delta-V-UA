@@ -26,11 +26,11 @@ network-configurator-title-device-configuration = Налаштування пр�
 network-configurator-ui-clear-button = Очистити
 network-configurator-ui-count-label = {$count} Пристроїв
 
-network-configurator-text-set = Set
-network-configurator-text-add = Add
-network-configurator-text-clear = Clear
-network-configurator-text-copy = Copy
-network-configurator-text-show = Show
+network-configurator-text-set = Встановити
+network-configurator-text-add = Додати
+network-configurator-text-clear = Очистити
+network-configurator-text-copy = Копіювати
+network-configurator-text-show = Показати
 
 # tooltips
 network-configurator-tooltip-set = Встановлює список цільових пристроїв

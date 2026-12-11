@@ -1,9 +1,9 @@
-﻿cmd-showaccessreaders-desc = Toggles showing access reader permissions on the map
+﻿cmd-showaccessreaders-desc = Перемикає показ прав зчитувачів доступу на мапі
 cmd-showaccessreaders-help =
-    Overlay Info:
-    -Disabled | The access reader is disabled
-    +Unrestricted | The access reader has no restrictions
-    +Set [Index]: [Tag Name]| A tag in an access set (accessor needs all tags in the set to be allowed by the set)
-    +Key [StationUid]: [StationRecordKeyId] | A StationRecordKey that is allowed
-    -Tag [Tag Name] | A tag that is not allowed (takes priority over other allows)
-cmd-showaccessreaders-status = Set access reader debug overlay to {$status}.
+    Інформація оверлея:
+    -Disabled | Зчитувач доступу вимкнено
+    +Unrestricted | У зчитувача доступу немає обмежень
+    +Set [Index]: [Tag Name]| Тег у наборі доступу (для доступу потрібні всі теги набору)
+    +Key [StationUid]: [StationRecordKeyId] | Дозволений StationRecordKey
+    -Tag [Tag Name] | Тег, який не дозволено (має пріоритет над іншими дозволами)
+cmd-showaccessreaders-status = Налагоджувальний оверлей зчитувачів доступу встановлено на {$status}.

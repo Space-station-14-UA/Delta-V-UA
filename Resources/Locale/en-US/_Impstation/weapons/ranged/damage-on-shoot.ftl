@@ -1,1 +1,1 @@
-damage-on-shoot-leviathan = Whoa nelly!
+damage-on-shoot-leviathan = Отакої!

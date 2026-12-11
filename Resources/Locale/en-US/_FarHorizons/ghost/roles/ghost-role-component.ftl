@@ -1,6 +1,6 @@
-ghost-role-information-plutonium-rod-name = Plutonium Fuel Rod
-ghost-role-information-plutonium-rod-description = Does not want to become power.
-ghost-role-information-plutonium-rod-rules = You are a [color={role-type-free-agent-color}][bold]{ghost-role-information-plutonium-rod-name}[/bold][/color]. Your one goal is not to be put into the nuclear reactor or centrifuge, because if you are, you [color=red]die[/color].
-                                         You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                         You [color=red]don't[/color] remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                         You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
+ghost-role-information-plutonium-rod-name = Паливний стрижень з плутонію
+ghost-role-information-plutonium-rod-description = Не хоче стати енергією.
+ghost-role-information-plutonium-rod-rules = Ви — [color={role-type-free-agent-color}][bold]{ghost-role-information-plutonium-rod-name}[/bold][/color]. Ваша єдина мета — не опинитися в ядерному реакторі чи центрифузі, бо якщо це станеться, ви [color=red]загинете[/color].
+                                         Ви не пам'ятаєте нічого з попереднього життя і не пам'ятаєте нічого з того, чого навчилися як привид.
+                                         Ви [color=red]не[/color] пам'ятаєте знань про гру загалом, як-от як готувати, як користуватися предметами тощо.
+                                         Вам категорично [color=red]НЕ[/color] дозволено пам'ятати, скажімо, ім'я, зовнішність тощо вашого попереднього персонажа.

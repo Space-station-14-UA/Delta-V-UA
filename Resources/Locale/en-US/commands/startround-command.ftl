@@ -1,2 +1,2 @@
-﻿cmd-startround-desc = Ends PreRoundLobby state and starts the round.
-cmd-startround-help = Usage: startround
+﻿cmd-startround-desc = Завершує стан лобі перед раундом і починає раунд.
+cmd-startround-help = Використання: startround

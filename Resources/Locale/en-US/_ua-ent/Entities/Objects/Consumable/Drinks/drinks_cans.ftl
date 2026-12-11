@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Consumable/Drinks/drinks_cans.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-DrinkIcedTeaCan = банка холодного чаю
+ent-DrinkIcedTeaCan-desc = Освіжаюча банка холодного чаю.
+ent-DrinkLemonLimeCan = банка Smite
+ent-DrinkLemonLimeCan-desc = Ви хотіли АПЕЛЬСИН. А отримали лимон-лайм.
+ent-DrinkLemonLimeCranberryCan = банка Smite Cranberry
+ent-DrinkLemonLimeCranberryCan-desc = Хочете Smite Cranberry? Улюблениця адмінів всюди. Пийте помірно. Обмежений святковий тираж!
+ent-DrinkGrapeCan = банка виноградної соди
+ent-DrinkGrapeCan-desc = Підсолоджений напій зі смаком винограду та насичено-фіолетовим кольором.
+ent-DrinkRootBeerCan = банка рут-біру
+ent-DrinkRootBeerCan-desc = Трохи того смачного рут-біру, тепер у переносній банці!
+ent-DrinkSodaWaterCan = банка газованої води
+ent-DrinkSodaWaterCan-desc = Газована вода. Чому б не змішати скотч із содою?
+ent-DrinkSpaceMountainWindCan = банка Space Solar Wind
+ent-DrinkSpaceMountainWindCan-desc = Продуває вас наскрізь, як сонячний вітер.
+ent-DrinkSpaceUpCan = банка Space-Up
+ent-DrinkSpaceUpCan-desc = На смак — як пробоїна в обшивці у вашому роті.
+ent-DrinkSolDryCan = банка Sol Dry
+ent-DrinkSolDryCan-desc = Солодкий імбирний лимонад із глибин космосу!
+ent-DrinkStarkistCan = банка Starkist
+ent-DrinkStarkistCan-desc = Смак зірки в рідкому вигляді. І трохи тунця...?
+ent-DrinkTonicWaterCan = банка тоніку
+ent-DrinkTonicWaterCan-desc = Хінін смакує дивно, але принаймні відганяє космічну малярію.
+ent-DrinkFourteenLokoCan = банка Fourteen Loko
+ent-DrinkFourteenLokoCan-desc = MBO попередило членів екіпажу, що споживання Fourteen Loko може призвести до судомів, сліпоти, сп'яніння чи навіть смерті. Пийте відповідально.
+ent-DrinkChangelingStingCan = банка Changeling Sting
+ent-DrinkChangelingStingCan-desc = Ви робите маленький ковток і відчуваєте пекуче відчуття...
+ent-DrinkDrGibbCan = банка Dr. Gibb
+ent-DrinkDrGibbCan-desc = Смачна суміш 42 різних смаків.
+ent-DrinkNukieCan = банка Blood-red Brew
+ent-DrinkNukieCan-desc = Домашній напій, зварений божевільними умами Синдикату. Лікарями не рекомендується.
+ent-DrinkEnergyDrinkCan = банка Red Bool
+ent-DrinkEnergyDrinkCan-desc = Банка Red Bool зі стількох кофеїну, що вистачило б убити коня.
+ent-DrinkShamblersJuiceCan = банка Shambler's Juice
+ent-DrinkShamblersJuiceCan-desc = ~Струсіть мені трохи Shambler's Juice!~
+ent-DrinkPwrGameCan = банка PWR Game
+ent-DrinkPwrGameCan-desc = Єдиний напій із тим PWR, за яким жадають справжні геймери. Коли геймер говорить про геймерське пальне, він має на увазі саме це.
+ent-DrinkBeerCan = банка пива
+ent-DrinkBeerCan-desc = Мала радість, великий смак, жодних турбот!
+ent-DrinkWineCan = банка вина
+ent-DrinkWineCan-desc = Ваш шлях забути всі турботи та повеселитися!

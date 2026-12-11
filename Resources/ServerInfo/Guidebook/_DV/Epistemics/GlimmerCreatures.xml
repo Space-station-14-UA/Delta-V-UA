@@ -1,87 +1,87 @@
 <Document>
-# Glimmer Creatures
-As glimmer rises higher and higher, there can be occasional disturbances in the [color=#a4885c]noösphere[/color].
-When new psionic signatures are detected Central Command will make an announcement to the station.
-Sometimes these signatures can be the appearance of glimmer creatures!
+# Істоти Меркання
+Коли Меркання (Glimmer) піднімається все вище, у [color=#a4885c]ноосфері[/color] можуть траплятися епізодичні збурення.
+Коли виявляються нові псіонічні відбитки, Центральне Командування оголошує повідомлення на станцію.
+Іноді ці відбитки можуть бути появою істот Меркання!
 
-Glimmer creatures can appear in numbers as low as 1, or multiple depending on how high glimmer is and how many psionics there are.
+Істоти Меркання можуть з'являтися в кількості від 1 або кількох — залежно від того, наскільки високе Меркання і скільки є псіоніків.
 
-These are the entities currently known to NanoTrasen.
-Research is ongoing, more are yet to be discovered.
+Це Сутності, відомі наразі NanoTrasen.
+Дослідження триває, ще більше лише належить відкрити.
 
-# Glimmer Mite
+# Мерехітливий кліщ
 
 <GuideEntityEmbed Entity="MobGlimmerMite"/>
 
-The glimmer mite is a small insect-like being that naturally provokes the noösphere.
+Мерехітливий кліщ — маленька комахоподібна істота, яка природно збуджує ноосферу.
 
-Minimum glimmer rating: Low
+Мінімальний рівень Меркання: Низький
 
-## Assessment
-As long as it is physically intact it will slowly raise glimmer.
+## Оцінка
+Поки він фізично неушкоджений, він повільно підвищує Меркання.
 
-They show no signs of aggression and are physically harmless.
+Ознак агресії не виявляє і фізично нешкідливий.
 
-## Procedure
-Kill them as soon as they're spotted, they affect the noösphere and the brooding sound drives crew insane!
+## Процедура
+Убивайте кліщів щойно помітите: вони впливають на ноосферу, а їхнє бурчання зводить екіпаж з розуму!
 
-## Analysis
-You can get liquid [color=#a4885c]Ectoplasm[/color] from blending its body, so they can be a decent source of [color=#a4885c]Normality Crystals[/color].
+## Аналіз
+Змішавши його тіло, можна отримати рідку [color=#a4885c]Ектоплазму[/color], тому вони можуть бути пристойним джерелом [color=#a4885c]Кристалів нормальності[/color].
 
-In an emergency the body can be beaten to a pulp which will make it cease raising glimmer, at the cost of not yielding ectoplasm.
+В екстреній ситуації тіло можна розтрощити в кашу, через що воно перестане підвищувати Меркання, але не дасть ектоплазми.
 
-Overall, a mild help to stopping glimmer, if you can find them.
+Загалом, помірна допомога в стримуванні Меркання, якщо ви встигаєте їх знайти.
 
-# Glimmer Wisp
+# Мерехітливий вогник
 
 <GuideEntityEmbed Entity="MobGlimmerWisp"/>
 
-These wisps are physical manifestations of glimmer that are ghostly in appearance.
+Ці вогники — фізичні прояви Меркання, привидового вигляду.
 
-Minimum glimmer rating: High
+Мінімальний рівень Меркання: Високий
 
-## Assessment
+## Оцінка
 
-They don't directly affect the noösphere themselves, the main threat is that they [color=#a4885c]hunt down[/color] any psionics!
+Самі по собі вони не впливають на ноосферу безпосередньо; головна загроза в тому, що вони [color=#a4885c]вполюють[/color] будь-якого псіоніка!
 
-Once a psionic is critically injured, they will begin to drain the life out of the body to [color=#a4885c]heal all injuries[/color].
+Коли псіонік отримує критичні травми, вогник починає витягувати життя з тіла, щоб [color=#a4885c]загоїти всі рани[/color].
 
-## Procedure
-Most physical attacks pass through them unnoticed, but holy weapons like the Chaplain's [color=#a4885c]Bible[/color] will weaken it.
+## Процедура
+Більшість фізичних атак проходять крізь них непомітно, але святе знаряддя, як-от [color=#a4885c]Біблія[/color] капелана, його послаблює.
 
-Once attacked they will retaliate for some time, so be prepared for a fight!
+Після атаки він якийсь час відповідає, тому будьте готові до бою!
 
-They can also be dispelled by any gifted psionic.
+Його також може розвіяти будь-який обдарований псіонік.
 
-## Analysis
-If you manage to kill a wisp, it will leave behind a large amount of ectoplasm which can easily make a drain or two.
+## Аналіз
+Якщо вам вдасться вбити вогник, він залишить велику кількість ектоплазми, з якої легко зробити один-два зливачі.
 
-Extremely useful to a trained Epistemics team, but will require coordination to take it down.
+Надзвичайно корисно для навченої команди Епистеміки, але для її повалення потрібна координація.
 
-# Revenant
+# Ревенант
 
 <GuideEntityEmbed Entity="MobRevenant"/>
 
-A tortured soul taking revenge on those who wronged them, brought to this plane by the noösphere.
+Замучена душа, що мстить тим, хто скривдив її, покликана на цей планетарний план ноосферою.
 
-Minimum glimmer rating: Dangerous
+Мінімальний рівень Меркання: Небезпечний
 
-## Assessment
+## Оцінка
 
-They have no effect on the noösphere but are a serious threat to the station, feeding on the souls of dead crew.
+Він не впливає на ноосферу, але є серйозною загрозою для станції, живлячись душами мертвого екіпажу.
 
-Unlike wisps, revenants cannot be attacked in any way by default.
+На відміну від блимак, ревенанта за замовчуванням неможливо атакувати жодним способом.
 
-Once a revenant uses their abilities, they can be attacked by any means for a short time.
+Щойно ревенант використовує свої здібності, його можна короткий час атакувати будь-якими засобами.
 
-## Procedure
-Holy damage from a bible or anti-psionic knife is especially effective at taking down revenants.
+## Процедура
+Свята шкода від Біблії чи антипсіонічного ножа особливо ефективна проти ревенантів.
 
-Assistance from the Security department is usually recommended.
+Зазвичай рекомендується допомога відділу Безпеки.
 
-Spare no time in putting down a revenant.
+Не зволікайте з упокоренням ревенанта.
 
-## Analysis
-Mostly annoying to the crew, limited exploitation due to low amount of ectoplasm when killed.
+## Аналіз
+Здебільшого докучає екіпажу; обмежена можливість експлуатації через малу кількість ектоплазми після смерті.
 
 </Document>

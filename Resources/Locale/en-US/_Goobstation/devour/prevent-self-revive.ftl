@@ -1,1 +1,1 @@
-self-revive-fail = Can't revive in this state!
+self-revive-fail = Неможливо відродитися в такому стані!

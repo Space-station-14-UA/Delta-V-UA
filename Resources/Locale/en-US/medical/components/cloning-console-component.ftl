@@ -13,8 +13,8 @@ cloning-console-window-scanner-far-label = Генетичний сканер н�
 cloning-console-window-clone-pod-far-label = Клонування занадто далеко
 cloning-console-eject-body-button = Витягнути тіло
 cloning-console-neural-interface-label = Нейронний інтерфейс:
-cloning-console-no-mind-activity-text = Нейронний інтерфейс: [color=red]No Activity[/color]
-cloning-console-mind-present-text = Нейронний інтерфейс: [color=green]Consciousness Detected[/color]
+cloning-console-no-mind-activity-text = Нейронний інтерфейс: [color=red]Немає активності[/color]
+cloning-console-mind-present-text = Нейронний інтерфейс: [color=green]Виявлено свідомість[/color]
 cloning-console-component-msg-ready = Готовий до клонування
 cloning-console-component-msg-empty = Тіла не виявлено
 cloning-console-component-msg-scanner-occupant-alive = Не готовий: живий мешканець сканера

@@ -1,1 +1,1 @@
-ent-GasMinerAmmonia = miasma gas miner
+ent-GasMinerAmmonia = газовидобувник міазми

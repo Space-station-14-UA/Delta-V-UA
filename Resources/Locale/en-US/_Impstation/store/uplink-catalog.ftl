@@ -1,27 +1,26 @@
-uplink-adder-name = Adder bundle
-uplink-adder-desc = One state-of-the-art Adder plasma pistol, bundled with 2 cannisters of its proprietary liquid ammo.
+uplink-adder-name = Набір Еддер
+uplink-adder-desc = Найсучасніший плазмовий пістолет Еддер у комплекті з 2 каністрами фірмового рідкого набою.
 
-uplink-akurra-name = Akurra bundle
-uplink-akurra-desc = Fearsome as it is advanced, the venerable Akurra bundled with 4 cannisters of its proprietary liquid ammo.
+uplink-akurra-name = Набір Акурра
+uplink-akurra-desc = Грізний і передований — шанований Акурра у комплекті з 4 каністрами фірмового рідкого набою.
 
-uplink-flamethrower-name = FG13 Xiuhcoatl flamethrower
-uplink-flamethrower-desc = Invite Nanotrasen to the cookout with this portable incendiary weapon.
+uplink-flamethrower-name = Вогнемет FG13 Xiuhcoatl
+uplink-flamethrower-desc = Запросіть Nanotrasen на пікнік із цією портативною запалювальною зброєю.
 
-uplink-leviathan-name = Leviathan Bundle
-uplink-leviathan-desc = Sometimes, it really is the size that matters. Comes with a Leviathan, 3 explosive rockets, and 2 incendiary rockets.
+uplink-leviathan-name = Набір Левіафан
+uplink-leviathan-desc = Іноді розмір дійсно має значення. У комплекті: Левіафан, 3 вибухові ракети та 2 запалювальні ракети.
 
-uplink-magazine-echion-name = Echion canister
-uplink-magazine-echion-desc = A special refueling canister containing 75 units of Echion. Compatible with the Adder and Akurra.
+uplink-magazine-echion-name = Каністра ехіону
+uplink-magazine-echion-desc = Спеціальна заправна каністра, що містить 75 одиниць ехіону. Сумісна з Еддером та Акуррою.
 
-uplink-echion-synth-name = Echion synthesizer
-uplink-echion-synth-desc = An advanced catalyser that produces Echion at a steady rate while powered. Compatible with the Adder and Akurra.
+uplink-echion-synth-name = Синтезатор ехіону
+uplink-echion-synth-desc = Передовий каталізатор, що виробляє ехіон із стабільною швидкістю за наявності живлення. Сумісний з Еддером та Акуррою.
 
-uplink-rocketexp-name = Leviathan explosive rocket bundle
-uplink-rocketexp-desc = A box containing 3 explosive rockets compatible with the Leviathan.
+uplink-rocketexp-name = Набір вибухових ракет для Левіафана
+uplink-rocketexp-desc = Ящик, що містить 3 вибухових ракети, сумісних із Левіафаном.
 
-uplink-rocketinc-name = Leviathan incendiary rocket bundle
-uplink-rocketinc-desc = A box containing 3 incendiary rockets compatible with the Leviathan.
+uplink-rocketinc-name = Набір запалювальних ракет для Левіафана
+uplink-rocketinc-desc = Ящик, що містить 3 запалювальні ракети, сумісні з Левіафаном.
 
-uplink-rocketcon-name = Leviathan concussion rocket bundle
-uplink-rocketcon-desc = A box containing 3 concussion rockets compatible with the Leviathan.
-
+uplink-rocketcon-name = Набір контузійних ракет для Левіафана
+uplink-rocketcon-desc = Ящик, що містить 3 контузійні ракети, сумісні з Левіафаном.

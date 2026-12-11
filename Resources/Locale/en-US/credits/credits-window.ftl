@@ -1,10 +1,10 @@
 credits-window-title = Розробники
-credits-window-patrons-tab = Patrons
+credits-window-patrons-tab = Патрони
 credits-window-ss14contributorslist-tab = Розробники
 credits-window-licenses-tab = Відкрита ліцензія
-credits-window-attributions-tab = Attributions
+credits-window-attributions-tab = Атрибуція
 credits-window-become-patron-button = Стати патроном
-credits-window-contributor-encouragement-label = Want to get on this list?
+credits-window-contributor-encouragement-label = Хочете потрапити до цього списку?
 credits-window-contribute-button = Внеси свій внесок!
 credits-window-contributors-section-title = Розробники станції 14
 credits-window-codebases-section-title = Space Station 13 код
@@ -14,9 +14,9 @@ credits-window-special-thanks-section-title = Окреме дякую!
 credits-window-previous-page-button = Попереднія сторінка
 credits-window-next-page-button = Наступна сторінка
 
-credits-window-attributions-directory = [color=white]Directory:[/color] {$directory}
-credits-window-attributions-files = [color=white]Files:[/color] {$files}
-credits-window-attributions-copyright = [color=white]Copyright:[/color] {$copyright}
-credits-window-attributions-license = [color=white]License:[/color] {$license}
-credits-window-attributions-source = [color=white]Source:[/color] {$source}
-credits-window-attributions-failed = [color=red]Failed to read file:[/color] {$file}
+credits-window-attributions-directory = [color=white]Каталог:[/color] {$directory}
+credits-window-attributions-files = [color=white]Файли:[/color] {$files}
+credits-window-attributions-copyright = [color=white]Авторські права:[/color] {$copyright}
+credits-window-attributions-license = [color=white]Ліцензія:[/color] {$license}
+credits-window-attributions-source = [color=white]Джерело:[/color] {$source}
+credits-window-attributions-failed = [color=red]Не вдалося прочитати файл:[/color] {$file}

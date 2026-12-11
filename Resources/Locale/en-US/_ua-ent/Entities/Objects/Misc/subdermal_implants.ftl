@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Misc/subdermal_implants.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-SadTromboneImplant = імплант сумного тромбона
+ent-SadTromboneImplant-desc = Цей імплант грає сумну мелодію, коли користувач помирає.
+ent-LightImplant = світловий імплант
+ent-LightImplant-desc = Цей імплант при активації випромінює світло крізь шкіру користувача.
+ent-BikeHornImplant = імплант велосипедного клаксона
+ent-BikeHornImplant-desc = Цей імплант дозволяє користувачеві гудіти будь-де й будь-коли.
+ent-StorageImplant = імплант сховища
+ent-StorageImplant-desc = Цей імплант за допомогою блюспейсу створює приховане сховище в тілі людини.
+ent-FreedomImplant = імплант свободи
+ent-FreedomImplant-desc = Цей імплант дозволяє користувачеві позбутися ручних кайданів до трьох разів, після чого він перестає працювати.
+ent-RadioSyndicateImplant = радіоімплант
+ent-RadioSyndicateImplant-desc = Цей імплант дає доступ до каналу Синдикату без гарнітури.
+ent-UplinkImplant = імплант ап лінка
+ent-UplinkImplant-desc = Цей імплант дозволяє користувачеві за бажанням отримувати доступ до прихованого ап лінка Синдикату.
+ent-EmpImplant = ЕМІ-імплант
+ent-EmpImplant-desc = Цей імплант при активації створює електромагнітний імпульс.
+ent-ScramImplant = імплант SCRAM
+ent-ScramImplant-desc = Цей імплант при активації випадково телепортує користувача в межах великого радіуса.
+ent-DnaScramblerImplant = імплант-скремблер ДНК
+ent-DnaScramblerImplant-desc = Цей імплант дозволяє користувачеві один раз випадково змінити свою зовнішність та ім'я.
+ent-ChameleonControllerImplant = імплант-керувач хамелеона
+ent-ChameleonControllerImplant-desc = Цей імплант дозволяє миттєво змінити зовнішність усіх одягнених речей-хамелеонів.
+ent-VoiceMaskImplant = імплант маски особистості
+ent-VoiceMaskImplant-desc = Цей імплант дозволяє змінювати свою особистість за бажанням.
+ent-MicroBombImplant = імплант мікробомби
+ent-MicroBombImplant-desc = Цей імплант підірває користувача після активації або смерті.
+ent-MacroBombImplant = імплант макробомби
+ent-MacroBombImplant-desc = Цей імплант після запрограмованого відліку створює великий вибух у разі смерті користувача.
+ent-DeathAcidifierImplant = імплант посмертного кислотного розчинення
+ent-DeathAcidifierImplant-desc = Цей імплант розчиняє користувача та його спорядження в разі смерті.
+ent-DeathRattleImplant = імплант передсмертного хрипу
+ent-DeathRattleImplant-desc = Цей імплант повідомить радіоканал Синдикату, якщо користувач опиниться в критичному стані чи помре.
+ent-FakeMindShieldImplant = імплант фальшивого захисту розуму
+ent-FakeMindShieldImplant-desc = Цей імплант дозволяє носію видавати фальшивий сигнал, який ШБ-шоломи NT використовують для розпізнавання людей із захистом розуму.
+ent-MindShieldImplant = імплант захисту розуму
+ent-MindShieldImplant-desc = Цей імплант захищає мозок від зовнішніх впливів і блокує пристрої контролю розуму. # DeltaV - mindshield does not enforce loyalty
+ent-DeathRattleImplantCentcomm = імплант передсмертного хрипу ЦК
+ent-DeathRattleImplantCentcomm-desc = Цей імплант повідомить радіоканал ЦК, якщо користувач опиниться в критичному стані чи помре.
+ent-RadioImplantCentcomm = радіоімплант ЦК
+ent-RadioImplantCentcomm-desc = Цей імплант дає доступ до каналу ЦК без гарнітури. Дозволений лише працівникам ЦК.

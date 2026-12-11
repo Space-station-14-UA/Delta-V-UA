@@ -1,2 +1,2 @@
-﻿cmd-crewmanifest-desc = Opens the crew manifest for the given station.
-cmd-crewmanifest-help = Usage: crewmanifest <entityUid>
+﻿cmd-crewmanifest-desc = Відкриває маніфест екіпажу вказаної станції.
+cmd-crewmanifest-help = Використання: crewmanifest <entityUid>

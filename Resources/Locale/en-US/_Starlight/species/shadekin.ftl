@@ -1,14 +1,14 @@
-alerts-shadekin-name = Light Exposure
-alerts-shadekin-desc = How much light is around you.
+alerts-shadekin-name = Освітленість
+alerts-shadekin-desc = Скільки світла навколо вас.
 
-shadekin-alert-0 = [color=green]Light Exposure: Darkness...[/color]
-                    The darkness is nice... It's like home... I feel my wounds healing...
-shadekin-alert-1 = [color=green]Light Exposure: Low[/color]
-shadekin-alert-2 = [color=green]Light Exposure: Annoying[/color]
-                    The light is annoying in this place... I feel my wounds will not heal properly...
-shadekin-alert-3 = [color=green]Light Exposure: High[/color]
-                    Too many lights... too many! I feel exausted...
-shadekin-alert-4 = [color=green]Light Exposure:[/color] [color=red]EXTREME[/color]
-                    LIGHTS... I NEED DARKNESS! It burns!
+shadekin-alert-0 = [color=green]Освітленість: Темрява...[/color]
+                    Темрява — це добре... Наче дім... Я відчуваю, як мої рани гояться...
+shadekin-alert-1 = [color=green]Освітленість: Низька[/color]
+shadekin-alert-2 = [color=green]Освітленість: Дратівлива[/color]
+                    Світло в цьому місці дратує... Відчуваю, що рани гояться не як слід...
+shadekin-alert-3 = [color=green]Освітленість: Висока[/color]
+                    Занадто багато світла... занадто! Відчуваю виснаження...
+shadekin-alert-4 = [color=green]Освітленість:[/color] [color=red]ЕКСТРЕМАЛЬНА[/color]
+                    СВІТЛО... МЕНІ ПОТРІБНА ТЕМРЯВА! Воно пече!
 
-phase-fail-generic = I can't phase!
+phase-fail-generic = Я не можу пройти крізь!

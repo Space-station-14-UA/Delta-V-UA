@@ -1,9 +1,9 @@
-book-text-epistemics1 = THE EFFECTS OF HIGH GLIMMER LEVELS
+book-text-epistemics1 = ЕФЕКТИ ВИСОКОГО РІВНЯ МЕРЕХТІННЯ
 
-      On a shift I served on one of our backwater stations, we had an eccentric mystagogue as our only command member.
-      Their magnum opus experiment was to... raise the glimmer as far as they could, up until our grammateus couldn't tell how much there was.
-      Thankfully, nobody was harmed. But as the glimmer gloomed, I'd started feeling its metallic smell, started feeling the pain of being in outer space.
-      And then, I saw the universe as a whole. I'd seen every movement, every thought, star, galaxy, in a dim blue marble in front of me.
-      When our mystagogue finally stopped, and failed to break the veil... the station felt off. Cramped, fragile with the eight of us.
-      Maybe they weren't crazy. I know now the universe is MASSIVELY smaller than it seems.
+      Під час зміни, коли я служив на одній із наших глухих станцій, нашим єдиним членом командування був ексцентричний містагог.
+      Його найвидатнішим експериментом було... підняти мерехтіння так високо, як він міг, аж поки наш граматей уже не міг сказати, скільки його там.
+      На щастя, ніхто не постраждав. Але коли мерехтіння огорнуло все, я почав відчувати його металевий запах, почав відчувати біль перебування у відкритому космосі.
+      А потім я побачив всесвіт як єдине ціле. Я бачив кожен рух, кожну думку, зорю, галактику — у тьмяно-синій кулі переді мною.
+      Коли наш містагог нарешті зупинився і не зміг розірвати завісу... станція відчувалася неправильною. Тісною, крихкою з вісьмома з нами.
+      Може, вони були не божевільні. Я тепер знаю, що всесвіт МАСИВНО менший, ніж здається.
       -Z7

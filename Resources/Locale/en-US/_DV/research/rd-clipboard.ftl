@@ -1,1 +1,1 @@
-rd-clipboard-computer-verb-text = Toggle Research
+rd-clipboard-computer-verb-text = Перемкнути дослідження

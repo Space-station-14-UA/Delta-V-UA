@@ -1,103 +1,103 @@
-thaven-mood-secret-moods-name = Keep Your Moods Secret
-thaven-mood-secret-moods-desc = Your Moods are a strictly-kept secret, and should never be revealed to anyone.
+thaven-mood-secret-moods-name = Тримайте свої настрої в таємниці
+thaven-mood-secret-moods-desc = Ваші настрої — суворо охоронювана таємниця, яку не можна розкривати нікому.
 
-thaven-mood-no-modern-medicine-name = No Modern Medicine
-thaven-mood-no-modern-medicine-desc = You do not approve of modern medicine and should abstain from treatment with it whenever possible.
+thaven-mood-no-modern-medicine-name = Жодної сучасної медицини
+thaven-mood-no-modern-medicine-desc = Ви не схвалюєте сучасну медицину і, наскільки можливо, маєте утримуватися від лікування нею.
 
-thaven-mood-department-disapproval-name = Disapprove Of {$department}
-thaven-mood-department-disapproval-desc = You do not approve of {$department} or anyone who works in it (excluding yourself, if applicable).
+thaven-mood-department-disapproval-name = Несхвалення {$department}
+thaven-mood-department-disapproval-desc = Ви не схвалюєте {$department} та всіх, хто там працює (за винятком вас, якщо це застосовно).
 
-thaven-mood-dont-speak-to-command-name = Never Speak To Command
-thaven-mood-dont-speak-to-command-desc = You are too lowly to speak to Command, even if spoken to first.
+thaven-mood-dont-speak-to-command-name = Ніколи не розмовляйте з керівництвом
+thaven-mood-dont-speak-to-command-desc = Ви надто нікчемні, щоб говорити з керівництвом, навіть якщо воно звернулося до вас першим.
 
-thaven-mood-disapprove-of-drugs-name = Disapprove Of Drugs
-thaven-mood-disapprove-of-drugs-desc = You detest mind-altering drugs, including alcohol, and should abstain from them.
+thaven-mood-disapprove-of-drugs-name = Несхвалення наркотиків
+thaven-mood-disapprove-of-drugs-desc = Ви висловлюєте огиду до речовин, що змінюють свідомість, включно з алкоголем, і маєте утримуватися від них.
 
-thaven-mood-excessively-disorganized-name = Too Much Cleanliness Causes Illness
-thaven-mood-excessively-disorganized-desc = It's unnatural. You should endeavor to keep your environment as filthy and disorganized as possible.
+thaven-mood-excessively-disorganized-name = Занадто чисто — хвороби зростають
+thaven-mood-excessively-disorganized-desc = Це неприродно. Вам слід тримати своє оточення якомога бруднішим і несистематизованішим.
 
-thaven-mood-dinner-floor-name = Dinner Etiquette
-thaven-mood-dinner-floor-desc = Food and drink must only be consumed off of the floor, as is proper.
+thaven-mood-dinner-floor-name = Етикет трапези
+thaven-mood-dinner-floor-desc = Їжу й напої слід вживати виключно з підлоги, як і належить.
 
-thaven-mood-hug-bad-name = HUGS? EUGH.
-thaven-mood-hug-bad-desc = Hugging someone is a grave insult where you come from.
+thaven-mood-hug-bad-name = ОБІЙМИ? ФУ.
+thaven-mood-hug-bad-desc = Обіймати когось — тяжка образа там, звідки ви.
 
-thaven-mood-always-alone-name = Lone Wolf
-thaven-mood-always-alone-desc = Other people will only slow you down. You should strive to be alone whenever possible.
+thaven-mood-always-alone-name = Вовк-одинак
+thaven-mood-always-alone-desc = Інші люди лише гальмують вас. Вам слід прагнути бути наодинці щоразу, коли це можливо.
 
-thaven-mood-procrastinator-name = Procrastinator
-thaven-mood-procrastinator-desc = Rushing around everywhere is bound to get somebody hurt someday. You should move slowly at all times to avoid unnecessary risk.
+thaven-mood-procrastinator-name = Прокрастинатор
+thaven-mood-procrastinator-desc = Метушня по всій станції колись когось зачепить. Вам слід рухатися повільно постійно, щоб уникати непотрібного ризику.
 
-thaven-mood-no-radio-name = Personable
-thaven-mood-no-radio-desc = Using radio communications is exceptionally rude. All conversations should be had in-person, face-to-face.
+thaven-mood-no-radio-name = Товариський
+thaven-mood-no-radio-desc = Користуватися радіозв'язком — надзвичайно нечемно. Усі розмови слід вести особисто, віч-на-віч.
 
-thaven-mood-improper-storage-name = I'm Not A Pack Mule
-thaven-mood-improper-storage-desc = Carrying tools on your person is demeaning. If you must use them, they should be dragged behind you, shamefully.
+thaven-mood-improper-storage-name = Я не в'ючний мул
+thaven-mood-improper-storage-desc = Носити інструменти при собі — принизливо. Якщо їх треба використати, їх слід ганебно волочити за собою.
 
-thaven-mood-ferengi-name = Entrepreneurial Spirit
-thaven-mood-ferengi-desc =  Profit is the most important thing in life, above all else.
+thaven-mood-ferengi-name = Підприємецький дух
+thaven-mood-ferengi-desc =  Прибуток — найважливіше в житті, понад усе.
 
-thaven-mood-tool-license-name = Proper Documentation
-thaven-mood-tool-license-desc = You and everyone else must obtain a license in order to carry or use any tool, and it must be stamped by the relevant authorities.
+thaven-mood-tool-license-name = Належна документація
+thaven-mood-tool-license-desc = Вам та всім іншим потрібно отримати ліцензію, щоб носити чи використовувати будь-який інструмент, і вона має бути засвідчена відповідними інстанціями.
 
-thaven-mood-lying-bad-name = Lying Is A Cardinal Sin
-thaven-mood-lying-bad-desc = Anyone who lies, no matter how trivial the falsehood, is the worst kind of criminal.
+thaven-mood-lying-bad-name = Брехня — тяжкий гріх
+thaven-mood-lying-bad-desc = Кожен, хто бреше, яким би дрібним не було його неправда, — найгірший вид злочинця.
 
-thaven-mood-vampire-invitation-name = Vampire
-thaven-mood-vampire-invitation-desc = You feel you physically cannot pass through a closed door unless you have been invited in, personally, at least once.
+thaven-mood-vampire-invitation-name = Вампір
+thaven-mood-vampire-invitation-desc = Ви відчуваєте, що фізично не можете пройти через зачинені двері, якщо вас хоча б раз особисто не запросили.
 
-thaven-mood-no-dragging-name = Respect The Dead
-thaven-mood-no-dragging-desc = Dragging bodies across the bare ground is horrific.
+thaven-mood-no-dragging-name = Поважайте мертвих
+thaven-mood-no-dragging-desc = Волочити тіла по голій землі — жахливо.
 
-thaven-mood-drunk-respect-name = The Noble Drunkard
-thaven-mood-drunk-respect-desc = You do not respect anyone who is not drunk, excluding yourself, of course.
+thaven-mood-drunk-respect-name = Шляхетний п'яниця
+thaven-mood-drunk-respect-desc = Ви не поважаєте нікого, хто не п'яний, за винятком, звісно, себе.
 
-thaven-mood-rank-snob-name = Snob
-thaven-mood-rank-snob-desc = You are incredibly reluctant to be seen with anyone who is of a lower rank than you. If they must be addressed, do so away from peering eyes.
+thaven-mood-rank-snob-name = Сноб
+thaven-mood-rank-snob-desc = Ви неймовірно не хочете, щоб вас бачили з будь-ким нижчого рангу. Якщо з кимось таки треба заговорити, робіть це поза чужими очима.
 
-thaven-mood-hardsuits-bad-name = {$clothes} Are SO Last Year
-thaven-mood-hardsuits-bad-desc = Anyone wearing them in public should be shunned. If you need to wear them, it should never be done where others can see it.
+thaven-mood-hardsuits-bad-name = {$clothes} — вчорашній день
+thaven-mood-hardsuits-bad-desc = Кожного, хто носить їх на публіці, слід бойкотувати. Якщо вам доводиться їх носити, це ніколи не слід робити на очах в інших.
 
-thaven-mood-hat-hair-name = Hair: Immaculate
-thaven-mood-hat-hair-desc = Hats and helmets make your hair look bad. If you have to wear one, which you shouldn't, you should get a haircut immediately afterwards.
+thaven-mood-hat-hair-name = Волосся: бездоганне
+thaven-mood-hat-hair-desc = Шапки та шоломи псують ваше волосся. Якщо вам доводиться одне з них носити, чого робити не слід, одразу після цього підстригіться.
 
-thaven-mood-distrust-fashion-name = Fashion Snob
-thaven-mood-distrust-fashion-desc = Never trust anyone whose outfit is worse than yours.
+thaven-mood-distrust-fashion-name = Модний сноб
+thaven-mood-distrust-fashion-desc = Ніколи не довіряйте тому, чий убір гірший за ваш.
 
-thaven-mood-happy-bad-name = Never Trust A Smile
-thaven-mood-happy-bad-desc = Cheerfulness indicates untrustworthiness.
+thaven-mood-happy-bad-name = Ніколи не довіряйте посмішці
+thaven-mood-happy-bad-desc = Веселість — ознака ненадійності.
 
-thaven-mood-only-pills-name = Needles Are Scary
-thaven-mood-only-pills-desc = You only accept medication in the form of pills or topicals.
+thaven-mood-only-pills-name = Голки — це страшно
+thaven-mood-only-pills-desc = Ви приймаєте ліки лише у формі таблеток або засобів зовнішнього застосування.
 
-thaven-mood-avoid-puddles-name = Don't Get Your Feet Wet
-thaven-mood-avoid-puddles-desc = It is undignified and unsanitary to walk over spilled liquids. You should avoid it at all costs.
+thaven-mood-avoid-puddles-name = Не намочіть ноги
+thaven-mood-avoid-puddles-desc = Ходити по розлитих рідинах — недостойно й нечисто. Вам слід усіляко цього уникати.
 
-thaven-mood-food-restrict-name = Strict {$food}
-thaven-mood-food-restrict-desc = You must only eat {$food ->
-  [Carnivore] meats
-  *[Vegetarian] vegetables
-  [Frugivore] fruit
-  [Fungivore] fungi
-  [Ovivore] eggs
-  [Hunter] what you can kill
-  [Soupivore] soup
+thaven-mood-food-restrict-name = Суворий {$food}
+thaven-mood-food-restrict-desc = Ви маєте їсти лише {$food ->
+  [Carnivore] м'ясо
+  *[Vegetarian] овочі
+  [Frugivore] фрукти
+  [Fungivore] гриби
+  [Ovivore] яйця
+  [Hunter] те, що зможете вбити
+  [Soupivore] суп
 }.
 
-thaven-mood-claustrophobic-name = Claustrophobic
-thaven-mood-claustrophobic-desc = Small rooms cause you great distress. Avoid them where possible, and renovate your workplace if necessary.
+thaven-mood-claustrophobic-name = Клаустрофобія
+thaven-mood-claustrophobic-desc = Маленькі кімнати завдають вам великого стресу. Уникайте їх, де можливо, і за потреби переобладнайте своє робоче місце.
 
-thaven-mood-agoraphobic-name = Agoraphobic
-thaven-mood-agoraphobic-desc = Open spaces are uncomfortable. Seek to rearrange such spaces into small, efficient and modular rooms.
+thaven-mood-agoraphobic-name = Агорафобія
+thaven-mood-agoraphobic-desc = Відкриті простори незатишні. Прагніть переобладнати такі простори на малі, ефективні та модульні кімнати.
 
-thaven-mood-nonsmoker-name = Non-Smoker
-thaven-mood-nonsmoker-desc = Secondhand smoke is incredibly dangerous. Avoid areas where people are smoking in public.
+thaven-mood-nonsmoker-name = Некурець
+thaven-mood-nonsmoker-desc = Пасивне куріння надзвичайно небезпечне. Уникайте місць, де люди палять у громадських просторах.
 
-thaven-mood-word-bad-name = Taboo
-thaven-mood-word-bad-desc = "{$word1}," "{$word2}," and "{$word3}," are extremely offensive.
+thaven-mood-word-bad-name = Табу
+thaven-mood-word-bad-desc = «{$word1}», «{$word2}» та «{$word3}» — украй образливі слова.
 
-thaven-mood-crawler-name = Deep Bow
-thaven-mood-crawler-desc = It is impolite not to perform a deep bow by entering a prone state before engaging someone in conversation.
+thaven-mood-crawler-name = Глибокий уклін
+thaven-mood-crawler-desc = Нечемно не зробити глибокий уклін, лягши на землю, перед тим як завести з кимось розмову.
 
-thaven-mood-elevated-name = The Floor Is Lava
-thaven-mood-elevated-desc = You prefer to be elevated whenever possible - Standing atop tables, railings, etc., is where you feel the most comfortable.
+thaven-mood-elevated-name = Підлога — це лава
+thaven-mood-elevated-desc = Вам подобається бути на висоті щоразу, коли це можливо — стояти на столах, перилах тощо — саме там ви почуваєтеся найкомфортніше.

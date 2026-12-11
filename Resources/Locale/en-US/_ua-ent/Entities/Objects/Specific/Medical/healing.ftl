@@ -1,0 +1,47 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Specific/Medical/healing.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-Ointment = мазь
+ent-Ointment-desc = Використовується для лікування тих гидких опіків. Менш ефективна проти кислотних опіків.
+ent-RegenerativeMesh = регенеративна сітка
+ent-RegenerativeMesh-desc = Використовується для лікування навіть найгидкіших опіків. Також ефективна проти кислотних опіків.
+ent-Brutepack = пакет від синців
+ent-Brutepack-desc = Терапевтичний гелевий пакет і бинти, призначені для лікування тупих травм.
+ent-MedicatedSuture = лікувальний шов
+ent-MedicatedSuture-desc = Шов, просочений ліками: ефективно лікує тупі травми та закриває рани.
+ent-Bloodpack = пакет крові
+ent-Bloodpack-desc = Містить революційний універсальний замінник крові, створений передовою медичною наукою Nanotrasen.
+ent-Tourniquet = джгут
+ent-Tourniquet-desc = Зупиняє кровотечу! Сподіваємося.
+ent-Gauze = рулон марлі
+ent-Gauze-desc = Стерильна марля, щоб обмотувати криваві кукси.
+ent-AloeCream = крем з алое
+ent-AloeCream-desc = Крем для зовнішнього застосування від опіків.
+ent-HealingToolbox = зцілююча скринька з інструментами
+ent-HealingToolbox-desc = Потужна скринька з інструментами, просякнута міцною енергією. Вона може зцілити ваші рани й наповнити вас вбивчим наміром.
+ent-PillDexalin = таблетка
+ent-PillCanisterDexalin = контейнер для таблеток
+ent-PillDylovene = таблетка
+ent-PillCanisterDylovene = контейнер для таблеток
+ent-PillHyronalin = таблетка
+ent-PillCanisterHyronalin = контейнер для таблеток
+ent-PillPotassiumIodide = таблетка
+ent-PillCanisterPotassiumIodide = контейнер для таблеток
+ent-PillIron = таблетка
+ent-PillCopper = таблетка
+ent-PillCanisterIron = контейнер для таблеток
+ent-PillCanisterCopper = контейнер для таблеток
+ent-PillKelotane = таблетка
+ent-PillCanisterKelotane = контейнер для таблеток
+ent-PillDermaline = таблетка
+ent-PillCanisterDermaline = контейнер для таблеток
+ent-PillSpaceDrugs = космічний міраж
+ent-PillTricordrazine = таблетка
+ent-PillCanisterTricordrazine = контейнер для таблеток
+ent-PillBicaridine = таблетка
+ent-PillCanisterBicaridine = контейнер для таблеток
+ent-PillCharcoal = таблетка
+ent-PillCanisterCharcoal = контейнер для таблеток
+ent-PillRomerol = таблетка ромеролу
+ent-PillAmbuzol = таблетка амбузолу
+ent-PillAmbuzolPlus = таблетка амбузол плюс

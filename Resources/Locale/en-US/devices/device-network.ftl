@@ -12,7 +12,7 @@ device-frequency-prototype-name-robotics-console = Консоль роботот
 device-frequency-prototype-name-turret = Сторожова турель
 device-frequency-prototype-name-turret-control = Управління сторожовою вежею
 device-frequency-prototype-name-xenoborg = Ксеноборг
-device-frequency-prototype-name-mothership = Mothership
+device-frequency-prototype-name-mothership = Материнський корабель
 
 ## camera frequencies
 device-frequency-prototype-name-surveillance-camera-test = Підмережевий Тест

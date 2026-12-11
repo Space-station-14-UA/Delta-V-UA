@@ -1,6 +1,6 @@
-cmd-planet-desc = Converts the supplied map into a planet with some specific biome.
+cmd-planet-desc = Перетворює вказану мапу на планету з певним біомом.
 cmd-planet-help = {$command} <mapid> <biome>.
-cmd-planet-args = Requires 2 args only.
-cmd-planet-map = Unable to parse {$map} as an existing map.
-cmd-planet-map-prototype = Unable to index {$prototype} as an existing biome template prototype.
-cmd-planet-success = Set map {$mapId} to Planet. NOTE! You will need to load the map (either onto a new map or by restarting the game) for atmospherics to work.
+cmd-planet-args = Потрібно рівно 2 аргументи.
+cmd-planet-map = Не вдалося розібрати {$map} як наявну мапу.
+cmd-planet-map-prototype = Не вдалося знайти {$prototype} як наявний прототип шаблону біома.
+cmd-planet-success = Мапу {$mapId} зроблено планетою. УВАГА! Вам потрібно завантажити мапу (на нову мапу або перезапустивши гру), щоб працювала атмосферика.

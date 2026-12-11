@@ -1,1 +1,1 @@
-fire-protection-reduction-value = - [color=orange]Fire[/color] damage reduced by [color=lightblue]{$value}%[/color].
+fire-protection-reduction-value = - Шкода від [color=orange]вогню[/color] зменшена на [color=lightblue]{$value}%[/color].

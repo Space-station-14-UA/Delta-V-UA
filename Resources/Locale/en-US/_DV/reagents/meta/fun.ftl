@@ -1,2 +1,2 @@
-reagent-name-quartzite = quartzite
-reagent-desc-quartzite = Millions of microscopic crystalline shards. When heated, solidifies into glass.
+reagent-name-quartzite = кварцит
+reagent-desc-quartzite = Мільйони мікроскопічних кристалічних уламків. При нагріванні твердне у скло.

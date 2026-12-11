@@ -1,32 +1,32 @@
 <Document>
-# Service
-[color=#9fed58]Service[/color] keeps the station clean, efficient and sane so that all other departments can do their jobs better and keep their staff happy. They also end up doing most of the paperwork on the station.
+# Сервіс
+[color=#9fed58]Сервіс[/color] тримає станцію чистою, ефективною та здоровою розумом, щоб усі інші відділи могли працювати краще, а їхній персонал — лишатися задоволеним. Вони також виконують більшу частину паперової роботи на станції.
 
-## Personnel
-[color=#9fed58]Service[/color]'s staff is made up of Service Workers, Chefs, Botanists, Bartenders, Janitors, Chaplains, Clowns, Mimes, Musicians, Lawyers, Librarians and Passengers. Service is run by the Head of Personnel.
+## Персонал
+Штат [color=#9fed58]Сервісу[/color] складається з працівників сервісу, кухарів, ботаніків, барменів, прибиральників, капеланів, клоунів, мімів, музикантів, юристів, бібліотекарів і пасажирів. Сервісом керує голова персоналу.
 
   <Box>
-    <GuideEntityEmbed Entity="ToyFigurineChef" Caption="Chef"/>
-    <GuideEntityEmbed Entity="ToyFigurineBotanist" Caption="Botanist"/>
-    <GuideEntityEmbed Entity="ToyFigurineBartender" Caption="Bartender"/>
-    <GuideEntityEmbed Entity="ToyFigurineJanitor" Caption="Janitor"/>
+    <GuideEntityEmbed Entity="ToyFigurineChef" Caption="Кухар"/>
+    <GuideEntityEmbed Entity="ToyFigurineBotanist" Caption="Ботанік"/>
+    <GuideEntityEmbed Entity="ToyFigurineBartender" Caption="Бармен"/>
+    <GuideEntityEmbed Entity="ToyFigurineJanitor" Caption="Прибиральник"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="ToyFigurineClown" Caption="Clown"/>
-    <GuideEntityEmbed Entity="ToyFigurineMime" Caption="Mime"/>
-    <GuideEntityEmbed Entity="ToyFigurineMusician" Caption="Musician"/>
+    <GuideEntityEmbed Entity="ToyFigurineClown" Caption="Клоун"/>
+    <GuideEntityEmbed Entity="ToyFigurineMime" Caption="Мім"/>
+    <GuideEntityEmbed Entity="ToyFigurineMusician" Caption="Музикант"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="ToyFigurineLawyer" Caption="Lawyer"/>
-    <GuideEntityEmbed Entity="ToyFigurinePassenger" Caption="Passenger"/>
-    <GuideEntityEmbed Entity="ToyFigurineHeadOfPersonnel" Caption="HoP"/>
+    <GuideEntityEmbed Entity="ToyFigurineLawyer" Caption="Юрист"/>
+    <GuideEntityEmbed Entity="ToyFigurinePassenger" Caption="Пасажир"/>
+    <GuideEntityEmbed Entity="ToyFigurineHeadOfPersonnel" Caption="ГП"/>
   </Box>
 
-## Working Together
-[color=#9fed58]Service[/color], despite being the most diverse, tends to be the most [color=#a4885c]interlinked[/color] department by far.
-Most [color=#9fed58]Service[/color] jobs require [color=#a4885c]cooperation[/color] between workers.
-Chefs often need ingredients that only botanists can grow efficiently. The bartender may request bananas that only clowns carry in abundance.
-The lawyer may invite the mime to play charades to convince the judge that their client is innocent.
+## Працюючи разом
+[color=#9fed58]Сервіс[/color], хоч і є найрізноманітнішим відділом, є найбільш [color=#a4885c]взаємопов'язаним[/color] відділом.
+Більшість робіт у [color=#9fed58]Сервісі[/color] вимагають [color=#a4885c]співпраці[/color] між працівниками.
+Кухарям часто потрібні інгредієнти, які можуть ефективно виростити лише ботаніки. Бармен може попросити банани, яких зазвичай вдосталь лише в клоунів.
+Юрист може запросити міма пограти в крокви, щоб переконати суддю в невинності свого клієнта.
 
-A lot of [color=#a4885c]collaboration[/color] is necessary within and without [color=#9fed58]Service[/color]. Often times, [color=#9fed58]Service[/color] is required by other departments, so be on your toes.
+Багато [color=#a4885c]взаємодії[/color] необхідно як усередині [color=#9fed58]Сервісу[/color], так і поза ним. Часто інші відділи потребують [color=#9fed58]Сервісу[/color], тож будьте напоготові.
 </Document>

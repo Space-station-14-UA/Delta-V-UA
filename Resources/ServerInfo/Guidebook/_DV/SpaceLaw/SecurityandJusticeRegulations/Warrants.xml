@@ -1,7 +1,7 @@
 <Document>
-  # Warrants
-  Warrants represent official orders to the security department, issued by the Justice Department. Warrants are only valid when issued by either the Chief Justice or Clerk, or in both of their absences, the Commanding Officer or Head of Security.
+  # Ордери
+  Ордери — це офіційні накази службі безпеки, що видаються відділом юстиції. Ордер дійсний, лише якщо його видав Верховний суддя або секретар суду, а за відсутності обох — командир (CO) чи голова служби безпеки.
 
-  - Individual Warrants may order the search of an individual, or the arrest of the individual with evidence. This may also include surgical procedures, cursory implant inspections, or any other invasive searches with evidence. These warrants must include a name, the actions prescribed (search, arrest, etc.), and a description if applicable.
-  - Search Warrants may order the search of an entire departmental area, by force if necessary, and may order the arrest of listed individuals implicated in a crime or crimes with probable cause or evidence. Search Warrants should include an area, a brief description of the probable cause, and a list of individuals if applicable.
+  - Індивідуальний ордер може наказати обшук окремої особи або її арешт за наявності доказів. Він може також передбачати хірургічні процедури, поверховий огляд імплантів чи будь-які інші інвазивні обшуки за наявності доказів. Такі ордери мають містити ім'я, приписані дії (обшук, арешт тощо) та, за потреби, опис.
+  - Ордер на обшук може наказати обшук цілої віддільної зони, за потреби із застосуванням сили, та може наказати арешт перелічених осіб, причетних до одного чи кількох злочинів, за обґрунтованою підозрою або за наявності доказів. Ордер на обшук має містити зону, короткий опис обґрунтованої підозри та, за потреби, перелік осіб.
 </Document>

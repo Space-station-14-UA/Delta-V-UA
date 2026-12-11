@@ -1,2 +1,2 @@
-cmd-stealthmin-desc = Toggle whether others can see you in adminwho and your current entity is followable by ghosts.
-cmd-stealthmin-help = Usage: stealthmin\nUse stealthmin to toggle whether you appear in the output of the adminwho command and your current entity is followable by ghosts.
+cmd-stealthmin-desc = Перемикає, чи бачать вас інші в adminwho і чи може ваш поточний об'єкт бути відстежуваним привидами.
+cmd-stealthmin-help = Використання: stealthmin\\nВикористайте stealthmin, щоб перемкнути, чи з'являєтеся ви у виводі команди adminwho і чи може ваш поточний об'єкт бути відстежуваним привидами.

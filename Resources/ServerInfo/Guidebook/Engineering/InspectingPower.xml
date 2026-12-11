@@ -1,60 +1,60 @@
-﻿<Document>
-  # Inspecting Power
-  Engineers can inspect a power network to see useful statistics about it.
-  This can help engineers diagnose power issues and find root causes to problems.
+<Document>
+  # Інспектування енергомережі
+  Інженери можуть інспектувати енергомережу, щоб переглядати корисну статистику про неї.
+  Це допомагає інженерам діагностувати проблеми з живленням і знаходити їхні першопричини.
 
-  ## Power Monitoring Computer
-  The Power Monitoring Computer is a device that can be used to inspect all the power networks on the station.
+  ## Комп'ютер моніторингу живлення
+  Комп'ютер моніторингу живлення — пристрій, який можна використовувати для інспектування всіх енергомереж станції.
 
   <Box>
     <GuideEntityEmbed Entity="ComputerPowerMonitoring"/>
   </Box>
 
-  The Power Monitoring Computer has two major sections, a station map and the power statistics.
+  Комп'ютер моніторингу живлення має два основні розділи: мапу станції та статистику живлення.
 
-  The station map shows:
-  - The station layout, with [color=green]low[/color], [color=yellow]medium[/color], and [color=orange]high[/color] [textlink="voltage networks" link="VoltageNetworks"] highlighted.
-  - [textlink="All APCs, SMES, and substations." link="VoltageNetworks"]
-  - All power [textlink="producers" link="Generators"] connected to the station (note that they don't have to be connected to a power network to be shown).
+  Мапа станції показує:
+  - Планування станції з виділеними [color=green]низькою[/color], [color=yellow]середньою[/color] та [color=orange]високою[/color] [textlink="мережами напруги" link="VoltageNetworks"].
+  - [textlink="Усі АПК, SMES і підстанції." link="VoltageNetworks"]
+  - Усі [textlink="генератори" link="Generators"], підключені до станції (зверніть увагу: щоб бути показаними, їм не обов'язково бути підключеними до енергомережі).
 
-  The power statistics show:
-  - The total [textlink="generator" link="Generators"] output, which is what the generators are currently producing to match grid demand.
-  - The total [textlink="battery" link="PowerStorage"] usage, which is the amount of power being drawn from batteries. Grids completely powered by generators will show low battery usage.
-  - The total network loads, which is the amount of power being requested by the station.
+  Статистика живлення показує:
+  - Сумарну видачу [textlink="генераторів" link="Generators"], тобто те, що генератори нині виробляють для покриття потреб мережі.
+  - Сумарне [textlink="використання батарей" link="PowerStorage"], тобто скільки енергії береться з батарей. Мережі, які повністю живляться від генераторів, показуватимуть низьке використання батарей.
+  - Сумарне навантаження мереж, тобто скільки енергії запитує станція.
 
-  In an ideal situation, the total generator output should match the total network load, and the total battery usage should be low.
-  Using these three statistics, engineers can get an accurate picture of the station's power situation.
-  For example:
-  - If the total generator output is lower than the total network load, the station is in a power deficit.
-  - If the total battery usage is high, the station is drawing power from batteries to make up the difference.
-  - If it is zero with the generator load below the total network load, then the station is actively in a brownout, as the batteries are fully discharged.
-  - If the total generator output is higher than the total network load, the SMESes are charging.
+  В ідеальній ситуації сумарна видача генераторів має збігатися із сумарним навантаженням мережі, а використання батарей має бути низьким.
+  За цими трьома показниками інженери можуть точно оцінити енергетичну ситуацію на станції.
+  Наприклад:
+  - Якщо сумарна видача генераторів нижча за сумарне навантаження мережі, станція має дефіцит живлення.
+  - Якщо сумарне використання батарей високе, станція добирає брак енергії з батарей.
+  - Якщо воно нульове, а видача генераторів нижча за сумарне навантаження мережі, станція перебуває в активному блокауті, адже батареї повністю розряджені.
+  - Якщо сумарна видача генераторів вища за сумарне навантаження мережі, блоки SMES заряджаються.
 
-  ## Device Tabs
-  The Power Monitoring Computer has tabs for each device category on the station.
-  Navigating these power tabs will show the power statistics for each device category.
-  For example:
-  - Clicking on a source will show what that source is supplying the power to, and how much power it is supplying. It will also highlight the devices that are connected to that source.
-  - Clicking on an SMES, Substation, or APC will show the two power grids it is connected to, how much power it is receiving, and how much power it is distributing, as well as the exact devices that are making an exchange with the target device.
+  ## Вкладки пристроїв
+  Комп'ютер моніторингу живлення має вкладки для кожної категорії пристроїв на станції.
+  Перехід між цими вкладками показує статистику живлення для кожної категорії.
+  Наприклад:
+  - Клацання по джерелу покаже, кому воно подає енергію і скільки саме. Також будуть виділені пристрої, підключені до цього джерела.
+  - Клацання по SMES, підстанції або АПК покаже дві енергомережі, до яких він підключений, скільки енергії він отримує та скільки розподіляє, а також конкретні пристрої, які обмінюються енергією з цільовим пристроєм.
 
-  ## Inspecting via Multitool
-  The Multitool can be used to inspect power cables to see their power statistics.
+  ## Інспектування мультитулом
+  Мультитул можна використовувати для інспектування енергокабелів і перегляду їхньої статистики.
 
   <Box>
     <GuideEntityEmbed Entity="Multitool"/>
   </Box>
 
-  When you click on a cable with the Multitool, it will show the cable's power statistics. This includes:
-  - The current supply, which is the amount of power the source is providing.
-  - The current supply from batteries, which is the amount of power being drawn from batteries.
-  - The theoretical supply, which is the maximum amount of power the source could provide if demanded.
-  - The ideal consumption, which is the current demand on the cable.
-  - The input storage, which is the capacity of batteries that are currently charging.
-  - The output storage, which is the capacity of batteries that are currently discharging.
+  Клацнувши мультитулом по кабелю, ви побачите його статистику живлення. Вона включає:
+  - Поточну видачу — скільки енергії дає джерело.
+  - Поточну видачу від батарей — скільки енергії береться з батарей.
+  - Теоретичну видачу — максимальну кількість енергії, яку джерело може дати за потреби.
+  - Ідеальне споживання — поточний запит на енергію в кабелю.
+  - Вхідне сховище — ємність батарей, які нині заряджаються.
+  - Вихідне сховище — ємність батарей, які нині розряджаються.
 
-  Note that this information is relevant only to the voltage network you inspected.
-  A [color=green]low voltage[/color] cable (which likely only services a few rooms) will not show the same statistics as a [color=orange]high voltage[/color] cable (which services the entire station).
+  Зверніть увагу: ця інформація стосується лише тієї мережі напруги, яку ви інспектували.
+  Кабель [color=green]низької напруги[/color] (який, імовірно, живить лише кілька кімнат) не покаже ту саму статистику, що й кабель [color=orange]високої напруги[/color] (який живить усю станцію).
 
-  This is useful information to keep in mind, as it can help you troubleshoot why "this room is powered, but this one isn't!"
+  Корисно тримати це в голові — це допомагає розбиратися, чому «ця кімната має світло, а ця — ні!».
 
 </Document>

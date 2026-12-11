@@ -1,194 +1,194 @@
 <Document>
-# Glossary
+# Глосарій
 
-This page contains most slang terms you might encounter on the station and throughout the community !
+Ця сторінка містить більшість сленгових термінів, з якими ви можете зіткнутися на станції та в спільноті !
 
-# In-Character Slang
+# Внутрішньоігровий сленг
 
-These are terms you might encounter in-game.
+Це терміни, з якими ви можете зіткнутися в грі.
 
 ## AOS
-Arrest on sight.
+Заарештовувати при побаченні (Arrest on sight).
 
 ## AA
-All Access, or an ID which has every access on the station. The captain is the only person who will have this kind of access under normal circumstances.
+Повний доступ (All Access) — ID-картка, яка має всі рівні доступу на станції. За звичайних обставин лише капітан має доступ такого типу.
 
 ## Atmos
-Short for Atmospherics.
+Скорочення від Atmospherics (Атмосферика).
 
 ## Atmosian
-A term for Atmospheric Technicians, or generally anyone who spends most of their time or is particularly skilled with Atmospherics.
+Термін для атмосферних техніків, або загалом будь-кого, хто проводить більшу частину часу чи особливо вправно працює з атмосферикою.
 
 ## Bolted
-An airlock that will never change states. It will stay permanently open or permanently closed until it is unbolted. Closed and bolted airlocks have solid red lights.
+Шлюз, який ніколи не змінить свій стан. Він залишатиметься назавжди відкритим або назавжди закритим, поки його не розблокують. Закриті та заблоковані шлюзи мають суцільно червоні лампи.
 
 ## Borg
-Short for cyborgs, player-controlled robots.
+Скорочення від «кіборги» — керовані гравцями роботи.
 
 ## Braindead
-Refers to a user who has disconnected from the game. Disconnected users may still reconnect to the server and assume control of their character again.
+Стосується гравця, який від'єднався від гри. Від'єднані гравці все ще можуть повторно підключитися до сервера та знову взяти керування своїм персонажем.
 
 ## Brig
-The main area of the security department. This is where prisoners are brought and held for their punishment. The Warden is in charge of the brig's smooth operation.
+Головна зона департаменту служби безпеки. Саме сюди доставляють і тримають ув'язнених для покарання. Наглядач відповідає за злагоджену роботу бригу.
 
 ## Cap
-Short for Captain.
+Скорочення від Капітан.
 
 ## Cargonia
-Reference to logistics declaring independance. Against the rules.
+Натяк на те, що карго оголосило незалежність. Це суперечить правилам.
 
 ## CE
-Short for Chief Engineer, the head of the Engineering Department.
+Скорочення від Головний інженер, керівник інженерного департаменту.
 
 ## CentComm/Central Command
-An administrative agency which oversees the Nanotrasen space station you inhabit.
+Адміністративне агентство, яке наглядає за космічною станцією Nanotrasen, на якій ви перебуваєте.
 
 ## CJ
-Short for Chief Justice, the head of the Justice department.
+Скорочення від Головний суддя, керівник департаменту юстиції.
 
 ## CMO
-Short for Chief Medical Officer, the head of the Medical Department.
+Скорочення від Головний лікар, керівник медичного департаменту.
 
 ## Crit/Critical
-Refers to the health state at which you fall unconscious and unable to move. While in critical, your health slowly decays until you die, unless you happen to get outside assistance.
+Стосується стану здоров'я, за якого ви непритомнієте та не можете рухатися. У критичному стані ваше здоров'я повільно згасає, доки ви не помрете, якщо випадково не отримаєте сторонню допомогу.
 
 ## Emag
-  Refers to the Syndicate cryptographic sequencer. "Emagged" usually refers to airlocks or lockers that are bolted open, but also any other device hacked into by an Emag.
+  Стосується криптографічного секвенсора Синдикату. «Емазьований» зазвичай стосується шлюзів або шафок, заблокованих у відкритому стані, але також і будь-якого іншого пристрою, зламаного за допомогою Emag.
 
 ## Emergency Access/EA
-  An airlock that can be opened by anyone, even without access or an ID at all. Airlocks that are set to emergency access have blinking yellow lights.
+  Шлюз, який може відкрити будь-хто, навіть без доступу чи взагалі без ID-картки. Шлюзи, налаштовані на аварійний доступ, мають блимаючі жовті лампи.
 
 ## ERT
-An Emergency Response Team. These may be dispatched by Central Command for a number of purposes.
+Група швидкого реагування (Emergency Response Team). Їх може відправити Центральне командування з різних причин.
 
 ## Flukie
-A portmanteau of "Fluke" and "Nukie" used to (usually derogatorily) refer to a team of Nuclear Operatives who fail their objective. May also appear as "Fluke Ops".
+Слово-злиток від «Fluke» та «Nukie», яке (зазвичай принизливо) стосується команди ядерних оперативників, що провалили свою ціль. Також може з'являтися як «Fluke Ops».
 
 ## God(s)
-An IC term representing a Server Administrator. CentComm is also sometimes used in this manner.
+Внутрішньоігровий термін, що позначає адміністратора сервера. Іноді в цьому значенні також використовують CentComm.
 
 ## Greytide/Greyshirt/Tider/Assistant
-Typically utilized to refer to a Passenger due to the color of their standard uniform, though this may be used to negatively refer to other crew members (not only passengers) who act unruly or commit various minor crimes.
+Зазвичай використовується для позначення Пасажира через колір його стандартної уніформи, хоча це може негативно стосуватися й інших членів екіпажу (не лише пасажирів), які поводяться нестримано чи скоюють різні дрібні злочини.
 
 ## HoP
-Short for Head of Personnel, head of the Service Department. Can also refer to the HoP's office, where IDs are given or changed.
+Скорочення від Голова персоналу, керівник департаменту обслуговування. Також може стосуватися офісу HoP, де видають або змінюють ID-картки.
 
 ## HoS
-Short for Head of Security, head of the Security Department.
+Скорочення від Голова служби безпеки, керівник департаменту безпеки.
 
 ## Insuls
-Short for Insulated Gloves. These are the yellow gloves most often worn by Engineers. They are offer complete protection from getting electrocuted from shocked things. Vastily more effective than their budget variety.
+Скорочення від ізоляційних рукавиць. Це жовті рукавиці, які найчастіше носять інженери. Вони забезпечують повний захист від ураження струмом через електризовані предмети. Значно ефективніші за бюджетний варіант.
 
 ## Jani
-Short for Janitor.
+Скорочення від Прибиральник.
 
 ## KOS
-Kill on sight. Someone has commited such a serious crime that they are deemed not even worth arresting.
+Kill on sight — вбивати при побаченні. Хтось скоїв настільки серйозний злочин, що його вважають навіть не вартим арешту.
 
 ## Mats
-Materials. Usually steel, plastic, plasteel, glass, silver and gold.
+Матеріали. Зазвичай сталь, пластик, пласталь, скло, срібло та золото.
 
 ## Nanotrasen/NT
-Nanotrasen is the company which owns the space station you inhabit.
+Nanotrasen — компанія, якій належить космічна станція, на якій ви перебуваєте.
 
 ## Newkie
-A portmanteau of "New" and "Nukie" used to refer to an inexperienced player in the role of a Nuclear Operative.
+Слово-злиток від «New» та «Nukie», що стосується недосвідченого гравця в ролі ядерного оперативника.
 
 ## Nukie
-A slang/shorthand term of a Nuclear Operative. May sometimes also appear as "Nuke Op".
+Сленговий/скорочений термін для ядерного оперативника. Іноді може з'являтися також як «Nuke Op».
 
 ## Perma
-Short for Permanent Brig. This is for the most serious crime and means that a prisoner will never be released. Most stations have a dedicated, separate area of security for the permanent brig.
+Скорочення від «довічний бриг» (Permanent Brig). Це для найсерйозніших злочинів і означає, що ув'язненого ніколи не випустять. Більшість станцій мають окрему, виділену зону безпеки для довічного бригу.
 
 ## MG
-Short for Mystagogue, the head of the Epistemics Department.
+Скорочення від Містагог, керівник департаменту епістеміки.
 
 ## LO
-Short for Logistics Officer, the head of the Logistics department.
+Скорочення від Офіцер логістики, керівник департаменту логістики.
 
 ## Robust
-A word used to describe someone who is particularly adept in combat, or endured through a tough fight.
+Слово, яким описують того, хто особливо вправний у бою або витримав важкий бій.
 
 ## Salv
-Short for Salvage tech.
+Скорочення від Утилізатор.
 
 ## Sci
-Short for Science.
+Скорочення від Наука.
 
 ## Sec
-Short for Security.
+Скорочення від Безпека.
 
 ## Secoff
-Short for Security Officer.
+Скорочення від Офіцер служби безпеки.
 
 ## Shift
-In-Character way to refer to rounds.
+Внутрішньоігровий спосіб позначення раундів.
 
 ## Singulo
-A shortening of the Singularity Engine. A Singulo can create infinite power for the station but is very dangerous.
+Скорочення від «Сингулярний двигун». Singulo може створювати нескінченну енергію для станції, але є дуже небезпечним.
 
 ## Singuloose
-A Singularity that has grownth too much and breached it's containment. It will rip through the station causing massive damage.
+Сингулярність, яка надто розрослася та прорвала своє утримання. Вона розірве станцію, завдаючи величезних пошкоджень.
 
 ## Spacing
-An event which causes an area to lose air pressure, i.e. a hull breach.
+Подія, через яку область втрачає тиск повітря, тобто пробоїна в корпусі.
 
 ## Spess
-An intentional mis-spelling of "Space", sometimes used as a portmanteau of "space" and "mess". May also appear in words such as "Spessmen".
+Навмисне спотворення слова «Space», яке іноді використовується як слово-злиток від «space» та «mess». Також може з'являтися в словах на кшталт «Spessmen».
 
 ## SSD
-Short for Sudden Sleep Disorder or Space Sleep Disorder. This is an in-character way to refer to a player who has disconnected and is no longer responding.
+Скорочення від Sudden Sleep Disorder (раптовий сон) або Space Sleep Disorder (космічний сон). Це внутрішньоігровий спосіб позначення гравця, який від'єднався та більше не відповідає.
 
 ## Syndie/Syndi/Syndicate
-A catch-all reference to anyone employed by the Syndicate. This ranges from (suspected) Syndicate Agents to Nuclear Operatives.
+Загальна назва для будь-кого, хто працює на Синдикат. Це варіюється від (підозрюваних) агентів Синдикату до ядерних оперативників.
 
 ## TC
-A telecrystal, which is a currency used by Syndicate Agents to purchase restricted contraband such as weapons and other illegal equipment.
+Телекристал — валюта, яку агенти Синдикату використовують для покупки обмеженого контрабандного товару, як-от зброї та іншого нелегального обладнання.
 
 ## Wardenloose
-A joke term referencing a Singuloose. A wardenloose is when the Warden is seen outside of the brig.
+Жартівливий термін, що відсилає до Singuloose. Wardenloose — це коли Наглядача бачать за межами бригу.
 
 ## Xenoarchaeology
-Study of artifacts, usually performed by science.
+Вивчення артефактів, зазвичай виконується наукою.
 
-# Out-Of-Character Slang
+# Позасюжетний сленг
 
-These are terms you should only be using in OOC chat or outside the game.
+Це терміни, які слід використовувати лише в OOC-чаті чи поза грою.
 
 ## Admeme
-An event hosted or caused by an admin.
+Подія, яку провів чи спричинив адміністратор.
 
 ## AHelp/Admin Help
-A relay used to report rulebreaking behavior or other issues to administrators.
+Канал, який використовується для повідомлення адміністраторам про порушення правил чи інші проблеми.
 
 ## Antag
-Short for Antagonists, which are specifically picked individuals designed to drive the round into chaos.
+Скорочення від Антагоністи — спеціально обрані особи, покликані ввергнути раунд у хаос.
 
 ## Bwoink
-The noise made when an admin-help is received. Pray this isn't a ban.
+Звук, який лунає, коли отримують звернення до адміністрації. Моліться, щоб це не був бан.
 
 ## Ick Ock
-A phrase usually shouted in OOC when somebody reveals IC current round information, or "in-character, out-of-character".
+Фраза, яку зазвичай вигукують в OOC, коли хтось розкриває IC-інформацію поточного раунду, або скорочення від «in-character, out-of-character».
 
 ## LOOC/OOC
-Local out-of-character and (global) out-of-character respectively. They are text channels that allow players to talk to other players outside of roleplay. LOOC is enabled during rounds, while OOC is typically only on after the round ends.
+Локальний позасюжетний та (глобальний) позасюжетний чат відповідно. Це текстові канали, які дозволяють гравцям спілкуватися з іншими гравцями поза ролеплеєм. LOOC увімкнено під час раундів, тоді як OOC зазвичай доступний лише після завершення раунду.
 
 ## LRP
-Low Roleplay. Servers marked LRP typically have relaxed roleplaying rules.
+Low Roleplay (низький ролеплей). Сервери з позначкою LRP зазвичай мають послаблені правила ролеплею.
 
 ## MRP
-Medium Roleplay. Servers marked MRP usually have a decent basis of roleplaying rules and generally require players to act as their character would realistically in a given situation. Less leeway is afforded to behavior such as openly defying Security or your boss.
+Medium Roleplay (середній ролеплей). Сервери з позначкою MRP зазвичай мають пристойну базу правил ролеплею і загалом вимагають, щоб гравці діяли так, як їхній персонаж діяв би реалістично в заданій ситуації. Меншої поблажливості зазнає поведінка на кшталт відкритої непокори Службі безпеки чи вашому начальству.
 
 ## HRP
-High Roleplay. Servers marked HRP generally have extensive rules on what is and is not constituted while playing a character. You are generally required to act as your character would, have a character backstory, and follow protocol on the station. Some HRP servers may create their own lore or settings to further facilitate the type of server they wish to host.
+High Roleplay (високий ролеплей). Сервери з позначкою HRP зазвичай мають розгалужені правила щодо того, що є і чого немає під час відігравання персонажа. Як правило, від вас вимагається діяти, як діяв би ваш персонаж, мати передісторію персонажа та дотримуватися протоколу на станції. Деякі HRP-сервери можуть створювати власний лор чи сетинг, щоб далі сприяти тому типу сервера, який вони хочуть розгортати.
 
 ## Self-Antag
-A term for a player who engages in antagonist-like activity without actually being an antagonist. This encompasses a wide variety of behavior, but is typically used to describe annoying behavior or actions which are greatly detrimental to other players for no purpose. Self-antagonism is a bannable offense. Sometimes used in IC. DO NOT DO THIS.
+Термін для гравця, який займається антагоністоподібною діяльністю, фактично не будучи антагоністом. Це охоплює широкий спектр поведінки, але зазвичай використовується для опису дратівливої поведінки чи дій, які сильно шкодять іншим гравцям без жодної причини. Самоантагонізм є підставою для бана. Іноді використовується в IC. НЕ РОБІТЬ ЦЬОГО.
 
 ## Upstream
-The baseline version of the game. Any changes to Upstream will "flow" down to all other forks of the game. All official Wizard's Den servers work off of Upstream.
+Базова версія гри. Будь-які зміни в Upstream «стікатимуть» до всіх інших форків гри. Усі офіційні сервери Wizard's Den працюють на основі Upstream.
 
 ## Validhunter
-A player who hunts down "valids", as in people that are valid to kill, even though this person isn't security.
+Гравець, який полює на «valids», тобто на людей, «яких можна вбивати», хоча ця особа і не є службою безпеки.
 
 </Document>

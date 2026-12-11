@@ -1,2 +1,2 @@
-﻿cmd-toggledecals-desc = Toggles decal overlay.
-cmd-toggledecals-help = Usage: toggledecals
+﻿cmd-toggledecals-desc = Перемикає оверлей декалей.
+cmd-toggledecals-help = Використання: toggledecals

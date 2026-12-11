@@ -1,0 +1,41 @@
+# Автогенеровані назви/описи сутностей з Entities/Clothing/Neck/pins.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-ClothingNeckLGBTPin = значок LGBT
+ent-ClothingNeckLGBTPin-desc = Будь геєм, чини злочин.
+ent-ClothingNeckAllyPin = значок союзника
+ent-ClothingNeckAllyPin-desc = Будь союзником, чини злочин.
+ent-ClothingNeckAromanticPin = значок аромантика
+ent-ClothingNeckAromanticPin-desc = Будь аромантиком, чини злочин.
+ent-ClothingNeckAroacePin = значок арояса
+ent-ClothingNeckAroacePin-desc = Будь ароясом, чини злочин.
+ent-ClothingNeckAsexualPin = значок асексуала
+ent-ClothingNeckAsexualPin-desc = Будь асом, чини злочин.
+ent-ClothingNeckBisexualPin = значок бісексуала
+ent-ClothingNeckBisexualPin-desc = Будь бі, чини злочин.
+ent-ClothingNeckGayPin = значок гея
+ent-ClothingNeckGayPin-desc = Будь геєм~ чини злочин.
+ent-ClothingNeckIntersexPin = значок інтерсексуала
+ent-ClothingNeckIntersexPin-desc = Будь інтерсексуалом, чини злочин.
+ent-ClothingNeckLesbianPin = значок лесбійки
+ent-ClothingNeckLesbianPin-desc = Будь лесбійкою, чини злочин.
+ent-ClothingNeckNonBinaryPin = значок нон-бінарної особи
+ent-ClothingNeckNonBinaryPin-desc = 01100010 01100101 00100000 01100101 01101110 01100010 01111001 00100000 01100100 01101111 00100000 01100011 01110010 01101001 01101101 01100101
+ent-ClothingNeckPansexualPin = значок пансексуала
+ent-ClothingNeckPansexualPin-desc = Будь паном, чини злочин.
+ent-ClothingNeckPluralPin = значок множинної особи
+ent-ClothingNeckPluralPin-desc = Будь множинним, чини злочини.
+ent-ClothingNeckOmnisexualPin = значок омнісексуала
+ent-ClothingNeckOmnisexualPin-desc = Будь омні, чини злочин.
+ent-ClothingNeckGenderqueerPin = значок гендерквіра
+ent-ClothingNeckGenderqueerPin-desc = будь злочином, чини гендер
+ent-ClothingNeckGenderfluidPin = значок гендерфлюїда
+ent-ClothingNeckGenderfluidPin-desc = будь гендером, будь флюїдом
+ent-ClothingNeckTransPin = значок трансу
+ent-ClothingNeckTransPin-desc = Будь трансом, чини злочин.
+ent-ClothingNeckAutismPin = значок нейровідмінності
+ent-ClothingNeckAutismPin-desc = Будь нейровідмінним, чини злочин.
+ent-ClothingNeckGoldAutismPin = значок аутизму
+ent-ClothingNeckGoldAutismPin-desc = Будь аутистом, чини злочин.
+ent-SprayFlowerPin = значок-квітка
+ent-SprayFlowerPin-desc = Мила квіткова шпилька. З нею щось не так...

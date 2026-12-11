@@ -1,9 +1,9 @@
 # Seeds
-seeds-crystalthistle-name = crystalthistle
-seeds-crystalthistle-display-name = crystalthistle
-seeds-ghostpepper-name = ghost pepper
-seeds-ghostpepper-display-name = ghost pepper
-seeds-cosmicrevenant-name = cosmic revenant
-seeds-cosmicrevenant-display-name = cosmic revenant pepper
-seeds-ambrosianobilis-name = ambrosia nobilis
-seeds-ambrosianobilis-display-name = ambrosia nobilis
+seeds-crystalthistle-name = кришталева розторопша
+seeds-crystalthistle-display-name = кришталева розторопша
+seeds-ghostpepper-name = примарний перець
+seeds-ghostpepper-display-name = примарний перець
+seeds-cosmicrevenant-name = космічний привид
+seeds-cosmicrevenant-display-name = космічний привид-перець
+seeds-ambrosianobilis-name = амброзія шляхетна
+seeds-ambrosianobilis-display-name = амброзія шляхетна

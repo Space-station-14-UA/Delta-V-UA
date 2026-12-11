@@ -1,46 +1,46 @@
 # THE UNKNOWN
 
-ghost-role-information-theunknown-name = The Unknown
-ghost-role-information-theunknown-description = The Cosmic Cult has won. An fragment of cosmic power extrudes into realspace.
+ghost-role-information-theunknown-name = Невідомий
+ghost-role-information-theunknown-description = Космічний культ здобув перемогу. У реальний простір прорізується уламок космічної сили.
 ghost-role-information-theunknown-rules = ...
 
 # COLOSSUS
 
-ghost-role-information-colossus-name = Entropic Colossus
-ghost-role-information-colossus-description = Call upon three Effigies of Entropy to grow in power and accelerate the end of all things, starting with the station! You have 15 minutes to place your first effigy. If you don't place one or your effigy decays, your energies will be extinguished.
-ghost-role-information-colossus-rules = You are a [color={role-type-team-antagonist-color}][bold]{role-type-team-antagonist-name}[/bold][/color] with any cosmic cultists that may be present.
+ghost-role-information-colossus-name = Ентропічний Колос
+ghost-role-information-colossus-description = Прикличте три Ідоли Ентропії, щоб нарости сили та прискорити кінець усього сущого, починаючи зі станції! У вас є 15 хвилин, щоб розмістити перший ідол. Якщо ви цього не зробите або ваш ідол розсиплеться, ваша енергія згасне.
+ghost-role-information-colossus-rules = Ви — [color={role-type-team-antagonist-color}][bold]{role-type-team-antagonist-name}[/bold][/color] разом із будь-якими культістами Космічного культу, які можуть бути присутніми.
 
-terror-colossus = Attention crew, it appears that someone on your station has drawn the attention of an enormous malign anomaly.
+terror-colossus = Увага, екіпажу! Здається, хтось на вашій станції привернув увагу величезної зловісної аномалії.
 
-ghost-role-colossus-charactermenu = You must usher in the end of all things. Wreak untold havoc upon all before you.
-ghost-role-colossus-objective = Call forth an Effigy of Entropy and persist until the end of all things.
+ghost-role-colossus-charactermenu = Ви маєте наблизити кінець усього сущого. Чиніть нечуване спустошення перед усім, що стане на вашому шляху.
+ghost-role-colossus-objective = Прикличте Ідола Ентропії та існуйте доти, доки не настане кінець усього сущого.
 ghost-role-colossus-briefing =
-    You are an Entropic Colossus!
-    Your objectives are listed in the character menu.
-    Read more about your role in the guidebook entry.
+    Ви — Ентропічний Колос!
+    Ваші цілі перелічено в меню персонажа.
+    Детальніше про вашу роль читайте в записі довідника.
 
-ghost-role-colossus-death = The colossus collapses, its light extinguished.
-ghost-role-colossus-hibernate = The colossus begins drawing in energy!
-ghost-role-colossus-effigy-confirm = If placement is  valid, press again to Beckon an Effigy.
+ghost-role-colossus-death = Колос розсипається, його світло згасає.
+ghost-role-colossus-hibernate = Колос починає вбирати енергію!
+ghost-role-colossus-effigy-confirm = Якщо місце підходить, натисніть ще раз, щоб прикликати Ідола.
 
-ghost-role-colossus-effigy-error-grid = Invalid location! An Effigy must be beckoned upon a stable surface.
-ghost-role-colossus-effigy-error-location = Invalid location! The Effigy must be beckoned near {$LOCATION}.
-ghost-role-colossus-effigy-error-intersection = Too crowded! An Effigy requires an empty 3x1 area to be beckoned.
-ghost-role-colossus-effigy-error-space = Too close to space! An Effigy must be be at least {$DISTANCE}m away.
+ghost-role-colossus-effigy-error-grid = Недійсне місце! Ідола можна прикликати лише на стабільній поверхні.
+ghost-role-colossus-effigy-error-location = Недійсне місце! Ідола треба прикликати поблизу {$LOCATION}.
+ghost-role-colossus-effigy-error-intersection = Занадто тісно! Для прикликання Ідола потрібна вільна зона 3x1.
+ghost-role-colossus-effigy-error-space = Занадто близько до космосу! Ідол має бути щонайменше за {$DISTANCE} м від нього.
 
-objective-condition-effigy-no-target = Beckon an Effigy wherever you desire.
-objective-condition-effigy = Beckon an Effigy near "{$location}".
+objective-condition-effigy-no-target = Прикличте Ідола Ентропії там, де забажаєте.
+objective-condition-effigy = Прикличте Ідола Ентропії поблизу «{$location}».
 
 # MINDSINK (Positronic Brain)
 
-ghost-role-mindsink-installed = Whispers hum from its surface!
-ghost-role-mindsink-off = It lies dormant.
-ghost-role-mindsink-still-searching = It is drawing upon the noösphere...
-ghost-role-mindsink-searching = It has started drawing upon the noösphere...
-ghost-role-mindsink-role-name = Malign Mindsink
-ghost-role-mindsink-role-description = Serve the station crew, despite your unusual origins.
-ghost-role-mindsink-wipe-device-verb-text = Erase Mind
-ghost-role-mindsink-wiped-device = The mind was snuffed out.
-ghost-role-mindsink-stop-searching-verb-text = Stop Seeking
-ghost-role-mindsink-stopped-searching = Noöspheric resonance halted.
-ghost-role-mindsink-slot-component-slot-name-brain = Brain
+ghost-role-mindsink-installed = З його поверхні лунає шелест шепотів!
+ghost-role-mindsink-off = Він нерухомий і спить.
+ghost-role-mindsink-still-searching = Він черпає сили з ноосфери...
+ghost-role-mindsink-searching = Він почав черпати сили з ноосфери...
+ghost-role-mindsink-role-name = Зловісний розумоприймач
+ghost-role-mindsink-role-description = Служіть екіпажу станції, попри ваше незвичайне походження.
+ghost-role-mindsink-wipe-device-verb-text = Стерти розум
+ghost-role-mindsink-wiped-device = Розум було згашено.
+ghost-role-mindsink-stop-searching-verb-text = Припинити пошук
+ghost-role-mindsink-stopped-searching = Ноосферний резонанс припинено.
+ghost-role-mindsink-slot-component-slot-name-brain = Мозок

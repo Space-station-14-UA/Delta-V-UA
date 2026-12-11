@@ -66,4 +66,4 @@ marking-OviniaLeftArmValais-ovinia-arm-valais-left = Ліва рука Валі�
 marking-OviniaRightArmValais = Права рука Валії
 marking-OviniaRightArmValais-ovinia-arm-valais-right = Права рука Валії
 
-markings-layer-NeckFluff = Neck Fluff
+markings-layer-NeckFluff = Пух на шиї

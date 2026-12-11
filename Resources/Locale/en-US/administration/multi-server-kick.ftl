@@ -1,1 +1,1 @@
-﻿multi-server-kick-reason = Connected to different server in this community.
+﻿multi-server-kick-reason = Ви під'єдналися до іншого сервера цієї спільноти.

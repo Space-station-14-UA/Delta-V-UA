@@ -1,2 +1,2 @@
-﻿barozine-effect-skin-burning = You feel like your skin is burning off!
-barozine-effect-muscle-contract = You can feel your muscles contracting.
+﻿barozine-effect-skin-burning = Здається, ваша шкіра згоряє!
+barozine-effect-muscle-contract = Ви відчуваєте, як ваші м'язи скорочуються.

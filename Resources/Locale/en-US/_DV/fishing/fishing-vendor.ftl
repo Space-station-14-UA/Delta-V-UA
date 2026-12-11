@@ -1,8 +1,8 @@
 ## Fishing Vendor System
-fishing-vendor-invalid-item = That's not a fish.
-fishing-vendor-no-id-card = You need to have an ID card to exchange fish for points!
+fishing-vendor-invalid-item = Це не риба.
+fishing-vendor-no-id-card = Щоб обміняти рибу на бали, вам потрібна ідентифікаційна картка!
 fishing-vendor-fish-exchanged = {$type ->
-    [rare] Rare fish
-    *[base] Fish
-  } exchanged for {$points} fishing points!
-fishing-vendor-failed-to-add-points = Failed to add points to your ID card.
+    [rare] Рідкісну рибу
+    *[base] Рибу
+  } обміняно на {$points} рибальських балів!
+fishing-vendor-failed-to-add-points = Не вдалося додати бали до вашої ідентифікаційної картки.

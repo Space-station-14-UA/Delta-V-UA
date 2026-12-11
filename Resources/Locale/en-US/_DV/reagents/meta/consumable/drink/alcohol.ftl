@@ -1,20 +1,20 @@
-reagent-name-angobitters = angobitters
-reagent-desc-angobitters = An herbal bitters making use of angostura bark, often used to flavor drinks.
+reagent-name-angobitters = ангобіттер
+reagent-desc-angobitters = Трав'яний бітер на основі кори ангостура, який часто використовують для ароматизації напоїв.
 
-reagent-name-old-fashioned = Old Fashioned
-reagent-desc-old-fashioned = The first cocktail ever created; now available in space!
+reagent-name-old-fashioned = Олд фешенд
+reagent-desc-old-fashioned = Перший коктейль, який будь-коли створили; тепер доступний і в космосі!
 
-reagent-name-mnatsa-collins = Mnatsa Collins
-reagent-desc-mnatsa-collins = Observe! This is how mountain dwellers mix a Tom Collins.
+reagent-name-mnatsa-collins = Мнаца Коллінз
+reagent-desc-mnatsa-collins = Спостерігай! Ось так гірчани змішують Том Коллінз.
 
-reagent-name-affogato = Affogato
-reagent-desc-affogato = Ice cream suffocated in Cognac, coffee liqueur, and Angobitters. Disgustingly decadent.
+reagent-name-affogato = Аффогато
+reagent-desc-affogato = Морозиво, задушене в коньяку, кавовому лікері та ангобіттері. Відверто розбещує.
 
-reagent-name-five-oclock = Five O'Clock
-reagent-desc-five-oclock = In space, even tea-time contains alcohol.
+reagent-name-five-oclock = П'ята година
+reagent-desc-five-oclock = У космосі навіть чайна церемонія містить алкоголь.
 
-reagent-name-mliko = Mliko
-reagent-desc-mliko = A bartender's sick idea of a joke. The entire glass is filled with beer foam!
+reagent-name-mliko = Мліко
+reagent-desc-mliko = Хвора ідея жарту бармена. Ціла склянка заповнена пивною піною!
 
-reagent-name-firebolt = Firebolt
-reagent-desc-firebolt = A wizard's mix of choice.
+reagent-name-firebolt = Вогняний болт
+reagent-desc-firebolt = Улюблена суміш чарівників.

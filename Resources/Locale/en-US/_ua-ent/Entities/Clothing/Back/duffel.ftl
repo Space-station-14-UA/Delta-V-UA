@@ -1,0 +1,41 @@
+# Автогенеровані назви/описи сутностей з Entities/Clothing/Back/duffel.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-ClothingBackpackDuffel = Баул
+ent-ClothingBackpackDuffel-desc = Великий баул для додаткових речей.
+ent-ClothingBackpackDuffelEngineering = Інженерний баул
+ent-ClothingBackpackDuffelEngineering-desc = Великий баул для додаткових інструментів і припасів.
+ent-ClothingBackpackDuffelAtmospherics = Баул атмосферників
+ent-ClothingBackpackDuffelAtmospherics-desc = Великий баул із вогнестійких волокон. Пахне плазмою.
+ent-ClothingBackpackDuffelMedical = Медичний баул
+ent-ClothingBackpackDuffelMedical-desc = Великий баул для додаткових медичних припасів.
+ent-ClothingBackpackDuffelCaptain = Баул капітана
+ent-ClothingBackpackDuffelCaptain-desc = Великий баул для додаткових капітанських статків.
+ent-ClothingBackpackDuffelClown = Баул клоуна
+ent-ClothingBackpackDuffelClown-desc = Великий баул для додаткових хонк-припасів.
+ent-ClothingBackpackDuffelSecurity = Баул безпеки
+ent-ClothingBackpackDuffelSecurity-desc = Великий баул для додаткових речей безпеки.
+ent-ClothingBackpackDuffelBrigmedic = Баул фельдшера # DeltaV - rename brigmedic to corpsman
+ent-ClothingBackpackDuffelBrigmedic-desc = Великий баул для додаткових медичних речей.
+ent-ClothingBackpackDuffelChemistry = Баул хімії
+ent-ClothingBackpackDuffelChemistry-desc = Великий баул для додаткових колб і пробірок.
+ent-ClothingBackpackDuffelVirology = Баул вірусології
+ent-ClothingBackpackDuffelVirology-desc = Великий баул із гіпоалергенних волокон. Створений, щоб допомагати запобігати поширенню хвороб. Пахне мавпою.
+ent-ClothingBackpackDuffelGenetics = Баул генетики
+ent-ClothingBackpackDuffelGenetics-desc = Великий баул для додаткових генетичних мутацій.
+ent-ClothingBackpackDuffelMime = Баул міма
+ent-ClothingBackpackDuffelMime-desc = Великий баул для... мімських... речей.
+ent-ClothingBackpackDuffelScience = Баул епистеміки # DeltaV - Epistemics Department replacing Science
+ent-ClothingBackpackDuffelScience-desc = Великий баул для додаткових наукових речей.
+ent-ClothingBackpackDuffelHydroponics = Баул гідропоніки
+ent-ClothingBackpackDuffelHydroponics-desc = Великий баул для додаткових садових інструментів.
+ent-ClothingBackpackDuffelCargo = Баул логістики # DeltaV - Logistics Department replacing Cargo
+ent-ClothingBackpackDuffelCargo-desc = Великий баул для крадіжки дорогоцінних статків логістики. # DeltaV - Logistics Department replacing Cargo
+ent-ClothingBackpackDuffelSalvage = Баул утилізатора
+ent-ClothingBackpackDuffelSalvage-desc = Великий баул для додаткових екзотичних скарбів.
+ent-ClothingBackpackDuffelSyndicate = Баул синдикату
+ent-ClothingBackpackDuffelSyndicate-desc = Великий баул для різних товарів зрадників.
+ent-ClothingBackpackDuffelHolding = Баул-безодня
+ent-ClothingBackpackDuffelHolding-desc = Баул, що відкривається в локальну кишеню блекспейсу.
+ent-ClothingBackpackDuffelCBURN = Баул CBURN
+ent-ClothingBackpackDuffelCBURN-desc = Баул із різноманітним обладнанням біологічної ізоляції.

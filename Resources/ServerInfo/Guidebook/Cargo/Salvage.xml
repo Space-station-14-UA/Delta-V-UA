@@ -1,37 +1,37 @@
 <Document>
-# Salvage
+# Салваж
 
-Salvage is one of Logistics' key sources of income... until atmos comes along with a bajillion dollars worth of frezon. Until then though, your main job will be making them money, and totally not making a shuttle
+Салваж — одне з головних джерел прибутку логістики... поки не з'явиться атмосферика з фрезоном на цілий статок. А до того часу ваше головне завдання — заробляти їм гроші, і звісно ж не будувати шатл
 
-## How to prepare for a salvage
+## Як підготуватися до салважу
 
-Firstly you need a few things before you can commence on your salvaging.
+По-перше, вам знадобляться кілька речей, перш ніж братися за салваж.
 
 <Box>
 <GuideEntityEmbed Entity="ClothingOuterHardsuitSpatio"/>
 <GuideEntityEmbed Entity="ClothingShoesBootsMag"/>
 </Box>
-Your Hardsuit is important, as it provides EVA protection. Meaning the lack of pressure and tempurature of space wont kill you. It will also provide minor defense against any space fauna you may encounter. The magboots will ensure you can move smoothly on a salvage and pull things in and out. They also make you slip proof!
+Скафандр важливий, адже забезпечує захист для виходу у відкритий космос. Тобто відсутність тиску й екстремальна температура космосу вас не вб'ють. Він також дає незначний захист від космічної фауни, яку ви можете зустріти. Магнітні черевики дозволять вам плавно пересуватися по салважу та перетягувати речі туди й сюди. До того ж вони захищають від підковзувань!
 
 <Box>
 <GuideEntityEmbed Entity="JetpackBlue"/>
 <GuideEntityEmbed Entity="JetpackMini"/>
 </Box>
-Jetpacks will be needed to move thoughout space, since without floors and gravity, you will not be able to move. Its fueled by gases like oxygen, nitrogen, water vapor, or other gases that can be found in canisters.
+Реактивні ранці знадобляться для пересування в космосі, адже без підлог та гравітації ви не зможете рухатися. Вони працюють на газах — кисні, азоті, водяній парі чи інших газах, які можна знайти в балонах.
 
 <Box>
 <GuideEntityEmbed Entity="ClothingMaskGasExplorer"/>
 <GuideEntityEmbed Entity="OxygenTankFilled"/>
 <GuideEntityEmbed Entity="NitrogenTankFilled"/>
 </Box>
-Internals will be important, given all species need to breathe, and space doesnt have any gases. Your mask is used to connect the gas tank to your mouth to breath, while the gas tanks hold consumable gases and can be refilled at gas canisters. All species breathe oxygen (blue + yellow tanks) except slimes, which need nitrogen (red tanks)
+Замкнена система дихання важлива, адже всім расам потрібно дихати, а космос не має жодних газів. Маска з'єднує газовий балон з вашим ротом, щоб ви могли дихати, а газові балони зберігають придатні для дихання гази і можуть заправлятися від газових балонів-ємностей. Усі раси дихають киснем (сині та жовті балони), окрім слизів, яким потрібен азот (червоні балони)
 
 <Box>
 <GuideEntityEmbed Entity="WeaponCrusher"/>
 <GuideEntityEmbed Entity="WeaponCrusherDagger"/>
 <GuideEntityEmbed Entity="WeaponProtoKineticAccelerator"/>
 </Box>
-The crusher devices are your first and last line of defense against space fauna and other things that want to bring harm to logistics personnel. While the dagger is just a standard knife, the crusher is has a special property that if you shoot something with it, then follow up with a melee attack, it deals 2x more damage. The protokinetic accelerator is like a recharging weapon that can provide thrust in the scenerio that your jetpack runs dry, or mine for you.
+Крушителі — це ваша перша й остання лінія оборони від космічної фауни та інших істот, які загрожують працівникам логістики. Кинджал — це просто звичайний ніж, а от крушитель має особливу властивість: якщо вистрілити в щось ним, а потім завдати удар у ближньому бою, він завдасть удвічі більших ушкоджень. Протокінетичний прискорювач — схоже на самоперезаряджувальну зброю, яка може дати тягу, якщо ваш ранець вичерпається, або ж добувати мінерали за вас.
 
 <Box>
 <GuideEntityEmbed Entity="Pickaxe"/>
@@ -39,19 +39,19 @@ The crusher devices are your first and last line of defense against space fauna 
 <GuideEntityEmbed Entity="OreBag"/>
 <GuideEntityEmbed Entity="ClothingBeltUtilityFilled"/>
 </Box>
-The pickaxe and mining drill are both useful for mining rocks or breaking structures quickly.
-The ore bag magnetises nearby ore and automatically picks it up if equipped to a belt slot.
-The utility belt can be useful for holding miscellaneous items when not occupied by your ore bag.
+Кайло й гірничий бур корисні для видобутку породи чи швидкого руйнування конструкцій.
+Мішок руди намагнічує сусідню руду й автоматично підбирає її, якщо прикріплений до поясу.
+Ремінний пояс стане в пригоді для носіння різних дрібниць, коли на ньому немає мішка руди.
 
-## How to make money as a salvager
+## Як заробити гроші салважером
 <Box>
 <GuideEntityEmbed Entity="SalvageMagnet"/>
 </Box>
 <Box>
 <GuideEntityEmbed Entity="ComputerSalvageExpedition"/>
 </Box>
-There are 2 primary forms of income for salvage. The magnet and Expeditions.
-The salvage magnet, when activated, calls in one of many random salvages to be generated somewhere within space. Once you find the salvage, you will need to fight off any present space fauna as well as loot it as much possible. A salvage will only be present for 4 minutes, before dissapearing, taking everything unlooted with it. And in worse case scenerios, will take the bodies of other salvagers in critical condition or dead. Afterwards, the magnet needs some time to recharge before being usable again.
-Expeditions are like adventures that you can do with your salvage buddies. First you must pick a mission from the salvage console, each of which of varying difficulty and reward. Afterwards you must FTL to the location via a shuttle. Once you arrive, the chat will tell you in which direction the dungeon of the salvage is, and you must go and conquer the dangers and gain the loot!
+У салважу є 2 основні джерела доходу: магніт та експедиції.
+Салважний магніт після активації викликає один із багатьох випадкових салважів, який генерується десь у космосі. Знайшовши салваж, вам доведеться розправитися з присутньою космічною фауною та обчистити все, наскільки це можливо. Салваж існує лише 4 хвилини, після чого зникає, забираючи з собою все необчищене. А в найгіршому випадку — і тіла інших салважерів у критичному стані або мертвих. Після цього магніту потрібен певний час на перезарядку, перш ніж ним можна буде знову скористатися.
+Експедиції — це пригоди, які можна пережити з друзями-салважерами. Спершу оберіть місію на консолі салважу — кожна має свою складність і винагороду. Потім потрібно здійснити FTL-стрибок до місця призначення на шатлі. Прибувши туди, ви побачите в чаті напрямок, де розташована печера салважу, — і вам слід іти та здолати небезпеки й здобути видобуток!
 
 </Document>

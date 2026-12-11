@@ -1,24 +1,24 @@
-content-warning-title = Content Warning
-content-warning-label = CONTENT WARNING: BEFORE YOU PLAY
-content-warning-accept = I understand.
-content-warning-reject = This is not the place for me.
+content-warning-title = Попередження про вміст
+content-warning-label = ПОПЕРЕДЖЕННЯ ПРО ВМІСТ: ПЕРШ НІЖ ГРАТИ
+content-warning-accept = Я розумію.
+content-warning-reject = Це не місце для мене.
 # imp edits: replace mentions of funky with imp # DeltaV - replace mentions of imp with deltav
 content-warning-message =
-    Space Station 14 is a game about surviving a disaster with incompetent and cruel people on a space station. The character you create will endure corporate terrorism, hostile interactions with shitty coworkers, and fates worse than death. 
+    Space Station 14 — це гра про виживання після катастрофи разом з некомпетентними та жорстокими людьми на космічній станції. Створений вами персонаж переживе корпоративний тероризм, ворожі стосунки з відверто поганими колегами та долі гірші за смерть. 
+    
+    На Delta V ми любимо розповідати історії, у яких жахливі речі трапляються зі звичайними людьми. З огляду на це, ми також вважаємо за потрібне повністю розповідати про тригерні сценарії, які можуть трапитися в грі.
 
-    On Delta V, we enjoy telling stories where horrible things happen to ordinary people. With this in mind, we also believe in fully sharing what we consider to be triggering scenarios that may occur in-game.
+    Зверніть увагу, що такі ситуації можуть трапитися без попередження в будь-який момент раунду:
 
-    Be advised that the following situations may happen without warning at any point in a round:
+    - Втрата контролю над вашим персонажем
+    - Насильницький злочин
+    - Допити
+    - Стати жертвою насильницького злочину
+    - Смерть вашого персонажа
+    - Спостереження за смертю інших
+    - Промивання мізків
+    - Боді-горор
+    - Ви граєте за персонажа іншого гравця або частини зовнішності вашого персонажа змінюються
+    - Вас підставили за злочин, якого ви не скоювали
 
-    - You losing control of your character
-    - Violent crime
-    - Interrogations
-    - Being a victim to violent crime
-    - Your own character dying
-    - Witnessing others dying
-    - Brainwashing
-    - Body horror
-    - You playing someone elses character, or parts of your characters appearance changing
-    - Being framed for a crime that you did not do
-
-    If any of these make you uncomfortable, Delta V may not be the server for you. If you choose to play here anyway, do so with the assumption that these things will happen. Do not make a character who is a stand-in for yourself. Take steps to ensure a healthy separation between what is in-character and what is out-of-character. Understand that if you fail to do this, you may be asked to step away from the game.
+    Якщо будь-що з цього викликає у вас дискомфорт, Delta V може не підходити вам як сервер. Якщо ви все одно вирішите грати тут, робіть це з припущенням, що такі речі відбуватимуться. Не створюйте персонажа, який є вашим відображенням у грі. Зробіть кроки для здорового відокремлення того, що в ролі, від того, що поза роллю. Розумійте, що якщо у вас це не вийде, вас можуть попросити відійти від гри.

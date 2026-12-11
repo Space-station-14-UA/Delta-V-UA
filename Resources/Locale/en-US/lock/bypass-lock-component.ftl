@@ -1,4 +1,4 @@
-﻿bypass-lock-verb = Force open the access lock
-bypass-lock-disabled-healthy = The lock needs to be damaged further before it can be forced open.
-bypass-lock-disabled-wrong-tool = This lock requires {$quality} to be forced open.
-bypass-lock-disabled-already-open = The lock is already open.
+﻿bypass-lock-verb = Зламати замок доступу
+bypass-lock-disabled-healthy = Замок потрібно сильніше пошкодити, перш ніж його можна буде зламати.
+bypass-lock-disabled-wrong-tool = Щоб зламати цей замок, потрібен інструмент: {$quality}.
+bypass-lock-disabled-already-open = Замок уже відкрито.

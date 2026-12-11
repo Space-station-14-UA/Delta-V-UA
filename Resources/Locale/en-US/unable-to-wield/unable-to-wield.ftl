@@ -1,1 +1,1 @@
-unable-to-wield-cant-do = You can't wield this, it's too big!
+unable-to-wield-cant-do = Ви не можете це тримати двома руками, це завелике!

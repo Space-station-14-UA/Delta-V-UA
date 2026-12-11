@@ -1,1 +1,1 @@
-station-event-xeno-vent-start-announcement = Confirmed sightings of hostile alien wildlife on the station near {$location}. Personnel are advised to arm themselves, barricade doors, and defend themselves if necessary. Security is advised to eradicate the threat as soon as possible.
+station-event-xeno-vent-start-announcement = Підтверджено появу ворожої чужої живності на станції поблизу {$location}. Персоналу рекомендується озброїтися, забарикадувати двері та захищатися за потреби. Службі безпеки рекомендується якомога швидше ліквідувати загрозу.

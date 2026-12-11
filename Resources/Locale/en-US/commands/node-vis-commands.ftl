@@ -1,6 +1,6 @@
-﻿cmd-nodevis-desc = Toggles node group visualization.
-cmd-nodevis-help = Usage: nodevis
+﻿cmd-nodevis-desc = Перемикає візуалізацію груп вузлів.
+cmd-nodevis-help = Використання: nodevis
 
-cmd-nodevisfilter-desc = Toggles showing a specific group on nodevis.
-cmd-nodevisfilter-help = Usage: nodevisfilter [filter]
-                         Omit filter to list currently masked-off
+cmd-nodevisfilter-desc = Перемикає показ певної групи на nodevis.
+cmd-nodevisfilter-help = Використання: nodevisfilter [фільтр]
+                         Без фільтра виводить список вимкнених груп

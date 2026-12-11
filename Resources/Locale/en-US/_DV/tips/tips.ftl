@@ -1,35 +1,35 @@
 # Tip popup UI strings
-tip-popup-okay-button = Okay
-tip-popup-dont-show-again = Don't show this again
+tip-popup-okay-button = Гаразд
+tip-popup-dont-show-again = Більше не показувати
 
 # Example tip content
-tip-welcome-title = Welcome to the Station!
-tip-welcome-description = Welcome aboard! If you're new, consider asking other crew members for help. Press [color=yellow][keybind="OpenGuidebook"][/color] to open the guidebook at any time.
+tip-welcome-title = Ласкаво просимо на станцію!
+tip-welcome-description = Вітаємо на борту! Якщо ви новачок, звертайтеся по допомогу до інших членів екіпажу. Натисніть [color=yellow][keybind="OpenGuidebook"][/color], щоб будь-коли відкрити довідник.
 
-tip-chat-title = Communication
-tip-chat-description = Use [color=yellow][keybind="FocusChatInputWindow"][/color] for local chat, [color=cyan][keybind="FocusRadioWindow"][/color] for radio, and [color=lime]:[/color] prefix for department channels.
+tip-chat-title = Спілкування
+tip-chat-description = Використовуйте [color=yellow][keybind="FocusChatInputWindow"][/color] для локального чату, [color=cyan][keybind="FocusRadioWindow"][/color] для радіо та префікс [color=lime]:[/color] для каналів відділів.
 
-tip-newplayer-title = New Player Guide
-tip-newplayer-description = It looks like you're new here! Some helpful tips:
-    • Press [color=yellow][keybind="OpenGuidebook"][/color] to open the guidebook
-    • Use [color=yellow][keybind="ActivateItemInHand"][/color] to activate items in hand
-    • Press [color=yellow][keybind="Drop"][/color] to drop items
+tip-newplayer-title = Довідник новачка
+tip-newplayer-description = Схоже, ви тут уперше! Кілька корисних порад:
+    • Натисніть [color=yellow][keybind="OpenGuidebook"][/color], щоб відкрити довідник
+    • Використовуйте [color=yellow][keybind="ActivateItemInHand"][/color], щоб активувати предмети в руці
+    • Натисніть [color=yellow][keybind="Drop"][/color], щоб викинути предмети
 
-tip-signlanguage-title = Sign Language
-tip-signlanguage-description = You know sign language! Press [color=yellow]J[/color] to open the sign language radial menu and communicate silently with others who understand.
+tip-signlanguage-title = Мова жестів
+tip-signlanguage-description = Ви знаєте мову жестів! Натисніть [color=yellow]J[/color], щоб відкрити радіальне меню мови жестів і мовчки спілкуватися з тими, хто вас розуміє.
 
-tip-security-title = Security Officer
-tip-security-description = As a Security Officer, your job is to [color=yellow]protect and serve[/color] the crew. Remember to always follow Space Law. Your radio prefix is [color=red]:s[/color] for the security channel.
+tip-security-title = Офіцер служби безпеки
+tip-security-description = Як офіцер служби безпеки, ваше завдання — [color=yellow]захищати і служити[/color] екіпажу. Пам'ятайте: завжди дотримуйтесь Космічного закону. Ваш радіопрефікс — [color=red]:s[/color] для каналу безпеки.
 
-tip-cadet-title = Security Cadet
-tip-cadet-description = As a new Security Cadet, stick close to your fellow officers and learn the ropes. Don't be afraid to ask questions! Make sure to read up on the [color=yellow]SOP[/color] and [color=yellow]Space Law[/color].
+tip-cadet-title = Курсант безпеки
+tip-cadet-description = Як новий курсант безпеки, тримайтеся ближче до колег-офіцерів і вчитеся в них. Не бійтеся ставити запитання! Обов'язково ознайомтеся з [color=yellow]SOP[/color] та [color=yellow]Космічним законом[/color].
 
-tip-medical-title = Medical Intern
+tip-medical-title = Медичний стажер
 # TODO: If/when we get ProtoData tag that's generic to all prototypes rather than just EntityPrototype, this should be using that for RadioChannelPrototype
-tip-medical-description = As a Medical Doctor, check the [color=cyan]health analyzer[/color] for patient status. Your radio prefix is [color=lightblue]:m[/color] for the medical channel.
+tip-medical-description = Як лікар, перевіряйте стан пацієнта [color=cyan]аналізатором здоров'я[/color]. Ваш радіопрефікс — [color=lightblue]:m[/color] для медичного каналу.
 
-tip-traitor-title = Syndicate Agent
-tip-traitor-description = You are a Syndicate agent. Check your [color=red]uplink[/color] in your PDA (or wherever you were told) to purchase equipment. Complete your objectives and don't get caught!
+tip-traitor-title = Агент Синдикату
+tip-traitor-description = Ви — агент Синдикату. Перевірте свій [color=red]ап лінк[/color] у КПК (або там, де вам казали), щоб придбати спорядження. Виконуйте свої цілі й не попадіться!
 
-tip-veteran-title = Thank You!
-tip-veteran-description = Thank you for playing! Your dedication to the station is appreciated. Consider helping new players learn the ropes.
+tip-veteran-title = Дякуємо!
+tip-veteran-description = Дякуємо, що граєте! Ваша відданість станції високо цінується. Подумайте про те, щоб допомогти новим гравцям освоїтися.

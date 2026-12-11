@@ -1,3 +1,3 @@
 # Funkychem - dex+ -> salbutamol
-ent-AirlossAutoInjector = airloss auto injector
-    .desc = A single-dose, non-refillable medipen containing saline and salbutamol, used to quickly and easily treat blood loss and asphyxiation.
+ent-AirlossAutoInjector = автоінжектор від асфіксії
+    .desc = Одноразовий, такий, що не поповнюється, медипен із фізрозчином і сальбутамолом, який використовують для швидкого й легкого лікування втрати крові та асфіксії.

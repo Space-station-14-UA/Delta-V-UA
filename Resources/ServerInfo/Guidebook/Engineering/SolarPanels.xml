@@ -1,9 +1,9 @@
-﻿<Document>
-  # Solar Panels
-  Solar Panels are a low-maintenance passive power source that generates power from incoming sunlight.
+<Document>
+  # Сонячні панелі
+  Сонячні панелі — це пасивне джерело енергії, що майже не потребує обслуговування і виробляє енергію з сонячного світла.
 
-  They are a renewable source of power that can be used to supplement generators in the station's power grid.
-  This is extremely useful, as while most generators burn through some type of fuel in some form or fashion, solar panels generate power for free.
+  Це відновлюване джерело енергії, яке можна використовувати як доповнення до генераторів у електромережі станції.
+  Це надзвичайно корисно, адже тоді як більшість генераторів спалюють певне паливо в тому чи іншому вигляді, сонячні панелі виробляють енергію безкоштовно.
 
   <Box>
     <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
@@ -11,62 +11,62 @@
     <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
   </Box>
 
-  ## Power Generation
-  Solar panels generate power based on their relative angle to the sun, and if they are occluded by other objects.
+  ## Виробництво енергії
+  Сонячні панелі виробляють енергію залежно від відносного кута до сонця та того, чи затінені вони іншими об'єктами.
 
-  Because of this, you might see some panels generating 0 W of power, while others generate a lot more.
-  This is because the station is occluding some panels, so don't worry about it too much.
-  Most stations have solar arrays placed at all sides of the station, so there's always some power being generated.
+  Через це можна побачити, що деякі панелі виробляють 0 Вт енергії, тоді як інші значно більше.
+  Це тому, що станція затіняє частину панелей, тому не хвилюйтеся про це надто сильно.
+  Більшість станцій мають сонячні масиви з усіх боків, тож якась енергія завжди виробляється.
 
-  When directly facing the sun with no object occlusion, regular solar panels can generate [color=orange][protodata="SolarPanel" comp="SolarPanel" member="MaxSupply" format="N0"] W[/color] of power.
+  Коли панель звернена прямо до сонця й нічого її не затіняє, звичайні сонячні панелі можуть виробляти [color=orange][protodata="SolarPanel" comp="SolarPanel" member="MaxSupply" format="N0"] Вт[/color] енергії.
 
-  Solar panels generate [color=orange]HV power[/color], and as such require an [color=orange]HV wire[/color] running underneath them to connect to the station's power grid.
+  Сонячні панелі виробляють [color=orange]струм високої напруги[/color], а отже потребують [color=orange]високовольтного кабелю[/color], що проходить під ними та з'єднує їх із електромережею станції.
 
-  ## Power Bridge
-  Solar panels might seem like an unnecessary power source at first glance.
-  After all, we have this giant black hole in the center of the station.
-  Why bother setting up solars when we can use that?
+  ## Місток живлення
+  На перший погляд сонячні панелі можуть здатися непотрібним джерелом енергії.
+  Зрештою, у центрі станції в нас і так є ця гігантська чорна діра.
+  Навіщо клопотатися з сонячними панелями, якщо можна користуватися нею?
 
-  It's ideal to set up solars alongside the [textlink="AME" link="AME"] for a few reasons:
-  - Having active solar panels alongside the [textlink="AME" link="AME"] increases the runtime of the station's batteries significantly more than just the [textlink="AME" link="AME"] alone. This can buy engineers more time to setup bigger power sources.
-  - Having active solar panels can reduce load on other grid producers. For example, if the solar arrays are producing enough power to satisfy half the station's needs, that is reflected in a reduced load on other engines, which can reduce the amount of fuel they burn.
+  Ідеально встановлювати сонячні панелі разом із [textlink="АМЕ" link="AME"] з кількох причин:
+  - Активні сонячні панелі разом із [textlink="АМЕ" link="AME"] значно збільшують час роботи батарей станції порівняно з лише [textlink="АМЕ" link="AME"]. Це може дати інженерам більше часу, щоб налаштувати потужніші джерела енергії.
+  - Активні сонячні панелі можуть зменшити навантаження на інших виробників у мережі. Наприклад, якщо сонячні масиви виробляють достатньо енергії, щоб покрити половину потреб станції, це зменшує навантаження на інші двигуни, а отже, і кількість пального, яку вони спалюють.
 
 
-  ## Adjusting Panels
-  Because the station is orbiting a star, the sun's position in space changes over time.
-  Solar panels need to be pointing straight at the sun to generate power efficiently, and they need to move over time to keep up with the sun's position.
+  ## Налаштування панелей
+  Оскільки станція обертається навколо зірки, положення сонця в просторі змінюється з часом.
+  Сонячні панелі мають бути звернені прямо до сонця, щоб ефективно виробляти енергію, і їм потрібно рухатися з часом, слідкуючи за положенням сонця.
 
-  The angle at which solar panels face to can be adjusted at a Solar Control Computer.
+  Кут, під яким звернені сонячні панелі, можна налаштувати на комп'ютері керування сонячними панелями.
   <Box>
     <GuideEntityEmbed Entity="ComputerSolarControl"/>
   </Box>
 
-  You can also adjust the rate at which the panels move to track the sun.
+  Також можна налаштувати швидкість, з якою панелі рухаються, слідкуючи за сонцем.
 
-  The rate at which the sun moves around the station changes each shift, so time the sun's position and adjust the rate accordingly.
+  Швидкість руху сонця навколо станції змінюється кожну зміну, тому заміряйте положення сонця та відповідно налаштовуйте швидкість.
 
-  The Solar Control Computer also reports on the total power generated by the solar panels.
+  Комп'ютер керування сонячними панелями також повідомляє загальну потужність, яку виробляють панелі.
 
-  ## Construction
+  ## Збирання
 
-  Solar panels can be constructed by using two glass sheets on a solar assembly.
+  Сонячні панелі можна зібрати, використавши два аркуші скла на каркасі сонячної панелі.
   <Box>
     <GuideEntityEmbed Entity="SolarAssembly" Caption=""/>
     <GuideEntityEmbed Entity="SheetGlass10" Caption=""/>
     <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
   </Box>
 
-  You can purchase solar assemblies from Cargo.
+  Каркаси сонячних панелей можна придбати в карго.
 
-  ## Repairs
-  Solar panels can sometimes be damaged, and require repair.
+  ## Ремонт
+  Сонячні панелі іноді пошкоджуються і потребують ремонту.
 
   <Box>
     <GuideEntityEmbed Entity="SolarPanelBroken"/>
   </Box>
 
-  To fix them, you can use a crowbar to pry the broken glass shards out of the panel.
-  Weld these glass shards into glass sheets, and then use them to make a new panel.
+  Щоб полагодити панель, можна ломом вийняти розбиті уламки скла з неї.
+  Сваріть ці уламки в аркуші скла, а потім використайте їх, щоб зробити нову панель.
 
   <Box>
     <GuideEntityEmbed Entity="SolarPanelBroken" Caption=""/>
@@ -80,33 +80,33 @@
     <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
   </Box>
 
-  ## Setting Up Solar Panel Arrays
-  Solar panel arrays are commonly found on the exterior of the station, and are used to generate large amounts of free power for the station.
+  ## Встановлення масивів сонячних панелей
+  Масиви сонячних панелей зазвичай розташовані на зовнішній частині станції та використовуються для виробництва великої кількості безкоштовної енергії.
 
-  You can either spacewalk to them from the outside or you can run a loop through the station's maintenance tunnels to reach them.
-  Solar array machine rooms are often marked with signs, and locked behind engineering access.
+  Можна вийти до них у скафандрі ззовні або пройти петлею через технічні тунелі станції.
+  Машинні відділення сонячних масивів зазвичай позначені знаками та закриті інженерним доступом.
   <Box>
     <GuideEntityEmbed Entity="SignDirectionalSolar" Caption=""/>
     <GuideEntityEmbed Entity="AirlockEngineering" Caption=""/>
   </Box>
 
-  At the start of the shift solar panels are misaligned and disconnected from the grid.
-  You will need to align them and connect them to the station's power grid to start generating power.
+  На початку зміни сонячні панелі не вирівняні та від'єднані від мережі.
+  Вам потрібно вирівняти їх і підключити до електромережі станції, щоб почати виробництво енергії.
 
-  This usually involves running a line of [color=orange]HV wire[/color] to the pannels from the solar array machine room, and then using a Solar Control Computer to align the panels.
+  Зазвичай це означає прокласти лінію [color=orange]високовольтного кабелю[/color] до панелей із машинного відділення сонячного масиву, а потім вирівняти панелі за допомогою комп'ютера керування сонячними панелями.
 
-  Solar array machine rooms frequently have a Solar Control Computer nearby, as well as an [textlink="SMES" link="PowerStorage"] to store the power generated by the panels for later use.
+  Біля машинних відділень сонячних масивів часто є комп'ютер керування сонячними панелями, а також [textlink="СМЕС" link="PowerStorage"] для зберігання виробленої панелями енергії на потім.
 
-  ## Upgrading Solar Panels
-  Solar panels can be upgraded to increase their power output.
+  ## Покращення сонячних панелей
+  Сонячні панелі можна покращити, щоб збільшити їхню потужність.
 
   <Box>
     <GuideEntityEmbed Entity="SolarPanelPlasma" Caption=""/>
     <GuideEntityEmbed Entity="SolarPanelUranium" Caption=""/>
   </Box>
 
-  This can be done by replacing the glass sheets in the solar assembly with plasma or uranium glass sheets.
+  Це робиться заміною аркушів скла в каркасі на аркуші плазмового або уранового скла.
 
-  Plasma and Uranium solar panels generate [color=orange][protodata="SolarPanelPlasma" comp="SolarPanel" member="MaxSupply" format="N0"] W[/color] and [color=orange][protodata="SolarPanelUranium" comp="SolarPanel" member="MaxSupply" format="N0"] W[/color] of power respectively.
-  They also are much tougher than regular solar panels.
+  Плазмові та уранові сонячні панелі виробляють відповідно [color=orange][protodata="SolarPanelPlasma" comp="SolarPanel" member="MaxSupply" format="N0"] Вт[/color] та [color=orange][protodata="SolarPanelUranium" comp="SolarPanel" member="MaxSupply" format="N0"] Вт[/color] енергії.
+  Вони також значно міцніші за звичайні панелі.
 </Document>

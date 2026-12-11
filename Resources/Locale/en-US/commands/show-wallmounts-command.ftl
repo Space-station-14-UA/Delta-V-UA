@@ -1,3 +1,3 @@
-cmd-showwallmounts-desc = Toggles showing wallmount interaction areas.
-cmd-showwallmounts-help = Usage: {$command}
-cmd-showwallmounts-status = Set wallmount debug overlay to {$status}.
+cmd-showwallmounts-desc = Перемикає показ зон взаємодії настінних пристроїв.
+cmd-showwallmounts-help = Використання: {$command}
+cmd-showwallmounts-status = Налагоджувальний оверлей настінних пристроїв установлено на {$status}.

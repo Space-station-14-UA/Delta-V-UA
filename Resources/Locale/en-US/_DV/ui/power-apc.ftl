@@ -1,1 +1,1 @@
-apc-menu-power-state-disabled = Disabled
+apc-menu-power-state-disabled = Вимкнено

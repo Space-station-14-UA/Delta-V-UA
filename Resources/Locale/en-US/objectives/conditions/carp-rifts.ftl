@@ -1,2 +1,2 @@
-objective-carp-rifts-title = Open {$count} carp rifts
-objective-carp-rifts-description = Use the rift action to open {$count} rifts and ensure they do not get destroyed. If you don't open a rift after 5 minutes, you get killed.
+objective-carp-rifts-title = Відкрийте {$count} розломів карпів
+objective-carp-rifts-description = Використайте дію розлому, щоб відкрити {$count} розломів і переконайтеся, що їх не знищать. Якщо ви не відкриєте розлом протягом 5 хвилин, вас уб'ють.

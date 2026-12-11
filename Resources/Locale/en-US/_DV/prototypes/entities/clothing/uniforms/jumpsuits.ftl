@@ -1,11 +1,11 @@
-ent-ClothingUniformJumpsuitHoSGrey = head of security's blue jumpsuit
-    .desc = A grey Station Security shirt with charcoal trousers. Stands out with blue highlights, gold emblems, and commander's epaulettes.
+ent-ClothingUniformJumpsuitHoSGrey = синій комбінезон голови служби безпеки
+    .desc = Сіра сорочка станційної служби безпеки з темно-сірими штанями. Виділяється синіми акцентами, золотими емблемами та командирськими погонами.
 
-ent-ClothingUniformJumpsuitSec = security jumpsuit
-    .desc = Charcoal trousers and a blue shirt, the standard-issue uniform of the infamous Station Security Department.
+ent-ClothingUniformJumpsuitSec = комбінезон служби безпеки
+    .desc = Темно-сірі штани та синя сорочка — стандартна форма сумнозвісного відділу служби безпеки станції.
 
-ent-ClothingUniformJumpsuitSecGrey = grey security jumpsuit
-    .desc = A light grey shirt with bright blue highlights, for dedicated and responsive security officers.
+ent-ClothingUniformJumpsuitSecGrey = сірий комбінезон служби безпеки
+    .desc = Світло-сіра сорочка з яскраво-синіми акцентами для відданих та оперативних офіцерів служби безпеки.
 
-ent-ClothingUniformJumpsuitWarden = warden's jumpsuit
-    .desc = A Blue shirt on charcoal trousers, with white markings and epaulettes that denote a warden's rank.
+ent-ClothingUniformJumpsuitWarden = комбінезон доглядача
+    .desc = Синя сорочка на темно-сірих штанях, з білими позначками та погонами, що вказують на звання доглядача.

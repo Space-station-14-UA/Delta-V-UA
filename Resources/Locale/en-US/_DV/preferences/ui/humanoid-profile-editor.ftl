@@ -1,1 +1,1 @@
-trait-category-amputee = Amputee
+trait-category-amputee = Ампутант

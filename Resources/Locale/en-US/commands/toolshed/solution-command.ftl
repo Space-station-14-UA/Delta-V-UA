@@ -1,4 +1,4 @@
 command-description-solution-get =
-    Grabs the given solution off the given entity.
+    Бере вказаний розчин із вказаної сутності.
 command-description-solution-adjreagent =
-    Adjusts the given reagent on the given solution.
+    Змінює кількість вказаного реагенту у вказаному розчині.

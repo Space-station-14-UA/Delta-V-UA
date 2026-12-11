@@ -1,2 +1,2 @@
-reagent-name-ethanotoxin = ethanotoxin
-reagent-desc-ethanotoxin = A medicinal venom from the jaw of an Allulalo. Contains a blood-clotting agent and adreno-stimulants, but your heart wont like it.
+reagent-name-ethanotoxin = етанотоксин
+reagent-desc-ethanotoxin = Лікувальна отрута з щелепи алулало. Містить зсідальний кров агент та адреностимулятори, але ваше серце від такого не прийде в захват.

@@ -1,7 +1,7 @@
-guideboook-microwave-fry-time = Fry for [bold]{$time}[/bold] seconds
-guidebook-microwave-cook-time-deltav = Microwave for
+guideboook-microwave-fry-time = Смажте [bold]{$time}[/bold] с
+guidebook-microwave-cook-time-deltav = Готуйте в мікрохвильовці
     { $time ->
-        [0] Instant
-        [1] [bold]1[/bold] second
-       *[other] [bold]{$time}[/bold] seconds
+        [0] Миттєво
+        [1] [bold]1[/bold] с
+       *[other] [bold]{$time}[/bold] с
     }

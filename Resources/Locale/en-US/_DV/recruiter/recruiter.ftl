@@ -1,3 +1,3 @@
-recruiter-round-end-agent-name = Syndicate Recruiter
+recruiter-round-end-agent-name = Вербувальник Синдикату
 
-recruiter-role-briefing = Find candidates, conduct interviews and seal the deal by having them sign with your special recruiter's pen.
+recruiter-role-briefing = Шукайте кандидатів, проводьте співбесіди та укладайте угоду, змушуючи їх підписатися вашою особливою ручкою вербувальника.

@@ -1,14 +1,14 @@
-moods-ui-menu-title = Your Moods
-moods-ui-shared-mood = Shared
-thaven-moods-update-notify = You feel a shift in your moods!
+moods-ui-menu-title = Ваші настрої
+moods-ui-shared-mood = Спільний
+thaven-moods-update-notify = Ви відчуваєте зміну у своїх настроях!
 
-thaven-moods-ui-verb = Edit Moods
-thaven-moods-admin-ui-title = Edit Moods
-thaven-moods-admin-ui-new-mood = New Mood
-thaven-moods-admin-ui-save = Save
-thaven-mood-admin-ui-move-up = Move Up
-thaven-mood-admin-ui-move-down = Move Down
-thaven-mood-admin-ui-delete = Delete
+thaven-moods-ui-verb = Редагувати настрої
+thaven-moods-admin-ui-title = Редагування настроїв
+thaven-moods-admin-ui-new-mood = Новий настрій
+thaven-moods-admin-ui-save = Зберегти
+thaven-mood-admin-ui-move-up = Підняти
+thaven-mood-admin-ui-move-down = Опустити
+thaven-mood-admin-ui-delete = Видалити
 
-admin-trick-add-random-mood-description = Add a random mood to this entity.
-admin-trick-give-moods-description = Give this entity moods.
+admin-trick-add-random-mood-description = Додає випадковий настрій цій сутності.
+admin-trick-give-moods-description = Дає цій сутності настрої.

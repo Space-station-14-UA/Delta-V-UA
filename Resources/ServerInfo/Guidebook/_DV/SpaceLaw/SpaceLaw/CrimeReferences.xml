@@ -1,214 +1,214 @@
 <Document>
-# Crimes Code Quick Reference
+# Швидкий довідник кодів злочинів
 
-Crime codes are organized into four Category Codes (_XX) as listed below, with the most severe crimes being given the highest Severity Codes (x__). The sentencing officer or Judge should use discretion, and not charge an entity with two similar crimes for a singular offense.
+Коди злочинів організовано в чотири категорійні коди (_XX), як зазначено нижче, причому найтяжчі злочини отримують найвищі коди тяжкості (x__). Офіцер, який виносить вирок, або Суддя мають діяти на власний розсуд і не висувати особі два схожі злочини за один проступок.
 
-For example, an attack upon an Employee which causes them to die of their injuries is Murder, not Assault AND Murder. Likewise, an entity should not be charged for both Possession AND Grand Possession on a singular Controlled Item held without proper authorization.
+Наприклад, напад на Працівника, який призводить до його смерті від отриманих травм, — це Вбивство, а не Напад ТА Вбивство. Так само особа не має звинувачуватися одночасно у Зберіганні ТА Зберіганні в великих розмірах за один Контрольований предмет, що утримувався без належного дозволу.
 
 
-  # 1XX - Misdemeanor
+  # 1XX - Проступок
 
-  For minor crimes, fix the issue then warn the person to not attempt the crime again, if they still proceed to do it at a later date, a brig time may be better.
+  За дрібні злочини виправте проблему, а потім попередьте особу, щоб вона не намагалася вчинити злочин знову; якщо вона все ж продовжить це робити пізніше, краще підійде ув'язнення в бризі.
 
-  ## Animal Cruelty (Code : 101)
+  ## Жорстоке поводження з тваринами (Код : 101)
 
-  [bold]Description[/bold]: To inflict unnecessary suffering on a Pet with malicious intent.
+  [bold]Опис[/bold]: Заподіяння непотрібних страждань Улюбленцю зі зловмисним наміром.
 
-  [bold]Brig Time Issued:[/bold] 2:00
+  [bold]Призначений строк:[/bold] 2:00
 
 
 
-  ## Harassment (Code : 102)
+  ## Домагання (Код : 102)
 
-  [bold]Description[/bold]: To verbally demean, humiliate, or harass an Employee with malice; or maliciously spread false information amongst a population.
+  [bold]Опис[/bold]: Словесне приниження, цькування чи переслідування Працівника зі зловмисним наміром; або зловмисне поширення неправдивої інформації серед населення.
 
-  [bold]Brig Time Issued:[/bold] 3:00
+  [bold]Призначений строк:[/bold] 3:00
 
 
-  ## Vigilantism (Code : 103)
+  ## Самосуд (Код : 103)
 
-  [bold]Description[/bold]: To perform the responsibility and duty of a law enforcement official without approval or due cause to act.
+  [bold]Опис[/bold]: Виконання обов'язків і функцій правоохоронця без схвалення чи належних підстав для дії.
 
-  [bold]Brig Time Issued:[/bold] 4:00
+  [bold]Призначений строк:[/bold] 4:00
 
-  ## Petty Larceny
+  ## Дрібна крадіжка
 
-  [bold]Description[/bold]: To deprive an Employee of an item in their lawful property without consent.
+  [bold]Опис[/bold]: Позбавлення Працівника предмета з його законного майна без згоди.
 
-  [bold]Brig Time Issued:[/bold] 2:00
+  [bold]Призначений строк:[/bold] 2:00
 
 
-  ## Tresspass (Code : 105)
+  ## Незаконне проникнення (Код : 105)
 
-  [bold]Description[/bold]: To enter into an area where one is not authorised nor invited.
+  [bold]Опис[/bold]: Вхід у зону, де особа не має дозволу й не була запрошена.
 
-  [bold]Brig Time Issued:[/bold] 2:00
+  [bold]Призначений строк:[/bold] 2:00
 
 
-  ## Vandalism (Code : 106)
+  ## Вандалізм (Код : 106)
 
-  [bold]Description[/bold]: To deface or superficially damage public property, or property belonging to another Employee.
+  [bold]Опис[/bold]: Псування чи поверхневе пошкодження публічного майна або майна іншого Працівника.
 
-  [bold]Brig Time Issued:[/bold] 2:00
+  [bold]Призначений строк:[/bold] 2:00
 
-  ## Hooliganism (Code : 107)
+  ## Хуліганство (Код : 107)
 
-  [bold]Description[/bold]: To intentionally and maliciously engage in disruptive conduct, where one refuses to cease.
+  [bold]Опис[/bold]: Навмисне та зловмисне вчинення деструктивних дій, від яких особа відмовляється утриматися.
 
-  [bold]Brig Time Issued:[/bold] As necessary.
+  [bold]Призначений строк:[/bold] За необхідності.
 
 
 
-  # 2XX - Felony
+  # 2XX - Кримінальний злочин
 
-  ## Assault (Code : 201)
+  ## Напад (Код : 201)
 
-  [bold]Description[/bold]: To cause physical harm or to effect unwanted physical contact on an Employee, without the apparent intent to kill them, or to threaten such actions with both capability and intent to do so.
+  [bold]Опис[/bold]: Заподіяння фізичної шкоди чи вчинення небажаного фізичного контакту з Працівником без явного наміру його вбити, або погроза такими діями за наявності як можливості, так і наміру їх здійснити.
 
-  [bold]Brig Time Issued:[/bold] 5:00
+  [bold]Призначений строк:[/bold] 5:00
 
 
-  ## Breaking and Entering (Code : 202)
+  ## Злом і проникнення (Код : 202)
 
-  [bold]Description[/bold]: To break and enter into an area where one is not authorised nor invited.
+  [bold]Опис[/bold]: Злам і вхід у зону, де особа не має дозволу й не була запрошена.
 
-  [bold]Brig Time Issued:[/bold] 5:00
+  [bold]Призначений строк:[/bold] 5:00
 
-  ## Rioting (Code : 203)
+  ## Бунт (Код : 203)
 
-  [bold]Description[/bold]: To partake in an unauthorised riotous, tumultuous, and disruptive public assembly that refuses to disperse after warning.
+  [bold]Опис[/bold]: Участь у неавторизованому бунтівному, неспокійному та деструктивному публічному зібранні, яке відмовляється розходитися після попередження.
 
-  [bold]Brig Time Issued:[/bold] 4:00
+  [bold]Призначений строк:[/bold] 4:00
 
 
-  ## Endangerment (Code : 204)
+  ## Створення небезпеки (Код : 204)
 
-  [bold]Description[/bold]: To recklessly abandon obligations involving the continued wellbeing and/or protection of life and property, through malpractice, action, or inaction.
+  [bold]Опис[/bold]: Безтурботне нехтування обов'язками, пов'язаними з підтриманням добробуту та/або захистом життя і майна, шляхом недбалості, дії чи бездіяльності.
 
-  [bold]Brig Time Issued:[/bold] 6:00
+  [bold]Призначений строк:[/bold] 6:00
 
 
-  ## Possession (Code : 205)
+  ## Зберігання (Код : 205)
 
-  [bold]Description[/bold]: To be in unauthorised possession of restricted items or items of particular danger. See Controlled Substances/Items, Controlled Armaments.
+  [bold]Опис[/bold]: Несанкціоноване зберігання обмежених предметів чи предметів особливої небезпеки. Див. Контрольовані речовини/предмети, Контрольовані озброєння.
 
-  [bold]Brig Time Issued:[/bold] 3:00 - 8:00
+  [bold]Призначений строк:[/bold] 3:00 - 8:00
 
-  ## Obstruction of Justice (Code : 206)
+  ## Перешкоджання правосуддю (Код : 206)
 
-  [bold]Description[/bold]: To wilfully disobey, interfere with, or refuse a decree of the court, warrant, or arrest.
+  [bold]Опис[/bold]: Умисна непокора, втручання чи відмова від виконання вироку суду, ордера чи арешту.
 
-  [bold]Brig Time Issued:[/bold] 4:00
+  [bold]Призначений строк:[/bold] 4:00
 
 
-  ## Perjury or False Report (Code : 207)
+  ## Клятвопорушення чи хибне повідомлення (Код : 207)
 
-  [bold]Description[/bold]:	To wilfully and maliciously tell an untruth either in court or in the process of making an actionable report to law enforcement.
+  [bold]Опис[/bold]:	Умисне та зловмисне повідомлення неправди як у суді, так і в процесі подання виконавчого звіту правоохоронцям.
 
-  [bold]Brig Time Issued:[/bold] 4:00
+  [bold]Призначений строк:[/bold] 4:00
 
-  ## Contempt of Court (Code : 208)
+  ## Неповага до суду (Код : 208)
 
-  [bold]Description[/bold]:	To conduct oneself disruptively and disrespectfully before the court.
+  [bold]Опис[/bold]:	Деструктивна та неповажна поведінка перед судом.
 
-  [bold]Brig Time Issued:[/bold] 4:00
+  [bold]Призначений строк:[/bold] 4:00
 
-  ## Identity Theft (Code : 209)
+  ## Крадіжка ідентичності (Код : 209)
 
-  [bold]Description[/bold]:	To maliciously assume the identity of an Employee, such as through writing, attire, and/or speech.
+  [bold]Опис[/bold]:	Зловмисне привласнення ідентичності Працівника, наприклад через письмо, одяг та/або мовлення.
 
-  [bold]Brig Time Issued:[/bold] 5:00
+  [bold]Призначений строк:[/bold] 5:00
 
 
-  # 3XX - Grand Felonies
+  # 3XX - Тяжкі злочини
 
-  ## Manslaughter (Code : 301)
+  ## Мимовільне вбивство (Код : 301)
 
-  [bold]Description[/bold]: To act without malice in a manner which, directly or indirectly, leads to the death of an Employee.
+  [bold]Опис[/bold]: Діяння без зловмисного наміру, яке прямо чи опосередковано призводить до смерті Працівника.
 
-  [bold]Brig Time Issued:[/bold] 10:00
+  [bold]Призначений строк:[/bold] 10:00
 
 
-  ## Kidnapping (Code : 302)
+  ## Викрадення (Код : 302)
 
-  [bold]Description[/bold]: To unlawfully confine or restrict the free movement of an Employee against their will.
+  [bold]Опис[/bold]: Незаконне ув'язнення чи обмеження вільного пересування Працівника проти його волі.
 
-  [bold]Brig Time Issued:[/bold] 10:00
+  [bold]Призначений строк:[/bold] 10:00
 
-  ## Grand Possession (Code : 303)
+  ## Зберігання у великих розмірах (Код : 303)
 
-  [bold]Description[/bold]: To be in the possession of a Category C, D, or E Controlled Armament.
+  [bold]Опис[/bold]: Зберігання Контрольованого озброєння категорії C, D чи E.
 
-  [bold]Brig Time Issued:[/bold] 12:00 - 20:00
+  [bold]Призначений строк:[/bold] 12:00 - 20:00
 
-  ## Noöspheric Tampering (Code : 304)
+  ## Маніпуляції ноосферою (Код : 304)
 
-  [bold]Description[/bold]: To maliciously tamper with or create noöspheric anomalies, entities, aberrations, or other elements; Or to otherwise deliberately perform actions that would raise Glimmer or other anomalous reading levels in a way that threatens normative reality.
+  [bold]Опис[/bold]: Зловмисне втручання в ноосферні аномалії, сутності, відхилення чи інші елементи або їх створення; Або інше навмисне вчинення дій, які підвищують Блимання чи інші аномальні показники в спосіб, що загрожує нормальній реальності.
 
-  [bold]Brig Time Issued:[/bold] 8:00
+  [bold]Призначений строк:[/bold] 8:00
 
-  ## Sabotage (Code : 305)
+  ## Диверсія (Код : 305)
 
-  [bold]Description[/bold]: To maliciously commit an act that, directly or indirectly, hinders the operation of a vessel of its part; or, to commit an act that modifies and/or damages technology or equipment one is not authorized to access.
+  [bold]Опис[/bold]: Зловмисне вчинення дії, яка прямо чи опосередковано перешкоджає роботі судна чи його частини; або вчинення дії, яка модифікує та/або пошкоджує технологію чи обладнання, до яких особа не має дозволеного доступу.
 
-  [bold]Brig Time Issued:[/bold] 8:00
+  [bold]Призначений строк:[/bold] 8:00
 
-  ## Abuse of Power (Code : 306)
+  ## Зловживання владою (Код : 306)
 
-  [bold]Description[/bold]: To intentionally misuse or wrongfully exercise one’s own authority, influence, or control, resulting in harm, unjust treatment, or demonstratable loss to another Employee.
+  [bold]Опис[/bold]: Навмисне неправильне використання чи незаконне здійснення власної влади, впливу чи контролю, що призводить до шкоди, несправедливого ставлення чи доведених збитків для іншого Працівника.
 
-  [bold]Brig Time Issued:[/bold] 10:00
+  [bold]Призначений строк:[/bold] 10:00
 
-  ## Grand Larceny (Code : 307)
+  ## Тяжка крадіжка (Код : 307)
 
-  [bold]Description[/bold]: To deprive an Employee of any Controlled Item in their lawful possession.
+  [bold]Опис[/bold]: Позбавлення Працівника будь-якого Контрольованого предмета з його законного володіння.
 
-  [bold]Brig Time Issued:[/bold] 8:00
+  [bold]Призначений строк:[/bold] 8:00
 
-  ## Black Marketeering (Code : 308)
+  ## Чорний ринок (Код : 308)
 
-  [bold]Description[/bold]: To sell, distribute, or otherwise circulate Controlled Items to unauthorized entities.
+  [bold]Опис[/bold]: Продаж, розповсюдження чи інше поширення Контрольованих предметів серед несанкціонованих осіб.
 
-  [bold]Brig Time Issued:[/bold] 8:00
+  [bold]Призначений строк:[/bold] 8:00
 
 
 
-  # 4XX - Capital Crimes
+  # 4XX - Особливо тяжкі злочини
 
-  ## Murder (Code : 401)
+  ## Вбивство (Код : 401)
 
-  [bold]Description[/bold]: To maliciously commit an act resulting in the death of an Employee, with reckless indifference to their life.
+  [bold]Опис[/bold]: Зловмисне вчинення дії, що призводить до смерті Працівника, з безрозсудною байдужістю до його життя.
 
-  [bold]Brig Time Issued:[/bold] Capital Punishment
+  [bold]Призначений строк:[/bold] Страта
 
-  ## Terrorism (Code : 402)
+  ## Тероризм (Код : 402)
 
-  [bold]Description[/bold]: To maliciously commit an act or take hostages with reckless indifference to life in order to provoke a state of terror in, intimidate, or otherwise compel an Employee to act or abstain from acting.
+  [bold]Опис[/bold]: Зловмисне вчинення дії чи захоплення заручників з безрозсудною байдужістю до життя з метою спричинення стану терору, залякування чи іншого примушення Працівника діяти або утриматися від дії.
 
-  [bold]Brig Time Issued:[/bold] Capital Punishment
+  [bold]Призначений строк:[/bold] Страта
 
-  ## Grand Sabotage (Code : 403)
+  ## Тяжка диверсія (Код : 403)
 
-  [bold]Description[/bold]: To maliciously commit an act that, directly or indirectly, renders a vessel or its part uninhabitable or inoperable; or, to commit an act that causes irreversible damage to High Security Areas and/or systems of a vessel.
+  [bold]Опис[/bold]: Зловмисне вчинення дії, яка прямо чи опосередковано робить судно чи його частину непридатними для перебування чи непрацездатними; або вчинення дії, що завдає незворотних пошкоджень зонам підвищеної безпеки та/або системам судна.
 
-  [bold]Brig Time Issued:[/bold] Capital Punishment
+  [bold]Призначений строк:[/bold] Страта
 
 
- ## Prevention of Revival (Code : 404)
+ ## Перешкоджання відродженню (Код : 404)
 
-  [bold]Description[/bold]: To commit an act that prevents the revival of an Employee by standard medical care following their death.
+  [bold]Опис[/bold]: Вчинення дії, яка перешкоджає відродженню Працівника стандартною медичною допомогою після його смерті.
 
-  [bold]Brig Time Issued:[/bold] Capital Punishment
+  [bold]Призначений строк:[/bold] Страта
 
- ## Sedition (Code : 405)
+ ## Заколот (Код : 405)
 
-  [bold]Description[/bold]: To act to overthrow a lawfully established Chain of Command or governing body without lawful or legitimate cause.
+  [bold]Опис[/bold]: Діяння з метою повалення законно встановленого ланцюга командування чи керівного органу без законної чи правомірної підстави.
 
-  [bold]Brig Time Issued:[/bold] Capital Punishment
+  [bold]Призначений строк:[/bold] Страта
 
-## Breach of Custody (Code : 406)
+## Втеча з-під варти (Код : 406)
 
-  [bold]Description[/bold]: To escape the custody of law enforcement while serving a legal sentence, or awaiting trial for a capital offense.
+  [bold]Опис[/bold]: Втеча з-під варти правоохоронців під час відбування законного вироку чи очікування суду за особливо тяжкий злочин.
 
-  [bold]Brig Time Issued:[/bold] Capital Punishment
+  [bold]Призначений строк:[/bold] Страта
 </Document>

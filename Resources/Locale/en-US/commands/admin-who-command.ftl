@@ -1,2 +1,2 @@
-﻿cmd-adminwho-desc = Returns a list of all admins on the server.
-cmd-adminwho-help = Usage: adminwho
+﻿cmd-adminwho-desc = Повертає список усіх адміністраторів на сервері.
+cmd-adminwho-help = Використання: adminwho

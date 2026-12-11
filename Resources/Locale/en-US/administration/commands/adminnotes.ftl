@@ -1,8 +1,8 @@
-﻿cmd-adminnotes-desc = Opens the admin notes panel of target player.
+﻿cmd-adminnotes-desc = Відкриває панель адмінських нотаток цільового гравця.
 cmd-adminnotes-help = Usage: adminnotes <UserId OR Username>
 
-cmd-adminnotes-wrong-target = Unable to find user '{$user}'.
-cmd-adminnotes-args-error = Invalid arguments.
+cmd-adminnotes-wrong-target = Не вдалося знайти користувача '{$user}'.
+cmd-adminnotes-args-error = Неправильні аргументи.
                             Usage: adminnotes <UserId OR Username>
 
 cmd-adminnotes-hint = UserId OR Username

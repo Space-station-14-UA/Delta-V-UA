@@ -1,6 +1,6 @@
 # Clothes-rolling verb text
-deltav-fold-top-verb = Remove Top
-deltav-fold-sleeves-verb = Roll Sleeves
+deltav-fold-top-verb = Зняти верх
+deltav-fold-sleeves-verb = Закотати рукави
 
 # The error that pops up when you try to fold something but you can't - e.g. rolling sleeves with your jacket off
-deltav-fold-cannot = You can't fold this item that way!
+deltav-fold-cannot = Не можна скласти цей предмет таким чином!

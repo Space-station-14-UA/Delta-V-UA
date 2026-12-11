@@ -1,8 +1,8 @@
-thief-fulton-set = Delivery coordinates are set.
-thief-fulton-clear = Delivery coordinates cleared.
+thief-fulton-set = Координати доставки задано.
+thief-fulton-clear = Координати доставки скинуто.
 
-thief-fulton-examined-set = Coordinates entered. Bluespace teleportation of the nearest objects will be performed when the evacuation shuttle departs.
-thief-fulton-examined-unset = Beacon coordinates are not set.
+thief-fulton-examined-set = Координати введено. Блюспейс-телепортація найближчих предметів відбудеться, коли евакуаційний шатл відправиться.
+thief-fulton-examined-unset = Координати маяка не задано.
 
-thief-fulton-verb-text = Set coordinates
-thief-fulton-verb-message = Set the coordinates of your thief's hideout, where all nearby items will be sent at the end of the round.
+thief-fulton-verb-text = Задати координати
+thief-fulton-verb-message = Задайте координати сховку злодія, куди буде надіслано всі предмети поблизу наприкінці раунду.

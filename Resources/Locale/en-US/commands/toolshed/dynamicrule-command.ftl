@@ -1,16 +1,16 @@
 command-description-dynamicrule-list =
-    Lists all currently active dynamic rules, usually this is just one.
+    Показує список усіх активних динамічних правил; зазвичай це лише одне.
 command-description-dynamicrule-get =
-    Gets the currently active dynamic rule.
+    Повертає поточне активне динамічне правило.
 command-description-dynamicrule-budget =
-    Gets the current budget of the piped dynamic rule(s).
+    Повертає поточний бюджет вхідного(их) динамічного(их) правила(правил).
 command-description-dynamicrule-adjust =
-    Adjusts the budget of the piped dynamic rule(s) by the specified amount.
+    Змінює бюджет вхідного(их) динамічного(их) правила(правил) на вказану величину.
 command-description-dynamicrule-set =
-    Sets the budget of the piped dynamic rule(s) to the specified amount.
+    Установлює бюджет вхідного(их) динамічного(их) правила(правил) на вказану величину.
 command-description-dynamicrule-dryrun =
-    Returns a list of rules that could be activated if the rule ran at this moment with all current context. This is not a complete list of every single rule that could be run, just a sample of the current valid ones.
+    Повертає список правил, які могли б активуватися, якби правило запустилося зараз із усім поточним контекстом. Це не повний список усіх можливих правил, лише приклад поточних дійсних.
 command-description-dynamicrule-executenow =
-    Executes the piped dynamic rule as if it had reached its regular update time.
+    Виконує вхідне динамічне правило, ніби настав його звичайний час оновлення.
 command-description-dynamicrule-rules =
-    Gets a list of all the rules spawned by the piped dynamic rule.
+    Повертає список усіх правил, створених вхідним динамічним правилом.

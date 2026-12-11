@@ -1,8 +1,8 @@
-ent-ClothingUniformJumpskirtSec = security jumpskirt
-    .desc = A charcoal skirt and a blue shirt, the standard-issue uniform of the infamous Station Security Department.
+ent-ClothingUniformJumpskirtSec = спідниця-комбінезон служби безпеки
+    .desc = Темно-сіра спідниця та синя сорочка — стандартна форма сумнозвісного відділу служби безпеки станції.
 
-ent-ClothingUniformJumpskirtWarden = warden's jumpskirt
-    .desc = Blue shirt on a charcoal skirt, with white markings and epaulettes that denote a warden's rank.
+ent-ClothingUniformJumpskirtWarden = спідниця-комбінезон доглядача
+    .desc = Синя сорочка на темно-сірій спідниці, з білими позначками та погонами, що вказують на звання доглядача.
 
-ent-ClothingUniformJumpskirtSecGrey = grey security jumpskirt
-    .desc = A light grey shirt with bright blue highlights, for dedicated and responsive security officers.
+ent-ClothingUniformJumpskirtSecGrey = сіра спідниця-комбінезон служби безпеки
+    .desc = Світло-сіра сорочка з яскраво-синіми акцентами для відданих та оперативних офіцерів служби безпеки.

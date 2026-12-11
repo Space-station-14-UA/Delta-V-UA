@@ -1,2 +1,2 @@
 ent-Vape=
-    .desc = Like a cigar, but for tough teens. WARNING: Pour only water into the vape.
+    .desc = Як сигара, тільки для крутих підлітків. ПОПЕРЕДЖЕННЯ: наливайте в вейп лише воду.

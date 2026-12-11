@@ -1,7 +1,7 @@
-advanced-operating-table-stasis-mode = It is currently [color=lightgreen]slowing down decay[/color] of patients strapped to it.
-advanced-operating-table-surgery-mode = It is currently [color=lightblue]speeding up surgery[/color].
+advanced-operating-table-stasis-mode = Наразі він [color=lightgreen]уповільнює розкладання[/color] пристебнутих до нього пацієнтів.
+advanced-operating-table-surgery-mode = Наразі він [color=lightblue]прискорює хірургічні втручання[/color].
 
-advanced-operating-table-verb-activate-stasis = Switch to stasis mode
-advanced-operating-table-verb-activate-surgery = Switch to stabilization mode
+advanced-operating-table-verb-activate-stasis = Перейти в режим стазису
+advanced-operating-table-verb-activate-surgery = Перейти в режим стабілізації
 
-anesthesia-on-buckle = This device automatically puts buckled entities under surgical anesthesia without putting them to sleep.
+anesthesia-on-buckle = Цей пристрій автоматично занурює пристебнутих істот у хірургічну анестезію, не присипляючи їх.

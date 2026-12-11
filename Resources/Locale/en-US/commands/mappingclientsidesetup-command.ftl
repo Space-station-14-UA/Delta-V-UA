@@ -1,2 +1,2 @@
-cmd-mappingclientsidesetup-desc = Sets up the lighting control and such settings client-side. Sent by 'mapping' to client.
-cmd-mappingclientsidesetup-help = Usage: mappingclientsidesetup
+cmd-mappingclientsidesetup-desc = Налаштовує освітлення та подібні параметри на стороні клієнта. Надсилається командою 'mapping' клієнту.
+cmd-mappingclientsidesetup-help = Використання: mappingclientsidesetup

@@ -247,7 +247,7 @@ reagent-desc-red-mead = Справжній напій вікінгів! Наві
 reagent-name-rewriter = переписувач
 reagent-desc-rewriter = Таємниця святилища Бібліотекаря...
 
-reagent-name-sbiten = sbiten
+reagent-name-sbiten = сбітень
 reagent-desc-sbiten = Гостра горілка! Може бути трохи гарячою для маленьких хлопчиків!
 
 reagent-name-screwdriver-cocktail = викрутка
@@ -316,7 +316,7 @@ reagent-desc-budget-insuls = Улюблений напій тидера.
 reagent-name-watermelon-wakeup = пробудження кавуна
 reagent-desc-watermelon-wakeup = Якщо ви хочете не спати, це зробить це... Також солодко.
 
-reagent-name-rubberneck = rubberneck
+reagent-name-rubberneck = резинова шия
 reagent-desc-rubberneck = Популярний напій серед тих, хто дотримується повністю синтетичної дієти.
 
 reagent-name-caipirinha = кайпірінья

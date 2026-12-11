@@ -4,10 +4,10 @@ hand-labeler-ui-header = Ручний Етикетувальник
 hand-labeler-current-text-label = Етикетка:
 
 # The text on the button in the UI to reset the text entry input to the content it had when the UI was opened
-hand-labeler-ui-reset-label-text = Reset
+hand-labeler-ui-reset-label-text = Скинути
 
 # The text on the button in the UI to clear the text entry input
-hand-labeler-ui-clear-label-text = Clear
+hand-labeler-ui-clear-label-text = Очистити
 
 # When the hand labeler applies a label successfully
 hand-labeler-successfully-applied = Етикетку успішно нанесено

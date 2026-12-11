@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Consumable/Food/Containers/condiments.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-FoodCondimentPacketAstrotame = Astrotame
+ent-FoodCondimentPacketAstrotame-desc = Солодкість тисячі цукрів без жодної калорії.
+ent-FoodCondimentPacketBbq = Соус барбекю
+ent-FoodCondimentPacketBbq-desc = Вологі серветки не входять.
+ent-FoodCondimentPacketCornoil = Кукурудзяна олія
+ent-FoodCondimentPacketCornoil-desc = Кукурудзяна олія. Смачна олія, що використовується в готуванні. Зроблена з кукурудзи.
+ent-FoodCondimentPacketColdsauce = Холодний соус
+ent-FoodCondimentPacketColdsauce-desc = Холодний соус. Залишає язик онімілим на своєму шляху.
+ent-FoodCondimentPacketHorseradish = Хріновий соус
+ent-FoodCondimentPacketHorseradish-desc = Пакетик смердючого хрінового соусу.
+ent-FoodCondimentPacketHotsauce = Гострий соус
+ent-FoodCondimentPacketHotsauce-desc = Ви майже ВІДЧУВАЄТЕ смак шлункових виразок!
+ent-FoodCondimentPacketKetchup = Кетчуп
+ent-FoodCondimentPacketKetchup-desc = Ви вже почуваєтеся більш американцем.
+ent-FoodCondimentPacketMustard = Гірчиця
+ent-FoodCondimentPacketMustard-desc = Приправа з розмелених насіння рослини гірчиці.
+ent-FoodCondimentPacketPepper = Чорний перець
+ent-FoodCondimentPacketPepper-desc = Часто використовується, щоб додати їжі смаку або змусити людей чхати.
+ent-FoodCondimentPacketSalt = Сіль
+ent-FoodCondimentPacketSalt-desc = Сіль. Імовірно, з космічних океанів.
+ent-FoodCondimentPacketSoy = Соєвий соус
+ent-FoodCondimentPacketSoy-desc = Солона приправа на основі сої.
+ent-FoodCondimentPacketSugar = Цукор
+ent-FoodCondimentPacketSugar-desc = Смачний космічний цукор!
+ent-FoodCondimentBottleColdsauce = Пляшка холодного соусу
+ent-FoodCondimentBottleColdsauce-desc = Залишає язик онімілим на своєму шляху.
+ent-FoodCondimentBottleEnzyme = Універсальний ензим
+ent-FoodCondimentBottleEnzyme-desc = Використовується для готування різних страв.
+ent-FoodCondimentBottleVinegar = Пляшка оцту
+ent-FoodCondimentBottleVinegar-desc = Використовується в готуванні для посилення смаку.
+ent-FoodCondimentBottleHotsauce = Пляшка гострого соусу
+ent-FoodCondimentBottleHotsauce-desc = Ви майже ВІДЧУВАЄТЕ смак шлункових виразок!
+ent-FoodCondimentBottleKetchup = Пляшка кетчупу
+ent-FoodCondimentBottleKetchup-desc = Ви вже почуваєтеся більш американцем.
+ent-FoodCondimentBottleBBQ = Пляшка соусу барбекю
+ent-FoodCondimentBottleBBQ-desc = Вологі серветки не входять.
+ent-FoodShakerSalt = Солонка
+ent-FoodShakerSalt-desc = Сіль. Імовірно, з космічних океанів.
+ent-FoodShakerPepper = Перечниця
+ent-FoodShakerPepper-desc = Часто використовується, щоб додати їжі смаку або змусити людей чхати.

@@ -1,65 +1,64 @@
 <Document>
-  # Cyborgs
-  Cyborgs are man-machine hybrids, purpose-built by the [textlink="robotics"  link="Robotics"] division of science for various duties across the station. Bound by strictly-followed [color=cyan]silicon laws[/color], they serve the crew unconditionally. [italic](Most of the time.)[italic]
+  # Кіборги
+  Кіборги — це гібриди людини та машини, цілеспрямовано створені підрозділом [textlink="робототехніки"  link="Robotics"] наукової служби для різних обов'язків по всій станції. Пов'язані суворо дотримуваними [color=cyan]кремнієвими законами[/color], вони служать екіпажу беззастережно. [italic](Здебільшого.)[italic]
 
-  ## Basic Components
+  ## Базові компоненти
   <Box>
-    <GuideEntityEmbed Entity="CyborgEndoskeleton" Caption="Cyborg Endoskeleton"/>
-    <GuideEntityEmbed Entity="ExosuitFabricator" Caption="Exosuit Fabricator"/>
+    <GuideEntityEmbed Entity="CyborgEndoskeleton" Caption="Ендоскелет кіборга"/>
+    <GuideEntityEmbed Entity="ExosuitFabricator" Caption="Фабрикатор екзокостюмів"/>
   </Box>
-  All cyborgs are built on an endoskeleton, which can be crafted at an [color=#a4885c]Exosuit Fabricator[/color]. Further assembly steps can be followed by [color=#a4885c]examining[/color] the endoskeleton. Once built, further upgrades like additional tools and a longer battery life can be unlocked with modules or improved power cells.
+  Усі кіборги збираються на ендоскелеті, який можна виготовити на [color=#a4885c]фабрикаторі екзокостюмів[/color]. Подальші кроки збирання можна побачити через [color=#a4885c]огляд[/color] ендоскелета. Після збирання додаткові покращення, як-от додаткові інструменти та довший час роботи батареї, можна відкрити модулями або кращими батареями.
 
-  Newly built cyborgs need a [color=#a4885c]brain[/color] able to interface with the electronic body. There are two main types, both of which are able to speak independently, should the chassis be decommissioned, exchanged, or otherwise suffer an unscheduled disassembly.
-  - The [color=#a4885c]Man-Machine Interface[/color] or MMI for short, is an apparatus able to facilitate communication between a biological brain and electronic components, enabling those suffering from major workplace accidents to continue serving their crew, long after their body is gone.
-  - The [color=#a4885c]Positronic Brain[/color] is an entirely artificial brain, capable of spontaneous neural activity. The time for the synthetic neurons to descramble can wildly vary, but they allow for the creation of cyborgs without having to extract a brain from a crew member.
+  Новозібрані кіборги потребують [color=#a4885c]мозку[/color], здатного взаємодіяти з електронним тілом. Є два основні типи, обидва здатні говорити самостійно, якщо шасі буде списано, замінено чи інакше зазнає незапланованого розбирання.
+  - [color=#a4885c]Інтерфейс «людина-машина»[/color], або скорочено ІЛМ, — це апарат, що забезпечує комунікацію між біологічним мозком та електронними компонентами, дозволяючи постраждалим від серйозних виробничих травм продовжувати служити екіпажу ще довго після втрати тіла.
+  - [color=#a4885c]Позитронний мозок[/color] — це повністю штучний мозок, здатний до спонтанної нейронної активності. Час розшифрування синтетичних нейронів може сильно відрізнятися, але вони дозволяють створювати кіборгів без вилучення мозку з члена екіпажу.
   <Box>
-    <GuideEntityEmbed Entity="MMIFilled" Caption="Man-Machine Interface"/>
-    <GuideEntityEmbed Entity="PositronicBrain" Caption="Positronic Brain"/>
+    <GuideEntityEmbed Entity="MMIFilled" Caption="Інтерфейс «людина-машина»"/>
+    <GuideEntityEmbed Entity="PositronicBrain" Caption="Позитронний мозок"/>
   </Box>
-  Both brains can be fabricated without requiring any additional research.
+  Обидва мозки можна виготовити без додаткових досліджень.
 
-  ## Cyborg types
-  Once created, a cyborg needs to specialize its chassis to a duty on the station. This determines what modules it starts with, which additional modules can be installed, and what [color=#a4885c]departmental radio channel[/color] it has access to. All cyborgs have access to the [color=#D381C9]Science[/color] and [color=green]station-wide[/color] radio channels. All cyborg types have [color=#a4885c]all-access[/color].
+  ## Типи кіборгів
+  Після створення кіборг має спеціалізувати своє шасі під певний обов'язок на станції. Це визначає, з якими модулями він стартує, які додаткові модулі можна встановити та до яких [color=#a4885c]департаментських радіоканалів[/color] він має доступ. Усі кіборги мають доступ до радіоканалів [color=#D381C9]науки[/color] та [color=green]загальностанційного[/color]. Усі типи кіборгів мають [color=#a4885c]повний доступ[/color].
   <Box>
-    <GuideEntityEmbed Entity="BorgChassisGeneric" Caption="Generic"/>
-    <GuideEntityEmbed Entity="BorgChassisEngineer" Caption="Engineering"/>
-    <GuideEntityEmbed Entity="BorgChassisMining" Caption="Salvage"/>
-    <GuideEntityEmbed Entity="BorgChassisJanitor" Caption="Janitor"/>
-    <GuideEntityEmbed Entity="BorgChassisService" Caption="Service"/>
-    <GuideEntityEmbed Entity="BorgChassisMedical" Caption="Medical"/>
+    <GuideEntityEmbed Entity="BorgChassisGeneric" Caption="Універсальний"/>
+    <GuideEntityEmbed Entity="BorgChassisEngineer" Caption="Інженерний"/>
+    <GuideEntityEmbed Entity="BorgChassisMining" Caption="Сальважний"/>
+    <GuideEntityEmbed Entity="BorgChassisJanitor" Caption="Прибиральницький"/>
+    <GuideEntityEmbed Entity="BorgChassisService" Caption="Сервісний"/>
+    <GuideEntityEmbed Entity="BorgChassisMedical" Caption="Медичний"/>
   </Box>
   <Box>
-    [italic]Examples of various cyborg types[/italic]
+    [italic]Приклади різних типів кіборгів[/italic]
   </Box>
-  Once a cyborg chassis has been specialized, it cannot be changed. To change types, a new chassis must be constructed. The brain, power cell, and any modules [italic](if they are compatible with the new chassis)[/italic] can be carried over from the old chassis if desired.
+  Щойно шасі кіборга спеціалізовано, змінити це вже не можна. Щоб змінити тип, треба зібрати нове шасі. Мозок, батарею та будь-які модулі [italic](якщо вони сумісні з новим шасі)[/italic] можна за бажанням перенести зі старого шасі.
 
-  ## Modules
+  ## Модулі
   <Box>
-    <GuideEntityEmbed Entity="BorgModuleTool" Caption="Tool Cyborg Module"/>
+    <GuideEntityEmbed Entity="BorgModuleTool" Caption="Модуль інструментів кіборга"/>
   </Box>
-  Cyborgs do not have hands, and therefore cannot pick things up like most other players. Instead, their equipment is provided by various [color=#a4885c]modules[/color]. Every cyborg type starts with its own specific set of modules, but additional modules can be inserted as upgrades. These additional modules can be printed at the [color=#a4885c]Exosuit Fabricator[/color].
+  У кіборгів немає рук, тому вони не можуть підіймати речі, як більшість інших гравців. Натомість їхнє спорядження надається різними [color=#a4885c]модулями[/color]. Кожен тип кіборга стартує зі власним набором модулів, але додаткові модулі можна вставляти як покращення. Ці додаткові модулі можна надрукувати на [color=#a4885c]фабрикаторі екзокостюмів[/color].
 
-  [color=#a4885c]Generic[/color] modules add versatility. They can be fitted into any chassis, granting useful tools such as crowbars, GPS, and the ability to interact with cables. [bold]The generic cyborg chassis can fit up to five additional modules.[/bold]
+  [color=#a4885c]Універсальні[/color] модулі додають гнучкості. Вони підходять до будь-якого шасі, надаючи корисні інструменти, як-от ломи, GPS і можливість взаємодіяти з кабелями. [bold]Універсальне шасі кіборга може вмістити до п'яти додаткових модулів.[/bold]
   <Box>
-    <GuideEntityEmbed Entity="BorgModuleCable" Caption="Cable"/>
-    <GuideEntityEmbed Entity="BorgModuleFireExtinguisher" Caption="Fire Extinguisher"/>
+    <GuideEntityEmbed Entity="BorgModuleCable" Caption="Кабель"/>
+    <GuideEntityEmbed Entity="BorgModuleFireExtinguisher" Caption="Вогнегасник"/>
   </Box>
   <Box>
-    [italic]Examples of generic modules[/italic]
+    [italic]Приклади універсальних модулів[/italic]
   </Box>
 
-  For more specific needs, [color=#a4885c]specialized[/color] modules are available, granting capabilities like scanning anomalies, constructing walls, reviving crew mates, or cleaning a space lube spill. These modules are typically colored with the same palette as the department [italic](or occupation)[/italic] they relate to. These modules [italic](with exception to [color=#D381C9]science[/color] modules, which can fit any chassis,)[/italic] can only be fitted in their associated borg chassis. [bold]The specialized borg chassis, being the engineering, janitorial, service, medical, and mining chassis, can fit up to three additional modules.[/bold]
+  Для специфічніших потреб є [color=#a4885c]спеціалізовані[/color] модулі, що надають можливості, як-от сканування аномалій, зведення стін, реанімація колег або прибирання розлитого космічного мастила. Ці модулі зазвичай мають ту саму кольорову гаму, що й департамент [italic](чи посада)[/italic], до якого вони належать. Ці модулі [italic](за винятком [color=#D381C9]наукових[/color] модулів, які підходять до будь-якого шасі)[/italic] можна вставити лише у відповідне шасі кіборга. [bold]Спеціалізовані шасі — інженерне, прибиральницьке, сервісне, медичне та сальважне — можуть вмістити до трьох додаткових модулів.[/bold]
   <Box>
-    <GuideEntityEmbed Entity="BorgModuleAnomaly" Caption="Anomaly"/>
-    <GuideEntityEmbed Entity="BorgModuleRCD" Caption="RCD"/>
-    <GuideEntityEmbed Entity="BorgModuleMining" Caption="Mining"/>
-    <GuideEntityEmbed Entity="BorgModuleCleaning" Caption="Cleaning"/>
-    <GuideEntityEmbed Entity="BorgModuleService" Caption="Service"/>
-    <GuideEntityEmbed Entity="BorgModuleChemical" Caption="Chemical"/>
+    <GuideEntityEmbed Entity="BorgModuleAnomaly" Caption="Аномалія"/>
+    <GuideEntityEmbed Entity="BorgModuleRCD" Caption="ШРК"/>
+    <GuideEntityEmbed Entity="BorgModuleMining" Caption="Гірничий"/>
+    <GuideEntityEmbed Entity="BorgModuleCleaning" Caption="Прибирання"/>
+    <GuideEntityEmbed Entity="BorgModuleService" Caption="Сервісний"/>
+    <GuideEntityEmbed Entity="BorgModuleChemical" Caption="Хімічний"/>
   </Box>
   <Box>
-    [italic]Examples of specialized modules. Note the housing and circuit board colors.
+    [italic]Приклади спеціалізованих модулів. Зверніть увагу на кольори корпусу та плати.
   </Box>
-  Additional modules with advanced or novel capabilities can be acquired through new [textlink="technologies"  link="Technologies"] researched by scientists.
+  Додаткові модулі з розширеними чи новими можливостями можна здобути через нові [textlink="технології"  link="Technologies"], досліджені вченими.
 </Document>
-

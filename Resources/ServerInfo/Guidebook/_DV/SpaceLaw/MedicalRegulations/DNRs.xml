@@ -1,9 +1,9 @@
 <Document>
-  # DNRs
-  Do Not Resuscitate (DNR) orders are commands issued to medical personnel to restrict the revival of a specified individual. DNRs are issued for the following reasons:
+  # DNR
+  Накази «Не оживляти» (DNR) — це команди медичному персоналу, що забороняють оживлення вказаної особи. DNR видають з таких причин:
 
-  - Lawful executions;
-  - Suicide in the custody of law enforcement, verified by the Corpsman.
-  - Patient refusal.
-  DNRs that do not involve execution must be verified by the CMO before taking effect.
+  - Законна страта;
+  - Самогубство під вартою правопорядку, підтверджене медиком;
+  - Відмова пацієнта.
+  DNR, що не стосуються страти, мають бути підтверджені головним лікарем, перш ніж наберуть чинності.
 </Document>

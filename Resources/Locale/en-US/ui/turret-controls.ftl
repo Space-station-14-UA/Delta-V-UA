@@ -1,32 +1,32 @@
 # Headings
-turret-controls-window-title = Autonomous Defense Control System
-turret-controls-window-turret-status-label = Linked devices [{$count}]
-turret-controls-window-armament-controls-label = Armament setting
-turret-controls-window-targeting-controls-label = Authorized personnel
+turret-controls-window-title = Система керування автономним захистом
+turret-controls-window-turret-status-label = Підключені пристрої [{$count}]
+turret-controls-window-armament-controls-label = Налаштування озброєння
+turret-controls-window-targeting-controls-label = Уповноважений персонал
 
 # Status reports
-turret-controls-window-no-turrets = <! No linked devices !>
-turret-controls-window-turret-status = » {$device} - Status: {$status}
-turret-controls-window-turret-disabled = ***OFFLINE***
-turret-controls-window-turret-retracted = INACTIVE
-turret-controls-window-turret-retracting = DEACTIVATING
-turret-controls-window-turret-deployed = SEARCHING...
-turret-controls-window-turret-deploying = ACTIVATING
-turret-controls-window-turret-firing = ENGAGING TARGET
-turret-controls-window-turret-error = ERROR [404]
-turret-controls-window-turret-broken = ***INOPERABLE***
+turret-controls-window-no-turrets = <! Немає підключених пристроїв !>
+turret-controls-window-turret-status = » {$device} - Стан: {$status}
+turret-controls-window-turret-disabled = ***НЕ В МЕРЕЖІ***
+turret-controls-window-turret-retracted = НЕАКТИВНА
+turret-controls-window-turret-retracting = ДЕАКТИВАЦІЯ
+turret-controls-window-turret-deployed = ПОШУК...
+turret-controls-window-turret-deploying = АКТИВАЦІЯ
+turret-controls-window-turret-firing = ВРАЖЕННЯ ЦІЛІ
+turret-controls-window-turret-error = ПОМИЛКА [404]
+turret-controls-window-turret-broken = ***НЕПРАЦЕЗДАТНА***
 
 # Buttons
-turret-controls-window-safe = Inactive
-turret-controls-window-stun = Stun
-turret-controls-window-lethal = Lethal
-turret-controls-window-ignore = Ignore
-turret-controls-window-target = Target
+turret-controls-window-safe = Неактивний
+turret-controls-window-stun = Оглушення
+turret-controls-window-lethal = Смертельний
+turret-controls-window-ignore = Ігнорувати
+turret-controls-window-target = Вражати
 turret-controls-window-access-group-label = {$prefix} {$label}
-turret-controls-window-all-checkbox = All
+turret-controls-window-all-checkbox = Усі
 
 # Flavor
-turret-controls-window-footer = Unauthorized personnel should ensure defenses are inactive before proceeding
+turret-controls-window-footer = Неуповноважений персонал має переконатися, що захист неактивний, перш ніж просуватися далі
 
 # Warnings
-turret-controls-access-denied = Access denied
+turret-controls-access-denied = Доступ заборонено

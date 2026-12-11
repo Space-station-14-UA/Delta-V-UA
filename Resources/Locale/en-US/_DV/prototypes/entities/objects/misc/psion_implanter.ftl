@@ -1,2 +1,2 @@
-psion-crystal-implanter-name = psionic crystal implanter
-psion-crystal-implanter-description = A disposable syringe containing a psionic crystal.
+psion-crystal-implanter-name = аплікатор псіонічного кристала
+psion-crystal-implanter-description = Одноразовий шприц, що містить псіонічний кристал.

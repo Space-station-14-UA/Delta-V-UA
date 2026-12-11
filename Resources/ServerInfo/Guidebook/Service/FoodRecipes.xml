@@ -1,55 +1,55 @@
 <Document>
 
-# Microwave Recipes
+# Рецепти для мікрохвильовки
 
-This is the latest published version of NanoTrasen Central Command Kitchen de Cuisine's recipe collection for chefs upon NanoTrasen vessels to prepare.
+Це найновіша опублікована версія збірки рецептів кухні «Кухня високої кулінарії Центрального командування NanoTrasen» для приготування кухарями на суднах NanoTrasen.
 
-## Pizza Pies
+## Піци
 <GuideMicrowaveGroupEmbed Group="Pizza"/>
 
-## Savory Cooking
+## Основні страви
 <GuideMicrowaveGroupEmbed Group="Savory"/>
 
-## Breads
+## Хлібобулочні вироби
 <GuideMicrowaveGroupEmbed Group="Breads"/>
 
-## Breakfast Foods
+## Сніданки
 <GuideMicrowaveGroupEmbed Group="Breakfast"/>
 
-## Moth Foods
+## Страви метільників
 <GuideMicrowaveGroupEmbed Group="Moth"/>
 
-## Pastas & Noodles
+## Пасти й локшина
 <GuideMicrowaveGroupEmbed Group="Pasta"/>
 
-## Pastries & Desserts
+## Випічка й десерти
 <GuideMicrowaveGroupEmbed Group="Dessert"/>
 
-## Soups & Stews
+## Супи й рагу
 <GuideMicrowaveGroupEmbed Group="Soup"/>
 
-## Pies & Tarts
+## Пироги й тарти
 <GuideMicrowaveGroupEmbed Group="Pie"/>
 
-## Bars & Cookies
+## Батончики й печиво
 <GuideMicrowaveGroupEmbed Group="BarsAndCookies"/>
 
-## Cakes
+## Торти
 <GuideMicrowaveGroupEmbed Group="Cake"/>
 
-## Salads
+## Салати
 <GuideMicrowaveGroupEmbed Group="Salad"/>
 
-## Medicinal
+## Лікувальне
 <GuideMicrowaveGroupEmbed Group="Medicinal"/>
 
-## Other
+## Інше
 <GuideMicrowaveGroupEmbed Group="Other"/>
 
-## Secret
+## Секретне
 <GuideMicrowaveGroupEmbed Group="Secret"/>
 
-## Deep-Fried
+## У фритюрі
 <GuideMicrowaveGroupEmbed Group="DeepFried"/>
 
 </Document>

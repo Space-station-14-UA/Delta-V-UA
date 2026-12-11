@@ -1,10 +1,10 @@
-tiles-hull-reinforced-destructible = exterior reinforced hull plating [destructible]
-tiles-light-grass-floor-indoors = light grass floor indoors
-tiles-dark-grass-floor-indoors = dark grass floor indoors
-tiles-mowed-astro-snow = mowed astro-snow
+tiles-hull-reinforced-destructible = зовнішня посилена обшивка корпусу [destructible]
+tiles-light-grass-floor-indoors = світла трав'яна підлога в приміщенні
+tiles-dark-grass-floor-indoors = темна трав'яна підлога в приміщенні
+tiles-mowed-astro-snow = підкошений астро-сніг
 
-tiles-astro-snow-dug = astro dug snow
-tiles-mowed-astro-snow-dug = mowed astro dug snow
+tiles-astro-snow-dug = викопаний астро-сніг
+tiles-mowed-astro-snow-dug = підкошений викопаний астро-сніг
 
-tiles-pool = pool
-tiles-pool-dark = dark pool
+tiles-pool = басейн
+tiles-pool-dark = темний басейн

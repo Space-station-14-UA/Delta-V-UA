@@ -16,11 +16,11 @@ comp-pda-io-program-fallback-title = Програма
 
 comp-pda-io-no-programs-available = Нема доступних програм
 
-pda-bound-user-interface-show-uplink-title = Відкрити Uplink
-pda-bound-user-interface-show-uplink-description = Отримати доступ до вашого uplink
+pda-bound-user-interface-show-uplink-title = Відкрити Аплінк
+pda-bound-user-interface-show-uplink-description = Отримати доступ до вашого аплінку
 
-pda-bound-user-interface-lock-uplink-title = Зачинити Uplink
-pda-bound-user-interface-lock-uplink-description = Запобігти тому, щоб хтось отримав доступ до вашого uplink без коду
+pda-bound-user-interface-lock-uplink-title = Зачинити Аплінк
+pda-bound-user-interface-lock-uplink-description = Запобігти тому, щоб хтось отримав доступ до вашого аплінку без коду
 
 comp-pda-ui-menu-title = КПК
 

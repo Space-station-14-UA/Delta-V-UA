@@ -1,30 +1,30 @@
 <Document>
-  # Feroxi
+  # Фероксі
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceFeroxi" Caption=""/>
   </Box>
 
-  The Feroxi (fer-ox-i) are a race of humanoid shark-like beings. Carnivourous in nature with a strong bite force.
+  Фероксі (фер-окс-і) — раса гуманоїдних акулоподібних істот. Хижаки за природою, з потужним прикусом.
 
-  ## Diet
+  ## Раціон
 
-  - Can ONLY eat meat.
-  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic).
+  - Можуть їсти ЛИШЕ м'ясо.
+  - Отруюються теоброміном (шоколад, чай, кава) та алицином (цибуля, часник).
 
-  ## Benefits
+  ## Переваги
 
-  - Their strong jaws rival even an Oni in strength, dealing a large amount of Piercing damage.
-  - They can sense if most species are bleeding, puddles of blood, or containers of blood.
-  - Well-adapted to dark, deep environments, they take [color=#1e90ff]10% less Blunt and Cold damage[/color].
-  - They can breathe both oxygen and water vapor.
+  - Їхні потужні щелепи за силою змагаються навіть з оні, завдаючи великої кількості проколювальної шкоди.
+  - Вони відчувають, коли більшість видів кровоточать, а також калюжі крові чи контейнери з кров'ю.
+  - Добре адаптовані до темних глибоких середовищ, вони отримують [color=#1e90ff]на 10% менше тупої та холодової шкоди[/color].
+  - Вони можуть дихати і киснем, і водяною парою.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - They take [color=#ffa500]10% more Slash damage[/color].
-  - They get thirsty twice as fast. That's faster than a Diona!
-  - When thirst falls to "Parched" they begin to suffocate. Have water handy!
-  - Saline is too salty, and hydrates them much less.
-  - Their lungs are integrated with their gills and can not be removed.
+  - Вони отримують [color=#ffa500]на 10% більше рубаної шкоди[/color].
+  - Спрага на них нападає вдвічі швидше. Це швидше, ніж у діони!
+  - Коли спрага досягає рівня «Сильна спрага», вони починають задихатися. Тримайте воду під рукою!
+  - Фізрозчин для них занадто солоний і зволожує їх значно менше.
+  - Їхні легені інтегровані з зябрами і не можуть бути видалені.
 
 </Document>

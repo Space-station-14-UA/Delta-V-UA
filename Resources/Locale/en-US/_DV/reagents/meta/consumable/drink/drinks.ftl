@@ -1,32 +1,32 @@
-reagent-name-kvass = kvass
-reagent-desc-kvass = A cool refreshing drink with a taste of socialism.
+reagent-name-kvass = квас
+reagent-desc-kvass = Прохолодний освіжаючий напій із присмаком соціалізму.
 
-reagent-name-gunmetal = gunmetal
-reagent-desc-gunmetal = A controversial drink first mixed by Solus Cream, renowned as the first bartender to serve welding fuel in a cocktail - without losing their liquor license.
+reagent-name-gunmetal = гарматний метал
+reagent-desc-gunmetal = Суперечливий напій, уперше змішаний Солус Крім — відомим як перший бармен, який подав зварювальне пальне у коктейлі, не втративши ліцензії на продаж алкоголю.
 
-reagent-name-lemondrop = lemon drop
-reagent-desc-lemondrop = A simple, tangy, and tasty drink consisting of lemon, vodka, and simple syrup. Refreshing!
+reagent-name-lemondrop = лимонна крапелька
+reagent-desc-lemondrop = Простий, терпкий і смачний напій із лимона, горілки та цукрового сиропу. Освіжає!
 
-reagent-name-greengrass = green grass
-reagent-desc-greengrass = Green grass, or grüne wiese, is a peculiar green cocktail hailing from the now dissolved GDR. Popular amongst the disillusioned and disingenuous alike.
+reagent-name-greengrass = зелена галявина
+reagent-desc-greengrass = Зелена галявина, або grüne wiese, — своєрідний зелений коктейль, що походить із вже неіснуючої НДР. Популярний серед розчарованих і нещирих однаково.
 
-reagent-name-daiquiri-deltav = modern daiquiri
-reagent-desc-daiquiri-deltav = A sweet mix of deadrum and lime, a favourite of writers and politicians.
+reagent-name-daiquiri-deltav = сучасний дайкірі
+reagent-desc-daiquiri-deltav = Солодка суміш штовхака та лайма, улюблениця письменників і політиків.
 
-reagent-name-arsonistsbrew = arsonist's brew
-reagent-desc-arsonistsbrew = Take a sip and laugh, while you watch your world burn.
+reagent-name-arsonistsbrew = зелья підпальника
+reagent-desc-arsonistsbrew = зроби ковток і смійся, поки дивишся, як твій світ горить.
 
-reagent-name-healthviolation = health code violation
-reagent-desc-healthviolation = Allegedly it's a cocktail. The warning cone motif seems apt.
+reagent-name-healthviolation = порушення санітарних норм
+reagent-desc-healthviolation = Стверджують, що це коктейль. Мотив з попереджувальним конусом здається доречним.
 
-reagent-name-mothamphetamine = mothamphetamine
-reagent-desc-mothamphetamine = A strangely... fuzzy drink. It has a chaotic aura.
+reagent-name-mothamphetamine = метамфетамін для метеликів
+reagent-desc-mothamphetamine = Дивно... пухнастий напій. Він має хаотичну ауру.
 
-reagent-name-double-ice-cream = double ice cream
-reagent-desc-double-ice-cream = Ice cream, but now with even more ice cream on top. It doesn't get any sweeter than this!
+reagent-name-double-ice-cream = подвійне морозиво
+reagent-desc-double-ice-cream = Морозиво, але тепер з ще більшою кількістю морозива зверху. Солодше вже не буває!
 
-reagent-name-lemon-lime-bitters = lemon lime bitters
-reagent-desc-lemon-lime-bitters = Western Australians love this shit.
+reagent-name-lemon-lime-bitters = лимон-лайм з бітером
+reagent-desc-lemon-lime-bitters = Західні австралійці люблять цю штучку.
 
-reagent-name-coffee-nocaf = nocaf coffee
-reagent-desc-coffee-nocaf = A drink made from brewed chicory and figs. Contains no caffeine.
+reagent-name-coffee-nocaf = кава «ноцаф»
+reagent-desc-coffee-nocaf = Напій із завареного цикорію та інжиру. Не містить кофеїну.

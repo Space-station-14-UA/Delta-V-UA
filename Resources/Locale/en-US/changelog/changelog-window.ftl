@@ -5,7 +5,7 @@ changelog-author-changed = [color=#EEE]{ $author }[/color] змінено:
 changelog-today = Сьогодні
 changelog-yesterday = Вчора
 changelog-new-changes = Нові оновлення
-changelog-version-unknown = Unknown Version
+changelog-version-unknown = Невідома версія
 changelog-version-tag = { $fork }/{ $version }
 
 changelog-button = Оновлення

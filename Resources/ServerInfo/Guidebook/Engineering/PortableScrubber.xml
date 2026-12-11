@@ -1,21 +1,21 @@
-﻿<Document>
-  # Portable Scrubber
-  The portable scrubber is a portable machine that can be used to scrub the atmosphere in a room.
+<Document>
+  # Портативний скрубер
+  Портативний скрубер — це переносна машина, яку можна використовувати для очищення атмосфери в приміщенні.
   <Box>
     <GuideEntityEmbed Entity="PortableScrubber"/>
   </Box>
 
-  It is invaluable for quickly removing unwanted gasses from a room when regular [textlink="scrubbers" link="AirScrubber"] are working too slow, or when a [textlink="scrubber" link="AirScrubber"] is not present.
+  Він незамінний, коли потрібно швидко прибрати небажані гази з приміщення, а звичайні [textlink="скрубери" link="AirScrubber"] працюють занадто повільно, або коли [textlink="скрубера" link="AirScrubber"] поблизу немає.
 
-  The portable scrubber requires [textlink="power" link="Power"] through a nearby [textlink="LV cable" link="VoltageNetworks"] to function.
+  Для роботи портативному скруберу потрібне [textlink="живлення" link="Power"] через розташований поблизу [textlink="НВ-кабель" link="VoltageNetworks"].
 
-  The portable scrubber automatically starts removing all non-breathable gasses from the room when it is bolted (wrenched) to the floor.
+  Портативний скрубер автоматично починає видаляти всі непридатні для дихання гази з приміщення, як тільки його прикріплено (підтянуто гайковим ключем) до підлоги.
 
-  It will stop scrubbing when unbolted (unwrenched) from the floor or when its internal volume is full. The scrubber has an internal capacity of [color=orange][protodata="PortableScrubber" comp="PortableScrubber" member="Volume"/] liters[/color].
+  Очищення припиняється, коли його відкріплено від підлоги або коли його внутрішній об'єм заповнено. Внутрішня ємність скрубера становить [color=orange][protodata="PortableScrubber" comp="PortableScrubber" member="Volume"/] літрів[/color].
 
-  ## Dumping Waste and Storage
-  The scrubber's internal volume can be emptied by anchoring (wrenching) onto a [textlink="connector" link="GasCanisters"].
+  ## Злив відходів і зберігання
+  Внутрішній об'єм скрубера можна спустошити, прикріпивши його (гайковим ключем) до [textlink="конектора" link="GasCanisters"].
 
-  Stations commonly have a dedicated emptying point to quickly transfer the waste from the scrubber to the station's wastenet.
+  На станціях зазвичай є спеціальна точка зливу, щоб швидко перекачати відходи зі скрубера у стічну мережу станції.
 
 </Document>

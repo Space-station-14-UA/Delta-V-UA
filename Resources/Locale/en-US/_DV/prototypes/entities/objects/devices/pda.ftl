@@ -1,4 +1,4 @@
-ent-SeniorEngineerPDA = engineer mentor PDA
-ent-SeniorResearcherPDA = research mentor PDA
-ent-SeniorPhysicianPDA = physician mentor PDA
-ent-SeniorOfficerPDA = security mentor PDA
+ent-SeniorEngineerPDA = ПДА старшого інженера
+ent-SeniorResearcherPDA = ПДА старшого науковця
+ent-SeniorPhysicianPDA = ПДА старшого лікаря
+ent-SeniorOfficerPDA = ПДА старшого офіцера служби безпеки

@@ -1,0 +1,41 @@
+# Автогенеровані назви/описи сутностей з Entities/Clothing/Ears/headsets.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-ClothingHeadsetCargo = Гарнітура логістики # DeltaV - Logistics Department replacing Cargo
+ent-ClothingHeadsetCargo-desc = Гарнітура, якою користуються працівники постачання.
+ent-ClothingHeadsetMining = Гірнича гарнітура
+ent-ClothingHeadsetMining-desc = Гарнітура, якою користуються шахтарі.
+ent-ClothingHeadsetQM = Гарнітура офіцера логістики # DeltaV - Logistics Department replacing Cargo
+ent-ClothingHeadsetQM-desc = Гарнітура, якою користується офіцер логістики. # DeltaV - Logistics Department replacing Cargo
+ent-ClothingHeadsetCentCom = Гарнітура ЦК
+ent-ClothingHeadsetCentCom-desc = Гарнітура вищих ешелонів Nanotrasen.
+ent-ClothingHeadsetCommand = Гарнітура командування
+ent-ClothingHeadsetCommand-desc = Гарнітура з командним каналом.
+ent-ClothingHeadsetEngineering = Інженерна гарнітура
+ent-ClothingHeadsetEngineering-desc = Гарнітура, щоб інженери балакали, поки станція навколо них горить.
+ent-ClothingHeadsetCE = Гарнітура головного інженера
+ent-ClothingHeadsetCE-desc = Гарнітура головного інженера, щоб ігнорувати всі аварійні виклики.
+ent-ClothingHeadsetMedical = Медична гарнітура
+ent-ClothingHeadsetMedical-desc = Гарнітура для підготовленого персоналу медвідділення.
+ent-ClothingHeadsetCMO = Гарнітура головного лікаря
+ent-ClothingHeadsetCMO-desc = Гарнітура, якою користується головний лікар.
+ent-ClothingHeadsetScience = Гарнітура епистеміки # DeltaV - Epistemics Department replacing Science
+ent-ClothingHeadsetScience-desc = Наукова гарнітура. Як зазвичай. # DeltaV - Epistemics Department replacing Science
+ent-ClothingHeadsetMedicalScience = Гарнітура медичних досліджень
+ent-ClothingHeadsetMedicalScience-desc = Гарнітура — результат шлюбу медицини та науки.
+ent-ClothingHeadsetRobotics = Гарнітура робототехніки
+ent-ClothingHeadsetRobotics-desc = Зроблена спеціально для робототехніків, які не можуть вирішити між відділами.
+ent-ClothingHeadsetRD = Гарнітура містагога # DeltaV - Epistemics Department replacing Science
+ent-ClothingHeadsetRD-desc = Ламарр колись любила це гризти...
+ent-ClothingHeadsetSecurity = Гарнітура безпеки
+ent-ClothingHeadsetSecurity-desc = Цим користується ваша елітна сила безпеки.
+ent-ClothingHeadsetBrigmedic = Гарнітура фельдшера # DeltaV - rename brigmedic to corpsman
+ent-ClothingHeadsetBrigmedic-desc = Гарнітура, що допомагає чути передсмертні хрипи.
+ent-ClothingHeadsetService = Гарнітура обслуговування
+ent-ClothingHeadsetService-desc = Гарнітура персоналу обслуговування, завдання якого — тримати станцію ситою, щасливою та чистою.
+ent-ClothingHeadsetFreelance = Гарнітура фрилансера
+ent-ClothingHeadsetFreelance-desc = Цим користується кочова група фрилансерів.
+ent-ClothingHeadsetWizard = Гарнітура чарівника
+ent-ClothingHeadsetWizard-desc = Гарнітура, якою користуються грізні космічні чарівники.
+ent-ClothingHeadsetNinja = Зелена гарнітура
+ent-ClothingHeadsetNinja-desc = Хто міг відмовитися носити цей стильний чорно-зелений аксесуар?

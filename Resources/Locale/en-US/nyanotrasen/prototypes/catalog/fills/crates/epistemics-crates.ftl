@@ -1,2 +1,2 @@
-ent-CrateHolyWaterKit = DIY holy water crate
-    .desc = For when undeads or vampires becomes a real problem and you'd rather keep them at bay.
+ent-CrateHolyWaterKit = Ящик для святої води своїми руками
+    .desc = На випадок, якщо нежить чи вампіри стають справжньою проблемою, а ви волієте тримати їх на відстані.

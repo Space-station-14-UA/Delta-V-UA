@@ -1,1 +1,1 @@
-ghost-role-information-DVSyndiCat-description = You're the faithful trained pet of syndicate operatives. Serve your master to the death!
+ghost-role-information-DVSyndiCat-description = Ви — вірний дресований улюбленець синдикатських оперативників. Служте своєму господареві до смерті!

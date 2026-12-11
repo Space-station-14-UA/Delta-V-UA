@@ -1,15 +1,15 @@
 <Document>
-  # Allulalo
+  # Алулало
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceAllulalo" Caption=""/>
   </Box>
 
-  [color=red]Caution! This species has several SEVERELY limiting game mechanics and is only recommended for highly experienced players. Some jobs and tasks may be difficult or impossible to perform by yourself with only one hand.[/color]
+  [color=red]Обережно! Цей вид має кілька ДУЖЕ обмежувальних ігрових механік і рекомендований лише дуже досвідченим гравцям. Деякі завдання та роботи можуть бути складними чи взагалі неможливими для виконання поодинці, лише однією рукою.[/color]
 
-  Allulalo are a reclusive species of saurians native to the IMP-sector outer nebulae. They are rarely seen, preferring to conceal their cities deep inside asteroid fields and mask their movements with stealth fields or radio jammers. Although investigations into whether they pose a security risk to nearby stations is ongoing, successful agreements have been brokered to enable small-scale contact and occasional employment of Allulalo among Nanotrasen staff.
+  Алулало — замкнений вид зауропсид, рідних для зовнішніх туманностей IMP-сектора. Їх рідко можна побачити: вони воліють ховати свої міста глибоко в астероїдних полях і маскувати свої пересування за допомогою стелс-полів чи радіоперешкод. Хоча розслідування того, чи становлять вони загрозу безпеці для навколишніх станцій, триває, були успішно укладені угоди, що дозволяють контакт у малих масштабах і епізодичне наймання алулало серед персоналу Nanotrasen.
 
-  Observation records confirm higher land-speeds than traditionally seen among humanoids, but the unusual, pentafurcated beak they use for manipulating in the place of traditional "hands" seems to [color=#ffa500]prevent them from wielding any large weaponry.[/color] Their height also makes them unable to interface with most NT standard devices, and they are frequently seen [color=#ffa500]standing on chairs and tables or using anti-gravity technology to reach the controls.[/color]
+  Записи спостережень підтверджують вищу швидкість пересування по землі, ніж традиційно спостерігається серед гуманоїдів, але їхній незвичний п'ятироздільний дзьоб, яким вони маніпулюють замість звичайних «рук», схоже, [color=#ffa500]заважає їм тримати будь-яку велику зброю.[/color] Їхній зріст також робить неможливим використання більшості стандартних пристроїв NT, і їх часто можна побачити [color=#ffa500]стоячими на стільцях і столах або такими, що використовують антигравітаційні технології, щоб дотягнутися до панелей керування.[/color]
 
   <Box>
     <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
@@ -17,37 +17,37 @@
     <GuideEntityEmbed Entity="Autolathe" Caption=""/>
   </Box>
 
-  # Biology
+  # Біологія
 
-  Allulalo have hollow bones, which results in them taking [color=#ffa500]15% more Blunt, Slash, and Piercing damage[/color]. They are also [color=#ffa500]25% more vulnerable to stuns, and their low body mass causes them to be thrown farther by impacts[/color].
+  В алулало порожнисті кістки, через що вони отримують [color=#ffa500]на 15% більше тупої, колючої та ріжучої шкоди[/color]. Вони також [color=#ffa500]на 25% вразливіші до оглушення, а їхня низька маса тіла змушує їх відлітати далі від ударів[/color].
 
-  Allulalo also have hyperactive hearts, which results in them [color=#ffa500]metabolising Medicine, Poisons and Narcotics 50% faster[/color]. Their heart's already-strained musculature also causes speed-increasing reagents to be [color=#ffa500]Significantly less effective.[/color], as well as causing them to burn energy faster and become [color=#ffa500]hungry and thirsty sooner than their peers[/color].
+  В алулало також гіперактивні серця, через що вони [color=#ffa500]метаболізують ліки, отрути та наркотики на 50% швидше[/color]. Уже перенапружена мускулатура їхнього серця також робить прискорювальні реагенти [color=#ffa500]значно менш ефективними.[/color], а ще змушує їх швидше витрачати енергію та [color=#ffa500]голодніти й відчувати спрагу раніше за інших[/color].
 
-  It is easy to underestimate Allulalo due to these drawbacks, but they have a major strength: [color=#1e90ff]They are incredibly mobile, and can easily outpace most humanoid species[/color].
+  Через ці недоліки алулало легко недооцінити, але у них є головна сила: [color=#1e90ff]вони надзвичайно рухливі й легко випереджають більшість гуманоїдних видів[/color].
 
-  Allulalo are also in unique posession of a highly methylated bloodstream. Due to this, [color=#1e90ff]their blood naturally evaporates on its own[/color], as well as making them [color=#1e90ff]remarkably heavyweight drinkers[/color] for their body weight.
+  Алулало також унікально володіють сильно метильованою кров'ю. Через це [color=#1e90ff]їхня кров природно випаровується сама по собі[/color], а ще вони є [color=#1e90ff]вражаюче стійкими до алкоголю[/color] для своєї ваги.
 
-  In addition to their methylated blood, their beak saliva contains [color=#1e90ff]small amounts[/color] of the [color=#1e90ff]blood clotting agent and adreno-stimulant ethanotoxin[/color]. Allulalo have been recorded biting eachother in critical situations in order to clot wounds and boost adrenaline, but there appears to be [color=#ffa500]a lengthy delay to the toxin replenishing after repeated use[/color].
+  Крім метильної крові, слина їхніх дзьобів містить [color=#1e90ff]невеликі кількості[/color] [color=#1e90ff]кровозсувного агента та адреностимулятора етанотоксину[/color]. Було зафіксовано, як алулало кусають одне одного в критичних ситуаціях, щоб зупинити кровотечу та підняти адреналін, але, схоже, [color=#ffa500]після повторного використання токсин поповнюється лише за тривалий час[/color].
 
   <Box>
     <GuideEntityEmbed Entity="DrinkAbsintheBottleFull" Caption=""/>
   </Box>
 
-  # Physical Strength
+  # Фізична сила
 
-  Allulalo have naturally lower body mass due to their small stature, and as such have difficulty dragging things larger than themselves.
+  Алулало мають природно нижчу масу тіла через свій малий зріст, і тому їм важко перетягувати предмети, більші за них самих.
 
-  Additionally, their smaller size [color=#1e90ff]allows them to pilot VIMs[/color].
+  Крім того, їхній менший розмір [color=#1e90ff]дозволяє їм пілотувати VIM-и[/color].
 
   <Box>
     <GuideEntityEmbed Entity="MechVimBattery" Caption=""/>
   </Box>
 
-  ## Allulalo Naming Conventions
+  ## Правила іменування алулало
 
-  Allulalo names are comprised of two parts. The first half is similar in function to a human's, while the last half is a conjunction of the first syllables of both of their parent's names.
-  For example:
-  - Halio Hera-Nofa
-  - Sadita Ona-Rona
-  - Unira Lota-Pota
+  Імена алулало складаються з двох частин. Перша половина подібна за функцією до людського імені, тоді як остання половина — це поєднання перших складів імен обох їхніх батьків.
+  Наприклад:
+  - Галіо Гера-Нофа
+  - Садіта Она-Рона
+  - Уніра Лота-Пота
 </Document>

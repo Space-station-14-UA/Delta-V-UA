@@ -1,75 +1,75 @@
 <Document>
-  # Internal Affairs Agent
+  # Агент внутрішніх справ
 
   <Box>
-    [color=#999999][italic]"CENTRAL COMMAND EMPLOYEE PROMOTION TO INTERNAL SECURITY HAS BEEN PROCESSED."[/italic][/color]
+    [color=#999999][italic]"ПІДВИЩЕННЯ ПРАЦІВНИКА ЦЕНТРАЛЬНОГО КОМАНДУВАННЯ ДО ВНУТРІШНЬОЇ БЕЗПЕКИ ОБРОБЛЕНО."[/italic][/color]
   </Box>
   <Box>
-    [color=#999999][italic]"ALL DAMAGES WILL BE SUBTRACTED FROM YOUR ACCOUNTS."[/italic][/color]
+    [color=#999999][italic]"УСІ ЗБИТКИ БУДУТЬ ВИРАХОВАНО З ВАШИХ РАХУНКІВ."[/italic][/color]
   </Box>
   <Box>
-    [color=#999999][italic]"STAND BY FOR ORDERS."[/italic][/color]
+    [color=#999999][italic]"ОЧІКУЙТЕ НА НАКАЗИ."[/italic][/color]
   </Box>
   <Box>
     <GuideEntityEmbed Entity="PosterLegitNanotrasenLogo" Caption=""/>
   </Box>
-  You're an agent for [color=#204cc7]NanoTrasen[/color], sent here to do some dirty work for them. [color=cyan]The only thing your employers ask of you is to limit the damage you cause to other employees or company property.[/color] Otherwise, you're going to be billed for it.
+  Ви — агент [color=#204cc7]NanoTrasen[/color], надісланий сюди, щоб робити за них брудну роботу. [color=cyan]Єдине, чого вимагають від вас роботодавці, — обмежувати шкоду, яку ви завдаєте іншим працівникам чи майну компанії.[/color] Інакше вам виставлять рахунок.
 
-  [color=red]Remember, no one likes a snitch,[/color] so revealing to others that you work for the Big Man won't do you any favors. Keep your agenda hidden.
+  [color=red]Пам'ятайте, ніхто не любить стукачів,[/color] тому розкривати іншим, що ви працюєте на Великого Боса, вам на користь не піде. Тримайте свою мету в таємниці.
 
-  ##Your Tools
-  To help you complete your objectives effectively, you've been given a [bold]CentComm radio implanter[/bold] and [bold]NanoTrasen's uplink, named "NanoLink."[/bold]
+  ##Ваші інструменти
+  Щоб допомогти вам ефективно виконувати цілі, вам видали [bold]імплантер радіо ЦК[/bold] та [bold]ап лінк NanoTrasen під назвою «NanoLink».[/bold]
 
-  NanoLink offers items to help you deceive your fellow co-workers or keep an ear or eye on them. It should be useful for your tasks!
+  NanoLink пропонує предмети, які допоможуть вам обманювати колег або тримати вухо й око на них. Це має стати в пригоді для ваших завдань!
 
-  As for your radio implant, there might be another agent active, and you can easily communicate with them by using your radio with [color=cyan]:y[/color]
+  Що стосується радіоімпланту, то, можливо, активний ще один агент, і ви можете легко зв'язатися з ним, використовуючи радіо з частотою [color=cyan]:y[/color]
 
-  You can also contact your [bold]handler[/bold], [color=green]Central Command[/color]. They might give you a hand with some things, but don't rely on it.
+  Також ви можете зв'язатися зі своїм [bold]куратором[/bold], [color=green]Центральним Командуванням[/color]. Вони можуть допомогти вам у деяких речах, але не розраховуйте на це.
 
-  ##Getting Someone Fired
-  [italic]A certain employee might've gotten too comfortable in their position, which could potentially spell bad news for NanoTrasen. Help them explore other job opportunities.[/italic]
+  ##Звільнити когось
+  [italic]Певний працівник, можливо, задивився на своє місці, що може обернутися поганими новинами для NanoTrasen. Допоможіть йому розглянути інші можливості працевлаштування.[/italic]
 
-  Getting someone fired might be easy or difficult, depending on their job. If they're a janitor, it should be easy, but if they're a Command member, it might be harder (especially if it's the Captain).
+  Звільнити когось може бути легко чи важко, залежно від його посади. Якщо це прибиральник, має бути легко, а якщо член Командування — може бути важче (особливо якщо це Капітан).
 
-  However, making up a reason shouldn't be too hard. Writing a "credible" report about their breach of [textlink="The Company Policy" link="companyPolicies"] or their behavior might help if you spy on them. Otherwise, putting them in a bad spot that you've made up might do the trick too. Convincing them to wear Syndicate clothing would make their bosses [italic]very happy![/italic]
+  Проте придумати причину не складно. Написати «правдоподібний» рапорт про порушення ним [textlink="Політики компанії" link="companyPolicies"] або про його поведінку може допомогти, якщо ви за ним шпигуєте. Інакше можна підставити його в ситуації, яку ви самі й організували. Переконати його вдягнути одяг Синдикату дуже [italic]порадує[/italic] його начальство!
 
-  ##Getting Someone Framed
-  [italic]Someone has gotten on NanoTrasen's bad side. They need you to ensure that they end up in prison.[/italic]
+  ##Обмовити когось
+  [italic]Хтось став на поганий бік NanoTrasen. Вони потребують вас, щоб ця особа опинилася у в'язниці.[/italic]
 
-  Framing someone sounds harder than it looks, especially when you don't have easy access to contraband. Still, your ingenuity might come in handy. [color=cyan]Remember, they need to end up in prison at Midpoint.[/color]
-  - [bold]Spy on your target, and watch for any opportunities or moments where they commit something illegal, or make them commit something illegal.[/bold] Maybe a clown is willing to pick a fight with them, so you can falsely report that the target started it?
-  - [bold]Use the environment to your advantage.[/bold] Was there sabotage or an explosion going off? You'd better inform the Security Officer about a [italic]certain suspicious individual you saw.[/italic]
+  Обмовити когось звучить важче, ніж є насправді, особливо коли у вас немає легкого доступу до контрабанди. Але ваша винахідливість може стати в пригоді. [color=cyan]Пам'ятайте, особа має опинитися у в'язниці Мідпойнту.[/color]
+  - [bold]Шпигуйте за ціллю та стежте за будь-якими можливостями чи моментами, коли вона скоює щось протизаконне, або змусьте її скоїти щось протизаконне.[/bold] Можливо, клоун охоче задере бійку з нею, і ви зможете хибно донести, що це ціль почала першою?
+  - [bold]Використовуйте оточення на свою користь.[/bold] Був саботаж чи вибух? Тоді краще повідомте офіцера служби безпеки про [italic]певну підозрілу особу, яку ви бачили.[/italic]
 
-  Remember, security is usually dumber (or smarter) than they seem. They might be too busy with their jobs to remember your face, but they might remember your small clue. Hell, you could become the Detective's best informant. Just try not to overdo it. The station might wise up to your antics. [italic]You need to SELL your lie effectively![/italic]
+  Пам'ятайте, безпека зазвичай тупіша (або розумніша), ніж здається. Вони можуть бути надто зайняті роботою, щоб запам'ятати ваше обличчя, але можуть запам'ятати вашу маленьку підказку. Булинь, ви можете стати найкращим інформатором детектива. Тільки не перегинайте. Станція може розкусити ваші витівки. [italic]Вам треба ЕФЕКТИВНО продати свою брехню![/italic]
 
-  ##Auditing a Department
-  [italic]NanoTrasen needs you to check how their valued departments operate.[/italic]
+  ##Аудит департаменту
+  [italic]NanoTrasen потребує вас, щоб перевірити, як працюють їхні цінні департаменти.[/italic]
 
 
-  Auditing a department is a very open-ended objective. How it's done, and how much is done, is entirely up to you, [bold]but Central Command needs that report from you.[/bold]
+  Аудит департаменту — дуже гнучка ціль. Як це робити і скільки — повністю вирішувати вам, [bold]але Центральне Командування потребує від вас того звіту.[/bold]
 
-  You should probably write your report on a [bolditalic]station report paper[/bolditalic], available through your NanoLink! [italic]Anything written on it will appear in the “Station Report” tab on the round-end screen.[/italic]
-  <GuideEntityEmbed Entity="NanoRepStationReport" Caption="Station Report Paper"/>
+  Звіт варто написати на [bolditalic]станційному бланку звіту[/bolditalic], доступному через ваш NanoLink! [italic]Усе написане на ньому з'явиться у вкладці «Звіт станції» на екрані завершення раунду.[/italic]
+  <GuideEntityEmbed Entity="NanoRepStationReport" Caption="Звіт станції"/>
 
-  - Inspect your chosen department! You might find certain infractions or SOP breaches.
-  - Test the department's reaction time. Breaking into bridge and seeing how fast Security can escort you out will work. Cutting power to Logistics just to see how long it takes Engineering to figure out the problem also helps.
+  - Перевірте обраний департамент! Можливо, ви знайдете певні порушення чи відхилення від СОП.
+  - Перевірте швидкість реакції департаменту. Проникнути на місток і подивитися, як швидко безпека вас витріщає, — чудовий спосіб. Вимкнути енергію логістики, лише щоб побачити, скільки часу знадобиться інженерії, щоб знайти проблему, теж допомагає.
 
-  You're the auditor! Figure out what's MOST important to audit.
+  Ви аудитор! Самі визначте, що найважливіше перевірити.
 
-  ##Defunding a Department
-  [italic]NanoTrasen needs a good reason why overfunding certain departments is a bad idea.[/italic]
+  ##Лішити департамент фінансування
+  [italic]NanoTrasen потребує хорошої причини, чому перенасичувати певні департаменти фінансуванням — погана ідея.[/italic]
 
-  Your job is to pick a department of your choosing and ensure that its department budget is nearly empty by the end of the shift.
+  Ваше завдання — обрати департамент на свій розсуд і переконатися, що до кінця зміни його бюджет майже порожній.
 
-  You can either secretly pocket all of the money or waste their funds on entirely useless things. If they don't have the cash, you can also ensure that the department starts lacking certain things, like chairs or even consoles!
+  Ви можете або таємно привласнити всі гроші, або витратити їхні кошти на абсолютно марні речі. Якщо у них немає грошей, можна також переконатися, що департамент почне відчувати брак певних речей, як-от стільців чи навіть консолей!
 
-  - Withdrawing cash from the ordering console usually leaves a big radio announcement saying who did it. Limit your withdrawals or use someone else's ID to take it.
-  - People are going to notice if certain important objects go missing from their departments, which can attract unwanted attention. Start small and work from there. Use distractions to your advantage and try to keep things unnoticed.
+  - Зняття готівки з консолі замовлень зазвичай супроводжується великою трансляцією в радіо про те, хто це зробив. Обмежуйте зняття або використовуйте чужу ID-картку.
+  - Люди помітять, якщо з їхніх департаментів зникатимуть важливі предмети, що може привернути небажану увагу. Почніть з малого і розвивайтеся звідти. Використовуйте відволікання на свою користь і намагайтеся, щоб усе лишилося непоміченим.
 
-  Remember, some departments might be easier to defund than others. While defunding the Justice department would be easy, it would be more impressive to defund Security.
+  Пам'ятайте, деякі департаменти лишити без фінансування легше, ніж інші. Лішити департамент юстиції легко, але лишити без фінансування службу безпеки буде вражаючіше.
 
-  ##Getting Called by Your Handler
-  From time to time, you might get a small request from [color=green]Central Command Officials[/color] to do some extra work. While it's [italic]not mandatory[/italic] to complete them, they might be willing to help you out later if you help them now.
+  ##Виклик від куратора
+  Час від часу ви можете отримувати невеликі прохання від [color=green]посадовців Центрального Командування[/color] зробити додаткову роботу. Хоча виконувати їх [italic]не обов'язково[/italic], вони можуть бути готові допомогти вам пізніше, якщо ви допоможете їм зараз.
 
-  However, if you're [italic]looking[/italic] for extra work, contacting your superiors is always an option!
+  Проте, якщо ви [italic]шукаєте[/italic] додаткову роботу, звернення до начальства — завжди варіант!
 </Document>

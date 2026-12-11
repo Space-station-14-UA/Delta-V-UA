@@ -1,119 +1,119 @@
 <Document>
-# Alert Procedure
-Alert levels exist on the station to advise the crew at-large of the state of the station's overall security or well-being. Setting an alert level via the communications computer is an immediate action, so it is often done after sending a message to the crew.
+# Процедура тривоги
+Рівні тривоги існують на станції, щоб інформувати весь екіпаж про загальний стан безпеки або благополуччя станції. Встановлення рівня тривоги через комунікаційний комп'ютер є негайною дією, тому зазвичай це роблять після надсилання повідомлення екіпажу.
 <Box>
-<GuideEntityEmbed Entity="ComputerComms" Caption="This sets the alert level."/>
-<GuideEntityEmbed Entity="EmergencyLight" Caption="This displays the alert level."/>
+<GuideEntityEmbed Entity="ComputerComms" Caption="Це встановлює рівень тривоги."/>
+<GuideEntityEmbed Entity="EmergencyLight" Caption="Це показує рівень тривоги."/>
 </Box>
-On Delta-V, there are some restrictions on when certain alert levels can be used. They should be somewhat intuitive, but they are elaborated on as follows:
+На Delta-V існують певні обмеження на те, коли можна використовувати певні рівні тривоги. Вони мають бути дещо інтуїтивними, але наведені нижче детальніше:
 
-## Code Green
-[color=#7cfc00]The normal operating procedure. There is no currently known threat to the ship, nor crew.[/color]
-- [color=#a4885c]Chain of Command (COC)[/color]: Commanding Officer (CO), Department Heads, Supervisory Roles
-- [color=#a4885c]Armory Policy[/color]: Concealed carry of lethal long arms, heavy energy based weapons and carry of shields may be authorized on a strictly temporary basis for pest control only. Security personnel with armory access may open carry weaponry in security or conceal carry at all times.
-- [color=#a4885c]Discipline[/color]: Report to supervisor for general orders.
-- [color=#a4885c]Secure Areas[/color]: Secure areas unbolted and accessible to all authorized personnel. HSAs and areas with an expectation of privacy, such as bedrooms, dorms, or medical treatment facilities, may be bolted as needed.
-- [color=#a4885c]Medical[/color]: Binary suit sensors recommended at a minimum.
-- [color=#a4885c]Engineering[/color]: Report to supervisor for general orders.
-- [color=#a4885c]Rules of Engagement (ROE)[/color]: Engage with minimal force required; prioritize de-escalation whenever possible.
+## Зелений код
+[color=#7cfc00]Звичайний режим роботи. Наразі немає відомих загроз ані для корабля, ані для екіпажу.[/color]
+- [color=#a4885c]Ланцюг командування (COC)[/color]: Командувач (CO), голови відділів, наглядові ролі
+- [color=#a4885c]Політика озброєння[/color]: Приховане носіння смертельної довгоствольної зброї, важкої енергетичної зброї та носіння щитів може бути дозволене суто тимчасово і лише для боротьби зі шкідниками. Персонал служби безпеки з доступом до збройової може носити зброю відкрито в службі безпеки або приховано будь-коли.
+- [color=#a4885c]Дисципліна[/color]: З'являйтеся до свого керівника для загальних наказів.
+- [color=#a4885c]Захищені зони[/color]: Захищені зони незачинені та доступні для всього дозволеного персоналу. Зони високої безпеки (ЗВБ) та зони з очікуванням приватності, як-от спальні, гуртожитки або медичні заклади, можуть зачинятися за потреби.
+- [color=#a4885c]Медицина[/color]: Як мінімум рекомендовані двійкові датчики скафандра.
+- [color=#a4885c]Інженерія[/color]: З'являйтеся до свого керівника для загальних наказів.
+- [color=#a4885c]Правила застосування сили (ROE)[/color]: Застосовуйте мінімальну потрібну силу; надавайте перевагу деескалації щоразу, коли це можливо.
 
-## Code Blue
-[color=#0000FF]Elevated alert status. There is an ongoing, known, or suspected security threat to the NanoTrasen vessel or its crew.[/color]
-- [color=#a4885c]COC[/color]: CO, Head of Security, Department Heads, Supervisory Roles
-- [color=#a4885c]Armory Policy[/color]: Issuing of threat-proportional lethal weapons and open carry of weaponry permitted for all authorised entities. Body armour mandatory for Security personnel.
-- [color=#a4885c]Discipline[/color]: Report to supervisor for general orders. Searching individuals suspected of committing a crime is encouraged.
-- [color=#a4885c]Secure Areas[/color]: Secure areas unbolted unless affected by known threats. Bolting HSAs recommended.
-- [color=#a4885c]Medical[/color]: Binary suit sensors recommended at a minimum. EVA suits recommended for emergency responders, functioning internals and PPE heavily advised.
-- [color=#a4885c]Engineering[/color]: EVA suits recommended for engineers.
-- [color=#a4885c]ROE[/color]: Engage with minimal force; non-lethal weapons may be used freely based on threat and compliance.
+## Синій код
+[color=#0000FF]Підвищений статус тривоги. Існує поточна, відома або підозрювана загроза безпеці для судна NanoTrasen або його екіпажу.[/color]
+- [color=#a4885c]COC[/color]: CO, голова служби безпеки, голови відділів, наглядові ролі
+- [color=#a4885c]Політика озброєння[/color]: Видавання смертельної зброї, пропорційної загрозі, і відкрите носіння зброї дозволені для всіх дозволених осіб. Захисна броня обов'язкова для персоналу служби безпеки.
+- [color=#a4885c]Дисципліна[/color]: З'являйтеся до свого керівника для загальних наказів. Обшук осіб, підозрюваних у вчиненні злочину, заохочується.
+- [color=#a4885c]Захищені зони[/color]: Захищені зони незачинені, якщо не зачеплені відомими загрозами. Зачинення ЗВБ рекомендовано.
+- [color=#a4885c]Медицина[/color]: Як мінімум рекомендовані двійкові датчики скафандра. Для аварійних реагувальників рекомендовані скафандри EVA, а справні внутрішні балони та ЗІЗ настійно рекомендовані.
+- [color=#a4885c]Інженерія[/color]: Для інженерів рекомендовані скафандри EVA.
+- [color=#a4885c]ROE[/color]: Застосовуйте мінімальну силу; несмертельну зброю можна вільно використовувати залежно від загрози і покори.
 
-## Code Red
-[color=#ff0000]Emergency alert status. There are multiple major emergency situations ongoing, or a major security emergency affecting the station.[/color]
-- [color=#a4885c]COC[/color]: CO, Security Personnel, Department Heads, Supervisory Roles
-- [color=#a4885c]Armory Policy[/color]: Issuing of lethal weapons heavily recommended. Body armour and helmets mandatory for Security personnel.
-- [color=#a4885c]Discipline[/color]: Report to supervisor for general orders. Protection of personnel prioritized over body and department searches.
-- [color=#a4885c]Secure Areas[/color]: All HSAs recommended to be bolted and under guard. Secure areas unbolted unless affected by known threats.
-- [color=#a4885c]Medical[/color]: Full suit sensors heavily advised. EVA suits and functioning internals heavily advised for emergency responders.
-- [color=#a4885c]Engineering[/color]: EVA suits heavily advised for engineers. Make emergency internals easily accessible.
-- [color=#a4885c]ROE[/color]: Engage with adequate force to safely subdue suspects, dependent on threat and compliance. Lethal force is permitted to effect arrests against evasive targets.
+## Червоний код
+[color=#ff0000]Аварійний статус тривоги. Триває кілька великих надзвичайних ситуацій, або велика надзвичайна ситуація безпеки, що зачіпає станцію.[/color]
+- [color=#a4885c]COC[/color]: CO, персонал служби безпеки, голови відділів, наглядові ролі
+- [color=#a4885c]Політика озброєння[/color]: Видавання смертельної зброї настійно рекомендовано. Захисна броня та шоломи обов'язкові для персоналу служби безпеки.
+- [color=#a4885c]Дисципліна[/color]: З'являйтеся до свого керівника для загальних наказів. Захист персоналу має пріоритет над обшуками тіл і відділів.
+- [color=#a4885c]Захищені зони[/color]: Усі ЗВБ рекомендовано зачинити та поставити під охорону. Захищені зони незачинені, якщо не зачеплені відомими загрозами.
+- [color=#a4885c]Медицина[/color]: Повні датчики скафандра настійно рекомендовані. Для аварійних реагувальників настійно рекомендовані скафандри EVA та справні внутрішні балони.
+- [color=#a4885c]Інженерія[/color]: Для інженерів настійно рекомендовані скафандри EVA. Забезпечте легкий доступ до аварійних внутрішніх балонів.
+- [color=#a4885c]ROE[/color]: Застосовуйте достатню силу для безпечного приборкання підозрюваних, залежно від загрози і покори. Смертельна сила дозволена для затримання ухиляючихся цілей.
 
-## Code Violet
-[color=#7f00ff]Elevated alert status. There is a serious viral outbreak, ongoing major death event, or there is another significant medical emergency.[/color]
-- [color=#a4885c]COC[/color]: CO, Chief Medical Officer, Medical Personnel, Department Heads, Supervisory Roles
-- [color=#a4885c]Armory Policy[/color]: Issuing of lethal weapons disadvised. Standard stab-and bullet-resistant equipment recommended for Security personnel. Biohazard gear advised.
-- [color=#a4885c]Discipline[/color]: Report to supervisor for orders. Non-medical personnel should ensure they do not interfere with medical staff. Security should seek to aid medical staff where possible.
-- [color=#a4885c]Secure Areas[/color]: Secure areas unbolted. HSAs and areas with an expectation of privacy, such as bedrooms, dorms, or medical treatment facilities, may be bolted as needed.
-- [color=#a4885c]Medical[/color]: Report to supervisor for orders. Full suit sensors heavily advised. EVA suits recommended for emergency responders, functioning internals and PPE heavily advised.
-- [color=#a4885c]Engineering[/color]: Report to supervisor for general orders.
-- [color=#a4885c]ROE[/color]: Engage with minimal force; prioritize de-escalation whenever possible.
+## Фіолетовий код
+[color=#7f00ff]Підвищений статус тривоги. Серйозний спалах вірусу, триває велика подія масової смертності або інша значна медична надзвичайна ситуація.[/color]
+- [color=#a4885c]COC[/color]: CO, головний лікар, медичний персонал, голови відділів, наглядові ролі
+- [color=#a4885c]Політика озброєння[/color]: Видавання смертельної зброї не рекомендовано. Для персоналу служби безпеки рекомендоване стандартне сплеско- та кулестійке спорядження. Рекомендовано протибіологічний захист.
+- [color=#a4885c]Дисципліна[/color]: З'являйтеся до свого керівника за наказами. Немедичний персонал має не заважати медичному персоналу. Служба безпеки має за можливості допомагати медикам.
+- [color=#a4885c]Захищені зони[/color]: Захищені зони незачинені. ЗВБ та зони з очікуванням приватності, як-от спальні, гуртожитки або медичні заклади, можуть зачинятися за потреби.
+- [color=#a4885c]Медицина[/color]: З'являйтеся до свого керівника за наказами. Повні датчики скафандра настійно рекомендовані. Для аварійних реагувальників рекомендовані скафандри EVA, справні внутрішні балони та ЗІЗ настійно рекомендовані.
+- [color=#a4885c]Інженерія[/color]: З'являйтеся до свого керівника для загальних наказів.
+- [color=#a4885c]ROE[/color]: Застосовуйте мінімальну силу; надавайте перевагу деескалації щоразу, коли це можливо.
 
-## Code Yellow
-[color=#ffff00]Elevated alert status. There is a major issue with the atmospheric system, the station has suffered/is about to suffer significant damage, or there is another significant engineering emergency.[/color]
-- [color=#a4885c]COC[/color]: CO, Chief Engineer, Engineering Personnel, Department Heads, Supervisory Roles
-- [color=#a4885c]Armory Policy[/color]: Issuing of lethal weapons disadvised. EVA protection heavily advised for all personnel.
-- [color=#a4885c]Discipline[/color]: Report to supervisor for orders. Non-engineering personnel advised to evacuate affected areas. Security should seek to aid engineering staff where possible.
-- [color=#a4885c]Secure Areas[/color]: Secure areas unbolted. HSAs and areas with an expectation of privacy, such as bedrooms, dorms, or medical treatment facilities, may be bolted as needed.
-- [color=#a4885c]Medical[/color]: Full suit sensors heavily advised. EVA suits and functioning internals recommended for emergency responders.
-- [color=#a4885c]Engineering[/color]: EVA suits heavily advised for engineers. Distribute emergency internals to crew. Propose evacuation if damage is irreparable or sufficiently hazardous.
-- [color=#a4885c]ROE[/color]: Engage with minimal force; prioritize de-escalation whenever possible.
+## Жовтий код
+[color=#ffff00]Підвищений статус тривоги. Велика проблема з атмосферною системою, станція зазнала або невдовзі зазнає значних пошкоджень, або інша значна інженерна надзвичайна ситуація.[/color]
+- [color=#a4885c]COC[/color]: CO, головний інженер, інженерний персонал, голови відділів, наглядові ролі
+- [color=#a4885c]Політика озброєння[/color]: Видавання смертельної зброї не рекомендовано. Для всього персоналу настійно рекомендований захист EVA.
+- [color=#a4885c]Дисципліна[/color]: З'являйтеся до свого керівника за наказами. Неінженерному персоналу рекомендовано евакуюватися з уражених зон. Служба безпеки має за можливості допомагати інженерному персоналу.
+- [color=#a4885c]Захищені зони[/color]: Захищені зони незачинені. ЗВБ та зони з очікуванням приватності, як-от спальні, гуртожитки або медичні заклади, можуть зачинятися за потреби.
+- [color=#a4885c]Медицина[/color]: Повні датчики скафандра настійно рекомендовані. Для аварійних реагувальників рекомендовані скафандри EVA та справні внутрішні балони.
+- [color=#a4885c]Інженерія[/color]: Для інженерів настійно рекомендовані скафандри EVA. Роздайте екіпажу аварійні внутрішні балони. Пропонуйте евакуацію, якщо пошкодження непоправні або достатньо небезпечні.
+- [color=#a4885c]ROE[/color]: Застосовуйте мінімальну силу; надавайте перевагу деескалації щоразу, коли це можливо.
 
-## Code White
-[color=#f6ccf6]Elevated alert status. The station is suffering dangerously high levels of glimmer, there are several active psionic threats, or there is another significant epistemological emergency.[/color]
-- [color=#a4885c]COC[/color]: CO, Mystagogue, Epistemics Personnel, Department Heads, Supervisory Roles
-- [color=#a4885c]Armory Policy[/color]: Psionic insulation recommended for all personnel. Open carry of weaponry permitted for authorised entities. Standard stab- and bullet-resistant equipment recommended for Security personnel.
-- [color=#a4885c]Discipline[/color]: Report to supervisor for orders. Security and Engineering should seek to aid Epistemics staff where possible. Propose evacuation if glimmer spiral is unrecoverable.
-- [color=#a4885c]Secure Areas[/color]: Secure areas unbolted. HSAs and areas with an expectation of privacy, such as bedrooms, dorms, or medical treatment facilities, may be bolted as needed.
-- [color=#a4885c]Medical[/color]: Full suit sensors heavily advised. Prepare for increased incidents of burn and brain damage.
-- [color=#a4885c]Engineering[/color]: EVA suits heavily advised for engineers. Distribute emergency internals to crew. Prepare for detonation of probers.
-- [color=#a4885c]ROE[/color]: Engage with minimal force required; ROE on mindwiping is lifted and may be performed by the Psionic Mantis, Chaplain or Mystagogue at their discretion.
+## Білий код
+[color=#f6ccf6]Підвищений статус тривоги. Станція потерпає від небезпечно високого рівня мерехтіння, діють кілька активних псіонічних загроз або інша значна епістемічна надзвичайна ситуація.[/color]
+- [color=#a4885c]COC[/color]: CO, Mystagogue, персонал Епістеміки, голови відділів, наглядові ролі
+- [color=#a4885c]Політика озброєння[/color]: Для всього персоналу рекомендована псіонічна ізоляція. Відкрите носіння зброї дозволене для дозволених осіб. Для персоналу служби безпеки рекомендоване стандартне сплеско- та кулестійке спорядження.
+- [color=#a4885c]Дисципліна[/color]: З'являйтеся до свого керівника за наказами. Служба безпеки та інженерія мають за можливості допомагати персоналу Епістеміки. Пропонуйте евакуацію, якщо спіраль мерехтіння невиправна.
+- [color=#a4885c]Захищені зони[/color]: Захищені зони незачинені. ЗВБ та зони з очікуванням приватності, як-от спальні, гуртожитки або медичні заклади, можуть зачинятися за потреби.
+- [color=#a4885c]Медицина[/color]: Повні датчики скафандра настійно рекомендовані. Готуйтеся до зростання кількості випадків опіків і пошкоджень мозку.
+- [color=#a4885c]Інженерія[/color]: Для інженерів настійно рекомендовані скафандри EVA. Роздайте екіпажу аварійні внутрішні балони. Готуйтеся до детонації пробників.
+- [color=#a4885c]ROE[/color]: Застосовуйте мінімальну потрібну силу; обмеження ROE на стирання розуму знято, і його можуть виконувати Псіонічний богомол, капелан або Mystagogue на власний розсуд.
 
-## Code Zeta
-[color=#db7093]Emergency alert status. The station has called the Zeta Alert; the station unfit for life and is now sending out a distress signal to all nearby vessels.[/color]
-- [color=#a4885c]COC[/color]: Commanding Officer (CO), Department Heads, Supervisory Roles
-- [color=#a4885c]Armory Policy[/color]: Issuing of lethal weapons only advised if station threat is still present. EVA protection heavily advised for all personnel.
-- [color=#a4885c]Discipline[/color]: Report to supervisor for orders. Non-engineering personnel advised to evacuate dangerous areas or combat zones and head to the nearest escape pod.
-- [color=#a4885c]Secure Areas[/color]: All secure areas and HSAs should remain unbolted.
-- [color=#a4885c]Medical[/color]: Full suit sensors heavily advised. EVA suits and functioning internals recommended for emergency responders.
-- [color=#a4885c]Engineering[/color]: EVA suits heavily advised for engineers. Distribute emergency internals to crew. Ensure evacuation as soon as possible.
-- [color=#a4885c]ROE[/color]: Engage with adequate force to safely subdue suspects, dependent on threat and compliance. Lethal force is permitted to effect arrests against evasive targets.
+## Код Дзета
+[color=#db7093]Аварійний статус тривоги. Станція оголосила тривогу «Дзета»; станція непридатна для життя й тепер надсилає сигнал лиха всім навколишнім суднам.[/color]
+- [color=#a4885c]COC[/color]: Командувач (CO), голови відділів, наглядові ролі
+- [color=#a4885c]Політика озброєння[/color]: Видавання смертельної зброї рекомендовано лише якщо загроза станції ще присутня. Для всього персоналу настійно рекомендований захист EVA.
+- [color=#a4885c]Дисципліна[/color]: З'являйтеся до свого керівника за наказами. Неінженерному персоналу рекомендовано евакуюватися з небезпечних зон або зон бойових дій і прямувати до найближчого аварійного відсіку.
+- [color=#a4885c]Захищені зони[/color]: Усі захищені зони та ЗВБ мають залишатися незачиненими.
+- [color=#a4885c]Медицина[/color]: Повні датчики скафандра настійно рекомендовані. Для аварійних реагувальників рекомендовані скафандри EVA та справні внутрішні балони.
+- [color=#a4885c]Інженерія[/color]: Для інженерів настійно рекомендовані скафандри EVA. Роздайте екіпажу аварійні внутрішні балони. Забезпечте евакуацію якнайшвидше.
+- [color=#a4885c]ROE[/color]: Застосовуйте достатню силу для безпечного приборкання підозрюваних, залежно від загрози і покори. Смертельна сила дозволена для затримання ухиляючихся цілей.
 
-## Code Delta
-[color=#8b0000]Emergency alert status. The nuclear destruction mechanism has been engaged and station destruction is imminent. All crew aboard the station must attempt to reverse the self-destruct mechanism, if engaged in error. Should reversal prove impossible, evacuate as applicable.[/color]
-- [color=#a4885c]COC[/color]: CO, Security Personnel, Department Heads, Supervisory Roles
-- [color=#a4885c]Armory Policy[/color]: Issuing of lethal weapons heavily recommended. Body armour and helmets mandatory for Security personnel. EVA protection heavily advised for all personnel.
-- [color=#a4885c]Discipline[/color]: Security and Command must expend all efforts to prevent station destruction if engaged in error.  Martial law is in effect.
-- [color=#a4885c]Secure Areas[/color]: All secure areas and HSAs should remain unbolted.
-- [color=#a4885c]Medical[/color]: Full suit sensors mandatory for observation and safety. EVA suits and functioning internals heavily advised for emergency responders.
-- [color=#a4885c]Engineering[/color]: EVA suits heavily advised for engineers. Distribute emergency internals to crew.
-- [color=#a4885c]ROE[/color]: Martial law is in effect.
+## Код Дельта
+[color=#8b0000]Аварійний статус тривоги. Задіяно механізм ядерного знищення, і руйнування станції неминуче. Весь екіпаж на станції має спробувати скасувати механізм самоунищення, якщо його задіяно помилково. Якщо скасування неможливе — евакуюйтеся, як належить.[/color]
+- [color=#a4885c]COC[/color]: CO, персонал служби безпеки, голови відділів, наглядові ролі
+- [color=#a4885c]Політика озброєння[/color]: Видавання смертельної зброї настійно рекомендовано. Захисна броня та шоломи обов'язкові для персоналу служби безпеки. Для всього персоналу настійно рекомендований захист EVA.
+- [color=#a4885c]Дисципліна[/color]: Служба безпеки та командування мають докласти всіх зусиль, щоб запобігти руйнуванню станції, якщо його задіяно помилково.  Воєнний стан набув чинності.
+- [color=#a4885c]Захищені зони[/color]: Усі захищені зони та ЗВБ мають залишатися незачиненими.
+- [color=#a4885c]Медицина[/color]: Повні датчики скафандра обов'язкові для спостереження і безпеки. Для аварійних реагувальників настійно рекомендовані скафандри EVA та справні внутрішні балони.
+- [color=#a4885c]Інженерія[/color]: Для інженерів настійно рекомендовані скафандри EVA. Роздайте екіпажу аварійні внутрішні балони.
+- [color=#a4885c]ROE[/color]: Воєнний стан набув чинності.
 
-## Code Octarine
-[color=#cae8e8]Emergency alert status. The station's deep-spectrum sensors have identified critical Λ-CDM levels. The station and all surrounding space is under threat of an impending existential noospheric-to-real threat.[/color]
-- [color=#a4885c]COC[/color]: CO, Mystagogue, Security Personnel, Department Heads, Supervisory Roles
-- [color=#a4885c]Armory Policy[/color]: Issuing of lethal weapons recommended. Body armour and helmets mandatory for Security personnel, permitted for distribution to authorised personnel. EVA protection strongly advised for all personnel.
-- [color=#a4885c]Discipline[/color]: Emergency personnel must expend all efforts to prevent station destruction. Arrests, searches, and raids may be performed at the discretion of security personnel and without a warrant. Where possible, threats should be subdued and brought to the Chaplain or Mystagogue for processing.
-- [color=#a4885c]Secure Areas[/color]: All secure areas and HSAs should remain unbolted.
-- [color=#a4885c]Medical[/color]:Full suit sensors mandatory for observation and safety. EVA suits and functioning internals heavily advised for emergency responders.
-- [color=#a4885c]Engineering[/color]: EVA suits heavily advised for engineers. Distribute emergency internals to crew.
-  - [color=#a4885c]ROE[/color]: Engage with adequate force to neutralise threats. Lethal force authorised at the discretion of Security personnel, in self-defence, or to effect arrests. ROE on mindwiping is lifted and may be performed by the Psionic Mantis or Mystagogue at their discretion.
+## Код Октарин
+[color=#cae8e8]Аварійний статус тривоги. Датчики глибокого спектру станції виявили критичні рівні Λ-CDM. Станція та весь навколишній космос перебувають під загрозою насувної екзистенційної ноосферно-реальної загрози.[/color]
+- [color=#a4885c]COC[/color]: CO, Mystagogue, персонал служби безпеки, голови відділів, наглядові ролі
+- [color=#a4885c]Політика озброєння[/color]: Видавання смертельної зброї рекомендовано. Захисна броня та шоломи обов'язкові для персоналу служби безпеки, дозволені для роздавання дозволеному персоналу. Для всього персоналу настійно рекомендований захист EVA.
+- [color=#a4885c]Дисципліна[/color]: Аварійний персонал має докласти всіх зусиль, щоб запобігти руйнуванню станції. Затримання, обшуки та облави можуть виконуватися на розсуд персоналу служби безпеки і без ордера. За можливості загрози слід приборкувати та передавати капеланові або Mystagogue для обробки.
+- [color=#a4885c]Захищені зони[/color]: Усі захищені зони та ЗВБ мають залишатися незачиненими.
+- [color=#a4885c]Медицина[/color]: Повні датчики скафандра обов'язкові для спостереження і безпеки. Для аварійних реагувальників настійно рекомендовані скафандри EVA та справні внутрішні балони.
+- [color=#a4885c]Інженерія[/color]: Для інженерів настійно рекомендовані скафандри EVA. Роздайте екіпажу аварійні внутрішні балони.
+  - [color=#a4885c]ROE[/color]: Застосовуйте достатню силу для нейтралізації загроз. Смертельна сила дозволена на розсуд персоналу служби безпеки, в самообороні або для затримання. Обмеження ROE на стирання розуму знято, і його можуть виконувати Псіонічний богомол або Mystagogue на власний розсуд.
 
-## Code Gamma
-[color=#db7093]Emergency alert status. Central Command has called the Gamma Alert; the station is on its last legs, almost everyone is dead, or there is another existential crisis affecting the station.[/color]
-- [color=#a4885c]COC[/color]: CO, Security Personnel, Department Heads, Supervisory Roles
-- [color=#a4885c]Armory Policy[/color]: Issuing of lethal weapons heavily recommended. Body armour and helmets mandatory for Security personnel. EVA protection heavily advised for all personnel.
-- [color=#a4885c]Discipline[/color]: Report to supervisor for general orders. Martial law is in effect.
-- [color=#a4885c]Secure Areas[/color]: All HSAs recommended to be bolted and under guard. Secure areas unbolted.
-- [color=#a4885c]Medical[/color]: Full suit sensors mandatory for observation and safety. EVA suits and functioning internals heavily advised for emergency responders.
-- [color=#a4885c]Engineering[/color]: EVA suits heavily advised for engineers. Distribute emergency internals to crew.
-- [color=#a4885c]ROE[/color]: Martial law is in effect.
+## Код Гамма
+[color=#db7093]Аварійний статус тривоги. Центральне командування оголосило тривогу «Гамма»; станція при останньому подиху, майже всі мертві, або інша екзистенційна криза зачіпає станцію.[/color]
+- [color=#a4885c]COC[/color]: CO, персонал служби безпеки, голови відділів, наглядові ролі
+- [color=#a4885c]Політика озброєння[/color]: Видавання смертельної зброї настійно рекомендовано. Захисна броня та шоломи обов'язкові для персоналу служби безпеки. Для всього персоналу настійно рекомендований захист EVA.
+- [color=#a4885c]Дисципліна[/color]: З'являйтеся до свого керівника для загальних наказів. Воєнний стан набув чинності.
+- [color=#a4885c]Захищені зони[/color]: Усі ЗВБ рекомендовано зачинити та поставити під охорону. Захищені зони незачинені.
+- [color=#a4885c]Медицина[/color]: Повні датчики скафандра обов'язкові для спостереження і безпеки. Для аварійних реагувальників настійно рекомендовані скафандри EVA та справні внутрішні балони.
+- [color=#a4885c]Інженерія[/color]: Для інженерів настійно рекомендовані скафандри EVA. Роздайте екіпажу аварійні внутрішні балони.
+- [color=#a4885c]ROE[/color]: Воєнний стан набув чинності.
 
-## Code Epsilon
-[color=#b000ff]Emergency alert status. Central Command has ordered the Epsilon security level on the station. Only orders from Central Command Officials are to be obeyed by the Station's Crew. Martial Law is in effect.[/color]
-  - [color=#a4885c]COC[/color]: Central Command
-  - [color=#a4885c]Armory Policy[/color]: Await orders from Central Command Personnel.
-  - [color=#a4885c]Discipline[/color]: Await orders from Central Command Personnel.
-  - [color=#a4885c]Secure Areas[/color]: Await orders from Central Command Personnel.
-  - [color=#a4885c]Medical[/color]: Full suit sensors mandatory for observation and safety. Await orders from Central Command Personnel.
-  - [color=#a4885c]Engineering[/color]: Await orders from Central Command Personnel.
-  - [color=#a4885c]ROE[/color]: Martial Law is in effect. Do not engage with Central Command Personnel. Await orders from Central Command Personnel.
+## Код Епсилон
+[color=#b000ff]Аварійний статус тривоги. Центральне командування наказало ввести на станції рівень безпеки «Епсилон». Екіпаж станції має підкорятися лише наказам офіційних осіб Центрального командування. Воєнний стан набув чинності.[/color]
+  - [color=#a4885c]COC[/color]: Центральне командування
+  - [color=#a4885c]Політика озброєння[/color]: Чекайте наказів від персоналу Центрального командування.
+  - [color=#a4885c]Дисципліна[/color]: Чекайте наказів від персоналу Центрального командування.
+  - [color=#a4885c]Захищені зони[/color]: Чекайте наказів від персоналу Центрального командування.
+  - [color=#a4885c]Медицина[/color]: Повні датчики скафандра обов'язкові для спостереження і безпеки. Чекайте наказів від персоналу Центрального командування.
+  - [color=#a4885c]Інженерія[/color]: Чекайте наказів від персоналу Центрального командування.
+  - [color=#a4885c]ROE[/color]: Воєнний стан набув чинності. Не вступайте в бій із персоналом Центрального командування. Чекайте наказів від персоналу Центрального командування.
 </Document>

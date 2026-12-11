@@ -1,44 +1,44 @@
-hitman-sharpshooter-kit-name = Sharpshooter kit
+hitman-sharpshooter-kit-name = Набір снайпера
 hitman-sharpshooter-kit-description =
-    A kit for those who prefer killing from afar.
-    Provides a Hristov with ammo, thermal goggles and binoculars to spot
-    your target, and a stealth box and cigarettes to ease the nerves.
+    Набір для тих, хто надає перевагу вбивству здалеку.
+    Містить «Хрістов» із набоями, теплові окуляри і бінокль, щоб знайти
+    ціль, а також невидиму коробку та цигарки, щоб заспокоїти нерви.
 
-hitman-bounty-hunter-kit-name = Bounty Hunter kit
+hitman-bounty-hunter-kit-name = Набір мисливця за головами
 hitman-bounty-hunter-kit-description =
-    A kit for those who like a direct method.
-    Provides a SKL93 and a python loaded with armor-piercing rounds, as well
-    as an extra speedloader and a cowboy outfit, armor vest included.
+    Набір для тих, хто любить прямий метод.
+    Містить SKL93 і «Пайтона», заряджений бронебійними набоями, а також
+    додатковий швидкозарядник і ковбойський костюм із бронежилетом.
 
-hitman-assassin-kit-name = Assassin kit
+hitman-assassin-kit-name = Набір асасина
 hitman-assassin-kit-description =
-    A kit for those who want to blend in.
-    Provides a Cobra with toxin and tranquilizer magazines, plus a set of
-    chameleon clothing, agent ID, fake mindshield and an identity mask implant.
+    Набір для тих, хто хоче злитися з натовпом.
+    Містить «Кобру» з магазинами з токсином і транквілізатором, а також
+    набір хамелеонного одягу, ідентифікаційну картку агента, фіктивний захист розуму та імплант маскування особи.
 
-hitman-ninja-kit-name = Ninja kit
+hitman-ninja-kit-name = Набір ніндзя
 hitman-ninja-kit-description =
-    A kit for those who want to fight up close.
-    Provides a medium frequency blade, throwing knives and a scram implant.
-    Plus no-slip shoes, smoke bombs and a combat medkit.
+    Набір для тих, хто хоче битися впритул.
+    Містить середньочастотний клинок, метальні ножі та імплант скрамблера.
+    Плюс антислипзове взуття, димові шашки і бойову аптечку.
 
-hitman-poisoner-kit-name = Poisoner kit
+hitman-poisoner-kit-name = Набір отруйника
 hitman-poisoner-kit-description =
-    A kit for those who enjoy chemicals.
-    Provides an advanced jet injector along with bottles of of Pax, Toxin,
-    Mute Toxin, and Nocturine. A chemical synthesis kit is also provided.
+    Набір для тих, хто любить хімікати.
+    Містить просунутий струминний ін'єктор разом із пляшками Pax, Toxin,
+    Mute Toxin і Nocturine. Також додається хімічний синтезатор.
 
-hitman-saboteur-kit-name = Saboteur kit
+hitman-saboteur-kit-name = Набір диверсанта
 hitman-saboteur-kit-description =
-    A kit for those who want to get anywhere.
-    Provides a cryptographic sequencer, airlock access override and a
-    rapid construction device with extra compressed matter.
-    Plus a set of tools and a dead man's signaller perfect for laying down traps.
+    Набір для тих, хто хоче потрапити будь-куди.
+    Містить криптографічний секвенсор, оверайд доступу шлюзів і
+    пристрій швидкого будівництва з додатковою стиснутою матерією.
+    Плюс набір інструментів і підписувач мерця, ідеальний для встановлення пасток.
 
-hitman-tracker-kit-name = Tracker kit
+hitman-tracker-kit-name = Набір стежача
 hitman-tracker-kit-description =
-    A kit for those who wish to know everything.
-    Provides a station master encryption key and binary encryption key,
-    a spy monitor, a camera bug, an AI detector disguised as a multitool,
-    and a security hud disguised as sunglasses.
-    Plus a modified station map that can access crew records and universal pinpointer.
+    Набір для тих, хто хоче знати все.
+    Містить головний ключ шифрування станції та двійковий ключ шифрування,
+    шпигунський монітор, камеру-жучок, детектор ШІ, замаскований під мультитул,
+    і HUD служби безпеки, замаскований під сонцезахисні окуляри.
+    Плюс змінену мапу станції з доступом до записів екіпажу та універсальний пінпойнтер.

@@ -1,40 +1,40 @@
 <Document>
-  # Harpies
+  # Гарпії
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceHarpy" Caption=""/>
   </Box>
 
-  An avian humanoid species that features colorful feathered wings and tails that can mimic almost any sound.
+  Птахоподібний гуманоїдний вид із кольоровими крилами та хвостами з пір'ям, які можуть імітувати майже будь-який звук.
 
-  They are quite sensitive to the air quality, and when exposed to low quality air, they will begin to visibly gasp, and eventually start choking.
-  When this happens, a Harpy should either move away from sources of bad air, stand on top of a scrubber for a few seconds, or take a few breaths from a pure oxygen tank in order to restore their blood-oxygen levels. Only three seconds of being on pure oxygen is enough to completely restore a Harpy's blood oxygen saturation.
+  Вони доволі чутливі до якості повітря, і при впливі повітря низької якості починають помітно задихатися, а згодом — задихатися по-справжньому.
+  Коли це трапляється, гарпії слід або відійти від джерел поганого повітря, постояти кілька секунд над скрабером, або зробити кілька вдихів з балона чистого кисню, щоб відновити рівень кисню в крові. Лише три секунди на чистому кисні достатньо, щоб повністю відновити насичення крові киснем у гарпії.
 
-  ## Diet
+  ## Раціон
 
-  - Can eat raw meat.
-  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic).
+  - Можуть їсти сире м'ясо.
+  - Отруюються теоброміном (шоколад, чай, кава) та аліцином (цибуля, часник).
 
-  ## Benefits
+  ## Переваги
 
-  - Somewhat smaller than Humans, although not as small as Felinids.
-  - Their talons deal Piercing damage.
-  - They have the ability to fly for short amounts of time.
-  - Can imitate around 70% of the game's sound library through a huge list of voice emotes.
-  - They can "Sing" midis by imitating instruments. Harpies can select their imitated instrument by right-clicking on themselves.
-  - Moves [color=#1e90ff]10% faster[/color] than other species.
+  - Дещо менші за людей, хоч і не такі малі, як фелініди.
+  - Їхні кігті завдають колючої шкоди.
+  - Мають здатність літати протягом короткого часу.
+  - Можуть імітувати близько 70% звукової бібліотеки гри через величезний список голосових емодзі.
+  - Можуть «співати» міді, імітуючи інструменти. Гарпії можуть вибрати інструмент, що імітують, клацнувши правою кнопкою на собі.
+  - Рухаються [color=#1e90ff]на 10% швидше[/color], ніж інші види.
 
-  ## Special
+  ## Особливе
 
-  - Comes with the Ultraviolet Vision trait by default. This can be disabled via accessibility options.
-  - Cannot wear Jumpsuits, and will automatically start with a Jumpskirt instead.
-  - While singing, musical notes appear floating around their head.
+  - Мають за замовчуванням рису «ультрафіолетовий зір». Його можна вимкнути через опції доступності.
+  - Не можуть носити комбінезони і натомість автоматично починають зі спідниці-комбінезона.
+  - Під час співу навколо їхньої голови з'являються плаваючі музичні ноти.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - They take [color=#ffa500]15% more Blunt, Slash, and Piercing damage.[/color]
-  - Their low bone density makes them very light, weighing half as much as a Human and less than even Felinids.
-  - Harpies are much more sensitive to pollutant gases in the air, such as Carbon Dioxide and Miasma.
+  - Вони отримують [color=#ffa500]на 15% більше тупої, різальної та колючої шкоди.[/color]
+  - Їхня низька щільність кісток робить їх дуже легкими — вони важать удвічі менше за людину і навіть менше за фелінідів.
+  - Гарпії значно чутливіші до забруднюючих газів у повітрі, таких як вуглекислий газ та міазма.
   <!-- Delta V: Changed drawbacks to remove the 2 factually incorrect details, which were air tanks lasting half as long and air quality -->
 
 </Document>

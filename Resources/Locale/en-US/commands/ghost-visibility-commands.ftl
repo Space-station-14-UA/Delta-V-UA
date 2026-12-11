@@ -1,6 +1,6 @@
-﻿cmd-toggleghostvisibility-desc = Toggles ghost visibility on the client.
-cmd-toggleghostvisibility-help = Usage: toggleghostvisibility [bool]
+﻿cmd-toggleghostvisibility-desc = Перемикає видимість привидів на клієнті.
+cmd-toggleghostvisibility-help = Використання: toggleghostvisibility [bool]
 
-cmd-toggleselfghost-desc = Toggles seeing your own ghost.
-cmd-toggleselfghost-help = Usage: toggleselfghost
-cmd-toggleselfghost-must-be-ghost = Entity must be a ghost.
+cmd-toggleselfghost-desc = Перемикає видимість власного привида.
+cmd-toggleselfghost-help = Використання: toggleselfghost
+cmd-toggleselfghost-must-be-ghost = Сутність має бути привидом.

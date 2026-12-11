@@ -1,0 +1,47 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Power/lights.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-LightBulb = лампа розжарювання
+ent-LightBulb-desc = Лампа розжарювання.
+ent-LedLightBulb = світлодіодна лампа
+ent-LedLightBulb-desc = Енергоощадна лампа.
+ent-DimLightBulb = тьмяна лампа
+ent-DimLightBulb-desc = Тьмяна лампа, щоб заповнити темряву техтунелів.
+ent-WarmLightBulb = тепла лампа
+ent-WarmLightBulb-desc = Тепла лампа для затишнішої атмосфери.
+ent-LightBulbOld = стара лампа розжарювання
+ent-LightBulbOld-desc = Лампа, що старіє.
+ent-LightBulbBroken = лампа розжарювання
+ent-LightBulbBroken-desc = Лампа розжарювання.
+ent-ServiceLightBulb = сервісна лампа
+ent-ServiceLightBulb-desc = Зелена лампа низької яскравості, яку використовують у прибиральницьких сервісних ліхтарях.
+ent-LightTube = люмінесцентна лампа-трубка
+ent-LightTube-desc = Світильник.
+ent-LightTubeOld = стара люмінесцентна лампа-трубка
+ent-LightTubeOld-desc = Світильник, що старіє.
+ent-LightTubeBroken = люмінесцентна лампа-трубка
+ent-LightTubeBroken-desc = Світильник.
+ent-LedLightTube = світлодіодна лампа-трубка
+ent-LedLightTube-desc = Потужна та енергоємна лампа.
+ent-ExteriorLightTube = зовнішня лампа-трубка
+ent-ExteriorLightTube-desc = Потужна та енергоємна лампа для глибин космосу. Може містити ртуть.
+ent-SodiumLightTube = натрієва лампа-трубка
+ent-SodiumLightTube-desc = Потужна та енергоємна лампа для глибин космосу. Солона.
+ent-LightTubeCrystalCyan = бірюзова кристалічна лампа-трубка
+ent-LightTubeCrystalBlue = синя кристалічна лампа-трубка
+ent-LightTubeCrystalYellow = жовта кристалічна лампа-трубка
+ent-LightTubeCrystalPink = рожева кристалічна лампа-трубка
+ent-LightTubeCrystalOrange = помаранчева кристалічна лампа-трубка
+ent-LightTubeCrystalBlack = чорна кристалічна лампа-трубка
+ent-LightTubeCrystalBlack-desc = Потужна та енергоємна лампа, всередині якої — маленький кольоровий кристал. Світить не дуже.
+ent-LightTubeCrystalRed = червона кристалічна лампа-трубка
+ent-LightTubeCrystalGreen = зелена кристалічна лампа-трубка
+ent-LightBulbCrystalCyan = бірюзова кристалічна лампа
+ent-LightBulbCrystalBlue = синя кристалічна лампа
+ent-LightBulbCrystalYellow = жовта кристалічна лампа
+ent-LightBulbCrystalPink = рожева кристалічна лампа
+ent-LightBulbCrystalOrange = помаранчева кристалічна лампа
+ent-LightBulbCrystalBlack = чорна кристалічна лампа
+ent-LightBulbCrystalBlack-desc = Потужна та енергоємна лампа, всередині якої — маленький кольоровий кристал. Світить не дуже.
+ent-LightBulbCrystalRed = червона кристалічна лампа
+ent-LightBulbCrystalGreen = зелена кристалічна лампа

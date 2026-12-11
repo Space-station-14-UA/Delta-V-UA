@@ -1,3 +1,3 @@
-ghost-role-information-silvia-name = Silvia
-ghost-role-information-silvia-description = You are Silvia the space snake and the CMO's charming companion.
-ghost-role-information-silvia-rules = Keep the medical team company and help out in emergencies with your omnizine venom. Stick close to the CMO in case they need emergency healing.
+ghost-role-information-silvia-name = Сільвія
+ghost-role-information-silvia-description = Ви — Сільвія, космічна змія й чарівна супутниця головного лікаря.
+ghost-role-information-silvia-rules = Складайте компанію медичній команді й допомагайте в надзвичайних ситуаціях своїм омнізиновим отрутою. Тримайтеся поруч із головним лікарем, якщо йому знадобиться екстрене лікування.

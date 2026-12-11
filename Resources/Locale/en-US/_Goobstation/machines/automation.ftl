@@ -1,97 +1,97 @@
 # Robotic Arm
 
-signal-port-name-input-machine = Item: Input Machine
-signal-port-description-input-machine = A machine automation slot to take items out of, instead of taking them from the floor.
+signal-port-name-input-machine = Предмет: вхідна машина
+signal-port-description-input-machine = Слот автоматизації машини, з якого брати предмети, замість того, щоб брати їх з підлоги.
 
-signal-port-name-output-machine = Item: Output Machine
-signal-port-description-output-machine = A machine automation slot to insert items into, instead of placing them on the floor.
+signal-port-name-output-machine = Предмет: вихідна машина
+signal-port-description-output-machine = Слот автоматизації машини, до якого вставляти предмети, замість того, щоб класти їх на підлогу.
 
-signal-port-name-item-moved = Item Moved
-signal-port-description-item-moved = Signal port that gets pulsed after an item is moved by this arm.
+signal-port-name-item-moved = Предмет переміщено
+signal-port-description-item-moved = Сигнальний порт, який імпульсується після переміщення предмета цією рукою.
 
-signal-port-name-automation-slot-filter = Item: Filter Slot
-signal-port-description-automation-slot-filter = An automation slot for an automation machine's filter.
+signal-port-name-automation-slot-filter = Предмет: слот фільтра
+signal-port-description-automation-slot-filter = Слот автоматизації для фільтра машини автоматизації.
 
 # Reagent Grinder
 
-signal-port-name-automation-slot-beaker = Item: Beaker Slot
-signal-port-description-automation-slot-beaker = An automation slot for a liquid-handling machine's beaker.
+signal-port-name-automation-slot-beaker = Предмет: слот склянки
+signal-port-description-automation-slot-beaker = Слот автоматизації для склянки машини, що працює з рідинами.
 
-signal-port-name-automation-slot-input = Item: Input items
-signal-port-description-automation-slot-input = An automation slot for a machine's input item storage.
+signal-port-name-automation-slot-input = Предмет: вхідні предмети
+signal-port-description-automation-slot-input = Слот автоматизації для сховища вхідних предметів машини.
 
 # Flatpacker
 
-signal-port-name-automation-slot-board = Item: Board Slot
-signal-port-description-automation-slot-board = An automation slot for a flatpacker's circuitboard.
+signal-port-name-automation-slot-board = Предмет: слот плати
+signal-port-description-automation-slot-board = Слот автоматизації для друкованої плати плоского пакувальника.
 
-signal-port-name-automation-slot-materials = Item: Material Storage
-signal-port-description-automation-slot-materials = An automation slot for inserting materials into a machine's storage.
+signal-port-name-automation-slot-materials = Предмет: сховище матеріалів
+signal-port-description-automation-slot-materials = Слот автоматизації для вставлення матеріалів у сховище машини.
 
 # Disposal Unit
 
-signal-port-name-flush = Flush
-signal-port-description-flush = Signal port to toggle a disposal unit's flush mechanism.
+signal-port-name-flush = Скинути
+signal-port-description-flush = Сигнальний порт для перемикання механізму скидання сміттєприймача.
 
-signal-port-name-eject = Eject
-signal-port-description-eject = Signal port to eject a disposal unit's contents.
+signal-port-name-eject = Вивантажити
+signal-port-description-eject = Сигнальний порт для вивантаження вмісту сміттєприймача.
 
-signal-port-name-ready = Ready
-signal-port-description-ready = Signal port that gets pulsed after a disposal unit becomes fully pressurized.
+signal-port-name-ready = Готовий
+signal-port-description-ready = Сигнальний порт, який імпульсується після повної герметизації сміттєприймача.
 
 # Storage Bin
 
-signal-port-name-automation-slot-storage = Item: Storage
-signal-port-description-automation-slot-storage = An automation slot for a storage bin's inventory.
+signal-port-name-automation-slot-storage = Предмет: сховище
+signal-port-description-automation-slot-storage = Слот автоматизації для інвентаря сховища.
 
-signal-port-name-storage-inserted = Inserted
-signal-port-description-storage-inserted = Signal port that gets pulsed after an item is inserted into a storage bin.
+signal-port-name-storage-inserted = Вставлено
+signal-port-description-storage-inserted = Сигнальний порт, який імпульсується після вставлення предмета в сховище.
 
-signal-port-name-storage-removed = Removed
-signal-port-description-storage-removed = Signal port that gets pulsed after an item is removed from a storage bin.
+signal-port-name-storage-removed = Вилучено
+signal-port-description-storage-removed = Сигнальний порт, який імпульсується після вилучення предмета зі сховища.
 
 # Fax Machine
 
-signal-port-name-automation-slot-paper = Item: Paper
-signal-port-description-automation-slot-paper = An automation slot for a fax machine's paper tray.
+signal-port-name-automation-slot-paper = Предмет: папір
+signal-port-description-automation-slot-paper = Слот автоматизації для лотка паперу факсу.
 
-signal-port-name-fax-copy = Copy Fax
-signal-port-description-fax-copy = Signal port to copy a fax machine's paper.
+signal-port-name-fax-copy = Копіювати факс
+signal-port-description-fax-copy = Сигнальний порт для копіювання паперу факсу.
 
 # Constructor / Interactor
 
-signal-port-name-machine-start = Start
-signal-port-description-machine-start = Signal port to start a machine once.
+signal-port-name-machine-start = Старт
+signal-port-description-machine-start = Сигнальний порт для одноразового запуску машини.
 
-signal-port-name-machine-autostart = Auto Start
-signal-port-description-machine-autostart = Signal port to control starting after completing automatically.
+signal-port-name-machine-autostart = Автостарт
+signal-port-description-machine-autostart = Сигнальний порт для керування автоматичним запуском після завершення.
 
-signal-port-name-machine-started = Started
-signal-port-description-machine-started = Signal port that gets pulsed after a machine starts.
+signal-port-name-machine-started = Запущено
+signal-port-description-machine-started = Сигнальний порт, який імпульсується після запуску машини.
 
-signal-port-name-machine-completed = Completed
-signal-port-description-machine-completed = Signal port that gets pulsed after a machine completes its work.
+signal-port-name-machine-completed = Завершено
+signal-port-description-machine-completed = Сигнальний порт, який імпульсується після завершення роботи машини.
 
-signal-port-name-machine-failed = Failed
-signal-port-description-machine-failed = Signal port that gets pulsed after a machine fails to start.
+signal-port-name-machine-failed = Помилка
+signal-port-description-machine-failed = Сигнальний порт, який імпульсується після невдалого запуску машини.
 
 # Interactor
 
-signal-port-name-automation-slot-tool = Item: Tool
-signal-port-description-automation-slot-tool = An automation slot for an interactor's held tool.
+signal-port-name-automation-slot-tool = Предмет: інструмент
+signal-port-description-automation-slot-tool = Слот автоматизації для інструмента, який тримає взаємодійник.
 
 # Gas Canister
 
-signal-port-name-automation-slot-gas-tank = Item: Gas Tank
-signal-port-description-automation-slot-gas-tank = An automation slot for a gas tank.
+signal-port-name-automation-slot-gas-tank = Предмет: газовий балон
+signal-port-description-automation-slot-gas-tank = Слот автоматизації для газового балона.
 
 # Radiation Collector
 
-signal-port-name-rad-empty = Empty
-signal-port-description-rad-empty = Signal port set to HIGH if the tank is missing or below 33% pressure, LOW otherwise.
+signal-port-name-rad-empty = Порожньо
+signal-port-description-rad-empty = Сигнальний порт у стані HIGH, якщо балон відсутній або тиск нижчий за 33%, інакше — LOW.
 
-signal-port-name-rad-low = Low
-signal-port-description-rad-low = Signal port set to HIGH if the tank is below 66% pressure, LOW otherwise.
+signal-port-name-rad-low = Низько
+signal-port-description-rad-low = Сигнальний порт у стані HIGH, якщо тиск у балоні нижчий за 66%, інакше — LOW.
 
-signal-port-name-rad-full = Full
-signal-port-description-rad-full = Signal port set to HIGH if the tank is above 66% pressure, LOW otherwise.
+signal-port-name-rad-full = Повно
+signal-port-description-rad-full = Сигнальний порт у стані HIGH, якщо тиск у балоні вищий за 66%, інакше — LOW.

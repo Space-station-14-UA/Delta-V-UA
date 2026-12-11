@@ -12,7 +12,7 @@ lathe-category-food = Їжа
 lathe-category-chemicals = Хімікати
 lathe-category-materials = Матеріали
 
-# Circuit imprinter
+# Схема imprinter
 lathe-category-computers = Комп’ютери
 lathe-category-engineering = Інженерія
 lathe-category-general = Загальні
@@ -23,20 +23,20 @@ lathe-category-service = Сервіс
 lathe-category-supply = Постачання
 
 # Cutter
-lathe-category-tiles = Tiles
-lathe-category-circuit-tile = Circuit
-lathe-category-concrete-tile = Concrete
-lathe-category-dark-tile = Dark
-lathe-category-faux-tile = Faux
-lathe-category-maints-tile = Maints
-lathe-category-marble = Marble
-lathe-category-steel-tile = Steel
-lathe-category-shuttle-tile = Shuttle
-lathe-category-white-tile = White
-lathe-category-wood-tile = Wood
-lathe-category-plastic-tile = Plastic
-lathe-category-precious-tile = Precious
-lathe-category-industrial-tile = Industrial
+lathe-category-tiles = Плитка
+lathe-category-circuit-tile = Схема
+lathe-category-concrete-tile = Бетон
+lathe-category-dark-tile = Темна
+lathe-category-faux-tile = Фактурна
+lathe-category-maints-tile = Техтунельна
+lathe-category-marble = Мармур
+lathe-category-steel-tile = Сталева
+lathe-category-shuttle-tile = Шатлова
+lathe-category-white-tile = Біла
+lathe-category-wood-tile = Дерев'яна
+lathe-category-plastic-tile = Пластикова
+lathe-category-precious-tile = Дорогоцінна
+lathe-category-industrial-tile = Промислова
 
 # Science
 lathe-category-mechs = Мехи

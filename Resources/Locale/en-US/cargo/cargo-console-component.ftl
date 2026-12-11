@@ -1,42 +1,42 @@
 ## UI
 
-cargo-console-menu-title = Cargo request console
-cargo-console-menu-flavor-left = Order even more pizza boxes than usual!
+cargo-console-menu-title = Консоль запитів карго
+cargo-console-menu-flavor-left = Замовляйте ще більше коробок піци, ніж зазвичай!
 cargo-console-menu-flavor-right = v2.1
-cargo-console-menu-account-name-label = Account:{" "}
-cargo-console-menu-account-name-none-text = None
+cargo-console-menu-account-name-label = Акаунт:{" "}
+cargo-console-menu-account-name-none-text = Немає
 cargo-console-menu-account-name-format = [bold][color={$color}]{$name}[/color][/bold] [font="Monospace"]\[{$code}\][/font]
 cargo-console-menu-shuttle-name-label = Ім'я шатла:{" "}
 cargo-console-menu-shuttle-name-none-text = Немає
 cargo-console-menu-points-label = Баланс:{" "}
 cargo-console-menu-points-amount = ${$amount}
-cargo-console-menu-shuttle-status-label = Shuttle status:{" "}
-cargo-console-menu-shuttle-status-away-text = Away
-cargo-console-menu-order-capacity-label = Order capacity:{" "}
-cargo-console-menu-call-shuttle-button = Activate telepad
-cargo-console-menu-permissions-button = Permissions
-cargo-console-menu-categories-label = Categories:{" "}
-cargo-console-menu-search-bar-placeholder = Search
-cargo-console-menu-requests-label = Requests
-cargo-console-menu-orders-label = Orders
-cargo-console-menu-populate-categories-all-text = All
-cargo-console-menu-order-row-title = {$productName} (x{$orderAmount} for {$orderPrice}$)
-cargo-console-menu-populate-orders-cargo-order-row-product-name-text = Requested by: {$orderRequester} from [color={$accountColor}]{$account}[/color]
-cargo-console-menu-order-row-product-description = Reason: {$orderReason}
-cargo-console-menu-order-row-button-approve = Approve
-cargo-console-menu-order-row-button-cancel = Cancel
-cargo-console-menu-order-row-alerts-reason-absent = The reason is not specified
-cargo-console-menu-order-row-alerts-requester-unknown = Unknown
-cargo-console-menu-tab-title-orders = Orders
-cargo-console-menu-tab-title-funds = Transfers
-cargo-console-menu-account-action-transfer-limit = [bold]Transfer Limit:[/bold] ${$limit}
-cargo-console-menu-account-action-transfer-limit-unlimited-notifier = [color=gold](Unlimited)[/color]
-cargo-console-menu-account-action-select = [bold]Account Action:[/bold]
-cargo-console-menu-account-action-amount = [bold]Amount:[/bold] $
-cargo-console-menu-account-action-button = Transfer
-cargo-console-menu-toggle-account-lock-button = Toggle Transfer Limit
-cargo-console-menu-account-action-option-withdraw = Withdraw Cash
-cargo-console-menu-account-action-option-transfer = Transfer Funds to {$code}
+cargo-console-menu-shuttle-status-label = Статус шатла:{" "}
+cargo-console-menu-shuttle-status-away-text = Відсутнє
+cargo-console-menu-order-capacity-label = Місткість замовлень:{" "}
+cargo-console-menu-call-shuttle-button = Активувати телепад
+cargo-console-menu-permissions-button = Права
+cargo-console-menu-categories-label = Категорії:{" "}
+cargo-console-menu-search-bar-placeholder = Пошук
+cargo-console-menu-requests-label = Запити
+cargo-console-menu-orders-label = Замовлення
+cargo-console-menu-populate-categories-all-text = Усі
+cargo-console-menu-order-row-title = {$productName} (x{$orderAmount} за {$orderPrice}$)
+cargo-console-menu-populate-orders-cargo-order-row-product-name-text = Замовив: {$orderRequester} з [color={$accountColor}]{$account}[/color]
+cargo-console-menu-order-row-product-description = Причина: {$orderReason}
+cargo-console-menu-order-row-button-approve = Схвалити
+cargo-console-menu-order-row-button-cancel = Скасувати
+cargo-console-menu-order-row-alerts-reason-absent = Причину не вказано
+cargo-console-menu-order-row-alerts-requester-unknown = Невідомо
+cargo-console-menu-tab-title-orders = Замовлення
+cargo-console-menu-tab-title-funds = Перекази
+cargo-console-menu-account-action-transfer-limit = [bold]Ліміт переказу:[/bold] ${$limit}
+cargo-console-menu-account-action-transfer-limit-unlimited-notifier = [color=gold](Без обмежень)[/color]
+cargo-console-menu-account-action-select = [bold]Дія з акаунтом:[/bold]
+cargo-console-menu-account-action-amount = [bold]Сума:[/bold] $
+cargo-console-menu-account-action-button = Переказати
+cargo-console-menu-toggle-account-lock-button = Перемкнути ліміт переказу
+cargo-console-menu-account-action-option-withdraw = Зняти готівку
+cargo-console-menu-account-action-option-transfer = Переказати кошти на {$code}
 
 # Orders
 cargo-console-order-not-allowed = Доступ заборонено
@@ -44,8 +44,8 @@ cargo-console-station-not-found = Немає доступної станції
 cargo-console-invalid-product = Невірний ідентифікатор товару
 cargo-console-too-many = Занадто багато затверджених наказів
 cargo-console-snip-snip = Замовлення урізано до мінімуму
-cargo-console-insufficient-funds = Недостатність коштів (require {$cost})
-cargo-console-unfulfilled = Невистачає місця для виконання
+cargo-console-insufficient-funds = Недостатньо коштів (потрібно {$cost})
+cargo-console-unfulfilled = Не вистачає місця для виконання
 cargo-console-trade-station = Відправити до {$destination}
 cargo-console-unlock-approved-order-broadcast = [bold]{$productName} x{$orderAmount}[/bold], вартість якого [bold]{$cost}[/bold], було затверджено [bold]{$approver}[/bold]
 cargo-console-fund-withdraw-broadcast = [bold]{$name} зняв {$amount} спесос з {$name1} \[{$code1}\]
@@ -53,7 +53,7 @@ cargo-console-fund-transfer-broadcast = [bold]{$name} переказав {$amoun
 cargo-console-fund-transfer-user-unknown = Невідомо
 
 cargo-console-paper-reason-default = Без причини
-cargo-console-paper-approver-default = Unknown
+cargo-console-paper-approver-default = Невідомо
 cargo-console-paper-print-name = Замовлення №{$orderNumber}
 cargo-console-paper-print-text =
     {"[color=#7b6640]"}█▄ █ ▀█▀{"[/color]"} {"[head=2]"}НАЗВА СТАНЦІЇ{"[/head]"}

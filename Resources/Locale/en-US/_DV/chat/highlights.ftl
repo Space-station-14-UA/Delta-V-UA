@@ -3,54 +3,54 @@
 # Follows format of Resources/Locale/en-US/chat/highlights.ftl
 
 # Command
-highlights-chief-justice = Chief Justice, "CJ", Justice, Command, Warrant, "Law"
-highlights-mystagogue = Mystagogue, Mysta, "MG", Epistemics, "Epi", Command, Science
+highlights-chief-justice = Головний суддя, «ГС», Суддя, Командування, Ордер, «Закон»
+highlights-mystagogue = Містагог, Міста, «МГ», Епистеміка, «Епі», Командування, Наука
 
 # Security
-highlights-prison-guard = Prison Guard, Prison, Guard, Security, "Sec", Security
-highlights-corpsman = Corpsman, "Corps", Brigmed, "Sec", Security, "Med", Medical
+highlights-prison-guard = Тюремний охоронець, Тюрьма, Охоронець, Безпека, «Сек», Служба безпеки
+highlights-corpsman = Корпсмен, «Корпс», Брігмед, «Сек», Безпека, «Мед», Медичний
 
 ###### Station-specific
-highlights-gladiator = Gladiator
-highlights-martial-artist = Martial Artist, Martial
-highlight-prisoner = Prisoner
-highlights-zookeeper = Zookeeper
-highlights-boxer = Boxer
+highlights-gladiator = Гладіатор
+highlights-martial-artist = Майстер бойових мистецтв, Бойові мистецтва
+highlight-prisoner = В'язень
+highlights-zookeeper = Зоотехнік
+highlights-boxer = Боксер
 
 # Epistemics
-highlight-roboticist = Roboticist, Epistemics, "Epi"
-highlight-psionic-mantis = "Mantis", Psionic Mantis, Epistemics, "Epi", "Psionic"
+highlight-roboticist = Робототехнік, Епистеміка, «Епі»
+highlight-psionic-mantis = «Богомол», Псіонічний богомол, Епистеміка, «Епі», «Псіонічний»
 
 # Justice
-highlight-clerk = Clerk, "Justice", Warrant, "Law"
-highlight-attorney = Lawyer, Attorney, Defense, Warrant, "Law", "Shitsec", Justice
-highlight-prosecutor = Lawyer, Prosecutor, Prosecution, Warrant, "Law", Justice
+highlight-clerk = Клерк, «Юстиція», Ордер, «Закон»
+highlight-attorney = Адвокат, Захист, Ордер, «Закон», «Шітсек», Юстиція
+highlight-prosecutor = Адвокат, Прокурор, Прокуратура, Ордер, «Закон», Юстиція
 
 # Logistics
-highlights-cargo-assistant = Cargo Assistant, "Cargo", "Logi", Logistics
-highlight-courier = Courier, Mailman, "Mail", Logistics, "Logi"
+highlights-cargo-assistant = Помічник карго, «Карго», «Логі», Логістика
+highlight-courier = Кур'єр, Поштар, «Пошта», Логістика, «Логі»
 
 # Medical
-highlight-surgeon = Surgeon, "Med", Medbay, Medical, "Doc"
+highlight-surgeon = Хірург, «Мед», Медбей, Медичний, «Док»
 
 # Civilian
-highlight-visitor = Visitor
-highlight-service-worker = Service Worker
-highlight-passenger = Passenger, "Assistant", "tider"
+highlight-visitor = Відвідувач
+highlight-service-worker = Обслуговуючий персонал
+highlight-passenger = Пасажир, «Асистент», «тайдер»
 
 # Silicon
-highlight-security-cyborg = Cyborg, Borg, Security, Secborg, Justice
-highlight-medical-cyborg = Cyborg, Borg, Medical, Medborg, Justice
+highlight-security-cyborg = Кіборг, Борґ, Безпека, Секборґ, Юстиція
+highlight-medical-cyborg = Кіборг, Борґ, Медичний, Медборґ, Юстиція
 
 # Centcomm
-highlight-centcomm-agent = Centcomm, Central Command, Death Squad, DeathSquad
-highlight-centcomm-official = Centcomm, Central Command, "CC"
-highlight-centcomm-quarantine-officer = Centcomm, Central Command, "CBURN"
+highlight-centcomm-agent = ЦК, Центральне командування, Ескадрон смерті, DeathSquad
+highlight-centcomm-official = ЦК, Центральне командування, «ЦК»
+highlight-centcomm-quarantine-officer = ЦК, Центральне командування, «CBURN»
 
 # ERT
-highlight-ert-leader = "ERT", Leader, CentComm
-highlight-ert-chaplain = Chaplain, "Chap", "ERT"
-highlight-ert-engineer = Engineer, "Engi", "ERT"
-highlight-ert-janitor = Janitorial, Janitor, "Jani", "ERT", "mess"
-highlight-ert-medic = Doctor, "Doc", "Med", "Medic", Medical, "ERT"
-highlight-ert-security-1 = Security, Officer, Secoff, "Sec", "ERT"
+highlight-ert-leader = «ГШР», Лідер, ЦК
+highlight-ert-chaplain = Священник, «Свящ», «ГШР»
+highlight-ert-engineer = Інженер, «Індж», «ГШР»
+highlight-ert-janitor = Прибиральники, Прибиральник, «Джані», «ГШР», «безлад»
+highlight-ert-medic = Лікар, «Док», «Мед», «Медик», Медичний, «ГШР»
+highlight-ert-security-1 = Безпека, Офіцер, Секофф, «Сек», «ГШР»

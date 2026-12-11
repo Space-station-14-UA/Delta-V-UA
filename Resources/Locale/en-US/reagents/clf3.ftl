@@ -1,3 +1,3 @@
-﻿clf3-it-burns = It burns like hell!!
-clf3-get-away = You need to get away now!
-clf3-explosion = The mixture fireballs outwards!
+﻿clf3-it-burns = Пече як пекло!!
+clf3-get-away = Вам треба негайно тікати!
+clf3-explosion = Суміш виблискує вогняною кулею!

@@ -45,4 +45,4 @@ analysis-console-progress-text = {$seconds ->
 # DeltaV - modified analysis-console-multiplier-value - moved to DV file
 #analysis-console-glimmer-mult = [font="Monospace" size=11][color=orange]Current Multiplier:{$value}[/color][/font]
 
-analyzer-artifact-extract-popup = Energy shimmers on the artifact's surface!
+analyzer-artifact-extract-popup = Енергія мерехтить на поверхні артефакту!

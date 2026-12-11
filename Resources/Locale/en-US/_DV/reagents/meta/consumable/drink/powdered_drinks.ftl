@@ -1,41 +1,41 @@
-reagent-name-powdered-milk = powdered milk
-reagent-desc-powdered-milk = A powder-based milk substitute that can be reconstituted with water.
+reagent-name-powdered-milk = сухе молоко
+reagent-desc-powdered-milk = Замінник молока у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-milk-soy = powdered soy milk
-reagent-desc-powdered-milk-soy = A powder-based dairy-free milk substitute that can be reconstituted with water.
+reagent-name-powdered-milk-soy = сухе соєве молоко
+reagent-desc-powdered-milk-soy = Безмолочний замінник молока у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-orange = powdered orange juice
-reagent-desc-powdered-juice-orange = A powder-based orange juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-orange = сухий апельсиновий сік
+reagent-desc-powdered-juice-orange = Замінник апельсинового соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-lime = powdered lime juice
-reagent-desc-powdered-juice-lime = A powder-based lime juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-lime = сухий лаймовий сік
+reagent-desc-powdered-juice-lime = Замінник лаймового соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-lemon = powdered lemon juice
-reagent-desc-powdered-juice-lemon = A powder-based lemon juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-lemon = сухий лимонний сік
+reagent-desc-powdered-juice-lemon = Замінник лимонного соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-pineapple = powdered pineapple juice
-reagent-desc-powdered-juice-pineapple = A powder-based pineapple juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-pineapple = сухий ананасовий сік
+reagent-desc-powdered-juice-pineapple = Замінник ананасового соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-banana = powdered banana juice
-reagent-desc-powdered-juice-banana = A powder-based banana juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-banana = сухий банановий сік
+reagent-desc-powdered-juice-banana = Замінник бананового соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-berry = powdered berry juice
-reagent-desc-powdered-juice-berry = A powder-based berry juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-berry = сухий ягідний сік
+reagent-desc-powdered-juice-berry = Замінник ягідного соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-watermelon = powdered melon juice
-reagent-desc-powdered-juice-watermelon = A powder-based watermelon juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-watermelon = сухий кавуновий сік
+reagent-desc-powdered-juice-watermelon = Замінник кавунового соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-grape = powdered grape juice
-reagent-desc-powdered-juice-grape = A powder-based grape juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-grape = сухий виноградний сік
+reagent-desc-powdered-juice-grape = Замінник виноградного соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-apple = powdered apple juice
-reagent-desc-powdered-juice-apple = A powder-based apple juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-apple = сухий яблучний сік
+reagent-desc-powdered-juice-apple = Замінник яблучного соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-cherry = powdered cherry juice
-reagent-desc-powdered-juice-cherry = A powder-based cherry juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-cherry = сухий вишневий сік
+reagent-desc-powdered-juice-cherry = Замінник вишневого соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-carrot = powdered carrot juice
-reagent-desc-powdered-juice-carrot = A powder-based carrot juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-carrot = сухий морквяний сік
+reagent-desc-powdered-juice-carrot = Замінник морквяного соку у вигляді порошку, який можна розвести водою.
 
-reagent-name-powdered-juice-tomato = powdered tomato juice
-reagent-desc-powdered-juice-tomato = A powder-based tomato juice substitute that can be reconstituted with water.
+reagent-name-powdered-juice-tomato = сухий томатний сік
+reagent-desc-powdered-juice-tomato = Замінник томатного соку у вигляді порошку, який можна розвести водою.

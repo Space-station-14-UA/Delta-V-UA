@@ -1,2 +1,2 @@
-ent-CrateNPCSecDog = security dog shipment
-    .desc = Contains a single mixed-breed dog, trained for security applications.
+ent-CrateNPCSecDog = Постачання службового собаки
+    .desc = Містить одного метиса, дресированого для потреб служби безпеки.

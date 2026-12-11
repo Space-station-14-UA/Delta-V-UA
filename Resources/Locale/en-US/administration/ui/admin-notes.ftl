@@ -1,91 +1,91 @@
 ﻿# UI
-admin-notes-title = Notes for {$player}
-admin-notes-new-note = New note
-admin-notes-show-more = Show more
-admin-notes-for = Note for: {$player}
+admin-notes-title = Нотатки для {$player}
+admin-notes-new-note = Нова нотатка
+admin-notes-show-more = Показати більше
+admin-notes-for = Нотатка для: {$player}
 admin-notes-id = Id: {$id}
-admin-notes-type = Type: {$type}
-admin-notes-severity = Severity: {$severity}
-admin-notes-secret = Secret
-admin-notes-notsecret = Not secret
-admin-notes-expires = Expires on: {$expires}
-admin-notes-expires-never = Does not expire
-admin-notes-edited-never = Never
-admin-notes-round-id = Round Id: {$id}
-admin-notes-round-id-unknown = Round Id: Unknown
-admin-notes-created-by = Created by: {$author}
-admin-notes-created-at = Created At: {$date}
-admin-notes-last-edited-by = Last edited by: {$author}
-admin-notes-last-edited-at = Last edited at: {$date}
-admin-notes-edit = Edit
-admin-notes-delete = Delete
-admin-notes-hide = Hide
-admin-notes-delete-confirm = Confirm delete
-admin-notes-edited = Last edit by {$author} on {$date}
-admin-notes-unbanned = Unbanned by {$admin} on {$date}
-admin-notes-message-desc = [color=white]You have received { $count ->
-    [1] an administrative message
-    *[other] administrative messages
-} since the last time you played on this server.[/color]
-admin-notes-message-admin = From [bold]{ $admin }[/bold], written on { TOSTRING($date, "f") }:
-admin-notes-message-wait = The accept button will be enabled after {$time} seconds.
-admin-notes-message-accept = Dismiss permanently
-admin-notes-message-dismiss = Dismiss for now
-admin-notes-message-seen = Seen
-admin-notes-banned-from = Banned from
-admin-notes-the-server = the server
-admin-notes-permanently = permanently
-admin-notes-days = {$days} days
-admin-notes-hours = {$hours} hours
-admin-notes-minutes = {$minutes} minutes
+admin-notes-type = Тип: {$type}
+admin-notes-severity = Серйозність: {$severity}
+admin-notes-secret = Секретно
+admin-notes-notsecret = Не секретно
+admin-notes-expires = Закінчується: {$expires}
+admin-notes-expires-never = Безстрокова
+admin-notes-edited-never = Ніколи
+admin-notes-round-id = Id раунду: {$id}
+admin-notes-round-id-unknown = Id раунду: Невідомо
+admin-notes-created-by = Створено: {$author}
+admin-notes-created-at = Час створення: {$date}
+admin-notes-last-edited-by = Остання зміна: {$author}
+admin-notes-last-edited-at = Час останньої зміни: {$date}
+admin-notes-edit = Редагувати
+admin-notes-delete = Видалити
+admin-notes-hide = Заховати
+admin-notes-delete-confirm = Підтвердити видалення
+admin-notes-edited = Остання зміна від {$author} {$date}
+admin-notes-unbanned = Розбанений {$admin} {$date}
+admin-notes-message-desc = [color=white]Ви отримали { $count ->
+    [1] адміністративне повідомлення
+    *[other] адміністративні повідомлення
+} від останнього разу, коли ви грали на цьому сервері.[/color]
+admin-notes-message-admin = Від [bold]{ $admin }[/bold], написано { TOSTRING($date, "f") }:
+admin-notes-message-wait = Кнопку прийняття буде ввімкнено за {$time} секунд.
+admin-notes-message-accept = Приховати назавжди
+admin-notes-message-dismiss = Приховати наразі
+admin-notes-message-seen = Переглянуто
+admin-notes-banned-from = Забанений на
+admin-notes-the-server = сервері
+admin-notes-permanently = довічно
+admin-notes-days = {$days} днів
+admin-notes-hours = {$hours} годин
+admin-notes-minutes = {$minutes} хвилин
 
 # Note editor UI
-admin-note-editor-title-new = Creating a new note for {$player}
-admin-note-editor-title-existing = Editing note {$id} on {$player} by {$author}
-admin-note-editor-pop-out = Pop out
-admin-note-editor-secret = Secret?
-admin-note-editor-secret-tooltip = Checking this will make the note not be visible by the player
-admin-note-editor-type-note = Note
-admin-note-editor-type-message = Message
-admin-note-editor-type-watchlist = Watchlist
-admin-note-editor-type-server-ban = Server Ban
-admin-note-editor-type-role-ban = Role Ban
-admin-note-editor-severity-select = Select
-admin-note-editor-severity-none = None
-admin-note-editor-severity-low = Low
-admin-note-editor-severity-medium = Medium
-admin-note-editor-severity-high = High
-admin-note-editor-expiry-checkbox = Permanent?
-admin-note-editor-expiry-checkbox-tooltip = Check this to make it expire
-admin-note-editor-expiry-label = Expires in:
-admin-note-editor-expiry-label-params = Expires on: {$date} (in {$expiresIn})
-admin-note-editor-expiry-label-expired = Expired
-admin-note-editor-expiry-placeholder = Enter expiration time (integer).
-admin-note-editor-submit = Submit
-admin-note-editor-submit-confirm = Are you sure?
+admin-note-editor-title-new = Створення нової нотатки для {$player}
+admin-note-editor-title-existing = Редагування нотатки {$id} на {$player} від {$author}
+admin-note-editor-pop-out = Відкрити в вікні
+admin-note-editor-secret = Секретно?
+admin-note-editor-secret-tooltip = Якщо відмітити, нотатка не буде видима гравцю
+admin-note-editor-type-note = Нотатка
+admin-note-editor-type-message = Повідомлення
+admin-note-editor-type-watchlist = Список спостереження
+admin-note-editor-type-server-ban = Бан сервера
+admin-note-editor-type-role-ban = Бан ролі
+admin-note-editor-severity-select = Вибрати
+admin-note-editor-severity-none = Немає
+admin-note-editor-severity-low = Низька
+admin-note-editor-severity-medium = Середня
+admin-note-editor-severity-high = Висока
+admin-note-editor-expiry-checkbox = Довічно?
+admin-note-editor-expiry-checkbox-tooltip = Відмітіть, щоб зробити строкову
+admin-note-editor-expiry-label = Закінчується за:
+admin-note-editor-expiry-label-params = Закінчується: {$date} (за {$expiresIn})
+admin-note-editor-expiry-label-expired = Строк вичерпано
+admin-note-editor-expiry-placeholder = Введіть строк закінчення (ціле число).
+admin-note-editor-submit = Надіслати
+admin-note-editor-submit-confirm = Ви впевнені?
 
 # Time
-admin-note-button-minutes = Minutes
-admin-note-button-hours = Hours
-admin-note-button-days = Days
-admin-note-button-weeks = Weeks
-admin-note-button-months = Months
-admin-note-button-years = Years
-admin-note-button-centuries = Centuries
+admin-note-button-minutes = Хвилини
+admin-note-button-hours = Години
+admin-note-button-days = Дні
+admin-note-button-weeks = Тижні
+admin-note-button-months = Місяці
+admin-note-button-years = Роки
+admin-note-button-centuries = Століття
 
 
 # Verb
-admin-notes-verb-text = Open Admin Notes
+admin-notes-verb-text = Відкрити нотатки адміністратора
 
 # Watchlist and message login
-admin-notes-watchlist = Watchlist for {$player}: {$message}
-admin-notes-new-message = You've received an admin message from {$admin}: {$message}
-admin-notes-fallback-admin-name = [System]
+admin-notes-watchlist = Список спостереження для {$player}: {$message}
+admin-notes-new-message = Ви отримали адмінське повідомлення від {$admin}: {$message}
+admin-notes-fallback-admin-name = [Система]
 
 # Admin remarks
-admin-remarks-command-description = Opens the admin remarks page
-admin-remarks-command-error = Admin remarks have been disabled
-admin-remarks-title = Admin remarks
+admin-remarks-command-description = Відкриває сторінку адмінських зауважень
+admin-remarks-command-error = Адмінські зауваження вимкнено
+admin-remarks-title = Адмінські зауваження
 
 # Misc
-system-user = [System]
+system-user = [Система]

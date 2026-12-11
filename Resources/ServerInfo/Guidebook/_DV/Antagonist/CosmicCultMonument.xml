@@ -1,36 +1,36 @@
 <Document>
- # The Monument
+ # Монумент
   <Box>
     <GuideEntityEmbed Entity="MonumentCosmicCult1" Caption=""/>
     <GuideEntityEmbed Entity="MonumentCosmicCult2" Caption=""/>
     <GuideEntityEmbed Entity="MonumentCosmicCult3" Caption=""/>
   </Box>
 
-  Before you set about your goals, The Monument must be [italic][color=#4cabb3]Beckoned[/color][/italic] by your cult leader. When first built, the Monument is invisible, intangible, and effectively imperceptible to any non-cultist. Once empowered, the Monument will become both visible and tangible to all individuals aboard the station.
+  Перш ніж братися за свої цілі, Монумент має бути [italic][color=#4cabb3]Прикликаний[/color][/italic] вашим лідером культу. Після першої побудови Монумент невидимий, недосяжний і фактично непомітний для всіх, хто не в культі. Щойно він отримає силу, Монумент стане видимим і відчутним для всіх на станції.
 
-  It is for this reason that the Monument is best hidden from prying eyes, and in a relatively defendable location.
+  Саме тому Монумент найкраще ховати від цікавих очей у місці, яке відносно легко обороняти.
 
-  Entropy may be infused into the Monument to empower it. As you infuse the Monument with entropy, the cult will collectively gain access to more [color=#4cabb3][bold]Influences[/bold][/color] and [color=#4cabb3][bold]Glyphs[/bold][/color], which can be attained by interacting with the Monument.
+  У Монумент можна вливати ентропію, щоб посилювати його. З кожним влитим об'ємом ентропії культ у цілому отримує доступ до нових [color=#4cabb3][bold]Впливів[/bold][/color] та [color=#4cabb3][bold]Гліфів[/bold][/color], які можна здобути через взаємодію з Монументом.
 
-  Cultists can interact with the Monument to purchase additional [color=#4cabb3][bold]Influences[/bold][/color]. Entropy stored in the monument for the sake of purchasing is [italic]per person,[/italic] so one cultist purchasing an ability will not spend any entropy collected by other cultists.
+  Культисти можуть взаємодіяти з Монументом, щоб придбати додаткові [color=#4cabb3][bold]Впливи[/bold][/color]. Ентропія, збережена в Монументі для купівлі, є [italic]персональною:[/italic] якщо один культист купує здібність, він не витрачає ентропію, зібрану іншими культистами.
 
-  [textlink="For more on Influences, click here." link="CosmicCultInfluences"]
+  [textlink="Більше про Впливи — натисніть тут." link="CosmicCultInfluences"]
 
-  ## Beckoning the Unknown
+  ## Прикликання Невідомого
   <Box>
     <GuideEntityEmbed Entity="PlushieCosmicCult" Caption=""/>
   </Box>
 
-  Should you succeed in fully empowering the Monument to the third stage, it will hunger for one last threshold of entropy - fuel to feed the final curtain call. Once enough entropy has been infused, the empowered Monument will glow, signalling that it can now be used to [color=#4cabb3][bold]Beckon[/bold][/color] the Unknown. Any cultist may do so by interacting with the Monument.
+  Якщо вам вдасться повністю посилити Монумент до третьої стадії, він зажадає останнього порогу ентропії — пального для фінального занавісу. Щойно влито достатньо ентропії, посилений Монумент засвітиться, сигналізуючи, що тепер його можна використати, щоб [color=#4cabb3][bold]Прикликати[/bold][/color] Невідомого. Зробити це може будь-який культист через взаємодію з Монументом.
 
-  Once the Monument is ready to activate, cultists [bold]must[/bold] activate it in order to regain access the Monument's store and glyphs - the end [bold]cannot[/bold] be forestalled.
+  Щойно Монумент готовий до активації, культисти [bold]мусить[/bold] його активувати, щоб знову отримати доступ до крамниці Монумента та гліфів — фінал [bold]не можна[/bold] відкласти.
 
-  Be prepared to defend the Monument during the Beckoning, as just one waylaid action from a single disruptive soul will bring this ritual to a sudden, unceremonious halt.
+  Будьте готові захищати Монумент під час Прикликання: одна лише зірвана дія однієї перешкоджаючої душі раптово й безцеремонно зупинить цей ритуал.
 
-  ## Glyphs
-  Glyphs may be [color=#4cabb3]Scribed[/color] by interacting with the Monument. You may also [color=#4cabb3]Unscribe[/color] an unused Glyph in a similar manner at The Monument.
+  ## Гліфи
+  Гліфи можна [color=#4cabb3]Вписати[/color], взаємодіючи з Монументом. Так само в Монумента можна [color=#4cabb3]Стерти[/color] невикористаний Гліф.
 
-  Be aware that activating a Glyph will sap the health of all cultists aiding in the Glyph's activation!
+  Майте на увазі: активація Гліфа висмоктує здоров'я всіх культистів, які беруть участь в активації!
 
   <Box>
     <GuideEntityEmbed Entity="CosmicGlyphKnowledge" Caption=""/>
@@ -42,10 +42,10 @@
     <GuideEntityEmbed Entity="CosmicGlyphCessation" Caption=""/>
     <GuideEntityEmbed Entity="CosmicGlyphTruth" Caption=""/>
   </Box>
-  - [bold]Glyph of Knowledge[/bold] allows a non-cultist brought upon it to be [color=#4cabb3]converted[/color] into a fellow cosmic cultist! Chaplains and individuals with a mindshield cannot be converted using this glyph.
-  - [bold]Glyph of Projection[/bold] will allow the cultist using it to temporarily escape their body as a free-floating and imperceptible [color=#4cabb3]Astral Form[/color], allowing the cultist to spy on unsuspecting crewmembers.
-  - [bold]Glyph of Warding[/bold] transmutes any spacesuit - hard or soft - into the cosmic cult's special [color=#4cabb3]Entropic Armor[/color].
-  - [bold]Glyph of Blades[/bold] randomly transmutes any sharp object into one of the cosmic cult's [color=#4cabb3]Unique Weapons[/color].
-  - [bold]Glyph of Cessation[/bold] transmutes a portable atmospherics scrubber into an unanchored [color=#4cabb3]Vacuous Spire[/color], or a telecommunication server into a [color=#4cabb3]Multispectral Inhibitor[/color].
-  - [bold]Glyph of Truth[/bold] allows any non-cultist brought upon it to be [color=#4cabb3]converted[/color] into a fellow cosmic cultist, even if they are a chaplain or protected by a mindshield.
+  - [bold]Гліф Знання[/bold] дозволяє [color=#4cabb3]навернути[/color] приведеного на нього не-культиста у побратима космічного культу! Священиків і людей із захистом розуму цим гліфом навернути не можна.
+  - [bold]Гліф Проєкції[/bold] дозволяє культисту, який його використовує, тимчасово залишити своє тіло як вільно паруюча й непомітна [color=#4cabb3]астральна форма[/color], що дає змогу шпигувати за нічого не підозрюючими членами екіпажу.
+  - [bold]Гліф Обереги[/bold] перетворює будь-який скафандр — жорсткий чи м'який — на особливу [color=#4cabb3]ентропійну броню[/color] космічного культу.
+  - [bold]Гліф Клинків[/bold] випадково перетворює будь-який гострий предмет на одну з [color=#4cabb3]унікальної зброї[/color] космічного культу.
+  - [bold]Гліф Припинення[/bold] перетворює портативний атмосферний скрабер на не прикріплений до підлоги [color=#4cabb3]спустошливий шпиль[/color], а сервер телекомунікацій — на [color=#4cabb3]мультиспектральний інгібітор[/color].
+  - [bold]Гліф Істини[/bold] дозволяє [color=#4cabb3]навернути[/color] приведеного на нього не-культиста у побратима космічного культу, навіть якщо він священик або захищений розумовим щитом.
 </Document>

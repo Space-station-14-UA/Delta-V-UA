@@ -7,8 +7,8 @@ comp-gas-tank-examine = Тиск: [color=orange]{PRESSURE($pressure)}[/color].
 comp-gas-tank-connected = Він підключений до зовнішнього компоненту.
 
 # Examine text when valve is open or closed.
-comp-gas-tank-examine-open-valve = Gas release valve is [color=red]open[/color].
-comp-gas-tank-examine-closed-valve = Gas release valve is [color=green]closed[/color].
+comp-gas-tank-examine-open-valve = Клапан випуску газу [color=red]відкритий[/color].
+comp-gas-tank-examine-closed-valve = Клапан випуску газу [color=green]закритий[/color].
 
 ## ControlVerb
 control-verb-open-control-panel-text = Відкрийте панель керування

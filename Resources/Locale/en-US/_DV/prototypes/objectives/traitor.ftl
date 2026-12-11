@@ -1,1 +1,1 @@
-ent-EscapeShuttleObjective = Escape to Midpoint alive and unrestrained
+ent-EscapeShuttleObjective = Втекти на Мідпойнт живим і без кайданів

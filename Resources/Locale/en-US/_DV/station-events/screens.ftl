@@ -1,3 +1,3 @@
-status-display-eta = -ETA-
-status-display-etd = -ETD-
-status-display-time = TIME
+status-display-eta = -ЧАС ПРИБУТТЯ-
+status-display-etd = -ЧАС ВІДПРАВЛЕННЯ-
+status-display-time = ЧАС

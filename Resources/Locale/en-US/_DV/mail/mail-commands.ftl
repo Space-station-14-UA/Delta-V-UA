@@ -1,22 +1,22 @@
 # Mail-related commands
 
 ## mailto
-cmd-mailto-hint-recipient = Recipient EntityUid (must have MailReceiverComponent)
-cmd-mailto-hint-container = Container EntityUid (entity with contents to transfer)
-cmd-mailto-hint-fragile = Is fragile? (true/false)
-cmd-mailto-hint-priority =  Is priority? (true/false)
-cmd-mailto-hint-large = Is large? (true/false, optional)
-cmd-mailto-description = Queue a parcel to be delivered to an entity. The target container's contents will be transferred to an actual mail parcel.
-cmd-mailto-help = Usage: {$command} <recipient entityUid> <container entityUid> [is-fragile: true or false] [is-priority: true or false] [is-large: true or false, optional]
-cmd-mailto-no-mailreceiver = Target recipient entity does not have a {$requiredComponent}.
-cmd-mailto-no-blankmail = The {$blankMail} prototype doesn't exist. Something is very wrong. Contact a programmer.
-cmd-mailto-bogus-mail = {$blankMail} did not have {$requiredMailComponent}. Something is very wrong. Contact a programmer.
-cmd-mailto-invalid-container = Target container entity does not have a {$requiredContainer} container.
-cmd-mailto-unable-to-receive = Target recipient entity was unable to be setup for receiving mail. ID may be missing.
-cmd-mailto-no-teleporter-found = Target recipient entity was unable to be matched to any station's mail teleporter. Recipient may be off-station.
-cmd-mailto-success = Success! Mail parcel has been queued for next teleport in {$timeToTeleport} seconds.
+cmd-mailto-hint-recipient = EntityUid отримувача (має мати MailReceiverComponent)
+cmd-mailto-hint-container = EntityUid контейнера (сутність з вмістом для перенесення)
+cmd-mailto-hint-fragile = Крихке? (true/false)
+cmd-mailto-hint-priority =  Пріоритетне? (true/false)
+cmd-mailto-hint-large = Велике? (true/false, необов'язково)
+cmd-mailto-description = Додати посилку в чергу на доставку сутності. Вміст цільового контейнера буде перенесено в справжню поштову посилку.
+cmd-mailto-help = Використання: {$command} <entityUid отримувача> <entityUid контейнера> [is-fragile: true або false] [is-priority: true або false] [is-large: true або false, необов'язково]
+cmd-mailto-no-mailreceiver = Сутність отримувача не має {$requiredComponent}.
+cmd-mailto-no-blankmail = Прототип {$blankMail} не існує. Щось пішло дуже не так. Зверніться до програміста.
+cmd-mailto-bogus-mail = {$blankMail} не мав {$requiredMailComponent}. Щось пішло дуже не так. Зверніться до програміста.
+cmd-mailto-invalid-container = Сутність цільового контейнера не має контейнера {$requiredContainer}.
+cmd-mailto-unable-to-receive = Сутність отримувача не вдалося підготувати до отримання пошти. Можливо, бракує ID.
+cmd-mailto-no-teleporter-found = Сутність отримувача не вдалося зіставити з жодним поштовим телепортером станції. Можливо, отримувач поза станцією.
+cmd-mailto-success = Успіх! Поштову посилку додано в чергу на наступний телепорт за {$timeToTeleport} секунд.
 
 ## mailnow
-cmd-mailnow = Force all mail teleporters to deliver another round of mail as soon as possible. This will not bypass the undelivered mail limit.
-cmd-mailnow-help = Usage: {$command}
-cmd-mailnow-success = Success! All mail teleporters will be delivering another round of mail soon.
+cmd-mailnow = Примусово змусити всі поштові телепортери якомога швидше доставити нову партію пошти. Це не обходить ліміт недоставленої пошти.
+cmd-mailnow-help = Використання: {$command}
+cmd-mailnow-success = Успіх! Усі поштові телепортери незабаром доставлять нову партію пошти.

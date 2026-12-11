@@ -1,11 +1,11 @@
 # RotatableComponent
-rotatable-component-try-rotate-stuck = It's stuck.
+rotatable-component-try-rotate-stuck = Воно застрягло.
 
 # RotateVerb
-rotate-verb-get-data-text = Rotate clockwise
+rotate-verb-get-data-text = Обернути за годинниковою стрілкою
 
 # RotateCounterVerb
-rotate-counter-verb-get-data-text = Rotate counter-clockwise
+rotate-counter-verb-get-data-text = Обернути проти годинникової стрілки
 
 # ResetVerb
-rotate-reset-verb-get-data-text = Reset
+rotate-reset-verb-get-data-text = Скинути

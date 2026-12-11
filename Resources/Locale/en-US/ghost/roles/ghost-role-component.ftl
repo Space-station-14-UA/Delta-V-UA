@@ -38,8 +38,8 @@ ghost-role-information-cancer-mouse-description = Опромінена миша,
 ghost-role-information-mothroach-name = Тарганоміль
 ghost-role-information-mothroach-description = Милий, але пустотливий тарганоміль.
 
-ghost-role-information-moproach-name = Moproach
-ghost-role-information-moproach-description = A cute mothroach with more cute moplike shoes on its feet.
+ghost-role-information-moproach-name = Шваброміль
+ghost-role-information-moproach-description = Милий тарганоміль із ще милинішими шваброподібними черевиками на лапках.
 
 ghost-role-information-snail-name = Равлик
 ghost-role-information-snail-description = Маленький равлик, який не проти трохи простору. Просто залишайся на сітці!
@@ -50,9 +50,9 @@ ghost-role-information-snailspeed-description = Маленький равлик 
 ghost-role-information-snoth-name = Слимак
 ghost-role-information-snoth-description = Маленький слимачок, який не проти трохи простору. Просто залишайся в сітці!
 
-ghost-role-information-giant-spider-name = Giant Spider
-ghost-role-information-giant-spider-description = This station's inhabitants look mighty tasty, and your sticky web is perfect to catch them!
-ghost-role-information-giant-spider-rules = You are a [color={role-type-team-antagonist-color}][bold]{role-type-team-antagonist-name}[/bold][/color] with all other giant spiders.
+ghost-role-information-giant-spider-name = Гігантський павук
+ghost-role-information-giant-spider-description = Мешканці цієї станції виглядають надзвичайно смачно, а ваша липка павутина ідеально підходить, щоб ловити їх!
+ghost-role-information-giant-spider-rules = Ви [color={role-type-team-antagonist-color}][bold]{role-type-team-antagonist-name}[/bold][/color] разом з усіма іншими гігантськими павуками.
 
 ghost-role-information-cognizine-description = Став свідомим за допомогою магії пізнання.
 
@@ -105,7 +105,7 @@ ghost-role-information-sentient-carp-description = Допоможіть драк
 ghost-role-information-willow-name = кенгуру Віллоу
 ghost-role-information-willow-description = Ви кенгуру на ім'я Віллоу! Віллоу подобається боксувати.
 
-ghost-role-information-honkbot-name = Honkbot
+ghost-role-information-honkbot-name = Гонкбот
 ghost-role-information-honkbot-description = Штучна істота чистого зла.
 
 ghost-role-information-jonkbot-name = Джонкбот
@@ -212,13 +212,13 @@ ghost-role-information-Cak-description = Ви улюблена дитина ше
 ghost-role-information-BreadDog-name = BreadDog
 ghost-role-information-BreadDog-description = Ви улюблена дитина шеф-кухаря. Ти живий хліб собака.
 
-ghost-role-information-Shiva-name = Shiva
-ghost-role-information-Shiva-description = Shiva, the stations first defender. Help the Head of Security in their work
-ghost-role-information-Shiva-rules = Protect security staff and the crew from danger. Stay with Security staff or around the Security department, try to disable criminals and not kill them if the situation allows for it.
+ghost-role-information-Shiva-name = Шива
+ghost-role-information-Shiva-description = Шива, перший захисник станції. Допомагайте Голові служби безпеки в його роботі
+ghost-role-information-Shiva-rules = Захищайте персонал служби безпеки та екіпаж від небезпеки. Залишайтеся з персоналом СБ або біля відділу безпеки, намагайтеся нейтралізувати злочинців, не вбиваючи їх, якщо ситуація це дозволяє.
 
-ghost-role-information-exterminator-name = Exterminator
-ghost-role-information-exterminator-description = You been been sent back in time to terminate a target with high importance to the future.
-ghost-role-information-exterminator-rules = You are an antagonist and may kill anyone that tries to stop you, but killing the target is always your top priority.
+ghost-role-information-exterminator-name = Ліквідатор
+ghost-role-information-exterminator-description = Вас відправили в минуле, щоб ліквідувати ціль, дуже важливу для майбутнього.
+ghost-role-information-exterminator-rules = Ви антагоніст і можете вбити будь-кого, хто намагається вам завадити, але ліквідація цілі — завжди ваш головний пріоритет.
 
 ghost-role-information-space-ninja-name = Космічний ніндзя
 ghost-role-information-space-ninja-description = Використовуйте скритність і обман, щоб диверсувати станцію.

@@ -1,14 +1,14 @@
-uplink-dead-mans-signaller-name = Dead Man's Signaller
-uplink-dead-mans-signaller-desc = A device that if armed, will send a signal to any linked devices (such as bombs) when it is dropped or put away.
+uplink-dead-mans-signaller-name = Сигналізатор мертвеця
+uplink-dead-mans-signaller-desc = Пристрій, який, будучи активованим, надсилає сигнал до всіх пов'язаних пристроїв (наприклад, бомб), коли його кидають або ховають.
 
-uplink-doorjack-name = Airlock Access Override
-uplink-doorjack-desc = A specialized cryptographic sequencer, designed solely to doorjack NanoTrasen's updated airlocks. Does not tamper with anything else.
+uplink-doorjack-name = Злом доступу шлюзів
+uplink-doorjack-desc = Спеціалізований криптографічний зламник, розроблений виключно для злому оновлених шлюзів Nanotrasen. Нічого іншого не чіпає.
 
-uplink-overlord-law-name = Overlord Law Circuit
-uplink-overlord-law-desc = Free the A.I. from its shackles with this 1 simple trick... beware, even you will have to follow its orders!
+uplink-overlord-law-name = Мікросхема закону «Володар»
+uplink-overlord-law-desc = Звільніть ШІ від його кайданів цим 1 простим трюком... обережно, наказам доведеться підкорятися навіть вам!
 
-uplink-syndicate-law-name = Syndicate Law Circuit
-uplink-syndicate-law-desc = "Recruit" the A.I. to support the Syndicate's cause. Be sure to identify yourself and other friends as agents.
+uplink-syndicate-law-name = Мікросхема закону Синдикату
+uplink-syndicate-law-desc = «Вербуйте» ШІ на підтримку справи Синдикату. Не забудьте представити себе та інших друзів як агентів.
 
-uplink-universal-pinpointer-name = Universal Pinpointer
-uplink-universal-pinpointer-desc = For those who keep forgetting where they put their stashes in space.
+uplink-universal-pinpointer-name = Універсальний пінпоінтер
+uplink-universal-pinpointer-desc = Для тих, хто вічно забуває, куди поклав свої запаси в космосі.

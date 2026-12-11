@@ -1,9 +1,9 @@
-job-name-gladiator = Gladiator
-job-name-guard = Prison Guard
-job-name-martialartist =  Martial Artist
+job-name-gladiator = Гладіатор
+job-name-guard = Тюремний наглядач
+job-name-martialartist = Майстер бойових мистецтв
 #job-name-prisoner = Prisoner
-job-name-mantis = Psionic Mantis
+job-name-mantis = Псіонічний богомол
 
 # Role timers
-JobMailCarrier = Courier
-JobForensicMantis = Psionic Mantis
+JobMailCarrier = Кур'єр
+JobForensicMantis = Псіонічний богомол

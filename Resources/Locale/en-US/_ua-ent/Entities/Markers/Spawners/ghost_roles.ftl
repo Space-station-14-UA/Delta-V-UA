@@ -1,0 +1,42 @@
+# Автогенеровані назви/описи сутностей з Entities/Markers/Spawners/ghost_roles.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-SpawnPointGhostRatKing = точка спавну ролі для привида
+ent-SpawnPointGhostRatKing-desc = ghost-role-information-rat-king-description
+ent-SpawnPointGhostRemilia = точка спавну ролі для привида
+ent-SpawnPointGhostRemilia-desc = ghost-role-information-remilia-description
+ent-SpawnPointGhostCerberus = точка спавну ролі для привида
+ent-SpawnPointGhostCerberus-desc = ghost-role-information-cerberus-description
+ent-SpawnPointGhostNukeOperative = точка спавну ролі для привида
+ent-SpawnPointLoneNukeOperative = ghost-role-information-loneop-name
+ent-SpawnPointLoneNukeOperative-desc = ghost-role-information-loneop-description
+ent-SpawnPointNukeopsCommander = roles-antag-nuclear-operative-commander-name
+ent-SpawnPointNukeopsCommander-desc = roles-antag-nuclear-operative-commander-objective
+ent-SpawnPointNukeopsMedic = roles-antag-nuclear-operative-agent-name
+ent-SpawnPointNukeopsMedic-desc = roles-antag-nuclear-operative-agent-objective
+ent-SpawnPointNukeopsOperative = roles-antag-nuclear-operative-name
+ent-SpawnPointNukeopsOperative-desc = roles-antag-nuclear-operative-objective
+ent-SpawnPointGhostDragon = ghost-role-information-space-dragon-name
+ent-SpawnPointGhostDragon-desc = deltav-ghost-role-information-space-dragon-description # DeltaV - Dragons despawn in 10 mins
+ent-SpawnPointGhostSpaceNinja = ghost-role-information-space-ninja-name
+ent-SpawnPointGhostSpaceNinja-desc = ghost-role-information-space-ninja-description
+ent-SpawnPointGhostParadoxClone = ghost-role-information-paradox-anomaly-name
+ent-SpawnPointGhostParadoxClone-desc = ghost-role-information-paradox-anomaly-description
+ent-SpawnPointGhostDerelictEngineeringCyborg = ghost-role-information-derelict-engineering-cyborg-name
+ent-SpawnPointGhostDerelictEngineeringCyborg-desc = ghost-role-information-derelict-engineering-cyborg-description
+ent-SpawnPointGhostDerelictCyborg = ghost-role-information-derelict-cyborg-name
+ent-SpawnPointGhostDerelictCyborg-desc = ghost-role-information-derelict-cyborg-description
+ent-SpawnPointGhostRoleMothershipCore = ghost-role-information-mothership-core-name
+ent-SpawnPointGhostRoleMothershipCore-desc = ghost-role-information-mothership-core-desc
+ent-SpawnPointGhostRoleXenoborg = ghost-role-information-xenoborg-name
+ent-SpawnPointGhostRoleXenoborg-desc = ghost-role-information-xenoborg-desc
+ent-SpawnPointGhostDerelictJanitorCyborg = ghost-role-information-derelict-janitor-cyborg-name
+ent-SpawnPointGhostDerelictJanitorCyborg-desc = ghost-role-information-derelict-janitor-cyborg-description
+ent-SpawnPointGhostDerelictMedicalCyborg = ghost-role-information-derelict-medical-cyborg-name
+ent-SpawnPointGhostDerelictMedicalCyborg-desc = ghost-role-information-derelict-medical-cyborg-description
+ent-SpawnPointGhostDerelictMiningCyborg = ghost-role-information-derelict-mining-cyborg-name
+ent-SpawnPointGhostDerelictMiningCyborg-desc = ghost-role-information-derelict-mining-cyborg-description
+ent-SpawnPointGhostDerelictSyndicateAssaultCyborg = ghost-role-information-derelict-syndicate-assault-cyborg-name
+ent-SpawnPointGhostDerelictSyndicateAssaultCyborg-desc = ghost-role-information-derelict-syndicate-assault-cyborg-description
+ent-SpawnPointGhostWizard = точка спавну ролі для привида
+ent-SpawnPointGhostWizard-desc = ghost-role-information-wizard-desc

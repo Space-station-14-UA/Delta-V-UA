@@ -1,2 +1,2 @@
-ent-EscapeThiefShuttleObjective = Become the greatest thief of all time
-    .desc = Pull off the biggest heist in the galaxy, make it one for the history books.
+ent-EscapeThiefShuttleObjective = Стати найвидатнішим злодієм усіх часів
+    .desc = Здійсни найбільше пограбування в галактиці, зроби його таким, що ввійде в історію.

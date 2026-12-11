@@ -1,72 +1,72 @@
-book-text-plasma-trap = Heheheheh, no way in hell they're going to get at our stash NOW, is there?
-      I rigged the area where our stuff's at to be a toasty thousand K.
-      You know how to drain it when we need it out.
-       - J.
+book-text-plasma-trap = Хе-хе-хе, ну вони вже точно НІКОЛИ не доберуться до нашої схованки, чи не так?
+      Я замінив зону, де лежать наші речі, на приємні тисячу кельвінів.
+      Ти знаєш, як її розрядити, коли знадобиться.
+       - Дж.
 
-book-text-holoparasite-info = Thanks for choosing our holoparasite package!
-      At cybersun, we pride ourselves on cutting-edge military and industrial technology, and greatly appreciate your contribution to our establishment!
-      Guardians are helpful and intelligent beings which nest within your body, completely immune to common hazards such as pressure, temperature and even bullets!
-      You have purchased the holoparasite package, which contains a holoparasite activator, an instruction booklet, and our softcap merchandise.
-      Instructions for use:
-      1. Activate the holoparasite injector (preferably in a secluded area).
-      2. Wait for the tingling and/or painful metaphysical sensation.
-      3. Check your holoparasite for the ability to communicate and cooperate, and capacity to understand your orders.
-      4. Use your recall-manifest ability to summon or recall the holoparasite back into your body.
-      5. Keep the holoparasite within a short distance from yourself, otherwise it will be recalled by force!
-      WARNING: Guardians are metaphysical beings, but draw from your HEALTH in order to exist. Direct damage done to guardians will be partially transferred to you!
-      Cybersun inc. is not responsible for complete annihilation following the misuse of Holoparasite technology.
+book-text-holoparasite-info = Дякуємо, що обрали наш пакет голопаразита!
+      У Cybersun ми пишаємося передовими військовими та промисловими технологіями, і дуже цінуємо ваш внесок у нашу справу!
+      Охоронці - корисні та розумні істоти, які гніздяться у вашому тілі, повністю несприйнятливі до звичайних небезпек, як-от тиск, температура і навіть кулі!
+      Ви придбали пакет голопаразита, який містить активатор голопаразита, буклет з інструкціями та наш мерч - м'яку кепку.
+      Інструкції з використання:
+      1. Активуйте ін'єктор голопаразита (бажано в затишному місці).
+      2. Дочекайтеся поколювання та/або болючого метафізичного відчуття.
+      3. Перевірте, чи ваш голопаразит здатен спілкуватися та співпрацювати, і чи здатен він розуміти ваші накази.
+      4. Використовуйте здатність виклику-відклику, щоб викликати голопаразита або відкликати його назад у ваше тіло.
+      5. Тримайте голопаразита на короткій відстані від себе, інакше його буде відкликано силою!
+      ПОПЕРЕДЖЕННЯ: Охоронці - метафізичні істоти, але для існування вони черпають енергію з вашого ЗДОРОВ'Я. Пряма шкода, завдана охоронцям, частково передасться вам!
+      Cybersun inc. не відповідає за повне знищення внаслідок неправильного використання технології голопаразитів.
 
-book-text-ame-scribbles = I don't know if you're trained already, so I hope this'll help.
-      AME controller needs LV power and an HV wire to output to. Check the area with a crowbar if you aren't sure.
-      There should be an empty room next to where you found this, that room's wired for the AME.
-      You can put an AME anywhere if you can get the wires to it, though.
-      3x3 grid of AME parts, multitool them to unpack. Be careful not to 'trap' anything.
-      AME controller adjacent horizontally or vertically (not diagonally) to any point.
-      With only 1 core (what a 3x3 grid will get you), don't turn it up above 2.
-      The golden rule is 2 injection for every 1 core. You can go lower to save fuel.
-      Higher will burn the engine out and eventually make it explode. Don't.
-      Don't forget to refuel it, it tends to stop at the worst possible time.
+book-text-ame-scribbles = Не знаю, чи вас уже навчили, тому сподіваюся, що це допоможе.
+      Контролеру АМЕ потрібна живлення СН та провід ПН для виводу. Перевірте зону ломиком, якщо не впевнені.
+      Поруч із тим місцем, де ви це знайшли, має бути порожня кімната - вона підведена під АМЕ.
+      Втім, АМЕ можна поставити будь-де, якщо зможете прокласти до неї дроти.
+      Сітка 3x3 деталей АМЕ; скористайтеся мультиінструментом, щоб розпакувати. Обережно, не «затисніть» нічого.
+      Контролер АМЕ - поруч по горизонталі чи вертикалі (не по діагоналі) з будь-якою точкою.
+      З лише 1 ядром (це те, що дасть сітка 3x3), не піднімайте вище 2.
+      Золоте правило: 2 впорскування на кожне 1 ядро. Можна нижче, щоб заощадити пальне.
+      Вище - і двигун згорить і зрештою вибухне. Не робіть так.
+      Не забудьте дозаправити його, він любить зупинятися в найгірший можливий момент.
 
-book-text-agrichemkit-manual = Thank you for choosing the safe-for-all-ages NanoTrasen Agri-Chem is Fun! chemistry kit, the best learning-adjacent toy of 2468! Be prepared to discover all about the biggest innovations in agriculture since people buried fish with their corn seeds.
+book-text-agrichemkit-manual = Дякуємо, що обрали безпечний для всіх віків хімічний набір «Агро-хімія - це весело!» від Нанотрейзен, найкращий навчальний-сусідній іграшковий набір 2468 року! Будьте готові дізнатися все про найбільші інновації в сільському господарстві з часів, коли люди закопували рибу разом із насінням кукурудзи.
 
-      Contents:
-      5 handily labeled 30u bottles, 1 each of nitrogen, phosphorus, hydrogen, potassium, and ethanol
-      2 Safe-T-Fun(TM) sized 5u vials, 1 each of chlorine and radium
-      1 30u empty bottle, ready for your experiments.
+      Вміст:
+      5 зручно підписаних пляшок по 30 од.: азот, фосфор, водень, калій та етанол, по 1 кожного
+      2 флакони безпечного розміру Safe-T-Fun(TM) по 5 од.: хлор та радій, по 1 кожного
+      1 порожня пляшка 30 од., готова до ваших експериментів.
 
-      First Experiment: EZ Nutrient
-      To create EZ Nutrient, a fertilizer densely packed with nutrients required for healthy plants, mix equal parts nitrogen, phosphorus, and potassium. To make a full bottle, thats 10u of each.
-      A little bottle of EZ Nutrient replaces a big stack of produce you'd otherwise compost to keep your plants growing strong. And crops you compost are crops you didn't make a profit on, so keep that EZ Nutrient flowing.
+      Перший експеримент: Легке поживне добриво
+      Щоб створити Легке поживне добриво - добриво, щільно насичене поживними речовинами, необхідними для здорових рослин, - змішайте рівні частини азоту, фосфору та калію. Для повної пляшки це по 10 од. кожного.
+      Маленька пляшечка Легкого поживного добрива замінює велику купу продукції, яку інакше довелося б компостувати, щоб рослини росли міцно. А компостовані врожаї - це врожаї, з яких ви не отримали прибутку, тож нехай Легке поживне добриво тече рікою.
 
-      Second Experiment: Ammonia and Diethylamine
-      Mix 3 parts hydrogen to 1 part nitrogen to make ammonia. It's a healthy, nutritious treat for your crops that aren't at their best. 
-      But if you want to impress the judges at your local NanoTrasen-sponsored County Fair, you'll need to add an equal amount of ethanol to your ammonia.
-      This will mix into Diethylamine, a miracle fertilizer that can make plants grow faster AND live longer! Keep the crops you love with you longer thanks to Diethylamine.
+      Другий експеримент: Аміак і діетиламін
+      Змішайте 3 частини водню з 1 частиною азоту, щоб отримати аміак. Це здорове, поживне частування для ваших посівів, які не в найкращій формі.
+      Але якщо ви хочете вразити суддів на місцевому ярмарку під егідою Нанотрейзен, вам доведеться додати до аміаку рівну кількість етанолу.
+      Це змішається в діетиламін - чудодійне добриво, яке змушує рослини рости ШВИДШЕ і жити ДОВШЕ! Діетиламін допоможе вам довше тримати улюблені врожаї поруч.
 
-      Third Experiment: Unstable Mutagen
-      When you're ready to show everyone you're the greatest botanist on the station, you'll need to mix up some unstable mutagen and hope for the best. Despite the scary name, unstable mutagen is entirely safe when applied to plants, but do not drink the appealingly green chemical yourself.
+      Третій експеримент: Нестабільний мутаген
+      Коли будете готові показати всім, що ви найкращий ботанік на станції, вам знадобиться змішати трохи нестабільного мутагена та сподіватися на краще. Попри страшну назву, нестабільний мутаген цілком безпечний під час застосування до рослин, але не пийте цей привабливо-зелений хімікат самі.
       
-      Mix equal parts radium, phosphorus, and chlorine together to get a bright green batch of unstable mutagen, the safe and fun way to get the most of your farm. The 15u this kit lets you make could be your introduction to agrichemical stardom!
-      Unstable mutagen can have a wide variety of effects on plant life, including drastic changes to all sorts of growth parameters, produce full of helpful pharmaceuticals, plants that glow in the dark, or creating entirely new species.
+      Змішайте рівні частини радію, фосфору та хлору, щоб отримати яскраво-зелену партію нестабільного мутагена - безпечний і веселий спосіб вичавити максимум зі своєї ферми. Ті 15 од., які дозволяє зробити цей набір, можуть стати вашим входом у агрохімічну славу!
+      Нестабільний мутаген може мати найрізноманітніші ефекти на рослини, зокрема драматичні зміни всіляких параметрів росту, продукцію, повну корисних фармацевтичних речовин, рослини, що світяться в темряві, або створення цілком нових видів.
       
-      Each individual plant responds to unstable mutagen differently, so you may want to use small doses on multiple crops and try to crossbreed the best traits from each of those. Applying multiple doses to one plant can stack multiple changes and make it harder to single out desirable traits.
-      Unstable mutagen is entirely safe when used as a fertilizer, and NanoTrasen takes no responsibility for dead crops, excessive water bills, newly sentient plants asking existential questions, or flora-strangled farmhands that may coincidentally occur while using it.
-      Do not drink unstable mutagen. Wash your hands thoroughly after handling. Wash your eyes if you have looked at unstable mutagen for over 30 minutes in a 24 hour period. Store in a dark room between 293–295K. Do not use on corporate holidays. If you begin hearing voices telling you to drink unstable mutagen, please contact your doctor, head of personnel, or exorcist.
+      Кожна окрема рослина реагує на нестабільний мутаген по-своєму, тож, можливо, варто застосовувати малі дози до кількох посівів і намагатися схрещувати найкращі риси кожного з них. Застосування кількох доз до однієї рослини може накопичити кілька змін і ускладнити виокремлення бажаних рис.
+      Нестабільний мутаген цілком безпечний для використання як добриво, а Нанотрейзен не несе відповідальності за загиблі посіви, надмірні рахунки за воду, рослини, які щойно осяяні й ставлять екзистенційні запитання, або задушених флорою працівників ферми, що можуть випадково трапитися під час його використання.
+      Не пийте нестабільний мутаген. Ретельно мийте руки після роботи з ним. Промийте очі, якщо ви дивилися на нестабільний мутаген понад 30 хвилин протягом 24-годинного періоду. Зберігайте в темній кімнаті за температури 293-295 К. Не використовуйте в корпоративні свята. Якщо ви почули голоси, що наказують вам випити нестабільний мутаген, зверніться до лікаря, голови персоналу або екзорциста.
 
-book-text-combat-bakery-kit = Thank you for choosing our combat bakery kit!
-      Enclosed are two (2) CyberSun patented Throwing Croissants, and one (1) patent-pending Baguette Sword.
-      The included Donk Co. microwave board can construct a microwave capable of baking more weapons.
-      Just like the baked weapons, be sure to eat this note after use. Good luck, agent.
+book-text-combat-bakery-kit = Дякуємо, що обрали наш бойовий пекарський набір!
+      Всередині два (2) запатентовані CyberSun метальні круасани та один (1) меч-багет, патент подано.
+      Включена плата мікрохвильовки Donk Co. може зібрати мікрохвильовку, здатну випікати більше зброї.
+      Подібно до випеченої зброї, обов'язково з'їжте цю записку після використання. Удачі, агенте.
 
-      Baguette Sword Recipe:
-      Dough x 1
-      Salt 5u
-      Pepper 5u
-      Metal Rod x 1
-      Cook Time: 15 seconds
+      Рецепт меча-багета:
+      Тісто x 1
+      Сіль 5 од.
+      Перець 5 од.
+      Металевий прут x 1
+      Час готування: 15 секунд
 
-      Throwing Croissant Recipe:
-      Raw Croissant x 1
-      Butter Slice x 1
-      Glass Shard x 1
-      Cook Time: 5 seconds
+      Рецепт метального круасана:
+      Сировий круасан x 1
+      Скибочка масла x 1
+      Осколок скла x 1
+      Час готування: 5 секунд

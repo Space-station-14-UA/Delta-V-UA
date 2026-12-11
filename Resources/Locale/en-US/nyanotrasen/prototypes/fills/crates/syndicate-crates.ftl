@@ -1,2 +1,2 @@
-ent-CrateSyndicateSamurai = Syndicate samurai crate
-    .desc = Contains a modern replica of a full Tousei-Gusoku set.
+ent-CrateSyndicateSamurai = Ящик синдикатського самурая
+    .desc = Містить сучасну копію повного комплекту Тосей-гусоку.

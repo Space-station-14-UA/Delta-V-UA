@@ -1,3 +1,3 @@
-ghost-role-information-fugitive-name = Fugitive
-ghost-role-information-fugitive-description = You're an escaped prisoner. Make it out alive.
-ghost-role-information-fugitive-rules = You are the lightest of antags, focus on laying low rather than engaging security directly. Don't murderbone.
+ghost-role-information-fugitive-name = Утікач
+ghost-role-information-fugitive-description = Ви — утікач-в'язень. Виберйтеся звідси живим.
+ghost-role-information-fugitive-rules = Ви — найлегший з антагоністів, зосередьтеся на тому, щоб не випинатися, а не на прямому бою з службою безпеки. Не влаштовуйте бійні.

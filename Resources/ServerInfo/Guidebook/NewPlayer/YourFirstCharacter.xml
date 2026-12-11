@@ -1,54 +1,54 @@
 <Document>
-# The Captains and the Clowns
-This is a guide for editing your character's appearance. Make sure you read Character Creation first.
-Upon creating your character, you may be intimidated by your vast range of options.
+# Капітани та клоуни
+Це довідник із редагування зовнішнього вигляду вашого персонажа. Спершу обов'язково прочитайте «Створення персонажа».
+Після створення персонажа вас може налякати величезна кількість опцій.
 
-It's okay to make your first character [color=#a4885c]randomized[/color] and roll with it, even experienced players do it.
-Making your first character doesn't have to be precise, either. You can [color=#a4885c]wing it[/color] and see what happens.
+Цілком нормально зробити свого першого персонажа [color=#a4885c]випадковим[/color] і просто грати з цим — навіть досвідчені гравці так роблять.
+Створення першого персонажа не обов'язково має бути точним. Можна [color=#a4885c]діяти навмання[/color] і подивитися, що вийде.
 
-If you'd like to be [color=#a4885c]methodical[/color], though, creating a character is easy to do one step at a time.
+Якщо ж вам до вподоби [color=#a4885c]методичний підхід[/color], створення персонажа легко робити крок за кроком.
 
-## Choosing a Species
-Most species have minor differences, which you can read about under the [color=#a4885c]Species[/color] entry.
-However, you may find that it's easier to make your first character as a human, moth, dwarf or reptilian.
+## Вибір раси
+Більшість рас мають незначні відмінності, про які можна прочитати в пункті [color=#a4885c]Раси[/color].
+Проте, можливо, вам буде легше створити першого персонажа людиною, місяцефалом, дварфом чи рептилоїдом.
 
-This shouldn't discourage you from getting creative with your character, though.
+Але це не має відмовляти вам у творчому підході до свого персонажа.
 
-This guide will assume you are creating a human, but the process is similar across all species.
+Цей довідник виходить із того, що ви створюєте людину, але процес для всіх рас схожий.
 
-## Minor Characteristics
-These include:
-- Age (18-29 for young, 30-59 for middle-aged, 60+ for old)
-- Sex (your sprite, as seen by toggling "Show clothing")
-- Pronouns (what the game will refer to you as)
-- Skin color (may be a slider or RGB depending on species)
-- Eye color (RGB)
-- Hair color (RGB)
+## Другорядні характеристики
+До них належать:
+- Вік (18–29 для молодих, 30–59 для людей середнього віку, 60+ для старих)
+- Стать (ваш спрайт, як його видно після вмикання «Показувати одяг»)
+- Займенники (як гра звертатиметься до вас)
+- Колір шкіри (залежно від раси — повзунок або RGB)
+- Колір очей (RGB)
+- Колір волосся (RGB)
 
-These are minor changes and have little effect on gameplay. This is what players will read when they [color=#a4885c]examine you[/color]. ("young man")
+Це дрібні зміни, які мало впливають на ігролад. Саме це гравці побачать, коли [color=#a4885c]роздивляться вас[/color]. («молодий чоловік»)
 
-## Hair and Facial Hair
-Again, you may be intimidated by the vast range of options. That's okay.
+## Волосся та борода
+Знову ж таки, вас може налякати величезна кількість опцій. Це нормально.
 
-[color=#a4885c]Take your time with it.[/color] You can skim or click through each of the options and find which one you like.
-Sometimes it's easier to set your desired hair color before looking at the options.
+[color=#a4885c]Не поспішайте.[/color] Можете проглянути або по клацати кожну опцію та знайти ту, що вам до вподоби.
+Іноді простіше спершу задати бажаний колір волосся, а вже потім переглядати варіанти.
 
-If you really can't decide, some popular haircut options include Floorlength Bedhead, Modern, Business, CIA or simply bald.
-Alternatively, [color=#a4885c]randomize[/color] a separate character and see what kind of haircuts they're rocking with. Surprise yourself.
+Якщо ви зовсім не можете визначитися, серед популярних зачісок — Floorlength Bedhead, Modern, Business, CIA або просто лисина.
+Або ж [color=#a4885c]згенеруйте випадково[/color] окремого персонажа й подивіться, які зачіски він собі носить. Приємно здивуйтеся.
 
-Don't feel obligated to use any of these, though.
+Проте не почувайтеся зобов'язаними використовувати щось із цього.
 
-## Markings
-Markings range from [color=#a4885c]scars and snouts[/color] to [color=#a4885c]tattoos and tails[/color].
-Think of them like [color=#a4885c]accessories[/color] that are a part of your body, for giving your character some extra flair and uniqueness. They cannot be changed during the round.
+## Мітки
+Мітки варіюються від [color=#a4885c]шрамів і морд[/color] до [color=#a4885c]татуювань і хвостів[/color].
+Думайте про них як про [color=#a4885c]аксесуари[/color], які є частиною вашого тіла, що додають персонажу індивідуальності та унікальності. Під час раунду їх не можна змінити.
 
-Some species have more marking options than others. Humans are more limited in terms of markings than moths or reptilians.
+У деяких рас більше варіантів міток, ніж в інших. Людина має менше можливостей щодо міток, ніж місяцефал чи рептилоїд.
 
-You can have a set number of markings in each '[color=#a4885c]category[/color]', as seen at the top. For example, reptilians can have one chest marking but two markings on the top of their heads.
-These are [color=#a4885c]cosmetic[/color] and have no effect on gameplay.
+У кожній [color=#a4885c]категорії[/color] вгорі можна мати певну кількість міток. Наприклад, рептилоїд може мати одну мітку на грудях, але дві на верхівці голови.
+Вони [color=#a4885c]косметичні[/color] і не впливають на ігролад.
 
-## How to stand out
-Memorable characters are usually remembered for their personality, their deeds and their [color=#a4885c]robustness[/color], but that doesn't mean you have to be some sort of hotshot.
+## Як виділитися
+Запам'ятовуваних персонажів зазвичай пам'ятають за їхньою особистістю, вчинками та [color=#a4885c]боєздатністю[/color], але це не означає, що ви мусите бути кимось видатним.
 
-Don't sweat having a big, flashy and memorable character. Make your own story that you'll be remembered for.
+Не переймайтеся тим, щоб мати великого, помітного й незабутнього персонажа. Створюйте власну історію, завдяки якій вас запам'ятають.
 </Document>

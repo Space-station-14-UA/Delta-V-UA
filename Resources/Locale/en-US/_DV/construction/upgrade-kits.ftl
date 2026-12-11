@@ -1,4 +1,4 @@
-upgrade-kit-invalid-target = You can't upgrade that!
+upgrade-kit-invalid-target = Це неможливо покращити!
 
-lathe-upgrade-kit-hyper-convection = [color=cyan]Hyper-convection[/color]: [color=green]Saves resources[/color] in exchange for [color=red]being slower and producing heat[/color].
-lathe-upgrade-kit-cryo-stabilizing = [color=cyan]Cryo-stabilizing[/color]: [color=green]Works faster[/color] in exchange for [color=red]freezing the area[/color].
+lathe-upgrade-kit-hyper-convection = [color=cyan]Гіперконвекція[/color]: [color=green]економить ресурси[/color] в обмін на [color=red]повільнішу роботу та виділення тепла[/color].
+lathe-upgrade-kit-cryo-stabilizing = [color=cyan]Кріостабілізація[/color]: [color=green]працює швидше[/color] в обмін на [color=red]вимерзання зони[/color].

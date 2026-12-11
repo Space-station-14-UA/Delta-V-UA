@@ -1,19 +1,19 @@
 ### Info Window
 
 ## General stuff
-ui-info-title = Information
-ui-info-tab-rules = Server Rules
-ui-info-tab-tutorial = Tutorial
+ui-info-title = Інформація
+ui-info-tab-rules = Правила сервера
+ui-info-tab-tutorial = Навчання
 
 ## Tutorial tab
-ui-info-text-controls = You can review and rebind SS14s controls in the
+ui-info-text-controls = Ви можете переглянути та переналаштувати керування SS14 у
 
-ui-info-header-intro = Introduction
-ui-info-header-controls = Controls
-ui-info-header-gameplay = Gameplay
-ui-info-header-sandbox = Sandbox Spawner
-ui-info-subheader-entityoptions = Entity spawn panel options:
-ui-info-subheader-gridoptions = Grid aligned options:
-ui-info-header-feedback = Feedback
+ui-info-header-intro = Вступ
+ui-info-header-controls = Керування
+ui-info-header-gameplay = Ігровий процес
+ui-info-header-sandbox = Пісочний спавнер
+ui-info-subheader-entityoptions = Параметри панелі спавну сутностей:
+ui-info-subheader-gridoptions = Параметри сітки:
+ui-info-header-feedback = Зворотний зв'язок
 
-ui-info-button-controls = Options Menu
+ui-info-button-controls = Меню налаштувань

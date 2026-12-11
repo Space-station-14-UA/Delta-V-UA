@@ -1,8 +1,8 @@
-admin-player-actions-window-ban = Banning panel
-admin-player-actions-window-admin-ghost = Admin Ghost
-admin-player-actions-window-permissions = Permissions Panel
-admin-player-actions-window-announce = Announce
-admin-player-actions-window-shuttle = (Re)call Shuttle
-admin-player-actions-window-admin-logs = Admin Logs
-admin-player-actions-window-admin-fax = Admin Fax
-admin-player-actions-window-admin-chat = Admin Chat
+admin-player-actions-window-ban = Панель банів
+admin-player-actions-window-admin-ghost = Адмінський привид
+admin-player-actions-window-permissions = Панель прав
+admin-player-actions-window-announce = Оголошення
+admin-player-actions-window-shuttle = (Повторно) викликати шатл
+admin-player-actions-window-admin-logs = Журнали адміністратора
+admin-player-actions-window-admin-fax = Адмінський факс
+admin-player-actions-window-admin-chat = Адмінський чат

@@ -34,7 +34,7 @@ shuttle-console-ftl-state-Starting = Початок
 shuttle-console-ftl-state-Travelling = Подорож
 shuttle-console-ftl-state-Arriving = Прибуття
 shuttle-console-ftl-state-Cooldown = Зарядка
-shuttle-console-ftl-state-Invalid = Invalid
+shuttle-console-ftl-state-Invalid = Недійсний
 
 shuttle-console-map-settings = Налаштування
 shuttle-console-ftl-button = ШЗС

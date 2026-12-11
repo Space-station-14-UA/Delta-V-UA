@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Misc/books.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-BookBase = книга
+ent-BookBase-desc = Книга в твердій обкладинці.
+ent-BookSpaceEncyclopedia = космічна енциклопедія
+ent-BookSpaceEncyclopedia-desc = Енциклопедія, що містить усі знання. Автор цієї енциклопедії невідомий.
+ent-BookTheBookOfControl = книга контролю
+ent-BookTheBookOfControl-desc = Необхідна, щоб стати крутими.
+ent-BookBartendersManual = посібник бармена
+ent-BookBartendersManual-desc = Цей посібник випачканий пивом.
+ent-BookHowToCookForFortySpaceman = How To Cook For Forty Spacemen
+ent-BookHowToCookForFortySpaceman-desc = Книга про кулінарію, написана космічним кухарем.
+ent-BookLeafLoversSecret = секрет любителя листя
+ent-BookLeafLoversSecret-desc = Від неї сильно пахне травичкою. Це мотивує вас сіяти й зростати.
+ent-BookEngineersHandbook = довідник інженера
+ent-BookEngineersHandbook-desc = Довідник про інженерію, написаний Nanotrasen.
+ent-BookScientistsGuidebook = путівник вченого
+ent-BookScientistsGuidebook-desc = Путівник про науку, написаний Nanotrasen.
+ent-BookSecurity = служба безпеки 101
+ent-BookSecurity-desc = Книга про службу безпеки, написана Nanotrasen. Книга випачкана кров'ю. Здається, її використовували більше як зброю, ніж як чтиво.
+ent-BookHowToKeepStationClean = як утримувати станцію в чистоті
+ent-BookHowToKeepStationClean-desc = Ця книга дуже чиста.
+ent-BookHowToRockAndStone = як крутити камінь
+ent-BookHowToRockAndStone-desc = Дуже детальний посібник із утилізації, написаний Карлом, легендарним космічним шахтарем, який, утім, зник. Це мотивує вас крутити камінь.
+ent-BookMedicalReferenceBook = медичний довідник
+ent-BookMedicalReferenceBook-desc = Довідник з медицини, написаний старим лікарем. Почерк ледь зрозумілий.
+ent-BookHowToSurvive = як вижити
+ent-BookHowToSurvive-desc = Іронічно, але автор цієї книги мертвий.
+ent-BookChemicalCompendium = хімкомпендіум
+ent-BookChemicalCompendium-desc = Вичерпний посібник із хімічного синтезу, написаний якимось старим скелетом-професором.
+ent-BookAILawCompendium = My, Robot
+ent-BookAILawCompendium-desc = Словник усіх способів, якими силікони можуть збоїти. Автор — Айзек Крюсімов.
+ent-BookSpaceLaw = космічне право
+ent-BookSpaceLaw-desc = Набір настанов Nanotrasen для підтримання законності та порядку на їхніх космічних станціях.
+ent-BookAtmosDistro = Довідник Ньютона з атмосферики: дистрибуція
+ent-BookAtmosDistro-desc = На полях написано нескінченні нерозбірливі нотатки. Більшість тексту вкрита рукописними знаками питання.
+ent-BookAtmosWaste = Довідник Ньютона з атмосферики: відходи
+ent-BookAtmosWaste-desc = На полях написано нескінченні нерозбірливі нотатки. Більшість тексту вкрита рукописними знаками питання.
+ent-BookAtmosAirAlarms = Довідник Ньютона з атмосферики: прилади тривоги повітря
+ent-BookAtmosAirAlarms-desc = На полях написано нескінченні нерозбірливі нотатки. Більшість тексту вкрита рукописними знаками питання.
+ent-BookAtmosVentsMore = Довідник Ньютона з атмосферики: вентиляція та інше
+ent-BookAtmosVentsMore-desc = На полях написано нескінченні нерозбірливі нотатки. Більшість тексту вкрита рукописними знаками питання.

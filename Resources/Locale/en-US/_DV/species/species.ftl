@@ -1,11 +1,11 @@
 ## Species Names
 
-species-name-oni = Oni
-species-name-felinid = Felinid
-species-name-vulpkanin = Vulpkanin
-species-name-harpy = Harpy
-species-name-rodentia = Rodentia
-species-name-chitinid = Chitinid
-species-name-feroxi = Feroxi
-species-name-kitsune = Kitsune
-species-name-motorkind = Motorkind
+species-name-oni = Оні
+species-name-felinid = Фелінід
+species-name-vulpkanin = Вульпканін
+species-name-harpy = Гарпія
+species-name-rodentia = Родентія
+species-name-chitinid = Хітінід
+species-name-feroxi = Фероксі
+species-name-kitsune = Кіцуне
+species-name-motorkind = Моторкінд

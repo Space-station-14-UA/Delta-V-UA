@@ -1,22 +1,22 @@
 <Document>
-  # Analysis Console
+  # Консоль аналізу
 
-  The Analysis Console is a device used to interface with artifacts. It can be used to check nodes, their triggers and effects, and extract points.
+  Консоль аналізу — це пристрій для взаємодії з артефактами. З її допомогою можна переглядати вузли, їхні тригери та ефекти, а також добувати очки.
 
   <Box>
-    <GuideEntityEmbed Entity="ComputerAnalysisConsole" Caption="Analysis Console"/>
+    <GuideEntityEmbed Entity="ComputerAnalysisConsole" Caption="Консоль аналізу"/>
   </Box>
 
-  The console displays detailed information about each node in the artifact’s tree structure. This includes:
-  - [bold]ID:[/bold] Unique identifier for use with the Node Scanner.
-  - [bold]Class:[/bold] The layer name, nodes on the same layer share it.
-  - [bold]Status:[/bold]
-  - [italic][color=red]Locked[/color][/italic] by default.
-  - [italic][color=plum]Active[/color][/italic] when first triggered.
-  - [italic][color=lime]Unlocked[/color][/italic] if a deeper node is reached (prevents manual activations).
-  - [bold]Durability:[/bold] Number of manual activations available.
-  - [bold]Effect:[/bold] What happens when the node activates or is manually triggered.
-  - [bold]Triggers:[/bold] Required actions to unlock the node.
-  - [bold]Server:[/bold] Choose the research server where extracted points are sent.
-  - [bold]Extract Points:[/bold] Extracts points from nodes unlocked since the last extraction.
+  Консоль показує детальну інформацію про кожен вузол у деревовидній структурі артефакта. Це:
+  - [bold]ID:[/bold] унікальний ідентифікатор для використання зі сканером вузлів.
+  - [bold]Клас:[/bold] назва шару; вузли одного шару мають спільний.
+  - [bold]Статус:[/bold]
+  - [italic][color=red]Заблокований[/color][/italic] за замовчуванням.
+  - [italic][color=plum]Активний[/color][/italic] після першого спрацювання.
+  - [italic][color=lime]Розблокований[/color][/italic], якщо досягнуто глибшого вузла (скасовує ручні активації).
+  - [bold]Міцність:[/bold] кількість доступних ручних активацій.
+  - [bold]Ефект:[/bold] що відбувається, коли вузол активується чи його запускають вручну.
+  - [bold]Тригери:[/bold] потрібні дії для розблокування вузла.
+  - [bold]Сервер:[/bold] оберіть дослідницький сервер, куди надсилатимуться добуті очки.
+  - [bold]Добути очки:[/bold] добуває очки з вузлів, розблокованих з часу останнього добування.
 </Document>

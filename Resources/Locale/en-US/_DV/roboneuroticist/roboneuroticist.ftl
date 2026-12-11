@@ -1,2 +1,2 @@
-roboneuroticist-round-end-agent-name = Syndicate Robo-Neuroticist
-roboneuroticist-role-briefing = You are the Syndicate's Robo-Neuroticist! Build your borg army, send them at the station, and enact your will. Remember to emag any borgs you control, to prevent the AI from gaining control!
+roboneuroticist-round-end-agent-name = Робоневротик Синдикату
+roboneuroticist-role-briefing = Ви — Робоневротик Синдикату! Побудуйте свою армію кіборгів, киньте їх на станцію та здійсніть свою волю. Пам'ятайте про емагження будь-яких кіборгів, якими керуєте, щоб ШІ не зміг отримати контроль!

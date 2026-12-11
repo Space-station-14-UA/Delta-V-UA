@@ -1,7 +1,7 @@
-vape-component-vape-success = You puffed on the vape.
-vape-component-vape-success-forced = {CAPITALIZE(THE($user))} forced you to puffon the vape.
-vape-component-vape-success-user-forced = You successfully forced to puff {THE($target)}.
-vape-component-try-use-vape-forced = {CAPITALIZE(THE($user))} is trying to make you puff on the vape.
-vape-component-try-use-vape-forced-user = You are forcing {THE($target)} to puff on the vape.
-vape-component-try-use-vape = You are trying to puff on the vape.
-vape-component-vape-empty = The vape is empty!
+vape-component-vape-success = Ви потягнули з вейпа.
+vape-component-vape-success-forced = {CAPITALIZE(THE($user))} змусив вас потягнути з вейпа.
+vape-component-vape-success-user-forced = Ви успішно змусили потягнути з вейпа {THE($target)}.
+vape-component-try-use-vape-forced = {CAPITALIZE(THE($user))} намагається змусити вас потягнути з вейпа.
+vape-component-try-use-vape-forced-user = Ви змушуєте {THE($target)} потягнути з вейпа.
+vape-component-try-use-vape = Ви намагаєтеся потягнути з вейпа.
+vape-component-vape-empty = Вейп порожній!

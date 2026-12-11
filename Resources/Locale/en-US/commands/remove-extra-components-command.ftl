@@ -1,5 +1,5 @@
-﻿cmd-removeextracomponents-desc = Removes all components from all entities of the specified id if that component is not in its prototype.\nIf no id is specified, it matches all entities.
+﻿cmd-removeextracomponents-desc = Видаляє всі компоненти з усіх сутностей вказаного id, якщо цього компонента немає в його прототипі.\\nЯкщо id не вказано, діє на всі сутності.
 cmd-removeextracomponents-help = removeextracomponents / removeextracomponents <entityId>
-cmd-removeextracomponents-invalid-prototype-id = Can't find entity prototype with id {$id}.
-cmd-removeextracomponents-success = Removed {$count} components from {$entities},
-cmd-removeextracomponents-success-with-id = Removed {$count} components from {$entities} with id {$id}.
+cmd-removeextracomponents-invalid-prototype-id = Не вдалося знайти прототип сутності з id {$id}.
+cmd-removeextracomponents-success = Видалено компонентів: {$count} із {$entities},
+cmd-removeextracomponents-success-with-id = Видалено компонентів: {$count} із {$entities} з id {$id}.

@@ -1,8 +1,8 @@
 <Document>
-  # Power
-  Power is the lifeblood of the station.
-  Without it, the station will quickly fall into chaos.
-  Engineers are responsible for maintaining the station's power grid, ensuring that power is supplied, distributed, and all departments are satisfied.
+  # Електроживлення
+  Електроенергія — це життєва сила станції.
+  Без неї станція швидко зануриться в хаос.
+  Інженери відповідають за підтримання електромережі станції, забезпечуючи генерацію та розподіл енергії й задоволення всіх відділів.
 
   <Box>
     <GuideEntityEmbed Entity="SingularityGenerator" Caption=""/>
@@ -13,23 +13,23 @@
     <GuideEntityEmbed Entity="APCBasic" Caption=""/>
   </Box>
 
-  There are many different aspects to Space Station 14's power system simulation, as well as Engineering's intended gameplay.
+  Систему електроживлення Space Station 14 можна розглядати з багатьох різних боків, як і задуманий геймплей інженерії.
 
-  Some important information to keep in mind includes:
-  - Station [textlink="generators" link="Generators"] are tiered and follow a hierarchy. The lower the tier, the less they are sustainable, but the easier they are to setup. The higher the tier, the more sustainable they are, but the more complex they are to setup.
-  - Space Station 14 features [textlink="voltage networks" link="VoltageNetworks"], which distribute power across the station and are stepped down in voltage by machines, so they can be used by other machines.
-  - Power [textlink="generators" link="Generators"] have [textlink="ramping" link="Ramping"], which means they take time to match the grid's demand to their supply.
+  Кілька важливих речей, які варто тримати на увазі:
+  - [textlink="Генератори" link="Generators"] станції поділяються на рівні та мають ієрархію. Що нижчий рівень, тим менш стійка його робота, але тим легше його налаштувати. Що вищий рівень, тим він стійкіший, але складніший у налаштуванні.
+  - У Space Station 14 є [textlink="мережі напруг" link="VoltageNetworks"], які розподіляють енергію по станції та понижують напругу машинами, щоб інші машини могли її використовувати.
+  - Енергетичні [textlink="генератори" link="Generators"] мають [textlink="розгін" link="Ramping"], тобто їм потрібен час, щоб узгодити своє постачання з попитом мережі.
 
-  ## Starting Out
-  At the start of the shift, the station is running off of purely [textlink="battery" link="PowerStorage"] power.
-  This will at most last 5-10 minutes, depending on the station's power draw.
+  ## Перший запуск
+  На початку зміни станція працює виключно на живленні від [textlink="акумуляторів" link="PowerStorage"].
+  Цього вистачить щонайбільше на 5–10 хвилин, залежно від споживання станції.
 
-  To extend this, you can start up the station's [textlink="Antimatter Engine" link="AME"], or [textlink="AME." link="AME"]
-  This will extend the runtime of the station's batteries by a significant amount, giving you more time to setup the station's higher-tier [textlink="generators." link="Generators"]
-  You can extend this even further by setting up [textlink="solar panels" link="SolarPanels"], which generate power for free.
+  Щоб продовжити цей час, ви можете запустити [textlink="антиматеріальний двигун" link="AME"] станції, або скорочено — [textlink="АМД." link="AME"]
+  Це суттєво продовжить час роботи акумуляторів станції, даючи вам більше часу на налаштування [textlink="генераторів" link="Generators"] вищих рівнів.
+  Можна продовжити це ще більше, налаштувавши [textlink="сонячні панелі" link="SolarPanels"], які генерують енергію безкоштовно.
 
-  After setting up the [textlink="AME" link="AME"] and [textlink="Solars" link="SolarPanels"], you should be generating a decent amount of power.
+  Після налаштування [textlink="АМД" link="AME"] та [textlink="сонячних панелей" link="SolarPanels"] ви повинні генерувати пристойну кількість енергії.
 
-  Now that you've bought yourself time, you can focus on setting up higher-tier [textlink="generators" link="Generators"] like the [textlink="Singularity Engine" link="SingularityEngine"], which can provide power for the rest of the shift.
+  Тепер, коли ви здобули собі час, можна зайнятися налаштуванням [textlink="генераторів" link="Generators"] вищих рівнів, як-от [textlink="сингулярний двигун" link="SingularityEngine"], який зможе живити станцію до кінця зміни.
 
 </Document>

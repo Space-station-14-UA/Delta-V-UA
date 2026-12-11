@@ -1,6 +1,6 @@
 ﻿<Document>
-  # Valves
-  Valves are a quick way to halt or permit gas flow through a [textlink="pipenet" link="PipeNetworks"].
+  # Вентилі
+  Вентилі — це швидкий спосіб зупинити чи дозволити потік газу через [textlink="трубомережу" link="PipeNetworks"].
   <Box>
     <GuideEntityEmbed Entity="GasValve"/>
     <GuideEntityEmbed Entity="SignalControlledValve"/>
@@ -8,9 +8,9 @@
     <GuideEntityEmbed Entity="GasPassiveGate"/>
     <GuideEntityEmbed Entity="GasPressureRegulator"/>
   </Box>
-  All valves do not require [textlink="power" link="Power"] to operate.
+  Жодному з вентилів для роботи не потрібна [textlink="енергія" link="Power"].
 
-  Valves may look simple, but they can enable a wide variety of complex pipe systems, including:
-  - Signal valves responding to air alarm or logic gate outputs
-  - Pneumatic valves controlling variable venting of waste gasses from a burn chamber
+  Вентилі можуть виглядати просто, але з їхньою допомогою можна побудувати найрізноманітніші складні трубні системи, зокрема:
+  - сигнальні вентилі, що реагують на вихідні сигнали повітряних сигналізацій або логічних елементів
+  - пневматичні вентилі, що регулюють змінне стравлювання стічних газів із камери згоряння
 </Document>

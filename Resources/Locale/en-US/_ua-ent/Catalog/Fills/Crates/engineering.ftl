@@ -1,0 +1,41 @@
+# Автогенеровані назви/описи сутностей з Catalog/Fills/Crates/engineering.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-CrateEngineeringGear = Ящик інженерного спорядження
+ent-CrateEngineeringGear-desc = Різні частини інженерного спорядження.
+ent-CrateEngineeringToolbox = Ящик інструментальних ящиків
+ent-CrateEngineeringToolbox-desc = Два механічні та два електричні ящики з інструментами.
+ent-CrateEngineeringCableLV = Ящик кабелів LV
+ent-CrateEngineeringCableLV-desc = 3 котушки кабелів LV.
+ent-CrateEngineeringCableMV = Ящик кабелів MV
+ent-CrateEngineeringCableMV-desc = 3 котушки кабелів MV.
+ent-CrateEngineeringCableHV = Ящик кабелів HV
+ent-CrateEngineeringCableHV-desc = 3 котушки кабелів HV.
+ent-CrateEngineeringFoamGrenade = Ящик гранат із герметиком
+ent-CrateEngineeringFoamGrenade-desc = 5 гранат із металопінним герметиком.
+ent-CrateEngineeringCableBulk = Ящик кабелів (оптовий)
+ent-CrateEngineeringCableBulk-desc = По 2 котушки кожного типу кабелю.
+ent-CrateEngineeringElectricalSupplies = Ящик електричних припасів
+ent-CrateEngineeringElectricalSupplies-desc = NT не несе відповідальності за будь-які робочі чвари, пов'язані з діелектричними рукавичками, що містяться в цих ящиках.
+ent-CrateEngineeringStationBeaconBundle = Набір станційних маячків
+ent-CrateEngineeringStationBeaconBundle-desc = Ящик, що містить 5 збірних станційних маячків для зміни мапи станції.
+ent-CrateEngineeringJetpack = Ящик реактивних ранців
+ent-CrateEngineeringJetpack-desc = Два реактивні ранці для тих, хто не вміє користуватися вогнегасником.
+ent-CrateEngineeringMiniJetpack = Ящик міні-реактивних ранців
+ent-CrateEngineeringMiniJetpack-desc = Два міні-реактивні ранці для тих, хто хоче додаткового виклику.
+ent-CrateAirlockKit = Набір шлюзів
+ent-CrateAirlockKit-desc = Набір для будівництва 6 шлюзів, інструменти не входять.
+ent-CrateEvaKit = Набір EVA
+ent-CrateEvaKit-desc = Набір із двох престижних скафандрів EVA та шоломів.
+ent-CrateRCDAmmo = Ящик стиснутої матерії
+ent-CrateRCDAmmo-desc = Містить три картриджі стиснутої матерії.
+ent-CrateRCD = Ящик RCD
+ent-CrateRCD-desc = Ящик, що містить один RCD — пристрій швидкого будівництва.
+ent-CrateParticleDecelerators = Ящик сповільнювачів частинок
+ent-CrateParticleDecelerators-desc = Ящик, що містить 3 сповільнювачі частинок.
+ent-CrateEngineeringSpaceHeater = Ящик обігрівачів
+ent-CrateEngineeringSpaceHeater-desc = Містить обігрівач для контролю клімату.
+ent-CrateTechBoardRandom = Надлишкові плати
+ent-CrateTechBoardRandom-desc = Надлишкові плати звідкись.
+ent-CrateAirGrenade = Ящик повітряних гранат
+ent-CrateAirGrenade-desc = Ящик, що містить 3 повітряні гранати.

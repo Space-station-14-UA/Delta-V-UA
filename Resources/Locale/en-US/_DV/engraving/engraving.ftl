@@ -1,6 +1,6 @@
-engraving-verb-engrave = Engrave
-engraving-popup-ui-message = Description
+engraving-verb-engrave = Гравіювати
+engraving-popup-ui-message = Опис
 
-engraving-no-message = No engraving is present on {THE($item)}.
-engraving-has-message = An engraving on {THE($item)} reads:{" "}
-engraving-succeed = You successfully engrave {THE($item)} with your message.
+engraving-no-message = На {THE($item)} немає гравіювання.
+engraving-has-message = На {THE($item)} вирізьблено:{" "}
+engraving-succeed = Ви успішно гравіюєте {THE($item)} своїм повідомленням.

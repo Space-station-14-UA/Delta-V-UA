@@ -1,27 +1,27 @@
 <Document>
-  # Chitinid
+  # Хітинід
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceChitinid" Caption=""/>
   </Box>
 
-  An industrious hymenoptera species, the Chitinid are strong and diligent. Thanks to evolution, they have grown an acute resistance to radiation, but not without its side effects.
+  Працьовитий вид перетинчастокрилих: хітиніди сильні та старанні. Завдяки еволюції вони розвинули гостру стійкість до радіації, але не без побічних ефектів.
 
-  ## Diet
-  - Can eat raw meat.
+  ## Раціон
+  - Можуть їсти сире м'ясо.
 
-  ## Benefits
-  - They take [color=#1e90ff]80% less Radiation damage[/color] and [color=#1e90ff]10% less Slash, Blunt, and Piercing damage[/color].
-  - Their bodies naturally recover from light radiation damage up to a point, once they accumulate enough radiation they must purge it from their systems in the form of a small rock. [color=#ff0f0f]WARNING: The Chitzite they expel is slightly radioactive.[/color]
-  - They are better at pulling and carrying things.
-  - They possess a biological light.
+  ## Переваги
+  - Вони отримують [color=#1e90ff]на 80% менше радіаційної шкоди[/color] та [color=#1e90ff]на 10% менше рубаної, тупої та проколювальної шкоди[/color].
+  - Їхні тіла природно відновлюються від легкої радіаційної шкоди до певної межі; коли вони накопичать достатньо радіації, їм доведеться вивести її з організму у формі маленького каменя. [color=#ff0f0f]ПОПЕРЕДЖЕННЯ: вивержений хітинідами Chitzite трохи радіоактивний.[/color]
+  - Вони краще тягнуть і носять речі.
+  - Вони мають біологічне світло.
 
-  ## Drawbacks
-  - They take [color=#ffa500]15% more Shock damage[/color].
-  - Regular syringes can not penetrate their tough shells, but hyposprays can.
-  - Thanks to their overactive systems, they get hungry 33% faster.
-  - They are especially susceptible to low temperatures, [color=#ffa500]slowing down sooner and taking 10% more Cold damage[/color].
-  - Their unique biology and exoskeleton makes them heavier than they appear.
-  - They have Insect Blood, which can't be metabolised from Iron.
+  ## Недоліки
+  - Вони отримують [color=#ffa500]на 15% більше електрошокової шкоди[/color].
+  - Звичайні шприци не можуть пробити їхні міцні панцирі, але гіпоспреї можуть.
+  - Через надактивні системи вони голодніють на 33% швидше.
+  - Вони особливо вразливі до низьких температур: [color=#ffa500]сповільнюються раніше та отримують на 10% більше холодової шкоди[/color].
+  - Їхня унікальна біологія та екзоскелет роблять їх важчими, ніж здається.
+  - Мають комашину кров, яка не може метаболізуватися з заліза.
 
 </Document>

@@ -5,14 +5,14 @@
     [color=#999999][italic]"Spider of the night, silent is my bite."[/italic][/color]
   </Box>
 
-  You are an elite mercenary that [color=#66FF00]The Spider Clan[/color] has sent to wreak all kinds of havoc on the station. You are equipped to keep it silent-but-deadly.
+  Ви елітний найманець, якого [color=#66FF00]Клан Павука[/color] надіслав влаштувати всілякий хаос на станції. Ви обладнані так, щоб триматися тихо, але смертоносно.
 
-  Whether you get bloody or stay out of trouble, your discipline has taught you that [italic]your objectives must be at least attempted[/italic]. For honor!
+  Чи виллєтеся це в кров, чи ви залишитеся поза неприємностями — ваша дисципліна навчила вас, що [italic]свої цілі треба хоча б спробувати виконати[/italic]. За честь!
 
   ## Standard Equipment
-  You begin implanted with a [color=cyan]death acidifier[/color], so if you are captured or KIA all your precious equipment is kept out of enemy hands.
+  Ви починаєте з імплантом [color=cyan]кислотного знищувача[/color], тож якщо вас полонять або ви гинете, все ваше дорогоцінне обладнання не дістанеться ворогам.
 
-  Your bag is full of [bold]tools[/bold] and a [bold]survival box[/bold]. You also carry a [color=cyan]jetpack[/color] and a [color=cyan]pinpointer[/color] that will lead you to the station.
+  Ваша сумка повна [bold]інструментів[/bold] і [bold]набору виживання[/bold]. Ви також маєте [color=cyan]ранець-реактивний двигун[/color] та [color=cyan]пінпоінтер[/color], який приведе вас до станції.
 
   <Box>
     <GuideEntityEmbed Entity="JetpackBlack"/>
@@ -27,12 +27,12 @@
     <GuideEntityEmbed Entity="ClothingShoesSpaceNinja" Caption="your boots"/>
   </Box>
 
-  Your single most important item is [color=cyan]your suit[/color], without it none of your abilities would work.
-  Your suit requires power to function, which is supplied by its [bold]internal battery[/bold]. It can be replaced, and [italic]high capacity batteries[/italic] mean a [italic]highly effective ninja[/italic].
+  Ваш найважливіший предмет — [color=cyan]ваш скафандр[/color], без нього жодна з ваших здібностей не працюватиме.
+  Вашому скафандру потрібна енергія для роботи, яку забезпечує його [bold]внутрішня батарея[/bold]. Її можна замінити, а [italic]батареї високої ємності[/italic] означають [italic]надзвичайно ефективного ніндзя[/italic].
 
-  [bold]You can recharge your internal battery directly[/bold] by using [color=cyan]your gloves[/color]. You can see the current charge by examining the suit or checking the nifty battery alert on your screen.
+  [bold]Ви можете заряджати свою внутрішню батарею безпосередньо[/bold], використовуючи [color=cyan]свої рукавиці[/color]. Поточний заряд можна побачити, оглянувши скафандр, або перевіривши зручне сповіщення про батарею на вашому екрані.
 
-  Your outfit also includes [color=cyan]special boots[/color] that keep you agile, upright and grounded without using energy. You've also got flash protection thanks to your [color=cyan]visor[/color].
+  Ваше спорядження також включає [color=cyan]спеціальні черевики[/color], які тримають вас спритним, стійким і на землі, не витрачаючи енергію. Ви також маєте захист від спалаху завдяки своєму [color=cyan]візору[/color].
 
   ## Ninja Gloves
 
@@ -40,15 +40,15 @@
     <GuideEntityEmbed Entity="ClothingHandsGlovesSpaceNinja" Caption="your gloves"/>
   </Box>
 
-  [color=#66FF00]These bad boys are your bread and butter.[/color] They are made from [bold]insulated nanomachines[/bold] to allow you to gracefully break into restricted areas without leaving behind fingerprints.
+  [color=#66FF00]Ці хлопці — ваш хліб насущний.[/color] Вони виготовлені з [bold]ізольованих наномашин[/bold], які дозволяють вам граціозно проникати в обмежені зони, не залишаючи відбитків.
 
-  You have an action to toggle gloves. When the gloves are turned on, they allow you to use [bold]special abilities[/bold], which are triggered by interacting with things with an empty hand and with combat mode disabled.
+  У вас є дія для перемикання рукавиць. Коли рукавиці увімкнені, вони дозволяють використовувати [bold]спеціальні здібності[/bold], які запускаються взаємодією з предметами порожньою рукою з вимкненим бойовим режимом.
 
-  Your glove abilities include:
-  - Emagging doors and airlocks.
-  - Draining power from [bold]transformers[/bold] such as APCs, substations, or SMESes (higher voltage transformers drain more efficiently).
-  - Applying an electrical shock to a mob, stunning and slightly damaging them.
-  - Tampering with [bold]station equipment[/bold] to complete [color=#66FF00]objectives[/color].
+  Здібності ваших рукавиць включають:
+  - Емагування дверей і шлюзів.
+  - Викачування енергії з [bold]трансформаторів[/bold], як-от АПЕ, підстанції чи СМЕС (трансформатори з вищою напругою викачуються ефективніше).
+  - Застосування електричного розряду до моба, оглушуючи його та завдаючи легких пошкоджень.
+  - Втручання в роботу [bold]станційного обладнання[/bold] для виконання [color=#66FF00]цілей[/color].
 
   ## Energy Katana
 
@@ -56,11 +56,11 @@
     <GuideEntityEmbed Entity="EnergyKatana"/>
   </Box>
 
-  [bold]You have sworn yourself to the sword and refuse to use firearms.[/bold] Luckily, you've got a pretty cool sword.
+  [bold]Ви присягнули мечу та відмовилися використовувати вогнепальну зброю.[/bold] На щастя, у вас є доволі крутий меч.
 
-  Your [color=cyan]energy katana[/color] hurts plenty and can be [bold]recalled at will[/bold] at the cost of suit power. The farther away it is from you, the more energy required to recall it.
+  Ваша [color=cyan]енергетична катана[/color] завдає чималої шкоди і може бути [bold]покликана до вас на волю[/bold] за рахунок енергії скафандра. Чим далі вона від вас, тим більше енергії потрібно для її заклику.
 
-  While in hand you may also [color=cyan]teleport[/color] to anywhere that you can see, [bold]including through windows[/bold]. The charges required to do this regenerate slowly, so keep a charge or two spare in case you need a quick getaway.
+  Тримаючи її в руці, ви також можете [color=cyan]телепортуватися[/color] куди завгодно в межах видимості, [bold]включно з крізь вікна[/bold]. Заряди, потрібні для цього, відновлюються повільно, тож тримайте заряд-два про запас на випадок швидкого втечі.
 
   ## Spider Clan Charge
   
@@ -68,17 +68,17 @@
     <GuideEntityEmbed Entity="SpiderCharge"/>
   </Box>
   
-  This is a [color=cyan]modified C-4 explosive[/color] which can be found in your pocket. Creates a large explosion but [bold]must be armed in your target area[/bold] as it is one of your objectives.
+  Це [color=cyan]модифікована вибухівка C-4[/color], яку можна знайти в кишені. Створює великий вибух, але [bold]має бути активована у вашій цільовій зоні[/bold], оскільки це одна з ваших цілей.
 
-  It can't be activated manually, so simply plant it on a wall near your assigned target. Choose wisely, it can't be unstuck once planted.
+  Її неможливо активувати вручну, тож просто встановіть її на стіні поблизу призначеної цілі. Обирайте мудро: після встановлення її не можна відклеїти.
   
   ## Objectives
 
-  - Download \[9-13\] research nodes: Use your gloves on an R&D server with a number of unlocked technologies. You may have to unlock technologies yourself if there aren't enough to steal already.
-  - Doorjack \[15-40\] doors on the station: Use your gloves to emag a number of doors.
-  - Detonate the spider clan charge: Plant your spider clan charge at the specified location and watch it go boom!
-  - Call in a [textlink="threat" link="MinorAntagonists"]: Use your gloves on a communications console.
-  - Set everyone to wanted: Use your gloves on a criminal records console.
-  - Survive: Don't die.
+  - Завантажити \[9-13\] вузлів досліджень: використайте рукавиці на сервері R&D з певною кількістю розблокованих технологій. Можливо, доведеться самостійно розблокувати технології, якщо вже вкрадених недостатньо.
+  - Зломати \[15-40\] дверей на станції: використайте рукавиці, щоб емагувати певну кількість дверей.
+  - Підірвати заряд Клану Павука: встановіть свій заряд Клану Павука у вказаному місці та спостерігайте, як він бабахне!
+  - Викликати [textlink="загрозу" link="MinorAntagonists"]: використайте рукавиці на комунікаційній консолі.
+  - Оголосити всіх у розшук: використайте рукавиці на консолі кримінальних записів.
+  - Вижити: не помріть.
 
 </Document>

@@ -1,7 +1,7 @@
 # Examine
-nanochat-card-examine-no-number = The NanoChat card has not been assigned a number yet.
-nanochat-card-examine-number = The NanoChat card displays #{$number}.
+nanochat-card-examine-no-number = Картці NanoChat ще не присвоєно номер.
+nanochat-card-examine-number = Картка NanoChat показує #{$number}.
 
 # Microwave interactions
-nanochat-card-microwave-erased = The {$card} emits a soft beep as all its message history vanishes into the ether!
-nanochat-card-microwave-scrambled = The {$card} crackles as its messages become scrambled!
+nanochat-card-microwave-erased = Картка {$card} видає тихий пік, коли вся історія її повідомлень розчиняється в ефірі!
+nanochat-card-microwave-scrambled = Картка {$card} потріскує, а її повідомлення перетворюються на безлад!

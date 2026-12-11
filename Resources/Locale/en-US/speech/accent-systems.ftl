@@ -1,1 +1,1 @@
-skeleton-suffix = ACK ACK!
+skeleton-suffix = АЦК АЦК!

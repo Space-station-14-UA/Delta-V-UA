@@ -1,6 +1,6 @@
-objective-condition-raise-glimmer-title = Ensure glimmer reaches {$target}Ψ.
-objective-condition-raise-glimmer-description = We need you to pump the noösphere surrounding the station to at least {$target}Ψ and keep it that way.
-objective-condition-become-psionic-title = Become psionic
-objective-condition-become-psionic-description = We need you to acquire psionics and keep them until your mission is complete.
-objective-condition-become-golem-title = Get golemized
-objective-condition-become-golem-description = We'd like to understand more of the golemization process. Become a golem, survive, and we'll debrief you.
+objective-condition-raise-glimmer-title = Допоможіть мерехтінню досягти {$target}Ψ.
+objective-condition-raise-glimmer-description = Нам потрібно, щоб ви накачали ноосферу навколо станції щонайменше до {$target}Ψ і тримали її на такому рівні.
+objective-condition-become-psionic-title = Станьте псіоніком
+objective-condition-become-psionic-description = Нам потрібно, щоб ви набули псіонічних здібностей і зберігали їх до завершення своєї місії.
+objective-condition-become-golem-title = Претерпіть големізацію
+objective-condition-become-golem-description = Ми хотіли б дізнатися більше про процес големізації. Станьте големом, виживіть — і ми проведемо з вами брифінг.

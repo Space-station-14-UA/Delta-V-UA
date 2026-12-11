@@ -1,0 +1,42 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Consumable/Food/Baked/donkpocket.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-FoodDonkpocket = Донк-покет
+ent-FoodDonkpocket-desc = Улюблена їжа досвідченого зрадника.
+ent-FoodDonkpocketWarm = Теплий донк-покет
+ent-FoodDonkpocketWarm-desc = Розігріта улюблена їжа досвідченого зрадника.
+ent-FoodDonkpocketDank = Данк-покет
+ent-FoodDonkpocketDank-desc = Улюблена їжа досвідченого ботаніка.
+ent-FoodDonkpocketDankWarm = Теплий данк-покет
+ent-FoodDonkpocketDankWarm-desc = Розігріта улюблена їжа досвідченого ботаніка.
+ent-FoodDonkpocketSpicy = Спайсі-покет
+ent-FoodDonkpocketSpicy-desc = Класична закуска, тепер із гострою пікантністю, що розкривається від нагрівання.
+ent-FoodDonkpocketSpicyWarm = Теплий спайсі-покет
+ent-FoodDonkpocketSpicyWarm-desc = Класична закуска, тепер, можливо, занадто гостра.
+ent-FoodDonkpocketTeriyaki = Теріякі-покет
+ent-FoodDonkpocketTeriyaki-desc = Східноазіатський погляд на класичну станційну закуску.
+ent-FoodDonkpocketTeriyakiWarm = Теплий теріякі-покет
+ent-FoodDonkpocketTeriyakiWarm-desc = Східноазіатський погляд на класичну станційну закуску, тепер гарячий і пашить парою.
+ent-FoodDonkpocketPizza = Піца-покет
+ent-FoodDonkpocketPizza-desc = Смачний, сирний і на диво ситний.
+ent-FoodDonkpocketPizzaWarm = Теплий піца-покет
+ent-FoodDonkpocketPizzaWarm-desc = Сирна начинка в теплому вигляді — саме те.
+ent-FoodDonkpocketHonk = Хонк-покет
+ent-FoodDonkpocketHonk-desc = Донк-покет, відзначений нагородами, який підкорив серця клоунів і людей.
+ent-FoodDonkpocketHonkWarm = Теплий хонк-покет
+ent-FoodDonkpocketHonkWarm-desc = Донк-покет, відзначений нагородами, тепер теплий і приємний.
+ent-FoodDonkpocketBerry = Беррі-покет
+ent-FoodDonkpocketBerry-desc = Невгамонно солодкий донк-покет. З 100% штучним ароматизатором.
+ent-FoodDonkpocketBerryWarm = Теплий беррі-покет
+ent-FoodDonkpocketBerryWarm-desc = Невгамонно солодкий донк-покет, тепер теплий і смачний.
+ent-FoodDonkpocketStonk = Стонк-покет
+ent-FoodDonkpocketStonk-desc = Смачний, але сумне нагадування про великий крах '24.
+ent-FoodDonkpocketStonkWarm = Теплий стонк-покет
+ent-FoodDonkpocketCarp = Карп-покет
+ent-FoodDonkpocketCarp-desc = Давно втрачена редакція донк-покета, створена спеціально для працьовитих утилізаторів.
+ent-FoodDonkpocketCarpWarm = Теплий карп-покет
+ent-FoodDonkpocketDink = Дінк-покет
+ent-FoodDonkpocketDink-desc = Підробний ящірчачий донк-покет, наповнений маринованою морквою і загорнутий у водорості. Найкраще їсти холодним, а ще краще — взагалі не їсти.
+ent-FoodDonkpocketMoth = Мот-покет
+ent-FoodDonkpocketMoth-desc = Гудуча версія донк-покета, створена під час масових протестів аб-... Хто взагалі про це дбає? Просто донк-покети для метеликів.
+ent-FoodDonkpocketMothWarm = Теплий мот-покет

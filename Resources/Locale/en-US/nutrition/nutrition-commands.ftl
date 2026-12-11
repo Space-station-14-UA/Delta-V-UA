@@ -1,12 +1,12 @@
-cmd-nutrition-error-player = You cannot use this command unless you are a player.
-cmd-nutrition-error-entity = You cannot use this command without an entity.
-cmd-nutrition-error-component = Your entity does not have a {$comp} component.
+cmd-nutrition-error-player = Цю команду можуть використовувати лише гравці.
+cmd-nutrition-error-entity = Цю команду не можна використати без сутності.
+cmd-nutrition-error-component = Ваша сутність не має компонента {$comp}.
 
-cmd-hungry-desc = makes you hungry
-cmd-hungry-help = sets your hungry level to starving
-cmd-setnutrit-desc = modify hunger and thirst
-cmd-setnutrit-help = set your hunger or thirst to one of the built-in thresholds
-cmd-setnutrit-error-invalid-threshold = invalid {$thresholdType} `{$thresholdString}`
+cmd-hungry-desc = робить вас голодним
+cmd-hungry-help = встановлює ваш рівень голоду на «виснаження»
+cmd-setnutrit-desc = змінює голод і спрагу
+cmd-setnutrit-help = встановлює ваш голод або спрагу на один із вбудованих порогів
+cmd-setnutrit-error-invalid-threshold = недійсний {$thresholdType} `{$thresholdString}`
 
-cmd-thirsty-desc = makes you thirsty
-cmd-thirsty-help = sets your thirst level to partched
+cmd-thirsty-desc = робить вас спраглим
+cmd-thirsty-help = встановлює ваш рівень спраги на «зневоднення»

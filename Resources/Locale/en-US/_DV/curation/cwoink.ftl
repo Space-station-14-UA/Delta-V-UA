@@ -1,26 +1,26 @@
-cwoink-user-title = Curator Message
+cwoink-user-title = Повідомлення кураторам
 
-cwoink-system-starmute-message-no-other-users = *System: Nobody is available to receive your message. Try pinging Event Management on Discord.
+cwoink-system-starmute-message-no-other-users = *Система: Нікого немає, хто міг би отримати ваше повідомлення. Спробуйте позначити управління подіями в Discord.
 
 cwoink-system-messages-being-relayed-to-discord =
-    All messages are relayed to game Curators via Discord.
+    Усі повідомлення передаються кураторам гри через Discord.
 
 cwoink-system-introductory-message =
-    Please let us know of any event-related queries here. Also feel free to ask any questions related to game mechanics! We're happy to help.
+    Повідомляйте нам тут про все, що стосується подій. Також можете ставити будь-які запитання щодо ігрових механік! Ми раді допомогти.
 
-    Administrative concerns, such as rule violations and questions, should be directed to Admin Help.
+    Адміністративні питання, як-от порушення правил, слід адресувати в Адмін-довідку.
 
-    Any bugs and other related issues should be reported through Discord or Github.
+    Про будь-які баги та інші проблеми повідомляйте через Discord або GitHub.
 
-curator-chelp-curator-only = Curator Only
-curator-chelp-curator-only-tooltip = If checked, then the message won't be visible for the player,
-    but will be visible for other Curators and still will be Discord relayed.
+curator-chelp-curator-only = Лише для кураторів
+curator-chelp-curator-only-tooltip = Якщо позначено, повідомлення не буде видно гравцю,
+    але його побачать інші куратори, і воно все одно передасться в Discord.
 
-curator-cwoink-play-sound = Cwoink?
+curator-cwoink-play-sound = Звуковий сигнал?
 
-admin-player-actions-view-variables = View Variables
+admin-player-actions-view-variables = Переглянути змінні
 
-cwoink-title-none-selected = None selected
+cwoink-title-none-selected = Нічого не обрано
 
-cwoink-message-curator-only = (Curator Only)
-cwoink-message-silent = (S)
+cwoink-message-curator-only = (Лише для кураторів)
+cwoink-message-silent = (Т)

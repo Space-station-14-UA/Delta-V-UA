@@ -2,7 +2,7 @@ id-card-access-level-command = Командування
 id-card-access-level-captain = Капітан
 id-card-access-level-head-of-personnel = Голова Персоналу
 id-card-access-level-cryogenics = Кріогеніка
-id-card-access-level-emergency-shuttle-repeal = E.Shuttle Repeal All
+id-card-access-level-emergency-shuttle-repeal = Скасування всіх шатлів екстреної евакуації
 
 id-card-access-level-head-of-security = Голова СБ
 id-card-access-level-security = Служба Безпеки
@@ -28,23 +28,23 @@ id-card-access-level-quartermaster = Керівник Карго
 id-card-access-level-cargo = Карго
 id-card-access-level-salvage = Шахтар
 
-id-card-access-level-funding = Funding
+id-card-access-level-funding = Фінансування
 
 id-card-access-level-bar = Бар
-id-card-access-level-boxer = Boxer
-id-card-access-level-clown = Clown
+id-card-access-level-boxer = Боксер
+id-card-access-level-clown = Клоун
 id-card-access-level-kitchen = Кухня
 id-card-access-level-hydroponics = Ботаніка
 id-card-access-level-service = Сервіс
 id-card-access-level-janitor = Прибиральник
-id-card-access-level-library = Library
-id-card-access-level-mime = Mime
-id-card-access-level-musician = Musician
+id-card-access-level-library = Бібліотека
+id-card-access-level-mime = Мім
+id-card-access-level-musician = Музикант
 id-card-access-level-theatre = Театр
 id-card-access-level-chapel = Каплиця
 id-card-access-level-lawyer = Юрист
-id-card-access-level-reporter = Reporter
-id-card-access-level-zookeeper = Zookeeper
+id-card-access-level-reporter = Репортер
+id-card-access-level-zookeeper = Зоотехнік
 
 id-card-access-level-maintenance = Тех. тунелі
 
@@ -53,7 +53,7 @@ id-card-access-level-external = Зовнішній
 id-card-access-level-nuclear-operative = Ядерний Оперативник
 id-card-access-level-syndicate-agent = Агент Синдикату
 
-id-card-access-level-central-command = Central Command
+id-card-access-level-central-command = Центральне Командування
 
 id-card-access-level-wizard = Чарівник
 

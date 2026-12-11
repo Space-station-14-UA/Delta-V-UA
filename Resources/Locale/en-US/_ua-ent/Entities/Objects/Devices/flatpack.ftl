@@ -1,0 +1,41 @@
+# Автогенеровані назви/описи сутностей з Entities/Objects/Devices/flatpack.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-BaseFlatpack = Базовий флетпак
+ent-BaseFlatpack-desc = Флетпак, який використовується для збирання чогось.
+ent-SolarAssemblyFlatpack = Флетпак сонячної панелі
+ent-SolarAssemblyFlatpack-desc = Флетпак, який використовується для збирання сонячної панелі.
+ent-AmeControllerFlatpack = Флетпак контролера АРЕ
+ent-AmeControllerFlatpack-desc = Флетпак, який використовується для збирання терміналу, що керує антиматерієвим двигуном.
+ent-AmePartFlatpack = Флетпак АРЕ
+ent-AmePartFlatpack-desc = Флетпак, який використовується для збирання реактора антиматерієвого двигуна.
+ent-SingularityGeneratorFlatpack = Флетпак генератора сингулярності
+ent-SingularityGeneratorFlatpack-desc = Флетпак, який використовується для збирання генератора сингулярності.
+ent-RadiationCollectorFlatpack = Флетпак радіаційного колектора
+ent-RadiationCollectorFlatpack-desc = Флетпак, який використовується для збирання радіаційного колектора.
+ent-ContainmentFieldGeneratorFlatpack = Флетпак генератора утримувального поля
+ent-ContainmentFieldGeneratorFlatpack-desc = Флетпак, який використовується для збирання генератора утримувального поля.
+ent-EmitterFlatpack = Флетпак еміттера
+ent-EmitterFlatpack-desc = Флетпак, який використовується для збирання еміттера.
+ent-TeslaGeneratorFlatpack = Флетпак генератора Тесли
+ent-TeslaGeneratorFlatpack-desc = Флетпак, який використовується для збирання генератора Тесли.
+ent-TeslaCoilFlatpack = Флетпак котушки Тесли
+ent-TeslaCoilFlatpack-desc = Флетпак, який використовується для збирання котушки Тесли.
+ent-TeslaGroundingRodFlatpack = Флетпак заземлювального стрижня
+ent-TeslaGroundingRodFlatpack-desc = Флетпак, який використовується для збирання заземлювального стрижня.
+ent-GyroscopeFlatpack = Флетпак гіроскопа
+ent-GyroscopeFlatpack-desc = Флетпак, який використовується для збирання гіроскопа.
+ent-ThrusterFlatpack = Флетпак рушія
+ent-ThrusterFlatpack-desc = Флетпак, який використовується для збирання рушія.
+ent-SpaceHeaterFlatpack = Флетпак обігрівача
+ent-SpaceHeaterFlatpack-desc = Флетпак, який використовується для збирання космічного обігрівача.
+ent-FaxMachineFlatpack = Флетпак факсового апарата
+ent-FaxMachineFlatpack-desc = Флетпак, який використовується для збирання факсового апарата.
+ent-CrewMonitoringServerFlatpack = Флетпак сервера моніторингу екіпажу
+ent-CrewMonitoringServerFlatpack-desc = Флетпак, який використовується для збирання сервера моніторингу екіпажу.
+ent-CrewMonitoringComputerFlatpack = Флетпак комп'ютера моніторингу екіпажу
+ent-CrewMonitoringComputerFlatpack-desc = Флетпак, який використовується для збирання консолі моніторингу екіпажу.
+ent-HydroponicsTrayFlatpack = Флетпак гідропонного лотка
+ent-HydroponicsTrayFlatpack-desc = Флетпак, який використовується для збирання гідропонного лотка.
+ent-SyndicateMicrowaveFlatpack = Флетпак мікрохвильовки Donk Co.
+ent-SyndicateMicrowaveFlatpack-desc = Флетпак, який використовується для збирання мікрохвильовки, занадто гарячої для Nanotrasen.

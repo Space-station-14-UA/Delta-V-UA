@@ -1,28 +1,28 @@
-job-description-medical-borg = Half-human, Half-machine. Follow your laws, serve the crew, and assist the medical department.
-job-description-surgeon = Fix missing limbs, tend to emergency patients, try not to play god and get fired.
-job-description-chief-justice = Manage the justice department, act as a judge, and ensure everyone recieves fair and just treatment.
-job-description-clerk = Organize trials, notarize documents, review charges, and act as a judge if needed.
-job-description-prosecutor = Take statements from security and prepare cases against those accused of commiting crimes.
-job-description-courier = Deliver mail and other packages from and to logistics. Avoid dogs.
-job-description-security-borg = Purpose-built to ensure the right of every crew member to liberty, justice and freedom, ensure the peace aboard the space station by following your laws and patrolling the halls.
-job-description-roboticist = Fabricate borgs and other robots, repair and upgrade the station's silicon life, and scream "State Laws" when the AI takes too long to open a door.
-job-description-cargo-assistant = Learn the basics of the logistics department, deliver crates and take buy orders from the rest of the station.
-job-description-admin-assistant = Assist command in their day-to-day activities, grab the captain a coffee, answer faxes in the bridge.
-job-description-mime-delta = Entertain the crew while remaining silent, and engage with light rivalry with the clown.
-job-description-assistant = Get your space legs, assist people, ask a Command member to give you a job.
-job-description-centcomintern = The ground workers at Central Command, serving coffee, sorting faxes, and running errands.
+job-description-medical-borg = Наполовину людина, наполовину машина. Дотримуйтеся своїх законів, служіть екіпажу та допомагайте медичному відділу.
+job-description-surgeon = Відновлюйте відсутні кінцівки, доглядайте за екстреними пацієнтами, намагайтеся не грати в Бога і не бути звільненим.
+job-description-chief-justice = Керуйте відділом правосуддя, виконуйте роль судді та переконуйтеся, що всі отримують справедливе і чесне ставлення.
+job-description-clerk = Організовуйте суди, завіряйте документи, переглядайте звинувачення та за потреби виконуйте роль судді.
+job-description-prosecutor = Беріть покази у служби безпеки та готуйте справи проти звинувачених у скоєнні злочинів.
+job-description-courier = Доставляйте пошту та інші пакунки з логістики та до неї. Уникайте собак.
+job-description-security-borg = Створений, щоб забезпечити право кожного члена екіпажу на свободу, справедливість і волю; підтримуйте мир на космічній станції, дотримуючись своїх законів і патрулюючи коридори.
+job-description-roboticist = Виготовляйте кіборгів та інших роботів, лагодьте й покращуйте кремнієве життя станції та кричите «State Laws», коли ШІ занадто довго відкриває двері.
+job-description-cargo-assistant = Вивчайте основи відділу логістики, доставляйте ящики та беріть замовлення від решти станції.
+job-description-admin-assistant = Допомагайте командуванню в повсякденних справах, приносіть капітану каву, відповідайте на факси на містку.
+job-description-mime-delta = Розважайте екіпаж, залишаючись мовчазним, і ведіть легке суперництво з клоуном.
+job-description-assistant = Ставте на ноги свій космічний досвід, допомагайте людям, просіть члена командування дати вам роботу.
+job-description-centcomintern = Працівники «на землі» в Центральному командуванні: подають каву, сортують факси та виконують доручення.
 
 # I dont know if these will ever be visible but I'll include them anyways.
-role-description-laika = "Bark! Bark! Grrr!"
-role-description-silvia = "Hiss!"
-role-description-ifrit = "Burn baby, burn!"
-role-description-carpy = "Grrr!"
-role-description-shiva = "Hsssss!"
-role-description-pun-pun = "Ook!"
-role-description-baba = "Wawa?"
+role-description-laika = «Гав! Гав! Р-р-р!»
+role-description-silvia = «Ш-ш-ш!»
+role-description-ifrit = «Гори, маля, гори!»
+role-description-carpy = «Р-р-р!»
+role-description-shiva = «Ш-ш-ш-ш!»
+role-description-pun-pun = «У-ук!»
+role-description-baba = «Ва-ва?»
 
-job-description-boxer = Fight your way to the top! Challenge the head of personnel and get brigged when you win.
-job-description-zookeeper = Put on a joyful display of cute animals and space carps for all the crew to see.
+job-description-boxer = Пробивайте собі шлях нагору! Викличте на бій начальника персоналу і потрапте в бриг, коли переможете.
+job-description-zookeeper = Влаштовуйте радісне видовище з милих тварин і космічних карпів для всього екіпажу.
 
 # Generic secdog
-role-description-k9-officer = Support the security team with your sharp nose and teeth.
+role-description-k9-officer = Підтримуйте команду безпеки своїм гострим нюхом і зубами.

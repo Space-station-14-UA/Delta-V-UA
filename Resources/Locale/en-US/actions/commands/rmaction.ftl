@@ -1,10 +1,10 @@
 # rmaction
-cmd-rmaction-desc = Removes an action from an entity.
+cmd-rmaction-desc = Видаляє дію з сутності.
 cmd-rmaction-help = rmaction <EntityUid> <ActionUid>
 
-cmd-rmaction-invalid-args = Expected exactly 2 arguments.
-cmd-rmaction-actions-not-found = Target entity cannot use actions.
-cmd-rmaction-not-an-action = Target entity is not an action.
+cmd-rmaction-invalid-args = Очікується рівно 2 аргументи.
+cmd-rmaction-actions-not-found = Цільова сутність не може використовувати дії.
+cmd-rmaction-not-an-action = Цільова сутність не є дією.
 
 cmd-rmaction-player-completion = <EntityUid>
 cmd-rmaction-action-completion = <ActionUid>

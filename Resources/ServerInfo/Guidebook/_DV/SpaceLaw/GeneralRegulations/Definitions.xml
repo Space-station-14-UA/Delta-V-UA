@@ -1,66 +1,65 @@
 <Document>
-  # Definitions
-  The terms specified below are defined for further use within the procedures.
-  - Captain: The officer legally appointed by Nanotrasen as Commanding Officer of the station. This title is only transferable by Central Command.
-  - Commanding Officer / CO: An officer appointed to lead the station and its Command department, whether it be the Captain by Nanotrasen, or an Acting CO by Station Command.
-  - Command Staff/Station Command: Members of the Command department who lead a department aboard the station.
-  - Crew: All sophonts employed by Station Command, or by NT to reside on the station and perform an established function therein. This includes any sophont listed on the Crew Manifest or issued a functional NT identification and access card. Individuals imprisoned by NT, along with those imprisoned during the course of a shift for violations of Space Law, are considered Crew.
-  - Judge: An individual legally appointed to preside over a hearing, as specified within [textlink="Hearing Procedure" link="HearingProcedure"].
-  - Detainee: Any sophont whose free movement has been curtailed by law enforcement on suspicion of criminal activity. They have not, however, been officially charged with a crime.
-  - Arrestee: Any sophont who has been formally charged with a crime.
-  - Prisoner: Any sophont who has been sentenced for the commission of a crime, or awaiting a hearing for a capital offense.
-  - Permanent Brig/Permabrig/Brig: A secure location for the long-term confinement of Prisoners. Typically outfitted to sustain the basic survival needs of the Prisoners within.
+  # Визначення
+  Наведені нижче терміни визначено для подальшого використання в процедурах.
+  - Капітан: офіцер, юридично призначений Nanotrasen командувачем станції. Цей титул може бути переданий лише Центральним Командуванням.
+  - Командувач / КД: офіцер, призначений керувати станцією та її департаментом Командування, будь то Капітан від Nanotrasen або виконувач обов'язків командувача від керівництва станції.
+  - Командний склад/Керівництво станції: члени департаменту Командування, які очолюють департамент на борту станції.
+  - Екіпаж: усі розумні істоти, найняті керівництвом станції або NT для проживання на станції та виконання в ній визначеної функції. Це включає будь-яку розумну істоту, зазначену в маніфесті екіпажу або якій видано функціональну ідентифікаційну карту NT з доступом. Особи, ув'язнені NT, а також ті, хто був ув'язнений протягом зміни за порушення Космічного закону, вважаються Екіпажем.
+  - Суддя: особа, юридично призначена головувати на слуханні, як зазначено в [textlink="Процедурі слухань" link="HearingProcedure"].
+  - Затриманий: будь-яка розумна істота, свобода пересування якої була обмежена правоохоронцями через підозру в кримінальній діяльності, але яка ще не була офіційно звинувачена в злочині.
+  - Заарештований: будь-яка розумна істота, яку офіційно звинувачено в злочині.
+  - В'язень: будь-яка розумна істота, засуджена за вчинення злочину, або та, що очікує слухання у справі про тяжкий злочин.
+  - Довічна брига/Пермабрига/Брига: захищене місце для довгострокового утримання В'язнів. Зазвичай обладнане так, щоб задовольняти базові потреби В'язнів у виживанні.
 
-  # Entity Definitions
+  # Визначення сутностей
 
-The following definitions are provided to clarify the legal protections- and obligations- that Standard Operating Procedures and Space Law provide to any given entity. Unless explicitly covered by a more distinctive term, all Entities are to be treated as such until clarification is provided.
-Entity
+Наведені нижче визначення надано, щоб уточнити правові захисти та обов'язки, які Стандартні операційні процедури та Космічний закон надають кожній сутності. Якщо сутність явно не покривається більш специфічним терміном, усі Сутності слід розглядати як такі, доки не буде надано уточнення.
+Сутність
 
-Any individual with a distinct existence. Entities may also encompass a plurality of identities contained within a single physical form. NanoTrasen does not require Entities be offered the protections of Standard Operating Procedure, Space Law, or Rules of Engagement unless further defined below. Security Officers are encouraged to be reasonable with their use of force regarding circumstances, especially if Entity's termination would leave lawsuits or tarnish reputation for NanoTrasen.
-Pet
+Будь-яка особа з окремим існуванням. Сутності можуть також охоплювати кілька ідентичностей, що містяться в одній фізичній формі. NanoTrasen не вимагає надання Сутностям захисту Стандартних операційних процедур, Космічного закону чи Правил ведення бою, якщо не визначено інакше нижче. Офіцерам служби безпеки рекомендується розумно застосовувати силу відповідно до обставин, особливо якщо ліквідація Сутності призведе до судових позовів чи зашкодить репутації NanoTrasen.
+Улюбленець
 
-Any Entity that is provided to NanoTrasen Space Stations- either through the station's Logistics Department, or brought on board by the crew- for the purposes of emotional support. Any harm against such a Pet may render the offender liable to the crime of Animal Cruelty. Examples of Pets include, but are not limited to:
+Будь-яка Сутність, надана космічним станціям NanoTrasen — або через департамент логістики станції, або привезена на борт екіпажем — з метою емоційної підтримки. Будь-яка шкода такому Улюбленцю може зробити порушника відповідальним за злочин жорстокого поводження з тваринами. Приклади Улюбленців включають, але не обмежуються:
 
-      -  Renault the Fox
-      -  Smile the Rainbow Slime
-      -  Laika the Guard Dog
-      -  Silvia the Medical Cobra
-      -  a corgi, purchased by Station Logistics
-      -  hand-held "personal AI" devices
+      -  лисиця Рено
+      -  райдужний слиз Смайл
+      -  вартовий пес Лайка
+      -  медична кобра Сільвія
+      -  коргі, придбаний станційною логістикою
+      -  кишенькові пристрої «персональний ШІ»
 
-# Synthetic
+# Синтетик
 
-Any Entity consisting primarily of non-organic matter, designed and/or constructed by NanoTrasen or its Employees for the purpose of performing tasks aboard a Space Station. Synthetics are bound by software limitations, typically referred to as Synthetic or Silicon Laws, and physically incorporated into their chassis. Any damage to a Synthetic- including un-authorized modification of their Laws- may leave the offender liable to charges of Sabotage. Irrevocable destruction of a Synthetic may leave the offender liable to the crime of Grand Sabotage. Examples of Synthetics include, but are not limited to:
+Будь-яка Сутність, що складається переважно з неорганічної матерії, спроєктована та/або побудована NanoTrasen або її Працівниками для виконання завдань на космічній станції. Синтетики пов'язані програмними обмеженнями, які зазвичай називають Законами синтетиків або Кремнієвими законами, фізично вбудованими в їхнє шасі. Будь-яка шкода Синтетику — включно з несанкціонованою зміною його Законів — може зробити порушника відповідальним за звинуваченням у Саботажі. Безповоротне знищення Синтетика може зробити порушника відповідальним за злочин Тяжкого саботажу. Приклади Синтетиків включають, але не обмежуються:
 
-       - Crew-constructed Cyborgs
-       - The Station AI
-       - Positronic Brains
+       - кіборги, зібрані екіпажем
+       - ШІ станції
+       - Позитронні мозки
 
-# Employee
+# Працівник
 
-Any Entity who has a contract with NanoTrasen. Typically, these individuals possess all of the following:
+Будь-яка Сутність, яка має контракт із NanoTrasen. Зазвичай такі особи мають усе з переліченого:
 
-       - A communications headset (or similar communications capability) outfitted with encryption keys relevant to their assigned job function.
-       - An ID card with their name and job function, pre-programmed with door access relevant to aforementioned job function.
-       - Company-approved attire for an individual of their job function.
+       - Комунікаційну гарнітуру (або схожий засіб зв'язку), обладнану ключами шифрування, що відповідають їхній призначеній робочій функції.
+       - ID-картку з їхнім ім'ям та робочою функцією, попередньо запрограмовану доступом до дверей, що відповідає згаданій робочій функції.
+       - Затверджений компанією одяг для особи з їхньою робочою функцією.
 
-In situations where an individual lacks one or more of these items, law enforcement officials are encouraged to use their best judgement, and mitigate any risk of liability to charges of Endangerment or Abuse of Power. Harm or death of an Employee may leave the offender liable to the crimes of Assault, Manslaughter, or even Murder. Examples of Employees include, but are not limited to:
+У ситуаціях, коли в особи відсутній один або кілька з цих предметів, правоохоронцям рекомендується покластися на власний судження та мінімізувати будь-який ризик відповідальності за звинуваченнями у Ставленні під загрозу чи Зловживанні владою. Шкода або смерть Працівника може зробити порушника відповідальним за злочини Побоїв, Мимовільного вбивства або навіть Вбивства. Приклади Працівників включають, але не обмежуються:
 
-       - All crew present on the Space Station, including those who are removed from cryogenic stasis during the course of a shift.
-       - Any crewmate arriving from a different NanoTrasen Space Station, due to navigation errors, disasters, or similar.
-       - Individuals imprisoned by NT, along with those imprisoned during the course of a shift for violations of Space Law.
-       - Any and all members of NanoTrasen Central Command, including Emergency Response Team soldiers and Central Commanders.
+       - весь екіпаж, присутній на космічній станції, включно з тими, хто був виведений з кріогенного стазису протягом зміни.
+       - будь-який член екіпажу, що прибув з іншої космічної станції NanoTrasen через помилки навігації, катастрофи чи подібне.
+       - особи, ув'язнені NT, а також ті, хто був ув'язнений протягом зміни за порушення Космічного закону.
+       - усі без винятку члени Центрального Командування NanoTrasen, включно з солдатами Групи швидкого реагування та Центральними командувачами.
 
-In cases where there is reasonable doubt as to the identity of a member of Central Command, the Commanding Officer is encouraged to request clarity from Central Command themselves.
+У випадках, коли існує обґрунтований сумнів щодо особи члена Центрального Командування, Командувачеві рекомендується звернутися по уточнення безпосередньо до Центрального Командування.
 
-Any Employees that are fired by Station Command are still considered Employees until Central Command can confirm their contract termination.
+Будь-які Працівники, звільнені керівництвом станції, вважаються Працівниками, доки Центральне Командування не підтвердить розірвання їхнього контракту.
 
-# Provisional Employees
+# Тимчасові Працівники
 
-Provisional Employees are a special subcategory of Employee. During the course of a shift, events may lead to an Entity, or Entities, arriving aboard the station who wish to be employed by NanoTrasen. The Head of Personnel, alongside any relevant departmental head, may accept the Entity into NanoTrasen's employ provisionally.
+Тимчасові Працівники — це особлива підкатегорія Працівників. Протягом зміни події можуть призвести до того, що на станцію прибуде Сутність або Сутності, які бажають бути найнятими NanoTrasen. Голова персоналу разом із відповідним керівником департаменту може прийняти Сутність на роботу до NanoTrasen тимчасово.
 
-In such a case, the Head of Personnel must create a document listing the Provisional Employee's name and assigned job function, along with any physical features deemed necessary to identify them. This must be signed and stamped (where applicable) by the Head of Personnel, their relevant departmental head, and the Provisional Employee. A copy must be kept within the Head of Personnel's records, and with the Provisional Employee if possible.
+У такому випадку Голова персоналу має створити документ, у якому зазначено ім'я Тимчасового Працівника та призначену робочу функцію, а також будь-які фізичні особливості, визнані необхідними для його ідентифікації. Цей документ має бути підписаний і проштампований (де це застосовно) Головою персоналу, відповідним керівником департаменту та самим Тимчасовим Працівником. Копія має зберігатися в записах Голови персоналу, а також у Тимчасового Працівника, якщо це можливо.
 
-Provisional Employees serve "at will", and may have their employment revoked at any time by Central or Station Command authorities.
-
+Тимчасові Працівники працюють «за власним бажанням», і їхнє працевлаштування може бути скасоване в будь-який час владою Центрального Командування або керівництва станції.
 </Document>

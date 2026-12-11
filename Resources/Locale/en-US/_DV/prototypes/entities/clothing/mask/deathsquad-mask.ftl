@@ -1,2 +1,2 @@
-ent-ClothingMaskGasDeathSquad = special forces gasmask
-    .desc = A unique gas mask for special forces operations.
+ent-ClothingMaskGasDeathSquad = протигаз спецназу
+    .desc = Унікальний протигаз для операцій спецпідрозділів.

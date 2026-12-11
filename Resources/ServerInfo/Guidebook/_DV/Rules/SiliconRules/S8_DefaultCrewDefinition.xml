@@ -1,19 +1,19 @@
 <Document>
-  # Rule S8 - Crew definition
-  Unless a law redefines the definition of crew, then crew is considered the employees of the station, with the notable exception of obvious threats to the station, such as Zombies and Nuclear Operatives. You cannot do something that causes someone to not be considered crew, but you can allow someone else to do something that causes someone to not be crew.
+  # Правило S8 — Визначення екіпажу
+  Якщо якийсь закон не перевизначає поняття екіпажу, екіпажем вважаються працівники станції, з помітним винятком очевидних загроз для станції, як-от зомбі та ядерні оперативники. Ви не можете зробити щось, через що хтось перестає вважатися екіпажем, але можете дозволити комусь іншому зробити те, що призводить до втрати такого статусу.
 
- ## Examples
- These examples assume that you do not have any laws reclassifying what “crew” is.
+ ## Приклади
+ Ці приклади припускають, що у вас немає жодного закону, який перекваліфіковує поняття «екіпаж».
 
- Crew:
- - Anyone employed by the station, even assistants
- - Someone that a member of command calls crew
+ Екіпаж:
+ - Будь-хто, кого найняла станція, навіть помічники
+ - Той, кого член командування називає екіпажем
 
- Not Crew:
- - Anyone not employed by the station
- - Zombified personnel
- - Anyone wearing the uniform of Nuclear Operators
- - Pets and Pests
- - Anyone that a relevant member of Command fires from their department
+ Не екіпаж:
+ - Будь-хто, хто не працює на станцію
+ - Персонал, звернений у зомбі
+ - Будь-хто в уніформі ядерних оперативників
+ - Улюбленці та шкідники
+ - Будь-хто, кого відповідний член командування звільнив зі свого відділу
 
 </Document>

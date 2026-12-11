@@ -1,4 +1,4 @@
-department-Epistemics = Epistemics
-department-Logistics = Logistics
-department-Justice = Justice
-department-Incarcerated = Incarcerated
+department-Epistemics = Епістеміка
+department-Logistics = Логістика
+department-Justice = Правосуддя
+department-Incarcerated = Ув'язнені

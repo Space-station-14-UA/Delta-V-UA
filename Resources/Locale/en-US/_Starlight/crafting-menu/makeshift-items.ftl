@@ -1,208 +1,208 @@
-﻿crafting-menu-name-FDB = forged double-barrel shotgun
-crafting-menu-text-FDB = The cousin of the improvised shotgun, this one is made from better quality parts and an additional barrel! Takes time and welding supplies to make, however.
+﻿crafting-menu-name-FDB = кований двоствольний дробовик
+crafting-menu-text-FDB = Двоюродний брат саморобного дробовика: зібраний із деталей кращої якості та з додатковим стволом! Втім, на виготовлення потрібні час і зварювальні матеріали.
 
-crafting-menu-name-MP = makeshift pistol
-crafting-menu-text-MP = A hastily built pistol, looks horrible and is liable to explode in your face.
+crafting-menu-name-MP = кустарний пістолет
+crafting-menu-text-MP = Поспіхом зібраний пістолет: виглядає жахливо й може вибрати вам в обличчя.
 
-crafting-menu-name-IP = improvised pistol
-crafting-menu-text-IP = The next best thing in improvised pistols, comes with an internal magazine of five rounds.
+crafting-menu-name-IP = імпровізований пістолет
+crafting-menu-text-IP = Наступний крок еволюції імпровізованих пістолетів: має внутрішній магазин на п'ять набоїв.
 
-crafting-menu-name-FP = forged pistol
-crafting-menu-text-FP = A reliable, high quality firearm. Takes six-round clipazines, and needs welding supplies to make.
+crafting-menu-name-FP = кований пістолет
+crafting-menu-text-FP = Надійна вогнепальна зброя високої якості. Підходять обойми на шість набоїв, а для виготовлення потрібні зварювальні матеріали.
 
-crafting-menu-name-IPB = improvised pistol bullet
-crafting-menu-text-IPB = Better than nothing. Low-quality propellant means it won't hit as hard as a normal bullet.
+crafting-menu-name-IPB = імпровізований пістолетний набій
+crafting-menu-text-IPB = Краще, ніж нічого. Низькоякісний порох означає, що він не вдарить так само сильно, як звичайна куля.
 
-crafting-menu-name-IPM = improvised pistol magazine
-crafting-menu-text-IPM = A compact 6-round clipazine.
+crafting-menu-name-IPM = імпровізований пістолетний магазин
+crafting-menu-text-IPM = Компактна обойма на 6 набоїв.
 
-crafting-menu-name-MR = makeshift revolver
-crafting-menu-text-MR = Hastily built revolver that has a good chance of backfiring into your face.
+crafting-menu-name-MR = кустарний револьвер
+crafting-menu-text-MR = Поспіхом зібраний револьвер із чималим шансом «дати осічку» вам в обличчя.
 
-crafting-menu-name-IR = improvised revolver
-crafting-menu-text-IR = An odd double-barrel revolver with no cylinder. The unique construction lowers the chance of a backfire, but does not eliminate it.
+crafting-menu-name-IR = імпровізований револьвер
+crafting-menu-text-IR = Дивний двоствольний револьвер без барабана. Незвична конструкція знижує шанс осічки, але не усуває його.
 
-crafting-menu-name-FR = forged revolver
-crafting-menu-text-FR = The best Tider Engineering can provide. Has 4 shots and will NOT blow up in your face, but needs welding supplies to make.
+crafting-menu-name-FR = кований револьвер
+crafting-menu-text-FR = Вершина інженерної думки тидерів. Має 4 постріли й НЕ вибухне вам в обличчя, але для виготовлення потрібні зварювальні матеріали.
 
-crafting-menu-name-IMB = improvised magnum bullet
-crafting-menu-text-IMB = Better than nothing. Stuffed to the brim with phosphorus but still won't hit as hard.
+crafting-menu-name-IMB = імпровізований магнум-набій
+crafting-menu-text-IMB = Краще, ніж нічого. Набитий фосфором до відвалу, але все одно б'є слабше.
 
-crafting-menu-name-IMS = improvised magnum speedloader
-crafting-menu-text-IMS = A simple speedloader capable of holding 4 shots.
+crafting-menu-name-IMS = імпровізований прискорювач набою для магнума
+crafting-menu-text-IMS = Простий прискорювач, який вміщує 4 постріли.
 
-crafting-menu-name-MB = modular barrel
-crafting-menu-text-MB = For all your guncrafting needs!
+crafting-menu-name-MB = модульний ствол
+crafting-menu-text-MB = Для всіх ваших потреб у зброярстві!
 
-crafting-menu-name-MSH = makeshift shotgun
-crafting-menu-text-MSH = A robust hand-cannon that'll snap your wrist right off if you're not careful
+crafting-menu-name-MSH = кустарний дробовик
+crafting-menu-text-MSH = Грізна ручна гармата, яка вистрілить вам кисть геть, якщо будете необережні
 
-crafting-menu-name-MS = makeshift smg
-crafting-menu-text-MS = It can't hit the broad side of a barn.
+crafting-menu-name-MS = кустарний ПП
+crafting-menu-text-MS = Не влучить навіть у торець сарая.
 
-crafting-menu-name-IS = improvised smg
-crafting-menu-text-IS = It CAN hit the broad side of a barn, but not a person.
+crafting-menu-name-IS = імпровізований ПП
+crafting-menu-text-IS = У сарай він УЖЕ може влучити, а от у людину — ні.
 
-crafting-menu-name-FS = forged smg
-crafting-menu-text-FS = Finally, an SMG that can hit a person! Needs to be welded together, so make sure you have welding supplies!
+crafting-menu-name-FS = кований ПП
+crafting-menu-text-FS = Нарешті ПП, який влучає в людину! Треба зварити докупи, тож переконайтеся, що маєте зварювальні матеріали!
 
-crafting-menu-name-ISM = improvised smg magazine
-crafting-menu-text-ISM = The fact this thing works at all is nothing short of a miracle
+crafting-menu-name-ISM = імпровізований магазин для ПП
+crafting-menu-text-ISM = Те, що ця штука взагалі працює, — справжнє диво
 
-crafting-menu-name-MRR = makeshift repeater rifle
-crafting-menu-text-MRR = Too big to fit in your pocket, but small enough to fit in your bag. An odd weapon indeed.
+crafting-menu-name-MRR = кустарна магазинна гвинтівка
+crafting-menu-text-MRR = Завелика для кишені, але досить малесенька для сумки. Справжня дивовижа серед зброї.
 
-crafting-menu-name-IRR = improvised repeater rifle
-crafting-menu-text-IRR = The weird in-between cousin, too big to be stored comfortably, but also not that inaccurate.
+crafting-menu-name-IRR = імпровізована магазинна гвинтівка
+crafting-menu-text-IRR = Дивний проміжний родич: зберігати незручно, зате влучність не така вже й погана.
 
-crafting-menu-name-FRR = forged repeater rifle
-crafting-menu-text-FRR = The peak of tider engineering. But does need welding supplies to finish.
+crafting-menu-name-FRR = кована магазинна гвинтівка
+crafting-menu-text-FRR = Вершина тидерського інжинірингу. Але щоб добудувати, потрібні зварювальні матеріали.
 
-crafting-menu-name-IRB = improvised rifle bullet
-crafting-menu-text-IRB = Better than nothing. Fairly full with phosphorus but still won't hit as hard.
+crafting-menu-name-IRB = імпровізований гвинтівковий набій
+crafting-menu-text-IRB = Краще, ніж нічого. Фосфором набита непогано, але все одно б'є слабше.
 
-crafting-menu-name-IMGB = improvised ammo box
-crafting-menu-text-IMGB = Organization is not the strong suit of any tider. Can hold all kinds of bullets.
+crafting-menu-name-IMGB = імпровізована скринька набоїв
+crafting-menu-text-IMGB = Порядок — не найсильніша риса жодного тидера. Вміщує набої всіляких калібрів.
 
-crafting-menu-name-IMGP = improvised ammo box (.35 auto)
-crafting-menu-text-IMGP = Organization is not the strong suit of any tider. Holds 40 improvised .35 auto rounds.
+crafting-menu-name-IMGP = імпровізована скринька набоїв (.35 авто)
+crafting-menu-text-IMGP = Порядок — не найсильніша риса жодного тидера. Вміщує 40 імпровізованих набоїв .35 авто.
 
-crafting-menu-name-IMGR = improvised ammo box (.30 rifle)
-crafting-menu-text-IMGR = Organization is not the strong suit of any tider. Holds 40 improvised .30 rifle rounds.
+crafting-menu-name-IMGR = імпровізована скринька набоїв (.30 гвинтівковий)
+crafting-menu-text-IMGR = Порядок — не найсильніша риса жодного тидера. Вміщує 40 імпровізованих гвинтівкових набоїв .30.
 
-crafting-menu-name-IMGM = improvised ammo box (.45 magnum)
-crafting-menu-text-IMGM = Organization is not the strong suit of any tider. Holds 40 improvised .45 magnum rounds.
+crafting-menu-name-IMGM = імпровізована скринька набоїв (.45 магнум)
+crafting-menu-text-IMGM = Порядок — не найсильніша риса жодного тидера. Вміщує 40 імпровізованих набоїв .45 магнум.
 
-crafting-menu-name-IMGS = improvised ammo box (.50 shotgun)
-crafting-menu-text-IMGS = Organization is not the strong suit of any tider. Holds 40 improvised .50 shotgun shells.
+crafting-menu-name-IMGS = імпровізована скринька набоїв (.50 дробовик)
+crafting-menu-text-IMGS = Порядок — не найсильніша риса жодного тидера. Вміщує 40 імпровізованих дробових патронів .50.
 
-crafting-menu-name-phosphorus = crushed phosphorus
-crafting-menu-text-phosphorus = Crushing the tips off of matches yields this bright red, exceedingly volatile compound.
+crafting-menu-name-phosphorus = подрібнений фосфор
+crafting-menu-text-phosphorus = Обламавши голівки сірників, отримаєте цю яскраво-червону, надзвичайно летку сполуку.
 
-crafting-menu-name-MC = makeshift crowbar
-crafting-menu-text-MC = You must be REALLY desperate..
+crafting-menu-name-MC = кустарна ломика
+crafting-menu-text-MC = Ви, мусить, ДОСИТЬ відчайдушний..
 
-crafting-menu-name-IC = improvised crowbar
-crafting-menu-text-IC = Not the best, not the worst. Needs welding supplies to finish.
+crafting-menu-name-IC = імпровізована ломика
+crafting-menu-text-IC = Не найкраща, не найгірша. Щоб добудувати, потрібні зварювальні матеріали.
 
-crafting-menu-name-ISC = improvised screwdriver
+crafting-menu-name-ISC = імпровізована викрутка
 
-crafting-menu-name-IW = improvised wirecutter
+crafting-menu-name-IW = імпровізовані кусачки
 
-crafting-menu-name-IWR = improvised wrench
+crafting-menu-name-IWR = імпровізований ключ
 
-crafting-menu-name-IM = improvised multitool
-crafting-menu-text-IM = The best you're gonna get. Needs welding supplies to finish.
+crafting-menu-name-IM = імпровізований мультитул
+crafting-menu-text-IM = Краще вам не дістанеться. Щоб добудувати, потрібні зварювальні матеріали.
 
-crafting-menu-name-EW = emergency welder
+crafting-menu-name-EW = аварійний зварювальник
 
-crafting-menu-name-IO = improvised omnitool
-crafting-menu-text-IO = The fact that this abomination of tiderkind actually works is nothing short of a miracle.
+crafting-menu-name-IO = імпровізований омнітул
+crafting-menu-text-IO = Те, що ця потвора тидерського народу взагалі працює, — справжнє диво.
 
-crafting-menu-name-FO = forged omnitool
-crafting-menu-text-FO = The better, but more psychopathic omnitool.
+crafting-menu-name-FO = кований омнітул
+crafting-menu-text-FO = Кращий, але більш психопатичний омнітул.
 
-crafting-menu-name-WH = wooden hilt
-crafting-menu-text-WH = Needed in the construction of basic bladed weapons.
+crafting-menu-name-WH = дерев'яна рукоять
+crafting-menu-text-WH = Потрібна для виготовлення базової клинкової зброї.
 
-crafting-menu-name-PH = plasteel hilt
-crafting-menu-text-PH = Needed in the construction of advanced bladed weapons.
+crafting-menu-name-PH = пласталева рукоять
+crafting-menu-text-PH = Потрібна для виготовлення передової клинкової зброї.
 
-crafting-menu-name-SB = steel blade
-crafting-menu-text-SB = Needed in the construction of basic bladed weapons.
+crafting-menu-name-SB = сталевий клинок
+crafting-menu-text-SB = Потрібен для виготовлення базової клинкової зброї.
 
-crafting-menu-name-PB = plasteel blade
-crafting-menu-text-PB = Needed in the construction of advanced bladed weapons.
+crafting-menu-name-PB = пласталевий клинок
+crafting-menu-text-PB = Потрібен для виготовлення передової клинкової зброї.
 
-crafting-menu-name-MSW = makeshift sword
-crafting-menu-text-MSW = Big and scary, but not that dangerous.
+crafting-menu-name-MSW = кустарний меч
+crafting-menu-text-MSW = Великий і страховидний, та не такий уже й небезпечний.
 
-crafting-menu-name-ISW = improvised sword
-crafting-menu-text-ISW = The budget option for aspiring maints knights.
+crafting-menu-name-ISW = імпровізований меч
+crafting-menu-text-ISW = Бюджетний варіант для амбітних лицарів техтунелей.
 
-crafting-menu-name-FSW = forged sword
-crafting-menu-text-FSW = Now THAT'S a weapon! Best paired with equally shiny armor, needs welding.
+crafting-menu-name-FSW = кований меч
+crafting-menu-text-FSW = Ось ЦЕ зброя! Найкраще пасує до так само сяючої броні, потрібне зварювання.
 
-crafting-menu-name-DSW = dawnbreaker
-crafting-menu-text-DSW = Burn away the unholdy heretics with this weapon of justice!
+crafting-menu-name-DSW = світлорозбивач
+crafting-menu-text-DSW = Спаліть нечестивих єретиків цією зброєю правосуддя!
 
-crafting-menu-name-TSW = tidebreaker
-crafting-menu-text-TSW = Crush those who oppose you!
+crafting-menu-name-TSW = приливорозбивач
+crafting-menu-text-TSW = Роздавіть тих, хто вам противиться!
 
-crafting-menu-name-ISH = improvised shield
-crafting-menu-text-ISH = Keep a solid sheet of metal between you and your enemies. Needs welding supplies to finish.
+crafting-menu-name-ISH = імпровізований щит
+crafting-menu-text-ISH = Тримайте суцільний лист металу між собою та ворогами. Щоб добудувати, потрібні зварювальні матеріали.
 
-crafting-menu-name-FSH = forged buckler shield
-crafting-menu-text-FSH = Lightweight plasteel shield forged by the best tidersmiths, does a good job of keeping you alive. Needs welding supplies to finish.
+crafting-menu-name-FSH = кований баклер
+crafting-menu-text-FSH = Легкий пласталевий щит, кований найкращими тидерськими ковалями, непогано тримає вас живим. Щоб добудувати, потрібні зварювальні матеріали.
 
-crafting-menu-name-FSHT = forged tower shield
-crafting-menu-text-FSHT = Heavily armored plasteel shield, the extra plating and size making it more durable but heavier to hold. Needs welding supplies to finish.
+crafting-menu-name-FSHT = кований вежовий щит
+crafting-menu-text-FSHT = Потужно броньований пласталевий щит: додаткове обшиття та розмір роблять його міцнішим, але важчим у триманні. Щоб добудувати, потрібні зварювальні матеріали.
 
-crafting-menu-name-PSH = paladin shield
-crafting-menu-text-PSH = Sturdy yet light in your hands, perfectly weighted. Shaped into perfection for sword fights, among other Paladins. Needs welding supplies to finish.
+crafting-menu-name-PSH = щит паладина
+crafting-menu-text-PSH = Міцний, але легкий у руках, з бездоганним балансом. Виточений до досконалості для фехтування мечами серед таких самих паладинів. Щоб добудувати, потрібні зварювальні матеріали.
 
-crafting-menu-name-PSHG = paladin greatshield
-crafting-menu-text-PSHG = Become the wall you want to be. Exeedingly heavy to the point of needing a makeshift harness to simply hold. Needs welding supplies to finish.
+crafting-menu-name-PSHG = великий щит паладина
+crafting-menu-text-PSHG = Стінь тією стіною, якою завжди мріяли бути. Надзвичайно важкий — щоб просто тримати, потрібен кустарний ремінь. Щоб добудувати, потрібні зварювальні матеріали.
 
-crafting-menu-name-MVT = makeshift vest
-crafting-menu-text-MVT = Arguably nothing is better than this. Scrap metal cobbled together with LV cables to TRY and protect you.
+crafting-menu-name-MVT = кустарний жилет
+crafting-menu-text-MVT = Сперечатимемося: кращого немає. Брухт, зібраний докупи з кабелями НВ, щоб СПРОБУВАТИ вас захистити.
 
-crafting-menu-name-IVT = improvised vest
-crafting-menu-text-IVT = Actually better than nothing, but still a bit on the heavy side, good at keeping you from getting stabbed.
+crafting-menu-name-IVT = імпровізований жилет
+crafting-menu-text-IVT = Насправді кращий, ніж нічого, але все ще трохи важкуватий, непогано захищає від ножових ударів.
 
-crafting-menu-name-FVT = forged vest
-crafting-menu-text-FVT = A high quality armor vest based upon old earth mongolian designs, it is very effective at what it does.
+crafting-menu-name-FVT = кований жилет
+crafting-menu-text-FVT = Бронежилет високої якості за староземними монгольськими зразками, дуже ефективний у своїй справі.
 
-crafting-menu-name-PVT = paladin suit
-crafting-menu-text-PVT = The best a tidersmith can make! Don this suit of armor and deal swift justice to evildoers! Or.. do the evil yourself, I won't judge.
+crafting-menu-name-PVT = костюм паладина
+crafting-menu-text-PVT = Найкраще, що спроможний викувати тидерський коваль! Одягніть цю броню й чиніть швидке правосуддя лиходіям! Або.. схильйте зло самі, я не засуджую.
 
-crafting-menu-name-MVTH = makeshift helmet
-crafting-menu-text-MVTH = Nothing is, somehow, still better than this. Provides minimal protection, MIGHT save your head from a bullet.
+crafting-menu-name-MVTH = кустарний шолом
+crafting-menu-text-MVTH = «Нічого», якимось чином, все ще краще за це. Дає мінімальний захист, МОЖЕ врятувати голову від кулі.
 
-crafting-menu-name-IVTH = improvised helmet
-crafting-menu-text-IVTH = Better than nothing, by a slim margin.
+crafting-menu-name-IVTH = імпровізований шолом
+crafting-menu-text-IVTH = Кращий, ніж нічого, хіба з невеликим відривом.
 
-crafting-menu-name-FVTH = forged helmet
-crafting-menu-text-FVTH = Almost the best a tidersmith can offer, it'll reliably stop a bullet and protect your head from being smashed in.
+crafting-menu-name-FVTH = кований шолом
+crafting-menu-text-FVTH = Майже найкраще, що може запропонувати тидерський коваль: надійно зупинить кулю та врятує голову від роздроблення.
 
-crafting-menu-name-PVTH = paladin helmet
-crafting-menu-text-PVTH = The best a tidersmith can offer, no holy crusade is fit to go on without a matching helmet!
+crafting-menu-name-PVTH = шолом паладина
+crafting-menu-text-PVTH = Найкраще, що може запропонувати тидерський коваль: жоден святий хрестовий похід не годиться починати без відповідного шолома!
 
-crafting-menu-name-ETX = emergency toolbox
+crafting-menu-name-ETX = аварійна скринька інструментів
 
-crafting-menu-name-MUL = multitool
+crafting-menu-name-MUL = мультитул
 
-crafting-menu-name-WRE = wrench
+crafting-menu-name-WRE = ключ
 
-crafting-menu-name-WIR = wirecutter
+crafting-menu-name-WIR = кусачки
 
-crafting-menu-name-SCR = screwdriver
+crafting-menu-name-SCR = викрутка
 
-crafting-menu-name-CRO = crowbar
+crafting-menu-name-CRO = ломика
 
-crafting-menu-name-EXOXY = extended-capacity emergency oxygen tank
+crafting-menu-name-EXOXY = кисневий балон розширеного об'єму
 
-crafting-menu-name-CGREN = green crayon
+crafting-menu-name-CGREN = зелена крейда
 
-crafting-menu-name-CYELO = yellow crayon
+crafting-menu-name-CYELO = жовта крейда
 
-crafting-menu-name-IRS = improvised .30/.45 speed loader
-crafting-menu-text-IRS = Little more than a spring-loaded tube that can hold bullets.
+crafting-menu-name-IRS = імпровізований прискорювач набоїв .30/.45
+crafting-menu-text-IRS = Небагато чим більше, ніж трубка з пружиною, яка вміщує набої.
 
-crafting-menu-name-ASSFP = assorted forge parts
-crafting-menu-text-ASSFP = A small pile of components for making a forge for an anvil, contains an igniter and valves.
+crafting-menu-name-ASSFP = набір деталей горна
+crafting-menu-text-ASSFP = Невелика купка компонентів для виготовлення горна з ковадлом: містить запальник і клапани.
 
-crafting-menu-name-SINF = insulated fabric
-crafting-menu-text-SINF = A bolt of smooth insulated fabric, not much use in it's current form.
+crafting-menu-name-SINF = ізоляційна тканина
+crafting-menu-text-SINF = Рулон гладкої ізоляційної тканини, у нинішньому вигляді малопридатна.
 
-crafting-menu-name-FLINS = fingerless insulated gloves
-crafting-menu-text-FLINS = Insulated gloves resistant to shocks, or at least they used to.
+crafting-menu-name-FLINS = ізоляційні рукавички без пальців
+crafting-menu-text-FLINS = Ізоляційні рукавички, стійкі до розрядів, або принаймні колись були.
 
-crafting-menu-name-TINS = insulated gloves
-crafting-menu-text-TINS = These gloves will protect the wearer from electric shocks.
+crafting-menu-name-TINS = ізоляційні рукавички
+crafting-menu-text-TINS = Ці рукавички захистять того, хто їх носить, від ураження струмом.
 
-construction-graph-tag-cheapinsulfabric = cheap insulated fabric
+construction-graph-tag-cheapinsulfabric = дешева ізоляційна тканина
 
-construction-graph-tag-plasteelfilament = plasteel filament
+construction-graph-tag-plasteelfilament = пласталева нитка
 
-construction-graph-tag-insulthread = insulated thread
+construction-graph-tag-insulthread = ізоляційна нитка

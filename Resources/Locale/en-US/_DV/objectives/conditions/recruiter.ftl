@@ -1,4 +1,4 @@
-objective-recruiting-title = Recruit {$count} people into the Syndicate
+objective-recruiting-title = Вербувати {$count} людей у Синдикат
 
-objective-keep-pen-safe-title = Keep your pen safe
-objective-keep-pen-safe-description = Never let your unique recruiter's pen fall into enemy hands.
+objective-keep-pen-safe-title = Тримайте свою ручку в безпеці
+objective-keep-pen-safe-description = Ніколи не дозволяйте вашій унікальній ручці верботувальника потрапити до рук ворога.

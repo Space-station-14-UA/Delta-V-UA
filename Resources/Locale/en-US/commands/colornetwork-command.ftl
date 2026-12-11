@@ -1,5 +1,5 @@
-cmd-colornetwork-desc = Paints the atmos devices in the specified color
+cmd-colornetwork-desc = Фарбує атмосферні пристрої у вказаний колір
 cmd-colornetwork-help = colornetwork <uid> Pipe <HexColor>
-cmd-colornetwork-no-access = You are not currently able to use mapping commands.
-shell-entity-is-not-node-container = Target entity is not a node container.
-shell-node-group-is-invalid = Invalid node group specified. Valid groups: { $groups }.
+cmd-colornetwork-no-access = Ви наразі не можете використовувати команди мапування.
+shell-entity-is-not-node-container = Цільова сутність не є контейнером вузлів.
+shell-node-group-is-invalid = Вказано недійсну групу вузлів. Дійсні групи: { $groups }.

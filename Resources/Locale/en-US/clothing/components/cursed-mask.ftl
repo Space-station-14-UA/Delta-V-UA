@@ -1,5 +1,5 @@
-cursed-mask-examine-Neutral = It depicts an entirely unremarkable visage.
-cursed-mask-examine-Joy = It depicts a face basking in joy.
-cursed-mask-examine-Despair = It depicts a face wraught with despair.
-cursed-mask-examine-Anger = It depicts a furious expression locked in rage.
-cursed-mask-takeover-popup = The mask seizes control over your body!
+cursed-mask-examine-Neutral = На ній зображено цілком непримітне обличчя.
+cursed-mask-examine-Joy = На ній зображено обличчя, що променіє радістю.
+cursed-mask-examine-Despair = На ній зображено обличчя, сповнене відчаю.
+cursed-mask-examine-Anger = На ній зображено лютий вираз, застиглий у гніві.
+cursed-mask-takeover-popup = Маска захоплює контроль над вашим тілом!

@@ -6,7 +6,7 @@ nuke-component-announcement-unarmed = Самознищення станції б
 nuke-component-announcement-send-codes = Увага! Запитані коди самознищення були надіслані до пультів зв'язку.
 nuke-component-doafter-warning = Ви починаєте возитися з дротами та набалдашниками, щоб знешкодити ядерну зброю... Це може зайняти деякий час.
 
-nuke-disk-component-microwave = The disk sparks and fizzles a bit, but seems mostly unharmed?
+nuke-disk-component-microwave = Диск трохи іскрить і шипить, але, здається, майже не постраждав?
 
 # Nuke UI
 nuke-user-interface-title = Вибухівка Ядерного Розщеплення
@@ -38,8 +38,8 @@ nuke-label-nanotrasen = NT-{$serial}
 nuke-label-syndicate = SYN-{$serial}
 
 # Codes
-nuke-codes-message = [color=red]TOP SECRET![/color]
-nuke-codes-list = {$name} code: {$code}
+nuke-codes-message = [color=red]ЦІЛКОМ ТАЄМНО![/color]
+nuke-codes-list = код {$name}: {$code}
 nuke-codes-fax-paper-name = ядерні коди автентифікації
 
 # Nuke disk slot

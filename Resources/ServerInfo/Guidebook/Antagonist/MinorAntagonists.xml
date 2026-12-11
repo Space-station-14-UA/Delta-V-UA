@@ -1,33 +1,33 @@
 <Document>
-  # Minor Antagonists
+  # Дрібні антагоністи
 
-  Most if not all Minor Antagonists are ghost-controlled roles that gives dead people new ways to cause chaos around the station. They are spawned by random events.
+  Більшість, а то й усі дрібні антагоністи — це ролі під керуванням привидів, які дають мертвим нові способи сіяти хаос на станції. Вони з'являються через випадкові події.
 
-  # Paradox Clone
+  # Парадокс-клон
 
   <Box>
     <GuideEntityEmbed Entity="ParadoxCloneDummy"/>
   </Box>
 
-  A perfect copy of a random crewmember that was thrown into our universe by a space-time anomaly. To fix the paradox and survive they have to find and kill their original counterpart. They have no special abilities, but are have identical appearance, DNA, fingerprints, clothing, equipment and IDs, making it hard to figure out who is the orginal and who is the clone, unless you know your fellow crewmembers well.
+  Ідеальна копія випадкового члена екіпажу, закинута у наш всесвіт просторово-часовою аномалією. Щоб виправити парадокс і вижити, їм треба знайти й убити свого оригіналу. Особливих здібностей у них немає, але вони мають ідентичну зовнішність, ДНК, відбитки пальців, одяг, спорядження та ідентифікатори, тож буває важко зрозуміти, хто оригінал, а хто клон — якщо ви добре не знаєте своїх колег по екіпажу.
 
-  # Revenant
+  # Ревенант
 
   <Box>
     <GuideEntityEmbed Entity="MobRevenant"/>
   </Box>
 
-  Revenants are ethereal beings made of ectoplasm that haunt the crew and steal [color=#8f63e6]life essence[/color] from them.
-  - Your essence is your very own [bold]life force[/bold]. Taking damage reduces your essence.
-  - Essence is also spent to use [bold]abilities[/bold].
-  - To gain essence you first [bold]inspect[/bold] various souls for their worth. More worthy souls grant more essence. Then you must [bold]siphon[/bold] it either when the victim is crit, dead or asleep. All of this is done with [color=yellow][bold][keybind="Use"][/bold][/color].
-  - [bold]Stolen essence[/bold] is used to purchase new abilities to incapacitate the crew easier.
-  - You are [bold]vulnerable[/bold] to attacks when you siphon a soul or use an ability. You can tell when you are vulnerable when you have a [color=#8f63e6][italic]Corporeal[/italic][/color] status effect.
-  <!-- DeltaV - begin Impstation changes-->- You are [bold]weak[/bold] to salt, it will reveal you and render you Corporeal for a period of time.
+  Ревенанти — це потойбічні істоти з ектоплазми, які переслідують екіпаж і крадуть у нього [color=#8f63e6]життєву есенцію[/color].
+  - Ваша есенція — це ваша власна [bold]життєва сила[/bold]. Отримання пошкоджень зменшує вашу есенцію.
+  - Есенція також витрачається на використання [bold]здібностей[/bold].
+  - Щоб отримати есенцію, спершу потрібно [bold]оцінити[/bold] вартість різних душ. Чим цінніша душа, тим більше есенції вона дає. Потім потрібно [bold]висмоктати[/bold] її — коли жертва у критичному стані, мертва або спить. Усе це робиться через [color=yellow][bold][keybind="Use"][/bold][/color].
+  - [bold]Викрадена есенція[/bold] витрачається на придбання нових здібностей, щоб легше виводити екіпаж з ладу.
+  - Ви [bold]вразливі[/bold] до атак, коли висмоктуєте душу чи використовуєте здібність. Ви вразливі, коли на вас є ефект стану [color=#8f63e6][italic]Тілесний[/italic][/color].
+  <!-- DeltaV - begin Impstation changes-->- Ви [bold]слабкі[/bold] до солі: вона вас викриє й на певний час зробить Тілесним.
 
-  - When a Revenant is depleted of essence, they do not die immediately. They will enter stasis, upon which they must be exorcised with a Bible, or by grinding their ectoplasm with salt.<!-- DeltaV - end Impstation changes -->\t
+  - Коли в ревенанта закінчується есенція, він не вмирає одразу. Він впадає в стазис, після чого його треба вигнати Біблією або пересипати його ектоплазму сіллю.<!-- DeltaV - end Impstation changes -->\t
 
-  # Rat King
+  # Щурячий король
 
   <Box>
     <GuideEntityEmbed Entity="MobRatServant" Caption=""/>
@@ -37,15 +37,15 @@
     <GuideEntityEmbed Entity="MobRatServant" Caption=""/>
   </Box>
 
-  Rat kings are abnormally large rodents capable of [color=yellow]raising huge rat armies[/color] by eating equally huge amounts of food.
-  - You have several abilities that come at the cost of your [bold]hunger.[/bold]
-  - One such ability is [color=yellow][italic]Raise Army[/italic][/color], which summons a [bold]Rat Servant[/bold]. You can [bold]command[/bold] your servants to stay in place, follow you, attack a target of your choice or attack indiscriminately.
-  - You can conjure a cloud of [color=#77b58e]ammonia[/color] using [color=purple][italic]Rat King's Domain[/italic][/color]. This purple gas is mildly poisonous to humans but heals rats.
-  - [color=#9daa98][italic]Rummage[/italic][/color] through a disposal unit by using the context menu. Use this to find [bold]scraps of food[/bold] to grow your army.
-  - Besides your abilities, [bold]you are stronger than most other animals.[/bold] You and your servants are capable of speech and you're both small enough to fit under airlocks and tables.
-  - [bold]Your underlings are still very fragile![/bold] Beware of spacings, explosions and the business end of a melee weapon.
+  Щурячі королі — це аномально великі гризуни, здатні [color=yellow]піднімати величезні щурячі армії[/color], поїдаючи не менш величезну кількість їжі.
+  - У вас є кілька здібностей, які коштують вашого [bold]голоду.[/bold]
+  - Одна з них — [color=yellow][italic]Підняти армію[/italic][/color], яка закликає [bold]щура-слугу[/bold]. Слугам можна [bold]наказувати[/bold] стояти на місці, слідувати за вами, атакувати обрану ціль або атакувати все підряд.
+  - Здібністю [color=purple][italic]Володіння щурячого короля[/italic][/color] можна накликати хмару [color=#77b58e]аміаку[/color]. Цей фіолетовий газ слабо отруйний для людей, але лікує щурів.
+  - Можна [color=#9daa98][italic]Перерити[/italic][/color] сміттєспалювач через контекстне меню. Так ви знайдете [bold]остатки їжі[/bold] для зростання своєї армії.
+  - Окрім здібностей, [bold]ви сильніші за більшість інших тварин.[/bold] Ви та ваші слуги вміють говорити, і ви обоє достатньо малі, щоб пролізти під шлюзами та столами.
+  - [bold]Ваші підлеглі все ще дуже крихкі![/bold] Обережно з розгерметизацією, вибухами та робочим кінцем холодної зброї.
 
-  # Space Dragon
+  # Космічний дракон
 
   <Box>
     <GuideEntityEmbed Entity="MobCarp" Caption=""/>
@@ -55,65 +55,65 @@
     <GuideEntityEmbed Entity="MobCarp" Caption=""/>
   </Box>
 
-  Space dragons are giant extradimensional fish that can [color=red]eat crew[/color] and create [color=#4b7fcc]carp rifts.[/color]
-  - Dragons have powerful jaws that allow them to [color=red][italic]Devour[/italic][/color] infrastructure such as doors, windows, and walls.
-  - They can also heal themselves by using [color=red][italic]Devour[/italic][/color] on crew members that have gone unconscious or have died.
-  - Your [color=orange][italic]Dragon's Breath[/italic][/color] is a [bold]flaming projectile[/bold] which travels a straight flight path, exploding multiple times and igniting things along the way. Try not to hit your carps with this!
-  - You have the ability to [color=#4b7fcc][italic]Summon a Carp Rift[/italic][/color]. Rifts periodically spawn [bold]space carp[/bold] and charge up energy over a period of 5 minutes, [bold]which is when it's vulnerable.[/bold] After 5 minutes, it becomes invulnerable and will continue summoning carp as long as the dragon lives.
-  - You'll suffer a [bold]temporary debilitating feedback effect[/bold] if one of your rifts are destroyed before it's done charging.
-  <!-- DeltaV - changed five to ten minutes, and changed dissapear to die -->- If a period of ten minutes passes since your spawn or since the last time a rift was charging, [bold]you'll die.[/bold]
-  - Dragons who have the maximum of 3 fully charged rifts will [bold]never disappear[/bold], but they are still mortal.
+  Космічні дракони — це гігантські екзодимензійні риби, здатні [color=red]пожирати екіпаж[/color] і створювати [color=#4b7fcc]розломи карпів.[/color]
+  - У драконів могутні щелепи, які дозволяють [color=red][italic]Пожирати[/italic][/color] інфраструктуру: двері, вікна та стіни.
+  - Також вони можуть лікуватися, застосовуючи [color=red][italic]Пожирання[/italic][/color] до членів екіпажу, що втратили свідомість або померли.
+  - Ваше [color=orange][italic]Дихання дракона[/italic][/color] — це [bold]вогняний снаряд[/bold], що летить по прямій, кілька разів вибухає та підпалює все на шляху. Намагайтеся не влучити по своїм карпам!
+  - Ви вмієте [color=#4b7fcc][italic]Прикликати розлом карпів[/italic][/color]. Розломи періодично закликають [bold]космічних карпів[/bold] і накопичують енергію протягом 5 хвилин, [bold]коли вони вразливі.[/bold] Через 5 хвилин розлом стає невразливим і продовжує закликати карпів, поки живий дракон.
+  - Ви отримаєте [bold]тимчасовий виснажливий зворотний ефект[/bold], якщо один із ваших розломів знищать до завершення заряджання.
+  <!-- DeltaV - changed five to ten minutes, and changed dissapear to die -->- Якщо мине десять хвилин від вашої появи або від того, як востаннє заряджався розлом, [bold]ви помрете.[/bold]
+  - Дракони, які мають максимум — 3 повністю заряджених розломи, — [bold]ніколи не зникають[/bold], але все ще смертні.
 
-  # Slimes and Spiders
+  # Слизні та павуки
 
   <Box>
     <GuideEntityEmbed Entity="MobAdultSlimesBlueAngry" Caption=""/>
     <GuideEntityEmbed Entity="MobGiantSpiderAngry" Caption=""/>
   </Box>
 
-  Slimes and spiders have no remarkable features, but will [color=cyan]infest the station[/color] from time to time regardless. Both will give chase and attack anything they see.
-  - Slimes may [bold]deal extra cellular or poison damage[/bold], based upon their color. Water hurts them just as it would hurt a slime person.
-  - Spiders have a venomous bite and can [bold]create webs[/bold] that are hard to move though. Webs are easily destroyed with a blade. They can also pry open doors, windoors, and airlocks.
+  Слизні та павуки не мають якихось особливих рис, але час від часу все одно [color=cyan]кишать станцію[/color]. Обидва женуться та атакують усе, що бачать.
+  - Слизні можуть [bold]завдавати додаткових клітинних або отруйних пошкоджень[/bold] залежно від свого кольору. Вода шкодить їм так само, як і людині-слизню.
+  - Павуки мають отруйний укус і вміють [bold]плести павутиння[/bold], крізь яке важко пробиратися. Павутиння легко знищити лезом. Вони також можуть відкривати двері, віконні двері та шлюзи.
 
   
-  <!-- DeltaV - start cortical borer changes--># Cortical Borer
+  <!-- DeltaV - start cortical borer changes--># Кортикальний паразит
 
   <Box>
     <GuideEntityEmbed Entity="MobCorticalBorer"/>
   </Box>
-  Cortical Borers are a worm-like parasitic species that inhabit the sector. They burrow into one's brain and feed off the body. It's said they can speak to their host, often to try to persuade them to do certain things for unknown reasons.
-  - As a Borer, you can view the health of your host, and inject them with harmful or helpful chemicals. When in a host, you regain chemicals over time, to a maximum of 250.
-  - You can additionally [color=yellow]control[/color] your host for up to 40 seconds, during which time you can [color=yellow]lay an egg[/color] if you have at least 200 chemicals stored. Said egg can hatch into a new borer once it's ready...
-  - A borer's abilities will temporarily stop working if the host ingests sugar. The borer can be removed from a host via surgery.
+  Кортикальні паразити — це червоподібний паразитичний вид, що мешкає в секторі. Вони зариваються в мозок і харчуються тілом. Кажуть, вони можуть говорити зі своїм носієм, часто намагаючись умовити його робити певні речі з невідомих причин.
+  - Як паразит, ви бачите здоров'я свого носія і можете вводити йому шкідливі чи корисні хімікати. Перебуваючи в носієві, ви з часом відновлюєте хімікати — максимум до 250.
+  - Ви також можете [color=yellow]керувати[/color] своїм носієм до 40 секунд, і протягом цього часу — [color=yellow]відкласти яйце[/color], якщо у вас накопичено щонайменше 200 хімікатів. Згодом з такого яйця може вилупитися новий паразит...
+  - Здібності паразита тимчасово перестають працювати, якщо носій з'їсть цукор. Видалити паразита з носія можна хірургічно.
  <!-- DeltaV - end cortical borer changes-->
- <!-- DeltaV - start Skia changes--># Skia
+ <!-- DeltaV - start Skia changes--># Скія
 
   <Box>
     <GuideEntityEmbed Entity="MobSkia"/>
   </Box>
-  Skias are a Shade of the [color=#8f63e6]Noosphere[/color]. They use darkness and shadows to [color=red][italic]prey[/italic][/color] upon unsuspecting crewmembers of the station.
-  - As a Skia, [bold]you will take damage when exposed to light[/bold]. You can use your abilities to help work around this vulnerability.
-  - "Night vision" will allow you to see in dark areas. To check if you are near light or not there is an indicator that turns yellow when you are in range of light.
-  - "Shatter Lights" Emits a blood-curdling scream that shatters all lights in the area. 
-  - "Technokinetic Pulse" Unleashes a burst of Technokinetic energy, disabling and destroying nearby electronics.
-  - Skias have [bold]very sharp claws[/bold] that will additionally deal [bold]shadow damage[/bold] that requires Holy water to heal.
+  Скії — це Тіні [color=#8f63e6]Ноосфери[/color]. Вони використовують темряву та тіні, щоб [color=red][italic]полювати[/italic][/color] на нічого не підозрюючих членів екіпажу станції.
+  - Як Скія, [bold]ви отримуєте пошкодження на світлі[/bold]. Своїми здібностями можна пом'якшити цю вразливість.
+  - «Нічний зір» дозволяє бачити в темряві. Щоб перевірити, чи ви поблизу світла, є індикатор, який стає жовтим, коли ви в радіусі дії світла.
+  - «Розбити світло» видає моторошний крик, який розбиває всі світильники поблизу.
+  - «Технокінетичний імпульс» вивільняє спалах технокінетичної енергії, що вимикає та руйнує електроніку навколо.
+  - У Скій [bold]дуже гострі кігті[/bold], які додатково завдають [bold]тіньових пошкоджень[/bold], які лікуються лише святою водою.
 <!-- DeltaV - end Skia changes-->
 
-<!-- DeltaV - start Gnome changes--># Gnomes
+<!-- DeltaV - start Gnome changes--># Гноми
 
   <Box>
     <GuideEntityEmbed Entity="MobGnome"/>
   </Box>
-  Gnomes are whimsical fairytale creatures brought into realspace by the magic of the [color=#8f63e6]Noosphere[/color].
-  They seek to coexist with the crew, while collecting small trinkets and treats.
-  - You're just a little guy! You can't shoot guns, use both hands to carry anything, and will die very quickly in a fight.
-  - [bold]Once you die, you cannot be revived[/bold].
-  - If you are injured, you may slowly regenerate with [italic]Psionic Regeneration[/italic].
-  - You may sneak around invisibly with [italic]Psionic Invisibility[/italic], but beware, crewmembers can hear your footsteps. People can see you if they are psionically insulated!
-  - Your internal storage allows you to keep your treasures, but you should find a nice place to make a home and store your trinkets.
-  - You have nimble hands which are capable of stealing quickly and performing pranks.
-  - You are able to [italic]Jaunt[/italic] into the ether for a brief moment to reposition.
-  - You can slowly cast a knock spell by interacting with doors (alt click by default) to open them.
-  - [bold]Obey fairy law![/bold] Conflicts are not solved with violence but with pranks and lessons. You should avoid being seen as much as possible. Any loser owes a debt that can be be repaid by fulfilling a request.
+  Гноми — це дивовижні казкові істоти, перенесені в реальний простір магією [color=#8f63e6]Ноосфери[/color].
+  Вони прагнуть мирно співіснувати з екіпажем, збираючи дрібні безделушкі та смаколики.
+  - Ви просто маленький чоловічок! Ви не можете стріляти з гармат, не можете носити речі двома руками і дуже швидко помрете у бійці.
+  - [bold]Після смерті вас неможливо оживити[/bold].
+  - Якщо ви поранені, можете повільно регенерувати за допомогою [italic]Псіонічної регенерації[/italic].
+  - Ви можете непомітно прокрадатися за допомогою [italic]Псіонічної невидимості[/italic], але обережно: члени екіпажу чують ваші кроки. Люди бачать вас, якщо вони мають пси-ізоляцію!
+  - Внутрішнє сховище дозволяє зберігати скарби, але варто знайти гарне місце для домівки, щоб складати туди безделушкі.
+  - У вас спритні руки, які вміють швидко красти та влаштовувати жарти.
+  - Ви вмієте [italic]Стрибнути[/italic] в ефір на мить, щоб змінити позицію.
+  - Ви можете повільно накласти закляття відмикання, взаємодіючи з дверима (за замовчуванням — alt-клац), щоб відчинити їх.
+  - [bold]Підпорядковуйтеся казковому закону![/bold] Конфлікти вирішуються не насильством, а витівками та уроками. Намагайтеся бути непомітними якнайбільше. Той, хто програв, винен «борг», який можна сплатити, виконавши прохання.
   <!-- DeltaV - end Gnome changes-->
 </Document>

@@ -1,5 +1,5 @@
 <Document>
-  # Gas Canisters
+  # Газові балони
   <Box>
     <GuideEntityEmbed Entity="AirCanister"/>
     <GuideEntityEmbed Entity="OxygenCanister"/>
@@ -11,20 +11,20 @@
     <GuideEntityEmbed Entity="GasPort"/>
   </Box>
 
-  Gas canisters are a way to store gas in a portable container for easy transport.
-  They can store [color=orange][protodata="StorageCanister" comp="GasCanister" member="Volume"/] liters[/color] of gas.
+  Газові балони — це спосіб зберігати газ у переносному контейнері для зручного транспортування.
+  Вони можуть вміщати [color=orange][protodata="StorageCanister" comp="GasCanister" member="Volume"/] літрів[/color] газу.
 
-  You can connect handheld tanks to a gas canister to refill them using the release valve on the canister.
-  The release valve also has a adjustable pressure regulator to control the pressure of the handheld tank connected.
+  Ви можете під'єднати ручні балони до газового балона, щоб заправити їх через спускний клапан на балоні.
+  Спускний клапан також має регулятор тиску, що регулюється, для контролю тиску під'єднаного ручного балона.
 
-  Opening the release valve on a canister with no handheld tank connected will release gas into the atmosphere, at the specified regulator pressure.
+  Відкриття спускного клапана на балоні без під'єднаного ручного балона випустить газ в атмосферу за заданим тиском регулятора.
 
-  [bold]Be sure to close the release valve before you eject your handheld tank![/bold]
+  [bold]Не забудьте закрити спускний клапан, перш ніж виймати свій ручний балон![/bold]
 
-  ## Connector Ports
-  Gas canisters and [textlink="portable scrubbers" link="PortableScrubber"] can be connected to a [textlink="pipenet" link="PipeNetworks"] by anchoring (wrenching) the device on top of a connector.
-  When connected, gas will be free to move in and out of the canister to balance pressure, temperature, and composition.
+  ## З'єднувальні порти
+  Газові балони та [textlink="переносні скрубери" link="PortableScrubber"] можна під'єднати до [textlink="трубопроводу" link="PipeNetworks"], закріпивши (ключем) пристрій поверх з'єднувача.
+  Коли пристрій під'єднано, газ вільно рухається в балон і з нього, вирівнюючи тиск, температуру та склад.
 
-  A pump can be used to insert or extract gas from a canister, useful for filling or emptying a canister entirely.
+  Насос можна використовувати, щоб вставити чи витягти газ із балона — це зручно для повного заповнення чи спорожнення балона.
 
 </Document>

@@ -1,3 +1,3 @@
-death-gasp-normal = seizes up and falls limp, { POSS-ADJ($ent) } eyes dead and lifeless...
-death-gasp-medium = releases { POSS-ADJ($ent) } final breath of life, perceptible on some strange level.
-death-gasp-high = tenses as { POSS-ADJ($ent) } soul rises from { POSS-ADJ($ent) } body, leaving { POSS-ADJ($ent) } old vessel and starting { POSS-ADJ($ent) } journey to the next world.
+death-gasp-normal = напружується й обм'якає, { POSS-ADJ($ent) } очі стають мертвими та неживими...
+death-gasp-medium = видихає { POSS-ADJ($ent) } останній подих життя, відчутний на якомусь дивному рівні.
+death-gasp-high = напружується, коли { POSS-ADJ($ent) } душа піднімається з { POSS-ADJ($ent) } тіла, залишаючи { POSS-ADJ($ent) } стару оболонку та починаючи { POSS-ADJ($ent) } подорож у наступний світ.

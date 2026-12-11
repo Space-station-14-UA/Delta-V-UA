@@ -1,4 +1,4 @@
-﻿cmd-isafk-desc = Checks if a specified player is AFK.
-cmd-isafk-help = Usage: isafk <playerName>
-cmd-isafk-true = They are indeed AFK.
-cmd-isafk-false = They are not AFK.
+﻿cmd-isafk-desc = Перевіряє, чи вказаний гравець відсутній (AFK).
+cmd-isafk-help = Використання: isafk <ім'я гравця>
+cmd-isafk-true = Так, гравець відсутній (AFK).
+cmd-isafk-false = Гравець не відсутній (AFK).

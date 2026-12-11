@@ -3,8 +3,8 @@ store-ui-default-withdraw-text = Вивести
 store-ui-refund-text = Повернення
 store-ui-balance-display = {$currency}: {$amount}
 store-ui-price-display = {$amount} {$currency}
-store-ui-discount-display-with-currency =  {$amount} off on {$currency}
-store-ui-discount-display =  ({$amount} off!)
+store-ui-discount-display-with-currency =  знижка {$amount} на {$currency}
+store-ui-discount-display =  (знижка {$amount}!)
 store-ui-traitor-flavor = Copyright (C) NT -30643
 store-ui-traitor-warning = Оперативники повинні заблокувати свої Аплінки після використання, щоб уникнути виявлення.
 

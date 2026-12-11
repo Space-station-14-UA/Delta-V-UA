@@ -1,50 +1,50 @@
 <Document>
-  # Access Configurator
-  The access configurator is a tool used to specify what type of personnel may use certain devices.
+  # Налаштувач доступу
+  Налаштувач доступу — це інструмент, який використовується, щоб визначати, персонал якого типу може користуватися певними пристроями.
 
   <Box>
 	  <GuideEntityEmbed Entity="AccessConfigurator" Caption="access configurator"/>
   </Box>
 
-  Configurable devices can include airlocks, secure crates and lockers, as well as access restricted machines.
-  Note: Airlocks can have their accesses configured by the [color=#a4885c]Network Configurator[/color] (or multitool), for convenience.
+  До пристроїв, що налаштовуються, можуть належати шлюзи, захищені ящики та шафки, а також машини з обмеженим доступом.
+  Примітка: для зручності права доступу шлюзів можна налаштовувати за допомогою [color=#a4885c]Налаштувача мережі[/color] (або мультитула).
 
-  ## Where to find Access Configurators
-  Each station is equipped with up to two access configurators. The first is in the possession of the Chief Engineer, while the second can be found with the Head of Personnel.
+  ## Де знайти налаштувачі доступу
+  Кожна станція обладнана щонайбільше двома налаштувачами доступу. Перший — у володінні Головного інженера, а другий можна знайти в Голови персоналу.
 
-  ## How to use the access configurator
-  To modify a device using the access configurator:
-  - First, use the access configurator on the chosen device to link them together. This will automatically open the configurator UI.
-  - Next, insert an ID card into the access configurator.
-  - Set the access requirements of the connected device. What requirements can be added or removed will depend upon the access privileges of the inserted ID card.
-  - Any changes made will be applied [color=#a4885c]immediately[/color] - simply eject the ID card from the access configurator and close the UI when you are done.
+  ## Як користуватися налаштувачем доступу
+  Щоб модифікувати пристрій за допомогою налаштувача доступу:
+  - Спочатку застосуйте налаштувач доступу до обраного пристрою, щоб з'єднати їх. Це автоматично відкриє інтерфейс налаштувача.
+  - Далі вставте ID-картку в налаштувач доступу.
+  - Установіть вимоги доступу під'єднаного пристрою. Те, які вимоги можна додати чи вилучити, залежить від прав доступу вставленої ID-картки.
+  - Будь-які зміни застосовуються [color=#a4885c]негайно[/color] — просто вийміть ID-картку з налаштувача доступу та закрийте інтерфейс, коли завершите.
 
-  ## Restrictions on changing access
-  As a safety precaution, the inserted ID must possess [bold]all[/bold] of the access requirements that are currently active on the connected device in order to modify it.
+  ## Обмеження на зміну доступу
+  З міркувань безпеки вставлена ID-картка має володіти [bold]всіма[/bold] вимогами доступу, які наразі активні на під'єднаному пристрої, щоб мати змогу його модифікувати.
 
-  For example, a device which can be accessed by both 'Science' and 'Medical' personnel can only by modified using an ID card that has access to [color=#a4885c]both[/color] of these departments.
-  The access configurator will warn the user if the inserted ID card does not have sufficient privileges to modify a device.
+  Наприклад, пристрій, доступний як для персоналу «Епистеміки», так і «Медичного» відділу, можна модифікувати лише ID-карткою, що має доступ [color=#a4885c]до обох[/color] цих відділів.
+  Налаштувач доступу попередить користувача, якщо вставлена ID-картка не має достатніх прав для модифікації пристрою.
 
-  A device with no access requirements set, like a public access airlock, can be modified using any valid station ID card.
+  Пристрій без установлених вимог доступу, як-от шлюз із публічним доступом, можна модифікувати будь-якою дійсною ID-карткою станції.
 
-  ## Repairing access-broken ID card readers
-  Syndicate agents may attempt to hack access-restricted devices through the use of an [color=#a4885c]Authentication Disruptor[/color].
-  This nefarious tool will completely short out any ID card readers that are attached to the device, making it all-access.
+  ## Ремонт зчитувачів ID-карток, пошкоджених у частині доступу
+  Агенти Синдикату можуть спробувати зламати пристрої з обмеженим доступом за допомогою [color=#a4885c]Аутентифікаційного дисруптора[/color].
+  Цей підступний інструмент повністю виводить з ладу всі зчитувачі ID-карток, прикріплені до пристрою, роблячи його доступним для всіх.
 
   <Box>
     <GuideEntityEmbed Entity="AccessBreaker"/>
   </Box>
 
-  To repair the damage, you'll commonly need to partially deconstruct the device and reconstruct it.
-  This will reset the access requirements to defaults, allowing you to reconfigure the device as needed.
+  Для ремонту пошкодження зазвичай потрібно частково розібрати пристрій і зібрати його знову.
+  Це скидає вимоги доступу до типових значень, дозволяючи переналаштувати пристрій за потреби.
 
-  ## Repairing access-broken Airlocks
-  Airlocks can be repaired multiple ways if their access requirements have been tampered with.
+  ## Ремонт шлюзів, пошкоджених у частині доступу
+  Шлюзи можна відремонтувати кількома способами, якщо їхні вимоги доступу було підроблено.
 
-  If you have an Access Configurator, you can use a [color=#a4885c]Screwdriver[/color] to remove the airlock's maintenance panel, and then use the Access Configurator to reconfigure the airlock's access requirements.
-  No partial deconstruction is needed.
+  Якщо у вас є Налаштувач доступу, можна застосувати [color=#a4885c]Викрутку[/color], щоб зняти технічну панель шлюзу, а потім використати Налаштувач доступу, щоб переналаштувати вимоги доступу шлюзу.
+  Часткове розбирання не потрібне.
 
-  If you don't have an Access Configurator, you can still fix the airlock by partially deconstructing it until you remove the door electronics, and then reconstructing it.
-  This will reset the airlock to the default access requirements it had at the start of the shift.
+  Якщо у вас немає Налаштувача доступу, можна все одно полагодити шлюз, частково розібравши його аж до вилучення дверної електроніки, а потім зібравши знову.
+  Це скидає шлюз до типових вимог доступу, які він мав на початку зміни.
 
 </Document>

@@ -1,5 +1,5 @@
 ent-KvassTank = КВАС
-    .desc = A cool refreshing drink with a taste of socialism.
+    .desc = Прохолодний освіжаючий напій із присмаком соціалізму.
 
 ent-KvassTankFull = { ent-KvassTank }
     .desc = { ent-KvassTank.desc }

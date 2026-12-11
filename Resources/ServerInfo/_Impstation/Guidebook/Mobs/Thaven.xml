@@ -1,36 +1,36 @@
 <Document>
-  # Thaven
+  # Тавени
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceThaven" Caption=""/>
   </Box>
 
-  [color=#ffa500]Caution! This species has a severely limiting game mechanic and is not recommended for new players.[/color]
-  [color=#ffa500]This mechanic makes it very difficult to form a consistent character or personality, as it can severely affect the way a Thaven speaks and interacts with others.[/color]
+  [color=#ffa500]Обережно! Цей вид має вкрай обмежувальну ігрову механіку й не рекомендується новим гравцям.[/color]
+  [color=#ffa500]Ця механіка ускладнює створення послідовного персонажа чи характеру, оскільки може суттєво впливати на те, як тавен говорить і взаємодіє з іншими.[/color]
 
-## Moods
+## Настрої
   <Box>
     <GuideEntityEmbed Entity="PositronicBrain" Caption=""/>
   </Box>
 
-  The Thaven have a unique brain structure, similar to a positronic brain, and thus have "Moods" which affect them similarly to a borg's Laws. [color=red]Breaking these moods is extremely distressing![/color] [color=#ffa500]As such, a Thaven must follow their moods to the best of their ability. The consequences of violating these moods is up to the player, but they should be very upset at any violations and seek to rectify them.[/color]
+  У тавенів унікальна структура мозку, схожа на позитронний мозок, тому вони мають «Настрої», що впливають на них подібно до Законів кіборга. [color=red]Порушення цих настроїв — надзвичайно тяжке переживання![/color] [color=#ffa500]Тому тавен має дотримуватися своїх настроїв якнайкраще. Наслідки порушення цих настроїв залишаються на розсуд гравця, але він має дуже сумувати через будь-яке порушення та прагнути це виправити.[/color]
 
-## Mood Swings
-  Thaven brains are susceptible to fluctuations in noöspheric pressure. As a result, their ability to synchronize and regulate their Moods tends to degrade with extended exposure to the glimmer that builds up in NT research stations. [color=#ffa500]It also renders them vulnerable to glimmer discharges[/color], which can sometimes give them additional, often severely debilitating moods.
+## Перепади настрою
+  Мозок тавенів чутливий до коливань ноосферного тиску. Через це їхня здатність синхронізувати та регулювати Настрої зазвичай погіршується після тривалого перебування під впливом мерехтіння, що накопичується на дослідницьких станціях NT. [color=#ffa500]Це також робить їх уразливими до викидів мерехтіння[/color], які іноді можуть дати їм додаткові настрої, часто вкрай виснажливі.
 
-## Thaven Nerve Pinch
-  Thaven hand-to-hand martial arts have a focus on inflicting non-permanent damage. As a result, [color=#ffa500]their unarmed attacks are slow, and deal no damage[/color], but [color=#1e90ff]cause a fair amount of stun buildup[/color].
+## Нервовий захват тавенів
+  Рукопашні бойові мистецтва тавенів зосереджені на завданні непостійної шкоди. Через це [color=#ffa500]їхні атаки без зброї повільні й не завдають шкоди[/color], але [color=#1e90ff]спричиняють чималий накопичуваний стан[/color].
 
-## Damage
-  Due to their relatively fragile bone structure and unique nervous system, they take [color=#ffa500]10% more damage from Blunt, Slash, Piercing, and Genetic sources[/color], as well as [color=#ffa500]20% more damage from Radiation[/color]. However, their aquatic ancestry allows them to take [color=#1e90ff]10% less Heat, Cold, and Poison damage[/color].
+## Шкода
+  Через відносно крихку будову кісток та унікальну нервову систему вони отримують [color=#ffa500]на 10% більше шкоди від Тупої, Ріжучої, Колючої та Генетичної шкоди[/color], а також [color=#ffa500]на 20% більше шкоди від Радіації[/color]. Однак їхнє водне походження дозволяє їм отримувати [color=#1e90ff]на 10% менше шкоди від Жару, Холоду й Отрути[/color].
 
-## Thaven Naming Conventions
-  Thaven typically name themselves after a single virtue they hold dear. Sometimes these names can be long and unwieldy.
+## Традиції іменування тавенів
+  Тавени зазвичай називають себе однією чеснотою, яку шанують. Іноді такі імена можуть бути довгими й незграбними.
 
-  For example:
-  - Honesty
-  - Have Mercy
-  - Give Thanks To Thy Ancestors
-  - Obedience
-  - Search The Scriptures
+  Наприклад:
+  - Щирість
+  - Мий Милосердя
+  - Подякуй Своїм Предкам
+  - Покора
+  - Шукай У Писаннях
 </Document>

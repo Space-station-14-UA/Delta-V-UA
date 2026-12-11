@@ -1,2 +1,2 @@
-cargoproduct-category-name-furniture = Furniture
-cargoproduct-category-name-justice = Justice
+cargoproduct-category-name-furniture = Меблі
+cargoproduct-category-name-justice = Правосуддя

@@ -1,2 +1,2 @@
-ent-ClothingBackpackDeathSquad = SRT backpack
-    .desc = A spacious backpack with lots of pockets, worn by members of the Special Response Team.
+ent-ClothingBackpackDeathSquad = Рятувальний рюкзак СБР
+    .desc = Просторий рюкзак із численними кишенями, який носять члени Спеціальної групи реагування.

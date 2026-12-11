@@ -1,6 +1,6 @@
-roles-antag-conspirator-name = Conspirator
-roles-antag-conspirator-objective = Work with your fellow conspirators to bring the conspiracy to life.
+roles-antag-conspirator-name = Змовник
+roles-antag-conspirator-objective = Працюйте зі своїми товаришами-змовниками, щоб утілити змову.
 
 # DeltaV Additions START
-conspirator-round-end-agent-name = Conspirator
+conspirator-round-end-agent-name = Змовник
 # DeltaV Additions END

@@ -11,10 +11,10 @@ comp-emitter-turned-off = {CAPITALIZE($target)} вимкнувся.
 # Shows if the user attempts to activate the emitter while it's un-anchored.
 comp-emitter-not-anchored = {CAPITALIZE($target)} не прикріплений до підлоги!
 
-emitter-component-current-type = The current selected type is: [color=yellow]{$type}[/color].
-emitter-component-type-set = Type set to: {$type}
+emitter-component-current-type = Поточний обраний тип: [color=yellow]{$type}[/color].
+emitter-component-type-set = Тип змінено на: {$type}
 
-emitter-destroyed-broadcast = A powered emitter {$location} has been destroyed.
-emitter-deconstructed-broadcast = A powered emitter {$location} has been deconstructed.
-emitter-unlocked-broadcast = A powered emitter {$location} has been unlocked.
-emitter-unpowered-broadcast = A powered emitter {$location} has lost power.
+emitter-destroyed-broadcast = Працюючий випромінювач {$location} було знищено.
+emitter-deconstructed-broadcast = Працюючий випромінювач {$location} було розібрано.
+emitter-unlocked-broadcast = Працюючий випромінювач {$location} було розблоковано.
+emitter-unpowered-broadcast = Працюючий випромінювач {$location} втратив живлення.

@@ -1,4 +1,4 @@
 command-description-admins-active =
-    Returns a list of active admins.
+    Повертає список активних адміністраторів.
 command-description-admins-all =
-    Returns a list of ALL admins, including deadmined ones.
+    Повертає список УСІХ адміністраторів, включно з тими, хто зняв із себе права (deadmin).

@@ -1,8 +1,8 @@
-trait-clumsy-name = Clumsy
-trait-clumsy-desc = You are a bit accident-prone
+trait-clumsy-name = Незграбність
+trait-clumsy-desc = Ви трохи схильні до нещасних випадків
 
-trait-highlightsensitivity-name = High Light Sensitivity
-trait-highlightsensitivity-desc = You are much more sensitive to light than most shadekins
+trait-highlightsensitivity-name = Підвищена чутливість до світла
+trait-highlightsensitivity-desc = Ви значно чутливіші до світла, ніж більшість шейдкінів
 
-trait-extremelightsensitivity-name = Extreme Light Sensitivity
-trait-extremelightsensitivity-desc = You are extremely more sensitive to light than most shadekins.
+trait-extremelightsensitivity-name = Екстремальна чутливість до світла
+trait-extremelightsensitivity-desc = Ви надзвичайно чутливіші до світла, ніж більшість шейдкінів.

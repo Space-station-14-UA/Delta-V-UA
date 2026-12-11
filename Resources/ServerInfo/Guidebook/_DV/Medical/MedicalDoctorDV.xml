@@ -1,32 +1,32 @@
 <Document>
-# Medical Doctor
-"Medicine, the advanced technology of today."
+# Лікар
+«Медицина — передова технологія сьогодення».
 
-The medical department is the backbone of keeping crew alive, wether that be a missing arm, bodies burnt to a crisp, severe lacerations...It's up to you to fix their oopsies and boo-boos!
+Медичний відділ — це основа виживання екіпажу: відірвана рука, тіло, обвуглене до кучеряв, глибокі порізи... Тільки вам полагодити всі ці «ойки» та «бум-буми»!
 
-This guide states the basic outline of the treatment options and other avenues of care that you can take as a doctor.
+Цей гайд описує основні варіанти лікування та інші шляхи догляду, доступні вам як лікарю.
 
-## The Basics
+## Основи
 
-When you first recieve a patient, you first need to know what's wrong with them! There are two ways of doing this.
+Коли ви вперше отримуєте пацієнта, спершу треба зрозуміти, що з ним не так! Це можна зробити двома способами.
 
-- [bold]By doing a basic health inspection[/bold]. You can do this by hovering over a patient and using [color=yellow][keybind="ExamineEntity"][/color] and clicking the heart icon. It will show you any 'obvious' wounds, like bruising, blood loss and burns. But will not show things like poison!
-- [bold]Using a health analyzer[/bold]. All medical PDA's comes with [color=#4ba9bc]Medtek[/color], a health analyzer program. The health analyzer allows you to view [bold]all damage[/bold] that a patient has recieved, including their [bold]blood level[/bold]. Along with a coloured figure that shows if any body parts are damaged.
+- [bold]Провівши базовий огляд здоров'я[/bold]. Наведіть курсор на пацієнта, натисніть [color=yellow][keybind="ExamineEntity"][/color] і клацніть по іконці серця. Ви побачите всі «очевидні» рани: синці, крововтрату та опіки. Але отруєння так не побачите!
+- [bold]Використавши аналізатор здоров'я[/bold]. Усі медичні КПК мають [color=#4ba9bc]Медтек[/color] — програму аналізатора здоров'я. Аналізатор дозволяє побачити [bold]усі пошкодження[/bold], які отримав пацієнт, зокрема його [bold]рівень крові[/bold], а також кольорову фігуру, що показує, чи пошкоджені частини тіла.
 
-To use a health analyzer, hold your PDA (or Handheld Health Analyzer) and then press [color=yellow][keybind="Use"][/color] when hovering over a patient.
+Щоб скористатися аналізатором здоров'я, візьміть у руку КПК (або ручний аналізатор здоров'я) і натисніть [color=yellow][keybind="Use"][/color], навівшись на пацієнта.
 <Box>
 <GuideEntityEmbed Entity="MedicalPDA"/>
-<GuideEntityEmbed Entity="MedicalInternPDA" Caption="intern PDA"/>
-<GuideEntityEmbed Entity="HandheldHealthAnalyzer" Caption="Handheld Health Analyzer"/>
+<GuideEntityEmbed Entity="MedicalInternPDA" Caption="КПК стажера"/>
+<GuideEntityEmbed Entity="HandheldHealthAnalyzer" Caption="Ручний аналізатор здоров'я"/>
 </Box>
 
-It is important to note that the [bold]Handheld Health Analyzer[/bold] [italic]is the only one that requires a power cell[/italic]. Only use this if you do not have [color=#4ba9bc]Medtek[/color], or your PDA!
+Важливо зазначити, що лише [bold]ручний аналізатор здоров'я[/bold] [italic]потребує батарейки[/italic]. Користуйтеся ним, тільки якщо у вас немає [color=#4ba9bc]Медтеку[/color] або вашого КПК!
 
-## Common Damage Types and basic treatments
+## Типові типи пошкоджень і базове лікування
 
-The damage types [bold]all affect the patients health the same way.[/bold] The only thing different is that all of them require a different treatment to heal.
+Усі типи пошкоджень [bold]впливають на здоров'я пацієнта однаково.[/bold] Різниця лише в тому, що кожен із них потребує різного лікування.
 
-Doctors come equipped with a [bold]medical belt[/bold] that contains medical tools to deal with the most common types of damages. These are called [color=orange]Topicals.[/color]
+Лікарі мають при собі [bold]медичний пояс[/bold] з інструментами для найпоширеніших типів пошкоджень. Вони називаються [color=orange]зовнішніми засобами.[/color]
 
 
 <Box>
@@ -37,108 +37,108 @@ Doctors come equipped with a [bold]medical belt[/bold] that contains medical too
 <GuideEntityEmbed Entity="Gauze"/>
 </Box>
 
-- [bold]Brutepacks[/bold] are for all types of Brute. This includes; slash, piercing, and bruises.
-- [bold]Ointments[/bold] are for all types of Burns. This includes eletrical shocks, heat and caustic.
-- [bold]Gauze[/bold] is to stop bleeding on a patient, it also works for slash and piercing!
-- [bold]Bloodpacks[/bold] is to refill a patients blood. This bloodpack works for every species. The patient will be pale if they require blood!
-- [bold]Emergency Medipens[/bold] are for when the patient is exceptionally close to deaths door. [bold]It will heal them from most types of damage while they are in critical condition[/bold] and buy you more time for life saving treatment!
+- [bold]Бинти[/bold] — від усіх типів фізичних пошкоджень: порізів, колотих ран і синців.
+- [bold]Мазі[/bold] — від усіх типів опіків: електрошоків, тепла та кислот.
+- [bold]Марля[/bold] — зупиняє кровотечу в пацієнта; працює і при порізах, і при колотих ранах!
+- [bold]Пакети крові[/bold] — поповнюють кров пацієнта. Такий пакет підходить для будь-якого виду. Якщо пацієнтові потрібна кров, він буде блідим!
+- [bold]Аварійні мед-ін'єктори[/bold] — для випадків, коли пацієнт уже на порозі смерті. [bold]Вони лікують більшість типів пошкоджень, поки пацієнт у критичному стані[/bold], і дають вам час на рятувальне лікування!
 
-These are the most common type of damages that you can expect to see within all patients that arrive in medbay.
-If you ever run out these, you may refill your medical belt from medkits!
+Це найпоширеніші типи пошкоджень, які можна очікувати в пацієнтів, що надходять у медблок.
+Якщо щось закінчиться, пояс можна поповнити з аптечок!
 
-### Medkits
+### Аптечки
 
-Many stations are stocked with medkits in medbay, and are a great source to restock if your medical belt runs dry on resources.
-Medkits can also be for specific damage types, be sure to read your [bold]Health Analyzer[/bold] for which medkit to use!
+На багатьох станціях медблок запасений аптечками — це чудове місце для поповнення, якщо ваш медичний пояс спорожнів.
+Аптечки бувають і спеціалізовані за типами пошкоджень, тож уважно читайте показання [bold]аналізатора здоров'я[/bold], щоб обрати потрібну!
 
 <Box>
 <GuideEntityEmbed Entity="MedkitFilled"/>
-<GuideEntityEmbed Entity="MedkitBruteFilled" Caption="brute kit"/>
-<GuideEntityEmbed Entity="MedkitRadiationFilled" Caption="radiation kit"/>
-<GuideEntityEmbed Entity="MedkitBurnFilled" Caption="burn kit"/>
-<GuideEntityEmbed Entity="MedkitToxinFilled" Caption="toxin kit"/>
+<GuideEntityEmbed Entity="MedkitBruteFilled" Caption="аптечка фізичних пошкоджень"/>
+<GuideEntityEmbed Entity="MedkitRadiationFilled" Caption="аптечка від радіації"/>
+<GuideEntityEmbed Entity="MedkitBurnFilled" Caption="аптечка від опіків"/>
+<GuideEntityEmbed Entity="MedkitToxinFilled" Caption="аптечка від отруєнь"/>
 </Box>
 
-If your department is running low on medkits, ask your [color=#b18644]Logistics Department[/color] for a restock!
+Якщо у вашому відділі закінчуються аптечки, попросіть [color=#b18644]відділ логістики[/color] поповнити запас!
 
 
-## Advanced Damage Types and chemicals
+## Складні типи пошкоджень і хімікати
 
-Although you are equipped to deal with the most common types of damage, you do not come equipped to deal with [italic]all[/italic] damage types by default.
+Хоча ви обладнані для найпоширеніших типів пошкоджень, за замовчуванням ви не готові до [italic]всіх[/italic] їхніх видів.
 
-For that, [bold]you need to utilise chemicals![/bold]
-Chemicals are way more effective than the tools on your medical belt, and can treat more types of damage.
+Для цього [bold]потрібно використовувати хімікати![/bold]
+Хімікати значно ефективніші за інструменти з медичного пояса і можуть лікувати більше типів пошкоджень.
 
-To get started, find yourself a jet injector or syringe.
+Щоб почати, знайдіть собі джет-ін'єктор або шприц.
 <Box>
 
 <GuideEntityEmbed Entity="JetInjector"/>
 <GuideEntityEmbed Entity="SyringeBluespace"/>
 <GuideEntityEmbed Entity="Hypospray"/>
-<GuideEntityEmbed Entity="Jug" Caption="Chem container"/>
+<GuideEntityEmbed Entity="Jug" Caption="Ємність для хімії"/>
 </Box>
-Jet injectors are the medical tool you will be likely using the most. They can be found in lockers or the NanoMed Plus. You can click on a jug of medicine with a jet injector and it will draw 5 units from the jug at a time. You can draw however much you need, then click on someone with the jet injector and it will automatically inject all of the medicine you've put into the jet injector into the patient.
+Джет-ін'єктори — це медичний інструмент, яким ви, найімовірніше, користуватиметеся найчастіше. Їх можна знайти у шафках або в НаноМед Плюс. Клацніть джет-ін'єктором по бутлі з ліками, і він набере з бутля 5 одиниць за раз. Наберіть стільки, скільки потрібно, потім клацніть ін'єктором по пацієнтові — і він автоматично введе всю медицину, яку ви набрали, у пацієнта.
 
-Syringes have two modes, [bold]Draw[/bold] and [bold]Inject[/bold]. They are a bit more cumbersome to use than jet injectors, but they can draw blood or other chemicals from things that jet injectors cannot.
-- When you press [color=yellow][keybind="Use"][/color] while hovering over a chemical container in [bold]Draw[/bold] mode, it will gather chemicals from that container.
-- Then it will switch to [bold]Inject[/bold] mode. When you press [color=yellow][keybind="Use"][/color] while hovering over a patient, it will inject that chemical into their bloodstream. Then switches back to [bold]Draw[/bold] mode.
+Шприци мають два режими: [bold]Набрати[/bold] та [bold]Ввести[/bold]. Користуватися ними трохи незручніше, ніж джет-ін'єкторами, але ними можна набирати кров чи інші хімікати з того, з чого джет-ін'єктори не можуть.
+- Коли ви натискаєте [color=yellow][keybind="Use"][/color], навівшись на ємність із хімікатами в режимі [bold]Набрати[/bold], шприц набере хімікати з цієї ємності.
+- Потім він перемкнеться в режим [bold]Ввести[/bold]. Коли ви натискаєте [color=yellow][keybind="Use"][/color], навівшись на пацієнта, шприц введе хімікати в його кровотік, а після цього повернеться в режим [bold]Набрати[/bold].
 
-You may also request for the chemicals to be in pill form if you wish.
+За бажанням хімікати можна замовити й у формі таблеток.
 
 <Box>
 <GuideEntityEmbed Entity="PillCanister"/>
-<GuideEntityEmbed Entity="Pill" Caption="Any pill"/>
+<GuideEntityEmbed Entity="Pill" Caption="Якісь таблетки"/>
 </Box>
 
-But before you even start injecting chemicals into patients, you have to understand some important things.
-- Most chemicals have something called an "[color=red]Overdose rate[/color]". Overdose happens when the patients body has been injected with too many [italic]units[/italic] of that medicine. [bold]This can harm or kill the patient![/bold]
-- Your [textlink="Chemist" link="Chemist"] will be where you get your medicine from. Be sure to also ask them to [bold]label their chems[/bold]; as this will save you from having to memorise what medicine does what, especially their [color=red]Overdose rate[/color].
-- All chemicals are measured in [italic]units[/italic], as they are considered a liquid.
-- Chitnids can not be injected with normal syringes. [bold]Use a hypospray or pills.[/bold]
+Але перш ніж почати вводити хімікати пацієнтам, треба знати кілька важливих речей.
+- У більшості хімікатів є так звана «[color=red]доза передозування[/color]». Передозування настає, коли в тіло пацієнта вводять забагато [italic]одиниць[/italic] того чи іншого препарату. [bold]Це може зашкодити або вбити пацієнта![/bold]
+- Ваш [textlink="хімік" link="Chemist"] — це той, у кого ви берете ліки. Попросіть його також [bold]підписувати хімікати[/bold]: це позбавить вас необхідності пам'ятати, що яка медицина робить, зокрема її [color=red]дозу передозування[/color].
+- Усі хімікати вимірюються в [italic]одиницях[/italic], бо вважаються рідиною.
+- Хітінідів не можна колоти звичайними шприцами. [bold]Використовуйте гіпоспрей або таблетки.[/bold]
 
-With that out of the way, you are now free to inject chemicals into patients to save lives!
+От і все — тепер можете вводити хімікати пацієнтам і рятувати життя!
 
-If you wish to see how to make chemicals (because there is not a chemist), you may look at the common chemical recipes [textlink="here." link="FrequentlyUsedChemicals"]
+Якщо хочете дізнатися, як виготовляти хімікати (коли хіміка немає), погляньте на поширені рецепти [textlink="тут" link="FrequentlyUsedChemicals"]
 
-## How to assess patients
-As a doctor. You may be under quite a heavy workload, now that you know how to inject chemicals and use topicals.
-However, it generally follows this order:
+## Як оцінювати пацієнтів
+Як лікар ви можете мати чимало роботи, тепер, коли вмієте вводити хімікати й користуватися зовнішніми засобами.
+Однак зазвичай порядок такий:
 
-- First, once you recieve a patient, lay them on a [bold]medical bed[/bold]. Only use a [bold]stasis bed[/bold] if the patients death is imminent (or has died already).
-- Secondly, scan the patient with a health analyzer to check their damages.
-- Third, inject the patient with the correct chemical, or use Topicals to start treatment.
-- Fourth, discharge the patient once you confirm they are fully treated of their wounds.
+- Спершу, отримавши пацієнта, покладіть його на [bold]медичний ліжко[/bold]. [bold]Кріо-ліжко[/bold] використовуйте, лише якщо пацієнт ось-ось помре (або вже помер).
+- По-друге, проскануйте пацієнта аналізатором здоров'я, щоб перевірити пошкодження.
+- По-третє, введіть пацієнтові потрібний хімікат або почніть лікування зовнішніми засобами.
+- По-четверте, випишіть пацієнта, коли переконаєтеся, що всі його рани вилікувані.
 
 <Box>
 <GuideEntityEmbed Entity="MedicalBed"/>
 <GuideEntityEmbed Entity="StasisBed"/>
 </Box>
 
-## Reviving dead patients
-Unfortunatley, there is some cases where death comes to a patient faster than you can react. However, this is not the end of the world!
+## Воскрешення мертвих пацієнтів
+На жаль, іноді смерть настає швидше, ніж ви встигаєте відреагувати. Але це ще не кінець світу!
 
-The revival procedure uses a Defibrillator to restart the patients heart. But you need to do these things first:
+Процедура реанімації використовує дефібрилятор, щоб запустити серце пацієнта. Але спершу потрібно зробити таке:
 
-- Check if the patient has [bold]rotted[/bold]. You can not revive a rotting patient, and must morgue them.
-- If not rotting, put them on a [bold]stasis bed[/bold] to prevent further decomposition!
-- [bold]Get their current damage underneath 200.[/bold] You [color=orange]cannot use chems on the dead[/color] as it wont metabolise.
-- Once under 200 damage. Get your defibrillator from the cabinet, press [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color] to turn the defibrillator on in your main hand, and shout "Clear!"
-- Drag the patient off the [bold]stasis bed[/bold]. As chemicals metabolise slowly on cold temperatures. Then continue treatment as normal.
+- Перевірте, чи не [bold]розкладається[/bold] тіло. Пацієнта, що розкладається, оживити не можна — його треба відправити в морг.
+- Якщо тіло не розкладається, покладіть його на [bold]кріо-ліжко[/bold], щоб запобігти подальшому розкладанню!
+- [bold]Знизьте загальне пошкодження нижче 200.[/bold] [color=orange]Мертвим вводити хімікати не можна[/color] — вони не метаболізуються.
+- Коли пошкодження нижче 200, дістаньте дефібрилятор із шафи, натисніть [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color], щоб увімкнути його в головній руці, і крикніть: «Розряд!»
+- Заберіть пацієнта з [bold]кріо-ліжка[/bold]. На холоді хімікати метаболізуються повільно. Далі продовжуйте лікування як зазвичай.
 
 <Box>
 <GuideEntityEmbed Entity="Brutepack"/>
 <GuideEntityEmbed Entity="Defibrillator"/>
-<GuideEntityEmbed Entity="DefibrillatorCabinetFilled" Caption="Defib cabinet"/>
+<GuideEntityEmbed Entity="DefibrillatorCabinetFilled" Caption="Шафа з дефібрилятором"/>
 <GuideEntityEmbed Entity="Ointment"/>
 </Box>
 
-[color=yellow]Keep in mind that the defibrillator recharges while it is in its cabinet![/color]
+[color=yellow]Пам'ятайте: дефібрилятор заряджається, поки перебуває у своїй шафі![/color]
 
-### Rotting patients
-Patients that are rotting arent a lost cause! As [textlink="Cloning" link="Cloning"] or [textlink="Cryogenics" link="Cryogenics"] are an option if you have them.
+### Пацієнти, що розкладаються
+Пацієнти, тіла яких розкладаються, — ще не втрачена справа! Якщо у вас є [textlink="клонування" link="Cloning"] або [textlink="кріогеніка" link="Cryogenics"], це варіант.
 
-### Unique Patients
-- Some patients are unique! Some may have a [color=yellow]unique body composition![/color] This means [bold]they can't be revived by defibrillators.[/bold]
-- Some patients [italic]may be uncloneable[/italic] due to their [color=orange]body having an abnormal molecular body structure![/color][textlink=" Cloning" link="Cloning"] these patients is impossible.
-- Some patients [italic]may not have a critical state[/italic] and die at 100 damage! Get them down to under 100 damage and do the revival procedure as usual.
+### Особливі пацієнти
+- Деякі пацієнти особливі! У деяких може бути [color=yellow]особливий склад тіла![/color] Це означає, що [bold]дефібрилятором їх оживити не вдасться.[/bold]
+- Деяких пацієнтів [italic]неможливо клонувати[/italic] через [color=orange]аномальну молекулярну структуру тіла![/color] [textlink="Клонувати" link="Cloning"] таких пацієнтів неможливо.
+- У деяких пацієнтів [italic]немає критичного стану[/italic], і вони вмирають при 100 пошкодженнях! Знизьте пошкодження нижче 100 і проведіть процедуру реанімації як завжди.
 </Document>

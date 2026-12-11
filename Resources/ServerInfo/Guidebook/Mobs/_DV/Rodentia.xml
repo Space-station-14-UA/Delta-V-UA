@@ -1,33 +1,33 @@
 <Document>
-  # Rodentia
+  # Родентія
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceRodentia" Caption=""/>
   </Box>
 
-  Rodentia are a race of humanoid beings resembling rodents. Resourceful, evasive, sneaky, but fragile.
+  Родентія — раса гуманоїдних істот, схожих на гризунів. Заповиті, ухильні, непомітні, але крихкі.
 
-  ## Diet
+  ## Раціон
 
-  - Can eat raw meat.
-  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic).
+  - Можуть їсти сире м'ясо.
+  - Отруюються теоброміном (шоколад, чай, кава) та алицином (цибуля, часник).
 
-  ## Benefits
+  ## Переваги
 
-  - Their claws do Slash and Blunt damage.
-  - Smaller than humans.
-  - Can fit in duffelbags.
+  - Їхні кігті завдають рубаної та тупої шкоди.
+  - Менші за людей.
+  - Поміщаються в багажні сумки.
 
-  ## Special
+  ## Особливе
 
-  - Can Rummage in disposal chutes, which can sometimes dig up food.
-  - Can store small items in their cheeks. Having items in their mouth makes their speech unintelligible, and they will drop all items in their mouth if attacked, stunned, or shoved.
-  - Can "sneak" underneath tables, but not doors.
+  - Можуть обшукати (Rummage) у сміттєпроводах, що іноді дозволяє відкопати їжу.
+  - Можуть ховати дрібні предмети за щоками. Предмети в роті роблять їхню мову нерозбірливою, і вони впустять усі предмети з рота, якщо на них напасти, оглушити чи штовхнути їх.
+  - Можуть «прокрадатися» під столами, але не під дверима.
 
-  ## Drawbacks
+  ## Недоліки
 
-  - They take [color=#ffa500]30% more Blunt damage[/color]
-  - Always triggers mousetraps, regardless of whether or not they are wearing shoes.
-  - Gets hungry 33% faster.
+  - Вони отримують [color=#ffa500]на 30% більше тупої шкоди[/color]
+  - Завжди спрацьовують мишоловки, незалежно від того, чи взуті на них черевики.
+  - Голодніють на 33% швидше.
 
 </Document>

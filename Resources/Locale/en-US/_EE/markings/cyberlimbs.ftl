@@ -1,62 +1,62 @@
-marking-CyberLimbsMarkingComp1LArm = Left Robotic Arm from Company 1
-marking-CyberLimbsMarkingComp1LArm-l_arm-primary = Primary
-marking-CyberLimbsMarkingComp1LArm-l_arm-secondary = Secondary
-marking-CyberLimbsMarkingComp1LArm-l_arm-tertiary = Tertiary
+marking-CyberLimbsMarkingComp1LArm = Роботизована ліва рука компанії 1
+marking-CyberLimbsMarkingComp1LArm-l_arm-primary = Основний
+marking-CyberLimbsMarkingComp1LArm-l_arm-secondary = Вторинний
+marking-CyberLimbsMarkingComp1LArm-l_arm-tertiary = Третинний
 
-marking-CyberLimbsMarkingComp1LHand = Left Robotic Hand from Company 1
-marking-CyberLimbsMarkingComp1LHand-l_hand = Hand
+marking-CyberLimbsMarkingComp1LHand = Роботизована ліва кисть компанії 1
+marking-CyberLimbsMarkingComp1LHand-l_hand = Кисть
 
-marking-CyberLimbsMarkingComp1LLeg = Left Robotic Leg from Company 1
-marking-CyberLimbsMarkingComp1LLeg-l_leg-primary = Primary
-marking-CyberLimbsMarkingComp1LLeg-l_leg-secondary = Secondary
+marking-CyberLimbsMarkingComp1LLeg = Роботизована ліва нога компанії 1
+marking-CyberLimbsMarkingComp1LLeg-l_leg-primary = Основний
+marking-CyberLimbsMarkingComp1LLeg-l_leg-secondary = Вторинний
 
-marking-CyberLimbsMarkingComp1LFoot = Left Robotic Foot from Company 1
-marking-CyberLimbsMarkingComp1LFoot-l_foot = Foot
+marking-CyberLimbsMarkingComp1LFoot = Роботизована ліва ступня компанії 1
+marking-CyberLimbsMarkingComp1LFoot-l_foot = Ступня
 
-marking-CyberLimbsMarkingComp1RArm = Right Robotic Arm from Company 1
-marking-CyberLimbsMarkingComp1RArm-r_arm-primary = Primary
-marking-CyberLimbsMarkingComp1RArm-r_arm-secondary = Secondary
-marking-CyberLimbsMarkingComp1RArm-r_arm-tertiary = Tertiary
+marking-CyberLimbsMarkingComp1RArm = Роботизована права рука компанії 1
+marking-CyberLimbsMarkingComp1RArm-r_arm-primary = Основний
+marking-CyberLimbsMarkingComp1RArm-r_arm-secondary = Вторинний
+marking-CyberLimbsMarkingComp1RArm-r_arm-tertiary = Третинний
 
-marking-CyberLimbsMarkingComp1RHand = Right Robotic Hand from Company 1
-marking-CyberLimbsMarkingComp1RHand-l_hand = Hand
+marking-CyberLimbsMarkingComp1RHand = Роботизована права кисть компанії 1
+marking-CyberLimbsMarkingComp1RHand-l_hand = Кисть
 
-marking-CyberLimbsMarkingComp1RLeg = Right Robotic Leg from Company 1
-marking-CyberLimbsMarkingComp1RLeg-r_leg-primary = Primary
-marking-CyberLimbsMarkingComp1RLeg-r_leg-secondary = Secondary
+marking-CyberLimbsMarkingComp1RLeg = Роботизована права нога компанії 1
+marking-CyberLimbsMarkingComp1RLeg-r_leg-primary = Основний
+marking-CyberLimbsMarkingComp1RLeg-r_leg-secondary = Вторинний
 
-marking-CyberLimbsMarkingComp1RFoot = Right Robotic Foot from Company 1
-marking-CyberLimbsMarkingComp1RFoot-r_foot = Foot
+marking-CyberLimbsMarkingComp1RFoot = Роботизована права ступня компанії 1
+marking-CyberLimbsMarkingComp1RFoot-r_foot = Ступня
 
 
-marking-CyberLimbsMarkingComp2LArm = Left Robotic Arm from Company 2
-marking-CyberLimbsMarkingComp2LArm-l_arm-1 = Primary
-marking-CyberLimbsMarkingComp2LArm-l_arm-2 = Secondary
+marking-CyberLimbsMarkingComp2LArm = Роботизована ліва рука компанії 2
+marking-CyberLimbsMarkingComp2LArm-l_arm-1 = Основний
+marking-CyberLimbsMarkingComp2LArm-l_arm-2 = Вторинний
 
-marking-CyberLimbsMarkingComp2LHand = Left Robotic Hand from Company 2
-marking-CyberLimbsMarkingComp2LHand-l_hand-1 = Primary
-marking-CyberLimbsMarkingComp2LHand-l_hand-2 = Secondary
+marking-CyberLimbsMarkingComp2LHand = Роботизована ліва кисть компанії 2
+marking-CyberLimbsMarkingComp2LHand-l_hand-1 = Основний
+marking-CyberLimbsMarkingComp2LHand-l_hand-2 = Вторинний
 
-marking-CyberLimbsMarkingComp2LLeg = Left Robotic Leg from Company 2
-marking-CyberLimbsMarkingComp2LLeg-l_leg-1 = Primary
-marking-CyberLimbsMarkingComp2LLeg-l_leg-2 = Secondary
+marking-CyberLimbsMarkingComp2LLeg = Роботизована ліва нога компанії 2
+marking-CyberLimbsMarkingComp2LLeg-l_leg-1 = Основний
+marking-CyberLimbsMarkingComp2LLeg-l_leg-2 = Вторинний
 
-marking-CyberLimbsMarkingComp2LFoot = Left Robotic Foot from Company 2
-marking-CyberLimbsMarkingComp2LFoot-l_foot-1 = Primary
-marking-CyberLimbsMarkingComp2LFoot-l_foot-2 = Secondary
+marking-CyberLimbsMarkingComp2LFoot = Роботизована ліва ступня компанії 2
+marking-CyberLimbsMarkingComp2LFoot-l_foot-1 = Основний
+marking-CyberLimbsMarkingComp2LFoot-l_foot-2 = Вторинний
 
-marking-CyberLimbsMarkingComp2RArm = Right Robotic Arm from Company 2
-marking-CyberLimbsMarkingComp2RArm-r_arm-1 = Primary
-marking-CyberLimbsMarkingComp2RArm-r_arm-2 = Secondary
+marking-CyberLimbsMarkingComp2RArm = Роботизована права рука компанії 2
+marking-CyberLimbsMarkingComp2RArm-r_arm-1 = Основний
+marking-CyberLimbsMarkingComp2RArm-r_arm-2 = Вторинний
 
-marking-CyberLimbsMarkingComp2RHand = Right Robotic Hand from Company 2
-marking-CyberLimbsMarkingComp2RHand-r_hand-1 = Primary
-marking-CyberLimbsMarkingComp2RHand-r_hand-2 = Secondary
+marking-CyberLimbsMarkingComp2RHand = Роботизована права кисть компанії 2
+marking-CyberLimbsMarkingComp2RHand-r_hand-1 = Основний
+marking-CyberLimbsMarkingComp2RHand-r_hand-2 = Вторинний
 
-marking-CyberLimbsMarkingComp2RLeg = Right Robotic Leg from Company 2
-marking-CyberLimbsMarkingComp2RLeg-r_leg-1 = Primary
-marking-CyberLimbsMarkingComp2RLeg-r_leg-2 = Secondary
+marking-CyberLimbsMarkingComp2RLeg = Роботизована права нога компанії 2
+marking-CyberLimbsMarkingComp2RLeg-r_leg-1 = Основний
+marking-CyberLimbsMarkingComp2RLeg-r_leg-2 = Вторинний
 
-marking-CyberLimbsMarkingComp2RFoot = Right Robotic Foot from Company 2
-marking-CyberLimbsMarkingComp2RFoot-r_foot-1 = Primary
-marking-CyberLimbsMarkingComp2RFoot-r_foot-2 = Secondary
+marking-CyberLimbsMarkingComp2RFoot = Роботизована права ступня компанії 2
+marking-CyberLimbsMarkingComp2RFoot-r_foot-1 = Основний
+marking-CyberLimbsMarkingComp2RFoot-r_foot-2 = Вторинний

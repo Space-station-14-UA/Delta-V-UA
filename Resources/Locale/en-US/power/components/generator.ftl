@@ -37,4 +37,4 @@ power-switchable-voltage = { $voltage ->
 }
 power-switchable-switch-voltage = Перемкнути на {$voltage}
 
-fuel-generator-verb-disable-on = Спочатку треба зупитини генератор!
+fuel-generator-verb-disable-on = Спочатку треба зупинити генератор!

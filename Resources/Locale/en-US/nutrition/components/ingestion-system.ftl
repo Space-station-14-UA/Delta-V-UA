@@ -26,20 +26,20 @@ ingestion-verb-drink = Пити
 # Edible Component
 
 -edible-satiated = { $satiated ->
-    [true] {" "}You don't feel like you could { $verb } any more.
+    [true] {" "}Вам здається, що більше { $verb } вже нічого не хочеться.
   *[false] {""}
 }
 
-edible-nom = Nom. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "eat") }
-edible-nom-other = Nom.
-edible-slurp = Slurp. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "drink") }
-edible-slurp-other = Slurp.
+edible-nom = Ням. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "їсти") }
+edible-nom-other = Ням.
+edible-slurp = Сьорб. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "пити") }
+edible-slurp-other = Сьорб.
 # DeltaV - Fix pills not having a taste (#5063)
-edible-swallow = You swallow { THE($food) }. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "swallow") }
-edible-gulp = Gulp. {$flavors}
-edible-gulp-other = Gulp.
+edible-swallow = Ви ковтаєте { THE($food) }. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "проковтнути") }
+edible-gulp = Глоток. {$flavors}
+edible-gulp-other = Глоток.
 
-edible-has-used-storage = You cannot {$verb} { THE($food) } with an item stored inside.
+edible-has-used-storage = Ви не можете {$verb} { THE($food) }, бо всередині лежить предмет.
 
 ## Nouns
 
@@ -57,6 +57,6 @@ edible-verb-pill = проковтнути
 
 ## Force feeding
 
-edible-force-feed = {CAPITALIZE(THE($user))} is trying to make you {$verb} something!
-edible-force-feed-success = {CAPITALIZE(THE($user))} forced you to {$verb} something! {$flavors}{ -edible-satiated(satiated: $satiated, verb: $verb) }
-edible-force-feed-success-user = You successfully feed {THE($target)}
+edible-force-feed = {CAPITALIZE(THE($user))} намагається змусити вас {$verb} щось!
+edible-force-feed-success = {CAPITALIZE(THE($user))} змусив вас {$verb} щось! {$flavors}{ -edible-satiated(satiated: $satiated, verb: $verb) }
+edible-force-feed-success-user = Ви успішно годуєте {THE($target)}

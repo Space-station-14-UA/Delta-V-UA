@@ -1,22 +1,22 @@
 hitman-role-greeting-human =
-    You're a hitman hired to kill a target.
-    There are conditions for this assassination.
-    Keep damage to bystanders to a minimum.
+    Ви — найманий убивця, найнятий убити ціль.
+    Для цього вбивства є умови.
+    Зводьте шкоду для сторонніх до мінімуму.
 
 hitman-briefing =
-    You've prepared a case with to complete your contract.
-    You've brought it with you on this trip.
+    Ви підготували кейс, щоб виконати свій контракт.
+    Ви взяли його з собою в цю поїздку.
 
-objective-issuer-hitman = [color=#746694]Criminal[/color]
+objective-issuer-hitman = [color=#746694]Злочинець[/color]
 
-hitman-round-end-name = Hitman
+hitman-round-end-name = Найманий убивця
 
-hitman-round-end-agent-name = Hitman
+hitman-round-end-agent-name = Найманий убивця
 
-ghost-role-information-hitman-name = Hitman
+ghost-role-information-hitman-name = Найманий убивця
 
-ghost-role-information-hitman-description = A contract killer, hired to kill a specific person
+ghost-role-information-hitman-description = Кілер, найнятий убити конкретну особу
 
-ghost-role-information-hitman-rules = You are a [color=red][bold]Solo Antagonist[/bold][/color].
-                                    You may kill your target, you do not need to ensure they stay dead.
-                                    You should avoid attacking those other than your target, except to protect yourself or to ensure your target dies.
+ghost-role-information-hitman-rules = Ви — [color=red][bold]поодинокий антагоніст[/bold][/color].
+                                    Ви можете вбити свою ціль; переконуватися, що вона залишилася мертвою, не обов'язково.
+                                    Слід уникати нападів на тих, хто не ваша ціль, окрім випадків самозахисту або необхідності добити ціль.

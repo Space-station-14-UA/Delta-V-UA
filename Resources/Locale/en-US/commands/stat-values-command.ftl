@@ -1,35 +1,35 @@
-stat-values-desc = Dumps all stats for a particular category into a table.
-stat-values-server = Can't be run on the server!
-stat-values-args = Invalid number of args, need 1
-stat-values-invalid = {$arg} is not a valid stat!
+stat-values-desc = Виводить усі показники вказаної категорії в таблицю.
+stat-values-server = Не можна запускати на сервері!
+stat-values-args = Недійсна кількість аргументів, потрібно 1
+stat-values-invalid = {$arg} — недійсний показник!
 
 # Cargo
-stat-cargo-values = Cargo sell prices
+stat-cargo-values = Ціни продажу карго
 stat-cargo-id = ID
-stat-cargo-price = Price
+stat-cargo-price = Ціна
 
 # Melee
-stat-melee-values = Melee weapon damage
+stat-melee-values = Шкода зброї ближнього бою
 stat-melee-id = ID
-stat-melee-base-damage = Base damage
-stat-melee-wield-damage = Wielded damage
-stat-melee-attack-rate = Attack rate
+stat-melee-base-damage = Базова шкода
+stat-melee-wield-damage = Шкода в двох руках
+stat-melee-attack-rate = Швидкість атаки
 stat-melee-dps = DPS
-stat-melee-structural-damage = Structure damage
-stat-melee-structural-wield-damage = Wielded structure damage
+stat-melee-structural-damage = Шкода конструкціям
+stat-melee-structural-wield-damage = Шкода конструкціям у двох руках
 
 # Lathe
-stat-lathe-values = Lathe sell prices
+stat-lathe-values = Ціни продажу лата
 stat-lathe-id = ID
-stat-lathe-cost = Cost
-stat-lathe-sell = Sell price
+stat-lathe-cost = Вартість
+stat-lathe-sell = Ціна продажу
 
 # Item Sizes
-stat-item-values = Item sizes
+stat-item-values = Розміри предметів
 stat-item-id = ID
-stat-item-price = Size
+stat-item-price = Розмір
 
 # Draw Rate
-stat-drawrate-values = APC draw rate
+stat-drawrate-values = Споживання APC
 stat-drawrate-id = ID
-stat-drawrate-rate = Draw Rate (W)
+stat-drawrate-rate = Споживання (Вт)

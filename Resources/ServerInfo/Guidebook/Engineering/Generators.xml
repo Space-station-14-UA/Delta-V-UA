@@ -1,18 +1,18 @@
-﻿<Document>
-  # Generators
-  Generators are devices that produce power for the station. They vary in size and power output, and each has its own unique quirks and requirements.
+<Document>
+  # Генератори
+  Генератори — це пристрої, які виробляють енергію для станції. Вони різняться за розміром і потужністю, і кожен має свої унікальні особливості та вимоги.
 
-  Engineers are intended to setup low-tier generators like Solar Arrays and the AME at the start of the shift, to give enough time to setup higher-tier generators like the Singularity Engine for sustained power for the rest of the shift.
+  Інженери мають на початку зміни налагодити генератори нижчого рівня, як-от сонячні панелі та АМЕ, щоб виграти час для налагодження генераторів вищого рівня, як-от сингулярний двигун, які дадуть сталу енергію на решту зміни.
 
   <Box>
     <GuideEntityEmbed Entity="SingularityGenerator" Caption=""/>
     <GuideEntityEmbed Entity="TeslaGenerator" Caption=""/>
   </Box>
   <Box>
-    ## Singularity and Tesla Engine
+    ## Сингулярний двигун і двигун Тесли
   </Box>
   <Box>
-    [color=#999999][italic]Devices capable of infinite energy — and destructive potential[italic][/color]
+    [color=#999999][italic]Пристрої, здатні на нескінченну енергію — і руйнівний потенціал[italic][/color]
   </Box>
 
   <Box>
@@ -20,10 +20,10 @@
 	  <GuideEntityEmbed Entity="Turbine" Caption=""/>
   </Box>
   <Box>
-    ## Nuclear Generator
+    ## Ядерний генератор
   </Box>
   <Box>
-    [color=#999999][italic]Harnesses the power of nuclear fission to power the station.[italic][/color]
+    [color=#999999][italic]Користується силою ядерного поділу, щоб живити станцію.[italic][/color]
   </Box>
 
   <Box>
@@ -31,10 +31,10 @@
     <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
   </Box>
   <Box>
-    ## Antimatter Engine
+    ## Антиматерійний двигун
   </Box>
   <Box>
-    [color=#999999][italic]Short-term support generator for the station[italic][/color]
+    [color=#999999][italic]Генератор короткострокової підтримки станції[italic][/color]
   </Box>
 
   <Box>
@@ -43,10 +43,10 @@
     <GuideEntityEmbed Entity="TegCirculator" Caption="" Margin="0"/>
   </Box>
   <Box>
-    ## Thermo-electric Generator
+    ## Термогенератор (ТЕГ)
   </Box>
   <Box>
-    [color=#999999][italic]Advanced atmospherics generator that harnesses the energy of gasses[italic][/color]
+    [color=#999999][italic]Просунутий атмосферний генератор, що використовує енергію газів[italic][/color]
   </Box>
 
   <Box>
@@ -55,10 +55,10 @@
     <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
   </Box>
   <Box>
-    ## Solar Panels
+    ## Сонячні панелі
   </Box>
   <Box>
-    [color=#999999][italic]Low-maintenance passive power source[italic][/color]
+    [color=#999999][italic]Пасивне джерело енергії з низьким обслуговуванням[italic][/color]
   </Box>
 
 
@@ -68,19 +68,19 @@
     <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="" />
   </Box>
   <Box>
-    ## Portable Generators
+    ## Портативні генератори
   </Box>
   <Box>
-    [color=#999999][italic]Portable generators for crew use and emergency power[italic][/color]
+    [color=#999999][italic]Портативні генератори для користування екіпажем та аварійного живлення[italic][/color]
   </Box>
 
   <Box>
     <GuideEntityEmbed Entity="GeneratorRTG" Caption="" />
   </Box>
   <Box>
-    ## Radioisotope Thermoelectric Generator
+    ## Радіоізотопний термоелектричний генератор
   </Box>
   <Box>
-    [color=#999999][italic]Zero-maintenance passive power source[italic][/color]
+    [color=#999999][italic]Пасивне джерело енергії, що не потребує обслуговування[italic][/color]
   </Box>
 </Document>

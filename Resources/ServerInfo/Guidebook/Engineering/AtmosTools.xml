@@ -1,29 +1,29 @@
 <Document>
-  # Atmos Tools
-  Atmospheric Technicians have the same core toolset as Engineers, but they also have access to two new tools, the Holofan Projector and the Gas Analyzer.
+  # Інструменти атмосферика
+  Атмосферні інженери мають той самий базовий набір інструментів, що й інженери, але їм також доступні два нові інструменти — голографічний вентилятор і газоаналізатор.
 
   <Box>
     <GuideEntityEmbed Entity="HolofanProjector"/>
     <GuideEntityEmbed Entity="GasAnalyzer"/>
   </Box>
 
-  ## Holofan Projector
-  The Holofan Projector is a tool that can project a barrier of hard-light which blocks air and gas flow, while still allowing people to pass through.
+  ## Голографічний вентилятор
+  Голографічний вентилятор — це інструмент, що створює бар'єр із жорсткого світла, який блокує потік повітря й газів, але пропускає людей.
 
   <Box>
     <GuideEntityEmbed Entity="HolofanProjector"/>
     <GuideEntityEmbed Entity="HoloFan"/>
   </Box>
 
-  This is super useful for moving in between [textlink="firelock buffers" link="FireAndGasControl"] without leaking gas between rooms, as well a signifying to regular crew that a room may be unsafe for entry.
-  It can also be used for forming a temporary barrier to allow crew to quickly move between a spaced and unspaced area without risk of leaking air from other rooms.
+  Це дуже корисно для переміщення між [textlink="пожежними шлюзами" link="FireAndGasControl"] без витоку газу між приміщеннями, а також для того, щоб показати звичайному екіпажу, що вхід у приміщення може бути небезпечним.
+  Також його можна використовувати як тимчасовий бар'єр, щоб екіпаж міг швидко перейти з відкачаної зони в зону з повітям без ризику витоку повітря з інших приміщень.
 
-  It has an internal charge that will deplete with each use, but it can be recharged by taking out the power cell and inserting it into a cell charger or recharger.
+  У пристрої є внутрішній заряд, який витрачається з кожним використанням, але його можна відновити, вийнявши живильну батарею та вставивши її в зарядний пристрій для батарей або перезарядний пристрій.
 
-  Holofans that are placed adjacent to a [textlink="firelock" link="FireAndGasControl"] will deactivate the firelock lockout, allowing the firelock to be opened by hand.
+  Голографічні вентилятори, розміщені поруч із [textlink="пожежним шлюзом" link="FireAndGasControl"], знімають його блокування, дозволяючи відкрити пожежний шлюз вручну.
 
-  ## Gas Analyzer
-  The Gas Analyzer is a tool that can be used to analyze the gas composition of an exposed atmosphere, or any [textlink="atmospheric device" link="GasManipulation"] containing gas.
+  ## Газоаналізатор
+  Газоаналізатор — інструмент, який можна використовувати для аналізу складу газу у відкритій атмосфері або в будь-якому [textlink="атмосферному пристрої" link="GasManipulation"], що містить газ.
 
   <Box>
     <GuideEntityEmbed Entity="GasAnalyzer"/>
@@ -37,16 +37,16 @@
     <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
   </Box>
 
-  You can use the Gas Analyzer by clicking on a gas-containing [textlink="device" link="GasManipulation"], or by clicking on the air in the room.
+  Газоаналізатором можна скористатися, натиснувши на газовий [textlink="пристрій" link="GasManipulation"] або на повітря в приміщенні.
 
-  When used, the gas analyzer will report on:
-  - The volume of the device measured (not the volume of the gas!)
-  - The total pressure of the gas, in kPa
-  - The temperature of the gas, in Kelvin (K) and Celsius (C)
-  - The precise composition of the gas in molar amounts, and as a percentage of the total gas volume
+  За використання газоаналізатор покаже:
+  - Об'єм виміряного пристрою (не об'єм газу!)
+  - Загальний тиск газу в кПа
+  - Температуру газу в кельвінах (K) і градусах Цельсія (C)
+  - Точний склад газу в молях та у відсотках від загального об'єму газу
 
-  At the bottom of the UI, the gas analyzer will display a visual indication of the different [textlink="gasses" link="Gasses"] present in the composition, as well as their relative concentrations.
+  Унизу інтерфейсу газоаналізатор візуально покаже різні [textlink="гази" link="Gasses"], присутні в суміші, та їхні відносні концентрації.
 
-  When the gas analyzer is analyzing binary and trinary [textlink="devices" link="GasManipulation"] (devices with two and three inputs/outputs), it will display the composition of each input/output separately. This is useful for troubleshooting gas [textlink="mixing and filtering" link="MixingAndFiltering"] setups.
+  Коли газоаналізатор аналізує двокомпонентні та трикомпонентні [textlink="пристрої" link="GasManipulation"] (пристрої з двома та трьома входами/виходами), він показує склад кожного входу/виходу окремо. Це корисно для налагодження схем [textlink="змішування та фільтрування" link="MixingAndFiltering"] газів.
 
 </Document>

@@ -1,15 +1,15 @@
-voice-mask-default-name-override = Unknown
+voice-mask-default-name-override = Невідомий
 
-voice-mask-name-change-window = Voice Mask Name Change
-voice-mask-name-change-info = Type in the name you want to mimic.
-voice-mask-name-change-speech-style = Speech style
-voice-mask-name-change-set = Set name
-voice-mask-name-change-set-description = Change the name others hear to something else.
-voice-mask-name-change-toggle = Toggle voice mask
-voice-mask-name-change-accent-toggle = Block accent
+voice-mask-name-change-window = Зміна імені голосової маски
+voice-mask-name-change-info = Введіть ім'я, яке хочете імітувати.
+voice-mask-name-change-speech-style = Стиль мовлення
+voice-mask-name-change-set = Встановити ім'я
+voice-mask-name-change-set-description = Змініть ім'я, яке чують інші, на інше.
+voice-mask-name-change-toggle = Увімкнути/вимкнути голосову маску
+voice-mask-name-change-accent-toggle = Блокувати акцент
 
-voice-mask-popup-toggle = Toggled voice mask.
-voice-mask-popup-accent-toggle = Toggled accent.
+voice-mask-popup-toggle = Голосову маску перемкнено.
+voice-mask-popup-accent-toggle = Акцент перемкнено.
 
-voice-mask-popup-success = Name set successfully.
-voice-mask-popup-failure = Name could not be set.
+voice-mask-popup-success = Ім'я успішно встановлено.
+voice-mask-popup-failure = Не вдалося встановити ім'я.

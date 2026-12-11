@@ -1,3 +1,3 @@
-cmd-jobwhitelists-desc = Opens the job whitelists window
-cmd-jobwhitelists-help = Usage: jobwhitelists [name or user guid]
-cmd-jobwhitelists-player-err = The specified player could not be found
+cmd-jobwhitelists-desc = Відкриває вікно вайтлістів посадок
+cmd-jobwhitelists-help = Використання: jobwhitelists [ім'я або guid користувача]
+cmd-jobwhitelists-player-err = Зазначеного гравця не вдалося знайти

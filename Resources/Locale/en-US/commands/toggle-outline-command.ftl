@@ -1,3 +1,3 @@
-cmd-toggleoutline-desc = Toggles outline drawing on entities.
-cmd-toggleoutline-help = Usage: {$command}
-cmd-toggleoutline-notify = Draw outlines set to: {$cvar}
+cmd-toggleoutline-desc = Перемикає малювання контурів у сутностей.
+cmd-toggleoutline-help = Використання: {$command}
+cmd-toggleoutline-notify = Малювання контурів установлено на: {$cvar}

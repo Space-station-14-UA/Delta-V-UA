@@ -1,31 +1,31 @@
-cage-resist-second-person = You start removing your {$cage}.
-cage-resist-third-person = {CAPITALIZE(THE($user))} starts removing {POSS-ADJ($user)} {$cage}.
+cage-resist-second-person = Ви починаєте знімати свою {$cage}.
+cage-resist-third-person = {CAPITALIZE(THE($user))} починає знімати {POSS-ADJ($user)} {$cage}.
 
-cage-uncage-verb = Uncage
+cage-uncage-verb = Звільнити
 
-accept-psionics-window-title = Psionic!
-accept-psionics-window-prompt-text-part = You rolled a psionic power!
-                                         It's possible that certain anti-psychic forces may hunt you,
-                                         so you should consider keeping it secret.
-                                         Do you still wish to be psionic?
+accept-psionics-window-title = Псіонік!
+accept-psionics-window-prompt-text-part = Вам випала псіонічна здібність!
+                                         Цілком можливо, що певні антипсіонічні сили полюватимуть на вас,
+                                         тому варто тримати це в таємниці.
+                                         Чи бажаєте ви все ж бути псіоніком?
 
-glimmer-report = Current Glimmer Level: {$level}Ψ.
-glimmer-event-report-generic = Noöspheric discharge detected. Glimmer level has decreased by {$decrease} to {$level}Ψ.
-glimmer-event-report-signatures = New psionic signatures manifested. Glimmer level has decreased by {$decrease} to {$level}Ψ.
-glimmer-event-awakened-prefix = awakened {$entity}
+glimmer-report = Поточний рівень мерехтіння: {$level}Ψ.
+glimmer-event-report-generic = Виявлено ноосферний розряд. Рівень мерехтіння знизився на {$decrease} до {$level}Ψ.
+glimmer-event-report-signatures = Виявлено нові псіонічні підписи. Рівень мерехтіння знизився на {$decrease} до {$level}Ψ.
+glimmer-event-awakened-prefix = пробуджений {$entity}
 
-mindswap-trapped = Seems you're trapped in this vessel.
+mindswap-trapped = Схоже, ви ув'язнені в цьому вмістищі.
 
-telegnostic-trapped-entity-name = severed telegnostic projection
-telegnostic-trapped-entity-desc = Its many eyes betray sadness.
+telegnostic-trapped-entity-name = відрізана телегностична проєкція
+telegnostic-trapped-entity-desc = Її численні очі видають смуток.
 
-psionic-burns-up = {CAPITALIZE(THE($item))} burns up with arcs of strange energy!
-psionic-burn-resist = Strange arcs dance across {THE($item)}!
+psionic-burns-up = {CAPITALIZE(THE($item))} згоряє дугами дивної енергії!
+psionic-burn-resist = По {THE($item)} тануть дивні дуги!
 
-pyrokinesis-power-used = A wisp of flame engulfs {THE($target)}, igniting {OBJECT($target)}!
+pyrokinesis-power-used = Клубок полум'я охоплює {THE($target)}, підпалюючи {OBJECT($target)}!
 
-action-name-psychokinesis = Psychokinesis
-action-description-psychokinesis = Bend the fabric of space to instantly move across it.
+action-name-psychokinesis = Психокінез
+action-description-psychokinesis = Зігніть тканину простору, щоб миттєво переміститися крізь неї.
 
-action-name-rf-sensitivity = Toggle RF Sensitivity
-action-desc-rf-sensitivity = Toggle your ability to interpret radio waves on and off.
+action-name-rf-sensitivity = Чутливість до радіохвиль
+action-desc-rf-sensitivity = Увімкніть або вимкніть свою здатність розпізнавати радіохвилі.

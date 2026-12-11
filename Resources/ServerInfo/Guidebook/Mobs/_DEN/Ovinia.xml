@@ -1,26 +1,26 @@
 <Document>
-  # Ovinia
+  # Овінія
 
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceOvinia" Caption=""/>
   </Box>
 
-  ## Benefits
-  - They take 25% less heat and blunt damage due to their insulating wool, and are 25% less flammable
-  - They digest food at a slower rate, becoming hungry and thirsty 25% slower
-  - Their hooved feet protect them from shards of glass and sharp floor hazards
-  - Their docile attitudes and aptitude for nature have led most animals to be friendly towards them
+  ## Переваги
+  - Завдяки своїй ізолюючій вовні вони отримують на 25% менше теплового та дробового пошкодження і на 25% менш займисті
+  - Пережовують їжу повільніше: голод і спрага настають на 25% пізніше
+  - Їхні копитні ноги захищають їх від осколків скла та гострих небезпек на підлозі
+  - Їхній лагідний норов і схильність до природи зробили більшість тварин дружніми до них
 
-  ## Downsides
-  - They take 15% increased slash and pierce damage.
-  - Will get poisoned by Theobromine (Chocolate, Tea, Coffee) and Allicin (Onion, Garlic)
-  - Their aptitude for grazing and chewing cud has led to them consuming food and drink 25% slower than most species
+  ## Недоліки
+  - Вони отримують на 15% більше порізного та проколюючого пошкодження.
+  - Отруюються теоброміном (шоколад, чай, кава) та аліцином (цибуля, часник)
+  - Їхня схильність до випасання та жування жуйки призвела до того, що їжу та напої вони споживають на 25% повільніше, ніж більшість видів
 
-  ## A Brief Introduction
-  The Ovinia, the Galaxy's Herders, are a species of ruminant-like humanoids native to the pasture world of Runia located in the binary Lanei system. This world of flowing green pastures crossed by pristine rivers and almost alpine ranges of mountain was home to a tribal civilization at the time of their first contact with the outside galaxy.
+  ## Короткий вступ
+  Овінія, пастухи галактики, — це вид гуманоїдів, схожих на жуйних, ріднею якого є пастуший світ Рунія, розташований у подвійній системі Ланеї. Цей світ зелених пасовищ, перетнутих кришталево чистими річками, та майже альпійських гірських хребтів був домівкою племінної цивілізації на час їхнього першого контакту із зовнішньою галактикою.
 
-  Ovinia are densely built ruminant-like humanoids that usually all possess a coat of fluffy wool that is prized among their species. An Ovinia's wool is their pride and joy, and the act of sharing their wool or gifting their wool is one of incredible significance. Ovinia are a relatively naturalistic species, often forgoing clothing in favour of their natural coats. Though with influences from the outside galaxy, some Ovinia have taken to fashion quite warmly.
-  (lore written under this section is provided by sheepmera on Discord or juniwoofs on GitHub)
+  Овінія — щільно збудовані жуйні гуманоїди, які зазвичай мають покрив пухнастої вовни, високо цінований серед їхнього виду. Вовна овінії — їхня гордість і радість, а акт її спільного використання чи подарунка має неймовірну вагу. Овінія — відносно природний вид, який часто відмовляється від одягу на користь свого природного покриву. Хоча під впливом зовнішньої галактики деякі овінії досить тепло прийняли моду.
+  (лор, написаний у цьому розділі, надано sheepmera в Discord або juniwoofs на GitHub)
 
 </Document>

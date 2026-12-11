@@ -1,15 +1,15 @@
-logic-gate-examine = It is currently {INDEFINITE($gate)} {$gate} gate.
+logic-gate-examine = Наразі це {INDEFINITE($gate)} {$gate} логічний вентиль.
 
-logic-gate-cycle = Switched to {INDEFINITE($gate)} {$gate} gate
+logic-gate-cycle = Перемкнено на {INDEFINITE($gate)} {$gate} логічний вентиль
 
-power-sensor-examine = It is currently checking the network's {$output ->
-    [true] output
-    *[false] input
-} battery.
-power-sensor-voltage-examine = It is checking the {$voltage} power network.
+power-sensor-examine = Наразі перевіряє {$output ->
+    [true] вихідну
+    *[false] вхідну
+} батарею мережі.
+power-sensor-voltage-examine = Перевіряє {$voltage} електромережу.
 
-power-sensor-switch = Switched to checking the network's {$output ->
-    [true] output
-    *[false] input
-} battery.
-power-sensor-voltage-switch = Switched network to {$voltage}!
+power-sensor-switch = Перемкнено на перевірку {$output ->
+    [true] вихідної
+    *[false] вхідної
+} батареї мережі.
+power-sensor-voltage-switch = Мережу перемкнено на {$voltage}!

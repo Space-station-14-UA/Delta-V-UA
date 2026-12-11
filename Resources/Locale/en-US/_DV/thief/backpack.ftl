@@ -1,5 +1,5 @@
 thief-backpack-category-syndie-description-deltav =
-    Trinkets from a disavowed past, or stolen from a careless agent?
-    You've made some connections. Whiskey, echo...
-    Includes: An Emag, Doorjack, Interdyne cigs, a Syndicate codeword,
-    a Radio Jammer, a lighter and some strange red crystals.
+    Дрібнички з відступницького минулого чи вкрадені в недбалого агента?
+    У вас є деякі зв'язки. Віскі, луна...
+    Містить: Emag, Ламач доступу, сигарети Interdyne, кодове слово Синдикату,
+    радіоглушник, запальничку та кілька дивних червоних кристалів.

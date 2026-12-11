@@ -1,2 +1,2 @@
-cargo-material-ammonia-tank-name = ammonia tank
-cargo-material-ammonia-tank-desc = A high capacity liquid storage tank. It is filled with ammonia.
+cargo-material-ammonia-tank-name = бак аміаку
+cargo-material-ammonia-tank-desc = Бак великої ємності для рідкого вмісту. Він заповнений аміаком.

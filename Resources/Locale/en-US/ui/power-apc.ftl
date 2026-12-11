@@ -1,8 +1,8 @@
-apc-menu-title = APC
-apc-menu-breaker-label = Main Breaker
-apc-menu-power-label = Load
-apc-menu-external-label = External Power
-apc-menu-charge-label = {$percent} Charged
+apc-menu-title = АПС
+apc-menu-breaker-label = Головний вимикач
+apc-menu-power-label = Навантаження
+apc-menu-external-label = Зовнішнє живлення
+apc-menu-charge-label = Заряджено на {$percent}
 
 # For the power state label
 

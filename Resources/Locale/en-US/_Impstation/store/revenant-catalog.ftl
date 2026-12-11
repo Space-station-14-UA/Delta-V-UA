@@ -1,5 +1,5 @@
-﻿revenant-blood-writing-name = Blood writing
-revenant-blood-writing-desc = Summons an ethereal crayon of blood to draw glyphs with. Costs essence to use.
+﻿revenant-blood-writing-name = Криваве письмо
+revenant-blood-writing-desc = Викликає ефемерний крейдяний олівець із крові, яким можна малювати гліфи. Використання витрачає есенцію.
 
-revenant-animate-name = Animate
-revenant-animate-desc = Bring handheld objects to life, making them lash out at any living beings near them. Using it leaves you vulnerable to attacks for a long period of time.
+revenant-animate-name = Оживлення
+revenant-animate-desc = Оживляє предмети у ваших руках, змушуючи їх кидатися на будь-які живі істоти поруч. Використання робить вас уразливими до атак протягом тривалого періоду часу.

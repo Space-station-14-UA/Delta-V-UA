@@ -1,17 +1,17 @@
 # Name
-loadout-name-edit-label = Sets a custom name to be used if you play this role. If empty, your character's name will be used instead.
-loadout-name-edit-label-dataset = Sets a custom name to be used if you play this role. If empty, a random name will be selected instead.
-loadout-name-edit-tooltip = {$max} characters max. If no name is specified a random one may be chosen for you.
+loadout-name-edit-label = Встановлює власне ім'я, яке використовуватиметься, якщо ви граєте цю роль. Якщо порожнє, буде використано ім'я вашого персонажа.
+loadout-name-edit-label-dataset = Встановлює власне ім'я, яке використовуватиметься, якщо ви граєте цю роль. Якщо порожнє, буде випадково обрано ім'я зі списку.
+loadout-name-edit-tooltip = Максимум {$max} символів. Якщо ім'я не вказано, для вас може бути випадково обране ім'я.
 
 # Restrictions
-loadout-restrictions = Restrictions
-loadouts-min-limit = Min count: {$count}
-loadouts-max-limit = Max count: {$count}
-loadouts-points-limit = Points: {$count} / {$max}
+loadout-restrictions = Обмеження
+loadouts-min-limit = Мінімальна кількість: {$count}
+loadouts-max-limit = Максимальна кількість: {$count}
+loadouts-points-limit = Бали: {$count} / {$max}
 
-loadouts-count-items-in-group = {$item} and {$count} other {$count ->
-[1] item
-*[other] items
+loadouts-count-items-in-group = {$item} та {$count} інш{$count ->
+[1] ий предмет
+*[other] их предметів
 }
 
-loadouts-points-restriction = Insufficient points
+loadouts-points-restriction = Недостатньо балів

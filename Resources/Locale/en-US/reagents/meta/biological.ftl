@@ -16,11 +16,11 @@ reagent-desc-hemocyanin-blood = Містить мідь на відміну ві
 reagent-name-ammonia-blood = анаеробна кров
 reagent-desc-ammonia-blood = Більше ніщо у всій галактиці не пахне так жахливо.
 
-reagent-name-sulfur-blood = sulfuric blood
-reagent-desc-sulfur-blood = Feels almost acidic.
+reagent-name-sulfur-blood = сірчана кров
+reagent-desc-sulfur-blood = Майже відчувається як кислота.
 
-reagent-name-zombie-blood = zombie blood
-reagent-desc-zombie-blood = Would not advise eating. Can be used to create an inoculation against the infection.
+reagent-name-zombie-blood = кров зомбі
+reagent-desc-zombie-blood = Не радимо вживати. Може бути використана для створення щеплення проти інфекції.
 
 reagent-name-ichor = іхор
 reagent-desc-ichor = Надзвичайно потужна регенеративна хімічна речовина, вдосконалена еволюцією космічної фауни. Виробляється в травній системі драконів і вважається екзотичним товаром через гігантські зусилля, яких потребує полювання на нього.

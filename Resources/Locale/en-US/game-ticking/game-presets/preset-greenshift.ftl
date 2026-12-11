@@ -1,2 +1,2 @@
 greenshift-title = Greenshift
-greenshift-description = An event-less preset for admin events to play through without interference.
+greenshift-description = Пресет без подій для адмінських подій, щоб розігрувати їх без перешкод.

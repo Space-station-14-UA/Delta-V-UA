@@ -1,0 +1,47 @@
+# Автогенеровані назви/описи сутностей з Catalog/Fills/Crates/npc.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-CrateNPCBee = Ящик бджіл
+ent-CrateNPCBee-desc = Ящик із роєм із восьми бджіл.
+ent-CrateNPCButterflies = Ящик метеликів
+ent-CrateNPCButterflies-desc = Ящик із п'ятьма метеликами.
+ent-CrateNPCCat = Ящик із котом
+ent-CrateNPCCat-desc = Ящик з одним котом.
+ent-CrateNPCChicken = Ящик із курми
+ent-CrateNPCChicken-desc = Ящик із чотирма дорослими курми.
+ent-CrateNPCCrab = Ящик із крабами
+ent-CrateNPCCrab-desc = Ящик із трьома величезними крабами.
+ent-CrateNPCDuck = Ящик із качками
+ent-CrateNPCDuck-desc = Ящик із шістьма дорослими качками.
+ent-CrateNPCCorgi = Ящик із коргі
+ent-CrateNPCCorgi-desc = Ящик з одним коргі.
+ent-CrateNPCPuppyCorgi = Ящик із цуценям коргі
+ent-CrateNPCPuppyCorgi-desc = Ящик з одним цуценям коргі. Тааак, милаха.
+ent-CrateNPCCow = Ящик із коровою
+ent-CrateNPCCow-desc = Ящик з однією коровою.
+ent-CrateNPCGoat = Ящик із козою
+ent-CrateNPCGoat-desc = Ящик з однією козою.
+ent-CrateNPCGoose = Ящик із гусьми
+ent-CrateNPCGoose-desc = Ящик із двома гусьми.
+ent-CrateNPCGorilla = Ящик із горилою
+ent-CrateNPCGorilla-desc = Ящик з однією горилою.
+ent-CrateNPCMonkeyCube = Ящик кубиків мавп
+ent-CrateNPCMonkeyCube-desc = Ящик з однією коробкою кубиків мавп.
+ent-CrateNPCKoboldCube = Ящик кубиків кобольдів
+ent-CrateNPCKoboldCube-desc = Ящик з однією коробкою кубиків кобольдів.
+ent-CrateNPCMouse = Ящик мишей
+ent-CrateNPCMouse-desc = Ящик із п'ятьма мишами.
+ent-CrateNPCParrot = Ящик папуг
+ent-CrateNPCParrot-desc = Ящик із трьома папугами.
+ent-CrateNPCPenguin = Ящик пінгвінів
+ent-CrateNPCPenguin-desc = Ящик із двома пінгвінами.
+ent-CrateNPCPig = Ящик зі свинею
+ent-CrateNPCPig-desc = Ящик з однією свинею.
+ent-CrateNPCSnake = Ящик змій
+ent-CrateNPCSnake-desc = Ящик із трьома зміями.
+ent-CrateNPCLizard = Ящик ящірок
+ent-CrateNPCLizard-desc = Ящик з ящіркою.
+ent-CrateNPCKangaroo = Ящик кенгуру
+ent-CrateNPCKangaroo-desc = Ящик з кенгуру.
+ent-CrateNPCMothroach = Ящик моль-тараканів
+ent-CrateNPCMothroach-desc = Ящик із чотирма моль-тараканами.

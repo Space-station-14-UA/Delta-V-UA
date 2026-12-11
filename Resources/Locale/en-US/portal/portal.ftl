@@ -1,8 +1,8 @@
 ﻿### Portal verb text
 
-portal-component-ghost-traverse = Traverse
+portal-component-ghost-traverse = Пройти крізь
 
-portal-component-no-linked-entities = Can't ghost traverse a portal that doesn't have exactly 1 linked portal
-portal-component-can-ghost-traverse = Teleport to the linked portal
+portal-component-no-linked-entities = Не можна пройти крізь портал привидом, якщо він має не рівно 1 пов'язаний портал
+portal-component-can-ghost-traverse = Телепортуватися до пов'язаного порталу
 
-portal-component-invalid-configuration-fizzle = The portal fizzles out!
+portal-component-invalid-configuration-fizzle = Портал згасає!

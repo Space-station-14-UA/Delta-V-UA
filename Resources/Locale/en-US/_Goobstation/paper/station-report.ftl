@@ -1,10 +1,10 @@
 station-report-text =
     ═══════════════════════════════════════
-    ​                                   [bold][color=DarkOliveGreen]GLORY TO NANOTRASEN[/color][/bold]
+    ​                                   [bold][color=DarkOliveGreen]СЛАВА NANOTRASEN[/color][/bold]
 
-    ​[mono]Agent Name:
+    ​[mono]Ім'я агента:
     ​[/mono]
-    ​[color=Gray]Report on your investigative activities below. Due to the nature of bluespace communications, do not sign or stamp this document as such markings will be lost.[/color]
+    ​[color=Gray]Звіт про вашу слідчу діяльність нижче. Через природу блупросторового зв'язку не підписуйте та не ставте штамп на цьому документі, адже такі позначки буде втрачено.[/color]
     ═══════════════════════════════════════
 
 
@@ -12,4 +12,4 @@ station-report-text =
 
 
     ═══════════════════════════════════════
-    ​                                   [bold][color=DarkOliveGreen]GLORY TO NANOTRASEN[/color][/bold]
+    ​                                   [bold][color=DarkOliveGreen]СЛАВА NANOTRASEN[/color][/bold]

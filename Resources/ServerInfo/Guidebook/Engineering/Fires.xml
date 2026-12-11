@@ -1,25 +1,25 @@
-﻿<Document>
-  # Fires
-  Fires are arguably the most dangerous atmospheric upset that can occur on the station.
+<Document>
+  # Пожежі
+  Пожежі — ймовірно, найнебезпечніше порушення атмосфери, яке може статися на станції.
 
   <Box>
     <GuideEntityEmbed Entity="Firelock" Caption=""/>
     <GuideEntityEmbed Entity="FirelockGlass" Caption=""/>
   </Box>
 
-  They often make high-pressure and high-temperature gasses, which can quickly spread throughout the station if firelocks or doors are opened carelessly, even if only for a moment.
+  Вони часто створюють гази з високим тиском і температурою, які можуть швидко поширитися станцією, якщо необережно відкрити вогнезамки чи двері, хай навіть на мить.
 
-  If people are caught in a fire, they can quickly become incapacitated, die, and even ash, rendering them unrevivable.
+  Якщо людей спіймає пожежа, вони можуть швидко втратити працездатність, загинути або навіть обгоріти до попелу, що робить відродження неможливим.
 
-  ## Combating Fires
-  The key elements of a fire are fuel and oxygen.
-  Removing any of these two elements will extinguish the fire.
-  For example, fires that have no oxygen flowing to them will slowly snuff themselves out, and fires that have no fuel will also extinguish themselves.
+  ## Боротьба з пожежами
+  Ключові елементи пожежі — паливо та кисень.
+  Усунення будь-якого з цих двох елементів згасить пожежу.
+  Наприклад, пожежі, до яких не надходить кисень, поступово згаснуть самі, а пожежі без палива також згаснуть.
 
-  Exposing the fire to space will extinguish it, as all the gas will simply be spaced.
-  You can then [textlink="fix" link="ExpandingRepairingStation"] the [textlink="spacing" link="Spacing"] and repressurize the area.
+  Випускання пожежі в космос згасить її, адже весь газ просто полетить у вакуум.
+  Потім можна [textlink="усунути" link="ExpandingRepairingStation"] [textlink="розгерметизацію" link="Spacing"] і знову надавити область.
 
-  ## Tips
-  - [bold]Know the signs of a future fire.[/bold] If an area is filled with highly flammable gasses, it's only a matter of time before a careless passenger sets it off. Try to isolate the area and scrub the gasses out as quickly as possible.
-  - [bold]Prevent the spread of gasses using a holofan projector.[/bold] Letting gasses through a firelock can make other rooms dangerous, even for a moment. This increases the number of rooms you have to fix.
+  ## Поради
+  - [bold]Знайте ознаки майбутньої пожежі.[/bold] Якщо область заповнена легкозаймистими газами, то це лише питання часу, коли необережний пасажир її підпалить. Намагайтеся ізолювати область і якнайшвидше викачати гази.
+  - [bold]Запобігайте поширенню газів за допомогою голографічного проєктора.[/bold] Пропускання газів крізь вогнезамок може зробити небезпечними інші приміщення, хай навіть на мить. Це збільшує кількість приміщень, які доведеться усувати.
 </Document>

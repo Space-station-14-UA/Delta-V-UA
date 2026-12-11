@@ -1,4 +1,4 @@
 
 # Ores
-materials-raw-abyssium = raw abyssium
-stack-phosphorus = crushed phosporus
+materials-raw-abyssium = сирий абісіум
+stack-phosphorus = подрібнений фосфор

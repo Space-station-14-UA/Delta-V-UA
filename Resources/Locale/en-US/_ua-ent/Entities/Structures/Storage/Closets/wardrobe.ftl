@@ -1,0 +1,43 @@
+# Автогенеровані назви/описи сутностей з Entities/Structures/Storage/Closets/wardrobe.yml
+# Джерело англійською; переклад пишеться тут же (практика форку).
+
+ent-WardrobeBlue = Синя шафа
+ent-WardrobeBlue-desc = Шафа, забита стильним синім одягом.
+ent-WardrobePink = Рожева шафа
+ent-WardrobePink-desc = Шафа, забита казковим рожевим одягом.
+ent-WardrobeBlack = Чорна шафа
+ent-WardrobeBlack-desc = Шафа, забита стильним чорним одягом.
+ent-WardrobeGreen = Зелена шафа
+ent-WardrobeGreen-desc = Шафа, забита стильним зеленим одягом.
+ent-WardrobePrison = В'язнична шафа
+ent-WardrobeYellow = Жовта шафа
+ent-WardrobeYellow-desc = Шафа, забита стильним жовтим одягом.
+ent-WardrobeWhite = Біла шафа
+ent-WardrobeWhite-desc = Шафа, забита стильним білим одягом.
+ent-WardrobeGrey = Сіра шафа
+ent-WardrobeGrey-desc = Шафа, забита припливом сірого одягу.
+ent-WardrobeMixed = Змішана шафа
+ent-WardrobeMixed-desc = Шафа, забита сумішшю барвистого одягу.
+ent-WardrobeSecurity = Шафа служби безпеки
+ent-WardrobeAtmospherics = Шафа атмосферників
+ent-ClosetJanitor = Прибиральна шафка
+ent-ClosetJanitor-desc = Це сховище для одягу та спорядження прибиральника.
+ent-WardrobeFormal = Шафка урочистого одягу
+ent-WardrobeFormal-desc = Це сховище для офіційного одягу.
+ent-ClosetChef = Шафка кухаря
+ent-ClosetChef-desc = Це сховище для кухарського одягу та мишоловок.
+ent-WardrobeChapel = Шафа капелана
+ent-WardrobeChapel-desc = Це сховище для схваленого Nanotrasen релігійного вбрання.
+ent-ClosetLegal = Шафка юриста
+ent-ClosetLegal-desc = Це сховище для судового одягу та речей.
+ent-WardrobeCargo = Шафа логістики # DeltaV - Logistics Department replacing Cargo
+ent-WardrobeSalvage = Шафа salvage
+ent-WardrobeSalvage-desc = Помітно не salvaged.
+ent-WardrobeEngineering = Інженерна шафа
+ent-WardrobeMedicalDoctor = Шафа лікаря
+ent-WardrobeRobotics = Шафа робототехніки
+ent-WardrobeChemistry = Шафа хімії
+ent-WardrobeGenetics = Шафа генетики
+ent-WardrobeVirology = Шафа вірусології
+ent-WardrobeScience = Шафа епистеміки # DeltaV - Epistemics Department replacing Science
+ent-WardrobeBotanist = Шафа ботаніка

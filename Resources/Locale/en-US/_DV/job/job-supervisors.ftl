@@ -1,3 +1,3 @@
-job-supervisors-cj = the Chief Justice
-job-supervisors-command = all command staff
-job-supervisors-warden = the Warden
+job-supervisors-cj = Головного суддю
+job-supervisors-command = усього командного складу
+job-supervisors-warden = Смотрителя

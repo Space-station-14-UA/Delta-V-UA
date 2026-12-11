@@ -1,7 +1,7 @@
-mapping-entities = Entities
-mapping-tiles = Tiles
-mapping-decals = Decals
+mapping-entities = Сутності
+mapping-tiles = Плитки
+mapping-decals = Декалі
 
-mapping-replace = Replace
-mapping-erase-entity = Erase Entity
-mapping-erase-decal = Erase Decal
+mapping-replace = Замінити
+mapping-erase-entity = Стерти сутність
+mapping-erase-decal = Стерти декаль

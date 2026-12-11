@@ -1,3 +1,3 @@
-battery-drainer-full = Your battery is already full
-battery-drainer-empty = {CAPITALIZE(THE($battery))} does not have enough power to drain
-battery-drainer-success = You drain power from {THE($battery)}!
+battery-drainer-full = Ваша батарея вже повна
+battery-drainer-empty = У {THE($battery)} недостатньо енергії, щоб висмоктати
+battery-drainer-success = Ви висмоктуєте енергію з {THE($battery)}!

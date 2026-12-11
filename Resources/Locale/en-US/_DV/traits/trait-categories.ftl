@@ -1,5 +1,5 @@
-trait-category-disabilities = Disabilities
-trait-category-medical = Medical
-trait-category-mental = Mental
-trait-category-accents = Accents
-trait-category-meta = Meta
+trait-category-disabilities = Вади
+trait-category-medical = Медичні
+trait-category-mental = Психічні
+trait-category-accents = Акценти
+trait-category-meta = Мета

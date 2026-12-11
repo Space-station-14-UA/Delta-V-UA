@@ -1,8 +1,8 @@
 fax-machine-ui-no-faxes =
-    You have no documents.
-    Add some, and they'll show up here.
+    У вас немає документів.
+    Додайте якісь, і вони з’являться тут.
 
-fax-machine-ui-add-blank-file = Add blank document
-fax-machine-ui-upload-file = Upload document…
-fax-machine-ui-page-window = Send Document
-fax-machine-ui-sending = Sending:
+fax-machine-ui-add-blank-file = Додати порожній документ
+fax-machine-ui-upload-file = Завантажити документ…
+fax-machine-ui-page-window = Надіслати документ
+fax-machine-ui-sending = Надсилання:

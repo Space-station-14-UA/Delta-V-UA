@@ -1,5 +1,5 @@
-anchorable-anchored = Anchored
-anchorable-unanchored = Unanchored
-anchorable-occupied = Tile occupied
+anchorable-anchored = Прикріплено
+anchorable-unanchored = Відкріплено
+anchorable-occupied = Плитка зайнята
 
-anchorable-fail-not-on-station = This can only be anchored on a station!
+anchorable-fail-not-on-station = Це можна прикріпити лише на станції!

@@ -1,4 +1,4 @@
-spike-solution-generic = You spike {THE($spiked-entity)} with {THE($spike-entity)}.
-spike-solution-empty-generic = {THE($spike-entity)} fails to dissolve in {THE($spiked-entity)}.
-spike-solution-egg = You crack {THE($spike-entity)} into {THE($spiked-entity)}.
-spike-solution-mix = You mix {THE($spike-entity)} into {THE($spiked-entity)}.
+spike-solution-generic = Ви підмішуєте {THE($spike-entity)} у {THE($spiked-entity)}.
+spike-solution-empty-generic = {THE($spike-entity)} не розчиняється у {THE($spiked-entity)}.
+spike-solution-egg = Ви розбиваєте {THE($spike-entity)} у {THE($spiked-entity)}.
+spike-solution-mix = Ви змішуєте {THE($spike-entity)} з {THE($spiked-entity)}.
